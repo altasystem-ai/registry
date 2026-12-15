@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "bookkeeper",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "kind": "agent",
   "title": {
     "en": "Bookkeeper",
@@ -24,8 +24,8 @@
   "price": "free",
   "origin": "community",
   "changes": {
-    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
-    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
+    "en": "The agent is named Adele: its former first name was also that of an agent that comes with Alta OS.",
+    "fr": "L'agent s'appelle Adele : son ancien prénom était aussi celui d'un agent fourni avec Alta OS."
   },
   "privacy": "shareable",
   "keywords": [
@@ -152,8 +152,8 @@
     {
       "id": "bookkeeper",
       "name": {
-        "en": "Ada",
-        "fr": "Ada"
+        "en": "Adele",
+        "fr": "Adele"
       },
       "emoji": "🧾",
       "summary": {

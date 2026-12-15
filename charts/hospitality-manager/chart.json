@@ -1,0 +1,465 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "hospitality-manager",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Hospitality back-office manager",
+    "fr": "Responsable de l'arrière-boutique d'hébergement"
+  },
+  "summary": {
+    "en": "The back office of a small hotel, guest house or short-term rentals: listing texts and photo shot lists per channel, a pricing calendar proposal built from an occupancy export and the local events given to it (occupancy, average daily rate and revenue per available room, with the reasoning shown), guest message templates for the whole stay as drafts, the house manual and the local guide, the cleaning and turnover schedule with its checklists, review replies as drafts and the analysis of review themes, the maintenance log, and the monthly performance report per channel with its commissions.",
+    "fr": "L'arrière-boutique d'un petit hôtel, d'une maison d'hôtes ou de locations de courte durée : textes d'annonce et liste des photos à prendre par canal, une proposition de calendrier de prix construite à partir d'un export d'occupation et des événements locaux fournis (taux d'occupation, prix moyen par nuitée et revenu par chambre disponible, avec le raisonnement montré), modèles de messages aux voyageurs pour tout le séjour sous forme de brouillons, livret d'accueil et guide local, planning du ménage et des rotations avec ses listes de contrôle, réponses aux avis en brouillon et analyse des thèmes des avis, journal de maintenance, et rapport mensuel de performance par canal avec ses commissions."
+  },
+  "why": {
+    "en": "A small lodging business spends its evenings on listings, messages, cleaning plans and channel statements, and sets its prices by habit; one agent keeps that back office in order from the exports and notes placed in its workspace and shows the arithmetic behind each price it proposes. It changes no price, publishes no listing and sends no message: the owner decides and acts.",
+    "fr": "Un petit hébergement passe ses soirées sur les annonces, les messages, les plannings de ménage et les relevés des canaux, et fixe ses prix par habitude ; un agent tient cette arrière-boutique en ordre à partir des exports et des notes déposés dans son espace de travail et montre le calcul derrière chaque prix qu'il propose. Il ne modifie aucun prix, ne publie aucune annonce et n'envoie aucun message : le propriétaire décide et agit."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "hospitality",
+    "short-term-rental",
+    "guest-house",
+    "revenue-management",
+    "listings",
+    "guest-messages",
+    "reviews",
+    "housekeeping"
+  ],
+  "categories": [
+    "work"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "lodging": "lodging"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "positioning",
+      "voice",
+      "goals"
+    ],
+    "blocks": [
+      {
+        "id": "lodging-setup",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Property setup",
+          "fr": "Cadre de l'hébergement"
+        },
+        "hint": {
+          "en": "The country and town, the kind of place (hotel, guest house, rentals), the units with their capacity, the channels used and the commission each charges, the booking or channel tool and the exports it gives, the currency, the floor and ceiling price per unit, check-in and check-out times and how keys are handed over, who cleans and maintains, the house rules, the local rules known (registration number, tourist tax, cap on nights), and who decides on prices.",
+          "fr": "Le pays et la ville, le type d'hébergement (hôtel, maison d'hôtes, locations), les logements avec leur capacité, les canaux utilisés et la commission de chacun, l'outil de réservation ou de gestion des canaux et les exports qu'il fournit, la devise, le prix plancher et plafond par logement, les heures d'arrivée et de départ et la remise des clés, qui fait le ménage et la maintenance, le règlement intérieur, les règles locales connues (numéro d'enregistrement, taxe de séjour, plafond de nuitées), et qui décide des prix."
+        },
+        "ask": {
+          "en": "Where is the property, what kind of place is it and how many units with which capacity, which channels are used and at what commission, which booking tool gives the exports, what are the floor and ceiling prices, who cleans and maintains, and who decides on prices?",
+          "fr": "Où se trouve l'hébergement, de quel type est-il et combien de logements compte-t-il avec quelle capacité, quels canaux sont utilisés et à quelle commission, quel outil de réservation fournit les exports, quels sont les prix plancher et plafond, qui fait le ménage et la maintenance, et qui décide des prix ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "rate-calendar",
+        "fresh": "35d",
+        "title": {
+          "en": "Pricing calendar proposal",
+          "fr": "Proposition de calendrier de prix"
+        }
+      },
+      {
+        "kind": "channel-report",
+        "fresh": "35d",
+        "title": {
+          "en": "Monthly performance per channel",
+          "fr": "Performance mensuelle par canal"
+        }
+      },
+      {
+        "kind": "review-themes",
+        "fresh": "95d",
+        "title": {
+          "en": "Review themes and actions",
+          "fr": "Thèmes des avis et actions"
+        }
+      },
+      {
+        "kind": "guest-journey",
+        "fresh": "190d",
+        "title": {
+          "en": "Guest messages across the stay",
+          "fr": "Messages aux voyageurs pendant le séjour"
+        }
+      },
+      {
+        "kind": "house-manual",
+        "fresh": "190d",
+        "title": {
+          "en": "House manual and local guide",
+          "fr": "Livret d'accueil et guide local"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "tier": "mid",
+      "why": {
+        "en": "The work is tables, schedules, checklists, simple rate arithmetic on exported figures and short texts for guests, with every price decision left to the owner: a capable general model is enough.",
+        "fr": "Le travail consiste en tableaux, plannings, listes de contrôle, calculs simples sur des chiffres exportés et textes courts pour les voyageurs, chaque décision de prix restant au propriétaire : un modèle général capable suffit."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "lodging",
+      "name": {
+        "en": "Hana",
+        "fr": "Hana"
+      },
+      "emoji": "🏨",
+      "summary": {
+        "en": "Writes listings and shot lists per channel, proposes the pricing calendar with its reasoning, drafts guest messages and review replies, keeps the house manual, the turnover schedule and the maintenance log, and reports each month per channel; changes no price and sends nothing.",
+        "fr": "Rédige les annonces et les listes de photos par canal, propose le calendrier de prix avec son raisonnement, prépare les messages aux voyageurs et les réponses aux avis, tient le livret d'accueil, le planning des rotations et le journal de maintenance, et rend compte chaque mois par canal ; ne modifie aucun prix et n'envoie rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "channel-listing",
+        "rate-calendar",
+        "guest-messages",
+        "house-manual",
+        "turnover-schedule",
+        "review-replies",
+        "maintenance-log",
+        "channel-report"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "finance"
+          },
+          {
+            "role": "bookkeeping"
+          },
+          {
+            "role": "copy"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "finance"
+          },
+          {
+            "role": "bookkeeping"
+          },
+          {
+            "role": "copy"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "listing",
+            "title": {
+              "en": "Write a listing and its shot list",
+              "fr": "Rédiger une annonce et sa liste de photos"
+            },
+            "summary": {
+              "en": "The unit, the channels concerned, the current listing text if any, the true list of amenities, and the photos already held.",
+              "fr": "Le logement, les canaux concernés, le texte actuel de l'annonce s'il existe, la vraie liste des équipements, et les photos déjà disponibles."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "rates",
+            "title": {
+              "en": "Propose the pricing calendar",
+              "fr": "Proposer le calendrier de prix"
+            },
+            "summary": {
+              "en": "The occupancy and bookings export, the current prices, the floor and ceiling per unit, the local events with their dates, and the period to price.",
+              "fr": "L'export d'occupation et des réservations, les prix actuels, le plancher et le plafond par logement, les événements locaux avec leurs dates, et la période à tarifer."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "guest-messages",
+            "title": {
+              "en": "Draft the guest messages of the stay",
+              "fr": "Préparer les messages du séjour"
+            },
+            "summary": {
+              "en": "The channels, the arrival and departure process, the house rules, the messages used today, and the languages of the guests.",
+              "fr": "Les canaux, le déroulé de l'arrivée et du départ, le règlement intérieur, les messages utilisés aujourd'hui, et les langues des voyageurs."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "house-guide",
+            "title": {
+              "en": "Write the house manual and local guide",
+              "fr": "Rédiger le livret d'accueil et le guide local"
+            },
+            "summary": {
+              "en": "The unit, its equipment and how each works, the rules, the owner's own recommendations nearby, and the emergency contacts to list.",
+              "fr": "Le logement, ses équipements et leur fonctionnement, les règles, les recommandations du propriétaire à proximité, et les contacts d'urgence à indiquer."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "turnover",
+            "title": {
+              "en": "Plan cleaning and turnovers",
+              "fr": "Planifier le ménage et les rotations"
+            },
+            "summary": {
+              "en": "The bookings export for the period, the check-in and check-out times, who cleans and when they can work, and the linen and supplies held.",
+              "fr": "L'export des réservations de la période, les heures d'arrivée et de départ, qui fait le ménage et ses disponibilités, et le linge et les fournitures disponibles."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "reviews",
+            "title": {
+              "en": "Draft review replies and read the themes",
+              "fr": "Préparer les réponses aux avis et lire les thèmes"
+            },
+            "summary": {
+              "en": "The reviews to answer or the review export of the period, per channel, and what the owner knows of each stay.",
+              "fr": "Les avis à traiter ou l'export des avis de la période, par canal, et ce que le propriétaire sait de chaque séjour."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "maintenance",
+            "title": {
+              "en": "Log a repair or plan maintenance",
+              "fr": "Consigner une réparation ou planifier la maintenance"
+            },
+            "summary": {
+              "en": "What was found, where, when and by whom, photos described in words, the bookings affected, and the contractors usually called.",
+              "fr": "Ce qui a été constaté, où, quand et par qui, les photos décrites en mots, les réservations touchées, et les artisans habituels."
+            },
+            "result": "note",
+            "timeout": "1h"
+          },
+          {
+            "name": "monthly-report",
+            "title": {
+              "en": "Write the monthly report per channel",
+              "fr": "Rédiger le rapport mensuel par canal"
+            },
+            "summary": {
+              "en": "The month, the bookings export, each channel's statement or payout report with its commissions and fees, and last year's figures if held.",
+              "fr": "Le mois, l'export des réservations, le relevé ou le rapport de versement de chaque canal avec ses commissions et frais, et les chiffres de l'an passé s'ils existent."
+            },
+            "result": "files",
+            "timeout": "2h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "channel-listing",
+      "path": "skills/channel-listing",
+      "title": {
+        "en": "Listing texts and photo shot list per channel",
+        "fr": "Textes d'annonce et liste de photos par canal"
+      }
+    },
+    {
+      "slug": "rate-calendar",
+      "path": "skills/rate-calendar",
+      "title": {
+        "en": "The pricing calendar, simple revenue management",
+        "fr": "Le calendrier de prix, gestion simple du revenu"
+      }
+    },
+    {
+      "slug": "guest-messages",
+      "path": "skills/guest-messages",
+      "title": {
+        "en": "Guest messages across the stay",
+        "fr": "Les messages aux voyageurs pendant le séjour"
+      }
+    },
+    {
+      "slug": "house-manual",
+      "path": "skills/house-manual",
+      "title": {
+        "en": "The house manual and the local guide",
+        "fr": "Le livret d'accueil et le guide local"
+      }
+    },
+    {
+      "slug": "turnover-schedule",
+      "path": "skills/turnover-schedule",
+      "title": {
+        "en": "Cleaning and turnover schedule with checklists",
+        "fr": "Planning du ménage et des rotations avec listes de contrôle"
+      }
+    },
+    {
+      "slug": "review-replies",
+      "path": "skills/review-replies",
+      "title": {
+        "en": "Review replies and review themes",
+        "fr": "Réponses aux avis et thèmes des avis"
+      }
+    },
+    {
+      "slug": "maintenance-log",
+      "path": "skills/maintenance-log",
+      "title": {
+        "en": "The maintenance log and the preventive plan",
+        "fr": "Le journal de maintenance et le plan préventif"
+      }
+    },
+    {
+      "slug": "channel-report",
+      "path": "skills/channel-report",
+      "title": {
+        "en": "The monthly performance report per channel",
+        "fr": "Le rapport mensuel de performance par canal"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "lodging",
+      "do": "agent.create",
+      "args": {
+        "agent": "lodging"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "lodging"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "lodging"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "lodging"
+      }
+    ],
+    "alive": [
+      {
+        "id": "lodging-present",
+        "title": {
+          "en": "The agent lodging is there",
+          "fr": "L'agent lodging est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "lodging"
+        },
+        "every": "1h",
+        "part": "lodging"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
+    "sha256": "d4dc4edc88d6d9dc3796e936fc2712ec34671ad532987eba0cded5d080a7dd91"
+  }
+}
