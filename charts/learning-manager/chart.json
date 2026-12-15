@@ -1,0 +1,456 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "learning-manager",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Learning and development manager",
+    "fr": "Responsable formation"
+  },
+  "summary": {
+    "en": "Training and skills development for a small company: the skills matrix and its gaps, the training needs analysis, the learning path of a role, courses designed from source material with objectives, quizzes and exercises with their keys, the evaluation of a training, the yearly training plan with its budget table and the kit of an internal knowledge-sharing session, all written as files from what is placed in its workspace.",
+    "fr": "Formation et développement des compétences pour une petite entreprise : la matrice des compétences et ses écarts, l'analyse des besoins de formation, le parcours d'apprentissage d'un poste, des formations conçues à partir de supports existants avec leurs objectifs, des quiz et exercices avec leurs corrigés, l'évaluation d'une formation, le plan de formation annuel avec son tableau de budget et le kit d'une session interne de partage de savoir, le tout écrit en fichiers à partir de ce qui est déposé dans son espace de travail."
+  },
+  "why": {
+    "en": "In a small company, what people know sits in a few heads and training is bought when a catalogue arrives; one agent maps who knows what, checks whether a problem is really a training problem, turns internal documents into short courses with real exercises, and tells whether a training changed anything at work. It books no course, contacts no one and decides no budget: it prepares, the owner decides.",
+    "fr": "Dans une petite entreprise, le savoir tient dans quelques têtes et la formation s'achète quand un catalogue arrive ; un agent établit qui sait quoi, vérifie si un problème relève vraiment de la formation, transforme les documents internes en formations courtes avec de vrais exercices, et dit si une formation a changé quelque chose au travail. Il ne réserve aucune formation, ne contacte personne et ne décide d'aucun budget : il prépare, le propriétaire décide."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "training",
+    "learning-and-development",
+    "skills-matrix",
+    "instructional-design",
+    "onboarding",
+    "kirkpatrick",
+    "training-plan"
+  ],
+  "categories": [
+    "work"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "learning": "learning"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "goals",
+      "voice",
+      "material"
+    ],
+    "blocks": [
+      {
+        "id": "learning-setup",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Training setup",
+          "fr": "Cadre de la formation"
+        },
+        "hint": {
+          "en": "The country, the headcount and the roles, the languages of the team, the yearly training budget if one is set and the funding schemes the company uses, the training the sector makes compulsory, the people able to teach internally, the tools used for training (a shared folder, a learning platform or none), and the period of the year when training is easiest.",
+          "fr": "Le pays, l'effectif et les postes, les langues de l'équipe, le budget annuel de formation s'il est fixé et les dispositifs de financement utilisés, les formations que le secteur rend obligatoires, les personnes capables de former en interne, les outils de formation (un dossier partagé, une plateforme de formation ou aucun), et la période de l'année où former est le plus facile."
+        },
+        "ask": {
+          "en": "Which country and roles, what budget and funding, which compulsory training, who can teach internally, with which tools, and when in the year?",
+          "fr": "Quels pays et postes, quel budget et quel financement, quelles formations obligatoires, qui peut former en interne, avec quels outils, et à quel moment de l'année ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "skills-matrix",
+        "fresh": "180d",
+        "title": {
+          "en": "Skills coverage and gaps",
+          "fr": "Couverture des compétences et écarts"
+        }
+      },
+      {
+        "kind": "learning-path",
+        "fresh": "180d",
+        "title": {
+          "en": "Learning path of a role",
+          "fr": "Parcours d'apprentissage d'un poste"
+        }
+      },
+      {
+        "kind": "course-outline",
+        "fresh": "365d",
+        "title": {
+          "en": "Course outline",
+          "fr": "Plan de formation d'un module"
+        }
+      },
+      {
+        "kind": "training-evaluation",
+        "fresh": "90d",
+        "title": {
+          "en": "Training evaluation",
+          "fr": "Évaluation d'une formation"
+        }
+      },
+      {
+        "kind": "training-plan",
+        "fresh": "365d",
+        "title": {
+          "en": "Yearly training plan",
+          "fr": "Plan de formation annuel"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "why": {
+        "en": "Training design reads long source material, writes objectives, questions and answer keys that must be exact, and weighs needs against a budget: a capable general model.",
+        "fr": "La conception de formations lit de longs supports, écrit des objectifs, des questions et des corrigés qui doivent être exacts, et pèse des besoins face à un budget : un modèle général capable."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "learning",
+      "name": {
+        "en": "Lou",
+        "fr": "Lou"
+      },
+      "emoji": "🎓",
+      "summary": {
+        "en": "Maps skills and gaps, analyses training needs, writes role learning paths, designs courses with objectives, quizzes and exercises, evaluates trainings, prepares the yearly plan and budget table and the kits of internal sessions; works only from what is placed in its workspace and books nothing.",
+        "fr": "Établit les compétences et les écarts, analyse les besoins de formation, écrit les parcours d'apprentissage des postes, conçoit des formations avec objectifs, quiz et exercices, évalue les formations, prépare le plan annuel et son tableau de budget et les kits des sessions internes ; travaille seulement à partir de ce qui est déposé dans son espace de travail et ne réserve rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "skills-matrix",
+        "training-needs",
+        "role-learning-path",
+        "course-design",
+        "assessment-design",
+        "training-evaluation",
+        "training-plan",
+        "knowledge-session"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "people"
+          },
+          {
+            "role": "docs"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "people"
+          },
+          {
+            "role": "docs"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "skills-gap",
+            "title": {
+              "en": "Build or update the skills matrix",
+              "fr": "Construire ou mettre à jour la matrice des compétences"
+            },
+            "summary": {
+              "en": "The team or the roles covered, the skills that matter for the coming year, and the self and manager assessments collected.",
+              "fr": "L'équipe ou les postes concernés, les compétences qui comptent pour l'année à venir, et les auto-évaluations et évaluations des responsables recueillies."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "needs",
+            "title": {
+              "en": "Analyse a training need",
+              "fr": "Analyser un besoin de formation"
+            },
+            "summary": {
+              "en": "The problem seen at work, the people concerned, what good performance looks like, and the facts at hand (errors, complaints, figures, examples).",
+              "fr": "Le problème constaté au travail, les personnes concernées, ce qu'est une bonne performance, et les faits disponibles (erreurs, réclamations, chiffres, exemples)."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "learning-path",
+            "title": {
+              "en": "Write the learning path of a role",
+              "fr": "Écrire le parcours d'apprentissage d'un poste"
+            },
+            "summary": {
+              "en": "The role, what the person must be able to do at day 30, 60 and 90, the internal documents and the people who can teach.",
+              "fr": "Le poste, ce que la personne doit savoir faire à 30, 60 et 90 jours, les documents internes et les personnes qui peuvent transmettre."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "course",
+            "title": {
+              "en": "Design a course from source material",
+              "fr": "Concevoir une formation à partir de supports"
+            },
+            "summary": {
+              "en": "The audience, what they must do differently afterwards, the source documents, the time available and the format (in person, remote, self-paced).",
+              "fr": "Le public, ce qu'il doit faire autrement ensuite, les documents sources, le temps disponible et le format (présentiel, à distance, en autonomie)."
+            },
+            "result": "files",
+            "timeout": "3h"
+          },
+          {
+            "name": "assessment",
+            "title": {
+              "en": "Write a quiz or a practical exercise",
+              "fr": "Écrire un quiz ou un exercice pratique"
+            },
+            "summary": {
+              "en": "The course or the objectives to check, the source material, and whether the result is for practice or for a decision.",
+              "fr": "La formation ou les objectifs à vérifier, les supports sources, et si le résultat sert à s'entraîner ou à décider."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "evaluation",
+            "title": {
+              "en": "Evaluate a training",
+              "fr": "Évaluer une formation"
+            },
+            "summary": {
+              "en": "The training, its objectives, the reaction forms and test results collected, and the indicator at work it was meant to move.",
+              "fr": "La formation, ses objectifs, les questionnaires de satisfaction et résultats de tests recueillis, et l'indicateur au travail qu'elle devait faire bouger."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "training-plan",
+            "title": {
+              "en": "Prepare the yearly training plan and budget",
+              "fr": "Préparer le plan de formation annuel et son budget"
+            },
+            "summary": {
+              "en": "The year, the needs collected, the quotes received, the budget envelope if one is set, and the compulsory training.",
+              "fr": "L'année, les besoins recueillis, les devis reçus, l'enveloppe budgétaire si elle est fixée, et les formations obligatoires."
+            },
+            "result": "files",
+            "timeout": "3h"
+          },
+          {
+            "name": "knowledge-session",
+            "title": {
+              "en": "Prepare an internal knowledge-sharing session",
+              "fr": "Préparer une session interne de partage de savoir"
+            },
+            "summary": {
+              "en": "The topic, the colleague who will present, the audience, the time slot and the material the colleague already has.",
+              "fr": "Le sujet, le collègue qui présentera, le public, le créneau et les supports dont le collègue dispose déjà."
+            },
+            "result": "files",
+            "timeout": "1h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "skills-matrix",
+      "path": "skills/skills-matrix",
+      "title": {
+        "en": "The skills matrix and gap analysis",
+        "fr": "La matrice des compétences et l'analyse des écarts"
+      }
+    },
+    {
+      "slug": "training-needs",
+      "path": "skills/training-needs",
+      "title": {
+        "en": "Training needs analysis",
+        "fr": "L'analyse des besoins de formation"
+      }
+    },
+    {
+      "slug": "role-learning-path",
+      "path": "skills/role-learning-path",
+      "title": {
+        "en": "The learning path of a role, 30-60-90",
+        "fr": "Le parcours d'apprentissage d'un poste, 30-60-90"
+      }
+    },
+    {
+      "slug": "course-design",
+      "path": "skills/course-design",
+      "title": {
+        "en": "Course design from source material",
+        "fr": "Concevoir une formation à partir de supports"
+      }
+    },
+    {
+      "slug": "assessment-design",
+      "path": "skills/assessment-design",
+      "title": {
+        "en": "Quizzes and practical exercises with answer keys",
+        "fr": "Quiz et exercices pratiques avec corrigés"
+      }
+    },
+    {
+      "slug": "training-evaluation",
+      "path": "skills/training-evaluation",
+      "title": {
+        "en": "Training evaluation, the four Kirkpatrick levels",
+        "fr": "L'évaluation d'une formation, les quatre niveaux de Kirkpatrick"
+      }
+    },
+    {
+      "slug": "training-plan",
+      "path": "skills/training-plan",
+      "title": {
+        "en": "The yearly training plan and budget table",
+        "fr": "Le plan de formation annuel et le tableau de budget"
+      }
+    },
+    {
+      "slug": "knowledge-session",
+      "path": "skills/knowledge-session",
+      "title": {
+        "en": "The internal knowledge-sharing session kit",
+        "fr": "Le kit d'une session interne de partage de savoir"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "learning",
+      "do": "agent.create",
+      "args": {
+        "agent": "learning"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "learning"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "learning"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "learning"
+      }
+    ],
+    "alive": [
+      {
+        "id": "learning-present",
+        "title": {
+          "en": "The agent learning is there",
+          "fr": "L'agent learning est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "learning"
+        },
+        "every": "1h",
+        "part": "learning"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
+    "sha256": "94070303c695ffd33370251427bed89ae72b2ad4dd828f11fb5d002b6208e438"
+  }
+}

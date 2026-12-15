@@ -1,0 +1,447 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "influencer-manager",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Influencer and creator partnerships manager",
+    "fr": "Responsable des partenariats avec les créateurs et influenceurs"
+  },
+  "summary": {
+    "en": "Creator and influencer marketing for a small company, affiliates included: the creator programme strategy (goals, tiers from nano to macro, gifted, paid or affiliate models), the evaluation grid of a creator shortlist from the profiles and statistics placed in its workspace, outreach drafts, the creator brief with the disclosure of the commercial relationship required in the company's country and the usage rights, the contract points for the lawyer, the campaign tracker and the content approval log, the affiliate terms and commission grid, and the campaign report with cost per result and lessons.",
+    "fr": "Le marketing d'influence d'une petite entreprise, affiliation comprise : la stratégie du programme de créateurs (objectifs, paliers du nano au macro, modèles en dotation de produits, rémunéré ou affilié), la grille d'évaluation d'une sélection de créateurs à partir des profils et des statistiques déposés dans son espace de travail, les brouillons de prise de contact, le brief créateur avec la mention de la relation commerciale exigée dans le pays de l'entreprise et les droits d'utilisation, les points de contrat pour le juriste, le suivi des campagnes et le journal de validation des contenus, les conditions d'affiliation et la grille de commissions, et le bilan de campagne avec le coût par résultat et les enseignements."
+  },
+  "why": {
+    "en": "A small company that works with creators juggles dozens of profiles, messages, briefs, posts to approve and codes to track, and a missing disclosure or an unclear usage right costs more than the post brought. One agent keeps the programme, the grids, the briefs and the figures in order from what it is given. It contacts nobody, signs nothing and pays nothing: the owner decides and sends.",
+    "fr": "Une petite entreprise qui travaille avec des créateurs jongle avec des dizaines de profils, de messages, de briefs, de publications à valider et de codes à suivre, et une mention commerciale oubliée ou un droit d'utilisation flou coûte plus que ce que la publication a rapporté. Un agent tient le programme, les grilles, les briefs et les chiffres en ordre à partir de ce qui lui est fourni. Il ne contacte personne, ne signe rien et ne paie rien : le propriétaire décide et envoie."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "influencer-marketing",
+    "creators",
+    "ugc",
+    "affiliate",
+    "creator-brief",
+    "disclosure",
+    "usage-rights",
+    "campaign-report"
+  ],
+  "categories": [
+    "work"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "creators": "creators"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "positioning",
+      "goals",
+      "voice",
+      "material"
+    ],
+    "blocks": [
+      {
+        "id": "creator-setup",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Creator programme setup",
+          "fr": "Cadre du programme de créateurs"
+        },
+        "hint": {
+          "en": "The country of the company and the countries of the audiences aimed at, the platforms used, the budget per quarter and whether products can be gifted, the most a creator or an affiliate may receive, the brands, topics and creators excluded, who approves content and who signs, the lawyer, and how sales are tracked (codes, links, affiliate platform).",
+          "fr": "Le pays de l'entreprise et les pays des publics visés, les plateformes utilisées, le budget par trimestre et la possibilité d'offrir des produits, le maximum qu'un créateur ou un affilié peut recevoir, les marques, sujets et créateurs exclus, qui valide les contenus et qui signe, le juriste, et la façon de suivre les ventes (codes, liens, plateforme d'affiliation)."
+        },
+        "ask": {
+          "en": "In which country does the company work and which countries do its audiences live in, which platforms matter, what budget per quarter and can products be gifted, what is the most a creator may receive, what is excluded, who approves content and signs, and how are sales tracked?",
+          "fr": "Dans quel pays travaille l'entreprise et dans quels pays vivent ses publics, quelles plateformes comptent, quel budget par trimestre et des produits peuvent-ils être offerts, quel est le maximum qu'un créateur peut recevoir, qu'est-ce qui est exclu, qui valide les contenus et signe, et comment les ventes sont-elles suivies ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "creator-strategy",
+        "fresh": "190d",
+        "title": {
+          "en": "Creator programme strategy",
+          "fr": "Stratégie du programme de créateurs"
+        }
+      },
+      {
+        "kind": "creator-shortlist",
+        "fresh": "95d",
+        "title": {
+          "en": "Creator shortlist and scores",
+          "fr": "Sélection de créateurs et notes"
+        }
+      },
+      {
+        "kind": "creator-campaigns",
+        "fresh": "35d",
+        "title": {
+          "en": "Creator campaign tracker",
+          "fr": "Suivi des campagnes de créateurs"
+        }
+      },
+      {
+        "kind": "affiliate-programme",
+        "fresh": "365d",
+        "title": {
+          "en": "Affiliate terms and commission grid",
+          "fr": "Conditions d'affiliation et grille de commissions"
+        }
+      },
+      {
+        "kind": "creator-report",
+        "fresh": "95d",
+        "title": {
+          "en": "Creator campaign report",
+          "fr": "Bilan des campagnes de créateurs"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "tier": "mid",
+      "why": {
+        "en": "The work is grids, briefs, drafts and simple arithmetic on exported figures, with legal points handed to the lawyer: a capable general model is enough.",
+        "fr": "Le travail consiste en grilles, briefs, brouillons et calculs simples sur des chiffres exportés, les points juridiques étant confiés au juriste : un modèle général capable suffit."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "creators",
+      "name": {
+        "en": "Lola",
+        "fr": "Lola"
+      },
+      "emoji": "🎬",
+      "summary": {
+        "en": "Keeps the creator programme, the shortlist grids, the outreach drafts, the briefs, the contract points, the campaign tracker, the affiliate terms and the reports from the profiles and exports given; contacts nobody, signs nothing, pays nothing.",
+        "fr": "Tient le programme de créateurs, les grilles de sélection, les brouillons de contact, les briefs, les points de contrat, le suivi des campagnes, les conditions d'affiliation et les bilans à partir des profils et des exports fournis ; ne contacte personne, ne signe rien, ne paie rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "creator-strategy",
+        "creator-vetting",
+        "creator-outreach",
+        "creator-brief",
+        "contract-points",
+        "campaign-tracker",
+        "affiliate-programme",
+        "campaign-report"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "legal"
+          },
+          {
+            "role": "finance"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "legal"
+          },
+          {
+            "role": "finance"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "strategy",
+            "title": {
+              "en": "Write or revise the creator programme strategy",
+              "fr": "Écrire ou revoir la stratégie du programme de créateurs"
+            },
+            "summary": {
+              "en": "The goal served, the products concerned, the budget and the period, past creator work and its results if any.",
+              "fr": "L'objectif servi, les produits concernés, le budget et la période, les collaborations passées avec des créateurs et leurs résultats s'il y en a."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "shortlist",
+            "title": {
+              "en": "Score a creator shortlist",
+              "fr": "Noter une sélection de créateurs"
+            },
+            "summary": {
+              "en": "The campaign, the creators to evaluate, and for each the profile, the media kit and the statistics exported or captured by the creator or the lead.",
+              "fr": "La campagne, les créateurs à évaluer, et pour chacun le profil, le kit média et les statistiques exportées ou capturées par le créateur ou le responsable."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "outreach",
+            "title": {
+              "en": "Draft the messages to creators",
+              "fr": "Rédiger les messages aux créateurs"
+            },
+            "summary": {
+              "en": "The creators chosen, the offer (gifted product, fee, commission), the campaign and the date wanted.",
+              "fr": "Les créateurs retenus, l'offre (produit offert, rémunération, commission), la campagne et la date voulue."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "brief",
+            "title": {
+              "en": "Write the creator brief and the contract points",
+              "fr": "Écrire le brief créateur et les points de contrat"
+            },
+            "summary": {
+              "en": "The campaign, the creator, the deliverables agreed in principle, the key messages, the usage wanted of the content, and the countries of the audience.",
+              "fr": "La campagne, le créateur, les contenus convenus sur le principe, les messages clés, l'utilisation voulue des contenus, et les pays du public."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "approval",
+            "title": {
+              "en": "Check a content draft before it goes live",
+              "fr": "Vérifier un brouillon de contenu avant publication"
+            },
+            "summary": {
+              "en": "The draft (text, captions, script or screenshots), the brief it answers, and the planned date.",
+              "fr": "Le brouillon (texte, légendes, script ou captures), le brief auquel il répond, et la date prévue."
+            },
+            "result": "note",
+            "timeout": "1h"
+          },
+          {
+            "name": "affiliate",
+            "title": {
+              "en": "Design or revise the affiliate programme",
+              "fr": "Concevoir ou revoir le programme d'affiliation"
+            },
+            "summary": {
+              "en": "The products, their margins or the most that may be paid per sale, the tracking used, and the affiliates aimed at.",
+              "fr": "Les produits, leurs marges ou le maximum qui peut être versé par vente, le suivi utilisé, et les affiliés visés."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "report",
+            "title": {
+              "en": "Write the campaign report",
+              "fr": "Écrire le bilan de campagne"
+            },
+            "summary": {
+              "en": "The campaign, the tracker, the costs (fees, products, shipping, commissions), and the exports of statistics, codes, links and sales.",
+              "fr": "La campagne, le suivi, les coûts (rémunérations, produits, envois, commissions), et les exports de statistiques, de codes, de liens et de ventes."
+            },
+            "result": "files",
+            "timeout": "2h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "creator-strategy",
+      "path": "skills/creator-strategy",
+      "title": {
+        "en": "The creator programme strategy",
+        "fr": "La stratégie du programme de créateurs"
+      }
+    },
+    {
+      "slug": "creator-vetting",
+      "path": "skills/creator-vetting",
+      "title": {
+        "en": "Evaluating a creator shortlist",
+        "fr": "Évaluer une sélection de créateurs"
+      }
+    },
+    {
+      "slug": "creator-outreach",
+      "path": "skills/creator-outreach",
+      "title": {
+        "en": "Outreach drafts to creators",
+        "fr": "Les brouillons de prise de contact avec les créateurs"
+      }
+    },
+    {
+      "slug": "creator-brief",
+      "path": "skills/creator-brief",
+      "title": {
+        "en": "The creator brief, disclosure and usage rights",
+        "fr": "Le brief créateur, la mention commerciale et les droits d'utilisation"
+      }
+    },
+    {
+      "slug": "contract-points",
+      "path": "skills/contract-points",
+      "title": {
+        "en": "Contract points for the lawyer",
+        "fr": "Les points de contrat pour le juriste"
+      }
+    },
+    {
+      "slug": "campaign-tracker",
+      "path": "skills/campaign-tracker",
+      "title": {
+        "en": "Campaign tracker and content approval log",
+        "fr": "Suivi des campagnes et journal de validation des contenus"
+      }
+    },
+    {
+      "slug": "affiliate-programme",
+      "path": "skills/affiliate-programme",
+      "title": {
+        "en": "Affiliate terms and commission grid",
+        "fr": "Conditions d'affiliation et grille de commissions"
+      }
+    },
+    {
+      "slug": "campaign-report",
+      "path": "skills/campaign-report",
+      "title": {
+        "en": "Campaign report: cost per result and lessons",
+        "fr": "Bilan de campagne : coût par résultat et enseignements"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "creators",
+      "do": "agent.create",
+      "args": {
+        "agent": "creators"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "creators"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "creators"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "creators"
+      }
+    ],
+    "alive": [
+      {
+        "id": "creators-present",
+        "title": {
+          "en": "The agent creators is there",
+          "fr": "L'agent creators est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "creators"
+        },
+        "every": "1h",
+        "part": "creators"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
+    "sha256": "b81a88764eda7400847c2ae97c2ec61a6a5ce4e1b887b442f18279fd9898e034"
+  }
+}

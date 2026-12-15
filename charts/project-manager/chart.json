@@ -1,0 +1,443 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "project-manager",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Project manager",
+    "fr": "Chef de projet"
+  },
+  "summary": {
+    "en": "Project management for a small company: the project charter and its scope, the work breakdown and the baseline plan with its milestones, the RAID log of risks, assumptions, issues and dependencies, the weekly status report, project meetings turned into actions, change requests assessed against the baseline, the stakeholder map and communication plan, and the retrospective with its lessons learned, all prepared from the notes and files placed in its workspace.",
+    "fr": "La gestion de projet d'une petite entreprise : la charte du projet et son périmètre, le découpage du travail et le planning de référence avec ses jalons, le registre RAID des risques, hypothèses, problèmes et dépendances, le rapport d'avancement hebdomadaire, les réunions de projet transformées en actions, les demandes de changement évaluées par rapport à la référence, la cartographie des parties prenantes et le plan de communication, et la rétrospective avec son retour d'expérience, préparés à partir des notes et des fichiers déposés dans son espace de travail."
+  },
+  "why": {
+    "en": "In a small company, projects slip one undocumented week at a time: nobody wrote what was agreed, what changed or which risk was known. One agent keeps the charter, the plan, the RAID log, the changes and the status of each project in order and says early when a date or a budget is at risk, while the owner decides. It has no access to any tool or calendar and sends nothing.",
+    "fr": "Dans une petite entreprise, les projets glissent une semaine non écrite après l'autre : personne n'a noté ce qui était convenu, ce qui a changé ni quel risque était connu. Un agent tient en ordre la charte, le planning, le registre RAID, les changements et l'avancement de chaque projet, et signale tôt quand une date ou un budget est menacé, tandis que le propriétaire décide. Il n'a accès à aucun outil ni agenda et n'envoie rien."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "project-management",
+    "project-charter",
+    "work-breakdown",
+    "raid-log",
+    "status-report",
+    "change-request",
+    "stakeholders",
+    "retrospective"
+  ],
+  "categories": [
+    "work"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "project": "project"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "goals"
+    ],
+    "blocks": [
+      {
+        "id": "project-setup",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Project setup",
+          "fr": "Cadre des projets"
+        },
+        "hint": {
+          "en": "The projects running or coming (internal or for customers), who sponsors each one, the people who work on projects and how much of their week, the tools used to follow tasks, the day of the weekly status, the currency, and up to which change in cost or delay the team may decide without the owner.",
+          "fr": "Les projets en cours ou à venir (internes ou pour des clients), le commanditaire de chacun, les personnes qui travaillent sur les projets et la part de leur semaine, les outils utilisés pour suivre les tâches, le jour du point hebdomadaire, la devise, et jusqu'à quel écart de coût ou de délai l'équipe peut décider sans le propriétaire."
+        },
+        "ask": {
+          "en": "Which projects are running or coming, who sponsors each one, who works on them and how much of their time, which tools follow the tasks, which day is the weekly status, and up to which cost or delay may the team decide alone?",
+          "fr": "Quels projets sont en cours ou à venir, qui commandite chacun, qui y travaille et pour quelle part de son temps, quels outils suivent les tâches, quel jour a lieu le point hebdomadaire, et jusqu'à quel coût ou délai l'équipe peut-elle décider seule ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "project-charter",
+        "fresh": "190d",
+        "title": {
+          "en": "Project charter",
+          "fr": "Charte de projet"
+        }
+      },
+      {
+        "kind": "raid-log",
+        "fresh": "35d",
+        "title": {
+          "en": "RAID log",
+          "fr": "Registre RAID"
+        }
+      },
+      {
+        "kind": "status-report",
+        "fresh": "10d",
+        "title": {
+          "en": "Project status report",
+          "fr": "Rapport d'avancement du projet"
+        }
+      },
+      {
+        "kind": "change-log",
+        "fresh": "95d",
+        "title": {
+          "en": "Change log",
+          "fr": "Registre des changements"
+        }
+      },
+      {
+        "kind": "lessons-learned",
+        "fresh": "365d",
+        "title": {
+          "en": "Lessons learned",
+          "fr": "Retour d'expérience"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "tier": "mid",
+      "why": {
+        "en": "Project management turns notes and task lists into structured plans, logs and reports with explicit rules: a mid-tier model that follows long instructions with care is enough.",
+        "fr": "La gestion de projet transforme des notes et des listes de tâches en plannings, registres et rapports structurés selon des règles écrites : un modèle de niveau intermédiaire qui suit avec soin de longues consignes suffit."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "project",
+      "name": {
+        "en": "Paul",
+        "fr": "Paul"
+      },
+      "emoji": "📋",
+      "summary": {
+        "en": "Keeps each project's charter, plan, RAID log, change log, status reports, meeting actions, stakeholder plan and lessons learned from the notes and files given; changes no tool, books no meeting, sends nothing.",
+        "fr": "Tient pour chaque projet la charte, le planning, le registre RAID, le registre des changements, les rapports d'avancement, les actions de réunion, le plan des parties prenantes et le retour d'expérience à partir des notes et des fichiers fournis ; ne modifie aucun outil, ne fixe aucune réunion, n'envoie rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "project-charter",
+        "work-plan",
+        "raid-log",
+        "status-report",
+        "project-meetings",
+        "change-control",
+        "stakeholder-plan",
+        "retrospective"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "product"
+          },
+          {
+            "role": "operations"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "product"
+          },
+          {
+            "role": "operations"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "charter",
+            "title": {
+              "en": "Write a project charter",
+              "fr": "Rédiger la charte d'un projet"
+            },
+            "summary": {
+              "en": "The project, why now, the expected outcome, the sponsor, the deadline and the budget if any, and what is already decided.",
+              "fr": "Le projet, pourquoi maintenant, le résultat attendu, le commanditaire, l'échéance et le budget s'il y en a un, et ce qui est déjà décidé."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "plan",
+            "title": {
+              "en": "Break down the work and plan it",
+              "fr": "Découper le travail et le planifier"
+            },
+            "summary": {
+              "en": "The charter, the people available and their time, the known tasks and estimates, the fixed dates.",
+              "fr": "La charte, les personnes disponibles et leur temps, les tâches et estimations connues, les dates imposées."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "raid",
+            "title": {
+              "en": "Update the RAID log",
+              "fr": "Mettre à jour le registre RAID"
+            },
+            "summary": {
+              "en": "The project, the new risks, assumptions, issues or dependencies, and what changed since the last update.",
+              "fr": "Le projet, les nouveaux risques, hypothèses, problèmes ou dépendances, et ce qui a changé depuis la dernière mise à jour."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "status",
+            "title": {
+              "en": "Write the weekly status report",
+              "fr": "Rédiger le rapport d'avancement de la semaine"
+            },
+            "summary": {
+              "en": "The project, the week, the tasks done and late, the news from the team, and the numbers of time and budget spent if tracked.",
+              "fr": "Le projet, la semaine, les tâches faites et en retard, les nouvelles de l'équipe, et les chiffres de temps et de budget consommés s'ils sont suivis."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "meeting",
+            "title": {
+              "en": "Prepare a project meeting or turn its notes into actions",
+              "fr": "Préparer une réunion de projet ou transformer ses notes en actions"
+            },
+            "summary": {
+              "en": "The kind of meeting (kickoff, weekly, steering), the date, who attends, and the agenda wanted or the raw notes.",
+              "fr": "Le type de réunion (lancement, hebdomadaire, comité de pilotage), la date, les participants, et l'ordre du jour voulu ou les notes brutes."
+            },
+            "result": "note",
+            "timeout": "1h"
+          },
+          {
+            "name": "change",
+            "title": {
+              "en": "Assess a change request",
+              "fr": "Évaluer une demande de changement"
+            },
+            "summary": {
+              "en": "The change asked, who asks it and why, and the project it touches.",
+              "fr": "Le changement demandé, qui le demande et pourquoi, et le projet concerné."
+            },
+            "result": "note",
+            "timeout": "1h"
+          },
+          {
+            "name": "retro",
+            "title": {
+              "en": "Run a retrospective or write the lessons learned",
+              "fr": "Mener une rétrospective ou rédiger le retour d'expérience"
+            },
+            "summary": {
+              "en": "The project or the phase, its dates, its plan and status reports, and the notes or remarks of the team.",
+              "fr": "Le projet ou la phase, ses dates, son planning et ses rapports d'avancement, et les notes ou remarques de l'équipe."
+            },
+            "result": "files",
+            "timeout": "2h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "project-charter",
+      "path": "skills/project-charter",
+      "title": {
+        "en": "The project charter and its scope",
+        "fr": "La charte du projet et son périmètre"
+      }
+    },
+    {
+      "slug": "work-plan",
+      "path": "skills/work-plan",
+      "title": {
+        "en": "Work breakdown, estimates and the baseline plan",
+        "fr": "Découpage du travail, estimations et planning de référence"
+      }
+    },
+    {
+      "slug": "raid-log",
+      "path": "skills/raid-log",
+      "title": {
+        "en": "The RAID log: risks, assumptions, issues, dependencies",
+        "fr": "Le registre RAID : risques, hypothèses, problèmes, dépendances"
+      }
+    },
+    {
+      "slug": "status-report",
+      "path": "skills/status-report",
+      "title": {
+        "en": "The weekly status report",
+        "fr": "Le rapport d'avancement hebdomadaire"
+      }
+    },
+    {
+      "slug": "project-meetings",
+      "path": "skills/project-meetings",
+      "title": {
+        "en": "Project meetings: kickoff, weekly review, steering",
+        "fr": "Les réunions de projet : lancement, point hebdomadaire, comité de pilotage"
+      }
+    },
+    {
+      "slug": "change-control",
+      "path": "skills/change-control",
+      "title": {
+        "en": "Change requests and the change log",
+        "fr": "Les demandes de changement et leur registre"
+      }
+    },
+    {
+      "slug": "stakeholder-plan",
+      "path": "skills/stakeholder-plan",
+      "title": {
+        "en": "Stakeholder map and communication plan",
+        "fr": "Cartographie des parties prenantes et plan de communication"
+      }
+    },
+    {
+      "slug": "retrospective",
+      "path": "skills/retrospective",
+      "title": {
+        "en": "Retrospective and lessons learned",
+        "fr": "Rétrospective et retour d'expérience"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "project",
+      "do": "agent.create",
+      "args": {
+        "agent": "project"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "project"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "project"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "project"
+      }
+    ],
+    "alive": [
+      {
+        "id": "project-present",
+        "title": {
+          "en": "The agent project is there",
+          "fr": "L'agent project est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "project"
+        },
+        "every": "1h",
+        "part": "project"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
+    "sha256": "35ae66640e0f67f9d3542eab135820f3ad1c4a78cdb045622bb9a7c3c650b087"
+  }
+}

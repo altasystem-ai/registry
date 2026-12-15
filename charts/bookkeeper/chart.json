@@ -1,0 +1,456 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "bookkeeper",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Bookkeeper",
+    "fr": "Aide-comptable"
+  },
+  "summary": {
+    "en": "The day-to-day books of a small company: bank lines categorised against the chart of accounts, the bank reconciliation, customer invoices followed up with reminder drafts, supplier bills and the payment calendar, expense reports checked, the VAT or sales tax worksheet, the month-end checklist of the books and the file for the accountant, all prepared from the exports placed in its workspace.",
+    "fr": "La tenue courante des comptes d'une petite entreprise : les lignes bancaires imputées selon le plan comptable, le rapprochement bancaire, le suivi des factures clients avec des brouillons de relance, les factures fournisseurs et le calendrier de paiement, le contrôle des notes de frais, la feuille de préparation de la TVA ou de la taxe sur les ventes, la liste de clôture mensuelle des comptes et le dossier pour l'expert-comptable, préparés à partir des exports déposés dans son espace de travail."
+  },
+  "why": {
+    "en": "In a small company the books fall behind first: unexplained bank lines, invoices nobody chases, receipts missing at the year end. One agent keeps them current every week from the exports, while the owner pays, sends and decides and the accountant books, files and advises. It moves no money, sends nothing, files nothing and gives no tax advice.",
+    "fr": "Dans une petite entreprise, les comptes prennent du retard en premier : des lignes bancaires inexpliquées, des factures que personne ne relance, des justificatifs manquants à la clôture. Un agent les tient à jour chaque semaine à partir des exports, tandis que le propriétaire paie, envoie et décide et que l'expert-comptable comptabilise, déclare et conseille. Il ne déplace aucun argent, n'envoie rien, ne déclare rien et ne donne aucun conseil fiscal."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "bookkeeping",
+    "bank-reconciliation",
+    "invoices",
+    "accounts-payable",
+    "accounts-receivable",
+    "expense-reports",
+    "vat",
+    "month-end"
+  ],
+  "categories": [
+    "work",
+    "assistant"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "bookkeeping": "bookkeeper"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer"
+    ],
+    "blocks": [
+      {
+        "id": "books-setup",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Books setup",
+          "fr": "Cadre comptable"
+        },
+        "hint": {
+          "en": "The country, the currency, the legal form, the fiscal year end, the accounting basis (cash or accrual), the VAT or sales tax registration and its period (monthly, quarterly, yearly), the chart of accounts and the accounting tool in use, the bank accounts by name, the usual payment terms, the expense policy and its mileage rate, and the name of the accountant's firm.",
+          "fr": "Le pays, la devise, la forme juridique, la fin de l'exercice, la base comptable (trésorerie ou engagement), l'assujettissement à la TVA ou à la taxe sur les ventes et sa périodicité (mensuelle, trimestrielle, annuelle), le plan comptable et l'outil de comptabilité utilisés, les comptes bancaires par leur nom, les délais de paiement habituels, la politique de notes de frais et son barème kilométrique, et le nom du cabinet comptable."
+        },
+        "ask": {
+          "en": "In which country and currency does the company work, when does its fiscal year end, is it registered for VAT or sales tax and how often is it declared, which chart of accounts and accounting tool are used, and which accountant's firm keeps the official books?",
+          "fr": "Dans quel pays et quelle devise travaille l'entreprise, quand se termine son exercice, est-elle assujettie à la TVA ou à la taxe sur les ventes et à quel rythme la déclare-t-elle, quels plan comptable et outil de comptabilité sont utilisés, et quel cabinet tient la comptabilité officielle ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "books-status",
+        "fresh": "8d",
+        "title": {
+          "en": "State of the books",
+          "fr": "État de la tenue des comptes"
+        }
+      },
+      {
+        "kind": "bank-reconciliation",
+        "fresh": "35d",
+        "title": {
+          "en": "Bank reconciliation",
+          "fr": "Rapprochement bancaire"
+        }
+      },
+      {
+        "kind": "overdue-invoices",
+        "fresh": "8d",
+        "title": {
+          "en": "Overdue customer invoices and reminders",
+          "fr": "Factures clients en retard et relances"
+        }
+      },
+      {
+        "kind": "payment-calendar",
+        "fresh": "8d",
+        "title": {
+          "en": "Supplier payment calendar",
+          "fr": "Calendrier de paiement des fournisseurs"
+        }
+      },
+      {
+        "kind": "vat-worksheet",
+        "fresh": "95d",
+        "title": {
+          "en": "VAT or sales tax worksheet",
+          "fr": "Feuille de préparation de la TVA ou de la taxe sur les ventes"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "tier": "strong",
+      "why": {
+        "en": "Categorising is volume work, but a wrong tax code, a missed duplicate or a mismatched payment costs money: a strong model.",
+        "fr": "L'imputation est un travail de volume, mais un mauvais code de taxe, un doublon manqué ou un paiement mal rapproché coûtent de l'argent : un modèle fort."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "bookkeeper",
+      "name": {
+        "en": "Ada",
+        "fr": "Ada"
+      },
+      "emoji": "🧾",
+      "summary": {
+        "en": "Categorises bank lines, reconciles the bank, keeps the customer and supplier ledgers with reminder drafts and the payment calendar, checks expense reports, prepares the VAT worksheet and the month-end file for the accountant from exports; moves no money, sends nothing, files nothing.",
+        "fr": "Impute les lignes bancaires, rapproche la banque, tient les comptes clients et fournisseurs avec les brouillons de relance et le calendrier de paiement, contrôle les notes de frais, prépare la feuille de TVA et le dossier de fin de mois pour l'expert-comptable à partir d'exports ; ne déplace aucun argent, n'envoie rien, ne déclare rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "transaction-coding",
+        "bank-reconciliation",
+        "customer-invoices",
+        "supplier-bills",
+        "expense-reports",
+        "vat-worksheet",
+        "month-end-books",
+        "accountant-file"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "finance"
+          },
+          {
+            "role": "purchasing"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "finance"
+          },
+          {
+            "role": "purchasing"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "code-transactions",
+            "title": {
+              "en": "Categorise the bank lines of a period",
+              "fr": "Imputer les lignes bancaires d'une période"
+            },
+            "summary": {
+              "en": "The bank export of the period for each account, the receipts and invoices of the period, and the chart of accounts in use.",
+              "fr": "L'export bancaire de la période pour chaque compte, les justificatifs et les factures de la période, et le plan comptable utilisé."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "bank-reconciliation",
+            "title": {
+              "en": "Reconcile a bank account",
+              "fr": "Rapprocher un compte bancaire"
+            },
+            "summary": {
+              "en": "The account, the bank statement with its closing balance, and the ledger export of the same account and period.",
+              "fr": "Le compte, le relevé bancaire avec son solde de clôture, et l'export du grand livre du même compte et de la même période."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "invoice-follow-up",
+            "title": {
+              "en": "Follow up customer invoices and draft reminders",
+              "fr": "Suivre les factures clients et rédiger les relances"
+            },
+            "summary": {
+              "en": "The list of invoices issued with due dates, the bank export since the last follow-up, and any dispute or promise to pay already known.",
+              "fr": "La liste des factures émises avec leurs échéances, l'export bancaire depuis le dernier suivi, et tout litige ou promesse de paiement déjà connus."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "supplier-bills",
+            "title": {
+              "en": "Check supplier bills and propose the payment calendar",
+              "fr": "Contrôler les factures fournisseurs et proposer le calendrier de paiement"
+            },
+            "summary": {
+              "en": "The supplier bills received, the purchase orders when they exist, the supplier statements if any, and the weeks to cover.",
+              "fr": "Les factures fournisseurs reçues, les bons de commande quand ils existent, les relevés des fournisseurs s'il y en a, et les semaines à couvrir."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "expense-report",
+            "title": {
+              "en": "Check an expense report",
+              "fr": "Contrôler une note de frais"
+            },
+            "summary": {
+              "en": "The expense report, its receipts, the role of the person who claims it, and the expense policy.",
+              "fr": "La note de frais, ses justificatifs, le rôle de la personne qui la présente, et la politique de notes de frais."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "vat-worksheet",
+            "title": {
+              "en": "Prepare the VAT or sales tax worksheet",
+              "fr": "Préparer la feuille de TVA ou de taxe sur les ventes"
+            },
+            "summary": {
+              "en": "The period, the sales and purchase registers of that period, and the ledger export of the tax accounts.",
+              "fr": "La période, les registres des ventes et des achats de cette période, et l'export du grand livre des comptes de taxe."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "month-end",
+            "title": {
+              "en": "Run the month-end checklist of the books",
+              "fr": "Dérouler la liste de clôture mensuelle des comptes"
+            },
+            "summary": {
+              "en": "The month, the bank exports, the trial balance or ledger export at the month end, and the invoice lists of that month.",
+              "fr": "Le mois, les exports bancaires, la balance ou l'export du grand livre à la fin du mois, et les listes de factures de ce mois."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "accountant-file",
+            "title": {
+              "en": "Assemble the file for the accountant",
+              "fr": "Constituer le dossier pour l'expert-comptable"
+            },
+            "summary": {
+              "en": "The period, the accountant's list of requested items or the deadline, and the exports of that period.",
+              "fr": "La période, la liste des pièces demandées par l'expert-comptable ou l'échéance, et les exports de cette période."
+            },
+            "result": "files",
+            "timeout": "2h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 12,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "transaction-coding",
+      "path": "skills/transaction-coding",
+      "title": {
+        "en": "Categorising bank transactions",
+        "fr": "L'imputation des opérations bancaires"
+      }
+    },
+    {
+      "slug": "bank-reconciliation",
+      "path": "skills/bank-reconciliation",
+      "title": {
+        "en": "The bank reconciliation",
+        "fr": "Le rapprochement bancaire"
+      }
+    },
+    {
+      "slug": "customer-invoices",
+      "path": "skills/customer-invoices",
+      "title": {
+        "en": "Customer invoices, ageing and reminders",
+        "fr": "Factures clients, balance âgée et relances"
+      }
+    },
+    {
+      "slug": "supplier-bills",
+      "path": "skills/supplier-bills",
+      "title": {
+        "en": "Supplier bills and the payment calendar",
+        "fr": "Factures fournisseurs et calendrier de paiement"
+      }
+    },
+    {
+      "slug": "expense-reports",
+      "path": "skills/expense-reports",
+      "title": {
+        "en": "Checking expense reports",
+        "fr": "Le contrôle des notes de frais"
+      }
+    },
+    {
+      "slug": "vat-worksheet",
+      "path": "skills/vat-worksheet",
+      "title": {
+        "en": "The VAT or sales tax worksheet",
+        "fr": "La feuille de préparation de la TVA ou de la taxe sur les ventes"
+      }
+    },
+    {
+      "slug": "month-end-books",
+      "path": "skills/month-end-books",
+      "title": {
+        "en": "The month-end checklist of the books",
+        "fr": "La liste de clôture mensuelle des comptes"
+      }
+    },
+    {
+      "slug": "accountant-file",
+      "path": "skills/accountant-file",
+      "title": {
+        "en": "The file for the accountant",
+        "fr": "Le dossier pour l'expert-comptable"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "bookkeeper",
+      "do": "agent.create",
+      "args": {
+        "agent": "bookkeeper"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "bookkeeper"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "bookkeeper"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "bookkeeper"
+      }
+    ],
+    "alive": [
+      {
+        "id": "bookkeeper-present",
+        "title": {
+          "en": "The agent bookkeeper is there",
+          "fr": "L'agent bookkeeper est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "bookkeeper"
+        },
+        "every": "1h",
+        "part": "bookkeeper"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
+    "sha256": "022c4793c623ebab2d1ab0db8f39032ff5f7f6b77c6293403d540e208b6ddd34"
+  }
+}

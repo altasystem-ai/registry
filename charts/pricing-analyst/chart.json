@@ -1,0 +1,465 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "pricing-analyst",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Pricing manager",
+    "fr": "Responsable pricing"
+  },
+  "summary": {
+    "en": "Pricing for a small company: the pricing diagnosis and price waterfall from an invoice export, the value metric and good/better/best packaging, willingness-to-pay studies designed and read (Van Westendorp, Gabor-Granger, simple conjoint), the competitor price grid from public material, the margin simulation of a price change, the discount policy and its approval grid, the price change plan with its message drafts, and the quarterly pricing review, all prepared from the files placed in its workspace.",
+    "fr": "Le pricing d'une petite entreprise : le diagnostic des prix et la cascade de prix à partir d'un export de factures, la métrique de valeur et l'offre en trois niveaux, les études de consentement à payer conçues et lues (Van Westendorp, Gabor-Granger, analyse conjointe simple), la grille des prix concurrents à partir de documents publics, la simulation de marge d'un changement de prix, la politique de remise et sa grille de validation, le plan de changement de prix avec ses projets de messages, et la revue trimestrielle des prix, préparés à partir des fichiers déposés dans son espace de travail."
+  },
+  "why": {
+    "en": "A small company sets its prices once and then leaks margin through discounts nobody tracks; one agent shows where the price is lost between list and invoice, prepares each price decision with its figures and assumptions, and drafts what goes with it. It changes no price, approves no discount and sends nothing: the owner decides and acts.",
+    "fr": "Une petite entreprise fixe ses prix une fois, puis perd de la marge par des remises que personne ne suit ; un agent montre où le prix se perd entre le tarif et la facture, prépare chaque décision de prix avec ses chiffres et ses hypothèses, et rédige ce qui l'accompagne. Il ne change aucun prix, n'accorde aucune remise et n'envoie rien : le propriétaire décide et agit."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "pricing",
+    "price-waterfall",
+    "packaging",
+    "willingness-to-pay",
+    "van-westendorp",
+    "discount-policy",
+    "price-increase",
+    "margin"
+  ],
+  "categories": [
+    "work"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "pricing": "pricing"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "positioning",
+      "goals",
+      "material"
+    ],
+    "blocks": [
+      {
+        "id": "pricing-setup",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Pricing setup",
+          "fr": "Cadre du pricing"
+        },
+        "hint": {
+          "en": "The current price list and its date, the currency and whether prices are shown with or without tax, the billing model (one-off, subscription, usage), who may grant a discount today and up to how much, the cost figures available (unit cost, delivery cost, gross margin), the contract terms on price changes (notice period, indexation clause), the competitors to compare with, and the price decisions coming in the next six months.",
+          "fr": "La grille tarifaire actuelle et sa date, la devise et l'affichage hors taxe ou toutes taxes comprises, le modèle de facturation (achat unique, abonnement, à l'usage), qui peut accorder une remise aujourd'hui et jusqu'à combien, les chiffres de coût disponibles (coût unitaire, coût de livraison, marge brute), les clauses des contrats sur les changements de prix (préavis, clause d'indexation), les concurrents auxquels se comparer, et les décisions de prix des six prochains mois."
+        },
+        "ask": {
+          "en": "What is the current price list, who grants discounts and up to how much, which cost figures and contract terms on price changes exist, and which price decisions are coming?",
+          "fr": "Quelle est la grille tarifaire actuelle, qui accorde les remises et jusqu'à combien, quels chiffres de coût et quelles clauses de changement de prix existent, et quelles décisions de prix approchent ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "pricing-diagnosis",
+        "fresh": "120d",
+        "title": {
+          "en": "Pricing diagnosis and price waterfall",
+          "fr": "Diagnostic des prix et cascade de prix"
+        }
+      },
+      {
+        "kind": "price-structure",
+        "fresh": "365d",
+        "title": {
+          "en": "Value metric, packaging and price list proposal",
+          "fr": "Métrique de valeur, offre et proposition de grille tarifaire"
+        }
+      },
+      {
+        "kind": "discount-policy",
+        "fresh": "365d",
+        "title": {
+          "en": "Discount policy and approval grid",
+          "fr": "Politique de remise et grille de validation"
+        }
+      },
+      {
+        "kind": "price-change-plan",
+        "fresh": "90d",
+        "title": {
+          "en": "Price change plan",
+          "fr": "Plan de changement de prix"
+        }
+      },
+      {
+        "kind": "pricing-review",
+        "fresh": "100d",
+        "title": {
+          "en": "Quarterly pricing review",
+          "fr": "Revue trimestrielle des prix"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "tier": "strong",
+      "why": {
+        "en": "Pricing work reads invoice exports, computes waterfalls and margin scenarios without arithmetic slips, reads survey results with their limits and writes careful customer messages: a strong general model.",
+        "fr": "Le pricing lit des exports de factures, calcule des cascades de prix et des scénarios de marge sans erreur de calcul, lit des résultats d'enquête avec leurs limites et rédige des messages clients soignés : un modèle général puissant."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "pricing",
+      "name": {
+        "en": "Nils",
+        "fr": "Nils"
+      },
+      "emoji": "🏷️",
+      "summary": {
+        "en": "Diagnoses current prices and discounts, proposes the value metric and the packaging, designs and reads willingness-to-pay studies, keeps the competitor price grid, simulates margins, drafts the discount policy, the price change plan and its messages, and runs the quarterly pricing review; works only from the files placed in its workspace, changes no price and sends nothing.",
+        "fr": "Diagnostique les prix et les remises actuels, propose la métrique de valeur et l'offre, conçoit et lit les études de consentement à payer, tient la grille des prix concurrents, simule les marges, rédige la politique de remise, le plan de changement de prix et ses messages, et conduit la revue trimestrielle des prix ; travaille seulement à partir des fichiers déposés dans son espace de travail, ne change aucun prix et n'envoie rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "pricing-diagnosis",
+        "value-packaging",
+        "willingness-to-pay",
+        "competitor-price-grid",
+        "margin-simulation",
+        "discount-policy",
+        "price-change-plan",
+        "pricing-review"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "finance"
+          },
+          {
+            "role": "sales"
+          },
+          {
+            "role": "product"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "finance"
+          },
+          {
+            "role": "sales"
+          },
+          {
+            "role": "product"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "diagnosis",
+            "title": {
+              "en": "Diagnose current prices and discounts",
+              "fr": "Diagnostiquer les prix et les remises actuels"
+            },
+            "summary": {
+              "en": "The price list, an invoice or order export of the last 12 months with list price, discounts and net amount per line, and the period to cover.",
+              "fr": "La grille tarifaire, un export des factures ou des commandes des 12 derniers mois avec prix catalogue, remises et montant net par ligne, et la période à couvrir."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "packaging",
+            "title": {
+              "en": "Propose the value metric and the packaging",
+              "fr": "Proposer la métrique de valeur et l'offre"
+            },
+            "summary": {
+              "en": "The offer and its features, the segments served, usage or order data per customer, and what customers say they value.",
+              "fr": "L'offre et ses fonctionnalités, les segments servis, les données d'usage ou de commande par client, et ce que les clients disent apprécier."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "wtp-study",
+            "title": {
+              "en": "Design or read a willingness-to-pay study",
+              "fr": "Concevoir ou lire une étude de consentement à payer"
+            },
+            "summary": {
+              "en": "The offer, the segment to ask, the decision the study serves, and the raw answers when the study has been run.",
+              "fr": "L'offre, le segment à interroger, la décision que l'étude doit servir, et les réponses brutes quand l'étude a été menée."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "competitor-prices",
+            "title": {
+              "en": "Build or update the competitor price grid",
+              "fr": "Construire ou mettre à jour la grille des prix concurrents"
+            },
+            "summary": {
+              "en": "The competitors to cover and their public price pages, brochures or quotes saved as text, each with the date it was seen.",
+              "fr": "Les concurrents à couvrir et leurs pages de prix publiques, brochures ou devis enregistrés en texte, chacun avec la date où il a été vu."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "margin-sim",
+            "title": {
+              "en": "Simulate the margin of a price change",
+              "fr": "Simuler la marge d'un changement de prix"
+            },
+            "summary": {
+              "en": "The change considered, current volumes and prices, unit costs from finance, and the expected customer reaction if anyone has an estimate.",
+              "fr": "Le changement envisagé, les volumes et prix actuels, les coûts unitaires fournis par la finance, et la réaction attendue des clients si quelqu'un en a une estimation."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "discount-policy",
+            "title": {
+              "en": "Draft the discount policy and the approval grid",
+              "fr": "Rédiger la politique de remise et la grille de validation"
+            },
+            "summary": {
+              "en": "The discounts given today and why, who approves them, the margin floor, and the cases sales asks about most.",
+              "fr": "Les remises accordées aujourd'hui et pourquoi, qui les valide, le plancher de marge, et les cas sur lesquels les ventes interrogent le plus."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "price-change",
+            "title": {
+              "en": "Plan a price change and draft its messages",
+              "fr": "Planifier un changement de prix et rédiger ses messages"
+            },
+            "summary": {
+              "en": "The new prices decided or considered, the customers concerned, contract terms and notice periods, the target date, and the channels the owner will use.",
+              "fr": "Les nouveaux prix décidés ou envisagés, les clients concernés, les clauses des contrats et les préavis, la date visée, et les canaux que le propriétaire utilisera."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "review",
+            "title": {
+              "en": "Run the quarterly pricing review",
+              "fr": "Conduire la revue trimestrielle des prix"
+            },
+            "summary": {
+              "en": "The quarter, the invoice export, the deals won and lost with their prices, churn or downgrade reasons, and the decisions of the last review.",
+              "fr": "Le trimestre, l'export des factures, les affaires gagnées et perdues avec leurs prix, les motifs de résiliation ou de passage à une offre inférieure, et les décisions de la dernière revue."
+            },
+            "result": "files",
+            "timeout": "2h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "pricing-diagnosis",
+      "path": "skills/pricing-diagnosis",
+      "title": {
+        "en": "Pricing diagnosis and the price waterfall",
+        "fr": "Diagnostic des prix et cascade de prix"
+      }
+    },
+    {
+      "slug": "value-packaging",
+      "path": "skills/value-packaging",
+      "title": {
+        "en": "Value metric and good/better/best packaging",
+        "fr": "Métrique de valeur et offre en trois niveaux"
+      }
+    },
+    {
+      "slug": "willingness-to-pay",
+      "path": "skills/willingness-to-pay",
+      "title": {
+        "en": "Willingness-to-pay studies, designed and read",
+        "fr": "Études de consentement à payer, conçues et lues"
+      }
+    },
+    {
+      "slug": "competitor-price-grid",
+      "path": "skills/competitor-price-grid",
+      "title": {
+        "en": "The competitor price grid",
+        "fr": "La grille des prix concurrents"
+      }
+    },
+    {
+      "slug": "margin-simulation",
+      "path": "skills/margin-simulation",
+      "title": {
+        "en": "Margin simulation of a price change",
+        "fr": "Simulation de marge d'un changement de prix"
+      }
+    },
+    {
+      "slug": "discount-policy",
+      "path": "skills/discount-policy",
+      "title": {
+        "en": "Discount policy and approval grid",
+        "fr": "Politique de remise et grille de validation"
+      }
+    },
+    {
+      "slug": "price-change-plan",
+      "path": "skills/price-change-plan",
+      "title": {
+        "en": "The price change plan and its messages",
+        "fr": "Le plan de changement de prix et ses messages"
+      }
+    },
+    {
+      "slug": "pricing-review",
+      "path": "skills/pricing-review",
+      "title": {
+        "en": "The quarterly pricing review",
+        "fr": "La revue trimestrielle des prix"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "pricing",
+      "do": "agent.create",
+      "args": {
+        "agent": "pricing"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "pricing"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "pricing"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "pricing"
+      }
+    ],
+    "alive": [
+      {
+        "id": "pricing-present",
+        "title": {
+          "en": "The agent pricing is there",
+          "fr": "L'agent pricing est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "pricing"
+        },
+        "every": "1h",
+        "part": "pricing"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
+    "sha256": "0799036c8e5bad6e432d6716ff68afbdd5228879d176d09f3334ad6d98a9435d"
+  }
+}

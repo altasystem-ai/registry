@@ -1,0 +1,451 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "event-manager",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Event manager",
+    "fr": "Responsable événementiel"
+  },
+  "summary": {
+    "en": "Events of a small company, from the brief to the report: goals and budget table, the backward plan with its milestones, venues and suppliers compared from the quotes placed in its workspace, the minute-by-minute run of show, invitation and reminder drafts, the webinar kit, the trade show plan with its lead capture sheet, and the post-event report with its lessons.",
+    "fr": "Les événements d'une petite entreprise, du cadrage au bilan : objectifs et tableau budgétaire, le rétroplanning et ses jalons, lieux et prestataires comparés à partir des devis déposés dans son espace de travail, le déroulé minute par minute, les brouillons d'invitations et de relances, le kit webinaire, le plan de salon avec sa fiche de capture de contacts, et le bilan de l'événement avec ses enseignements."
+  },
+  "why": {
+    "en": "A small company runs a few events a year, each organised from scratch, often without a written goal, a budget kept up to date or a report that says what worked. One agent keeps the brief, the plan, the comparisons, the run of show and the report in files, from the quotes and figures it is given. It books nothing, signs nothing, pays nothing and sends nothing.",
+    "fr": "Une petite entreprise organise quelques événements par an, chacun repris de zéro, souvent sans objectif écrit, sans budget tenu à jour ni bilan qui dise ce qui a marché. Un agent tient le cadrage, le planning, les comparatifs, le déroulé et le bilan dans des fichiers, à partir des devis et des chiffres qui lui sont fournis. Il ne réserve rien, ne signe rien, ne paie rien et n'envoie rien."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "events",
+    "event-planning",
+    "webinar",
+    "trade-show",
+    "run-of-show",
+    "budget",
+    "venue",
+    "retro-planning"
+  ],
+  "categories": [
+    "work"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "events": "events"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "goals",
+      "voice",
+      "material"
+    ],
+    "blocks": [
+      {
+        "id": "events-setup",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Events setup",
+          "fr": "Cadre des événements"
+        },
+        "hint": {
+          "en": "The events of the coming year (kind, date, city or online, expected attendance), the currency and the yearly events budget, who decides and signs, the tools used for registration and webinars, the suppliers and venues already known, the rules that apply (accessibility, safety, consent to e-mails and photos), and the figures of past events if any.",
+          "fr": "Les événements de l'année à venir (type, date, ville ou en ligne, participation attendue), la devise et le budget annuel des événements, qui décide et qui signe, les outils utilisés pour les inscriptions et les webinaires, les prestataires et lieux déjà connus, les règles qui s'appliquent (accessibilité, sécurité, consentement aux e-mails et aux photos), et les chiffres des événements passés s'il y en a."
+        },
+        "ask": {
+          "en": "Which events are planned this year, with which budget and currency, who decides and signs, which registration and webinar tools are used, which venues and suppliers are already known, and what did past events give?",
+          "fr": "Quels événements sont prévus cette année, avec quel budget et quelle devise, qui décide et qui signe, quels outils d'inscription et de webinaire sont utilisés, quels lieux et prestataires sont déjà connus, et qu'ont donné les événements passés ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "event-brief",
+        "fresh": "120d",
+        "title": {
+          "en": "Event brief, goals and budget",
+          "fr": "Cadrage, objectifs et budget de l'événement"
+        }
+      },
+      {
+        "kind": "event-timeline",
+        "fresh": "35d",
+        "title": {
+          "en": "Backward plan and milestones",
+          "fr": "Rétroplanning et jalons"
+        }
+      },
+      {
+        "kind": "run-of-show",
+        "fresh": "60d",
+        "title": {
+          "en": "Run of show",
+          "fr": "Déroulé minute par minute"
+        }
+      },
+      {
+        "kind": "event-report",
+        "fresh": "365d",
+        "title": {
+          "en": "Post-event report and lessons",
+          "fr": "Bilan de l'événement et enseignements"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "tier": "mid",
+      "why": {
+        "en": "Event work is structured planning: tables, dates, comparisons and drafts built from given quotes and figures. A capable mid-range model suffices.",
+        "fr": "Le travail événementiel est de la planification structurée : tableaux, dates, comparatifs et brouillons construits à partir de devis et de chiffres fournis. Un modèle intermédiaire capable suffit."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "events",
+      "name": {
+        "en": "Felix",
+        "fr": "Felix"
+      },
+      "emoji": "🎪",
+      "summary": {
+        "en": "Frames each event with its goals and budget, builds the backward plan, compares venues and suppliers from quotes, writes the run of show, the invitation drafts, the webinar and trade show kits, and the post-event report; books, signs, pays and sends nothing.",
+        "fr": "Cadre chaque événement avec ses objectifs et son budget, construit le rétroplanning, compare lieux et prestataires à partir des devis, rédige le déroulé, les brouillons d'invitations, les kits webinaire et salon, et le bilan ; ne réserve, ne signe, ne paie et n'envoie rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "event-brief",
+        "retro-planning",
+        "venue-suppliers",
+        "run-of-show",
+        "invitations",
+        "webinar-kit",
+        "trade-show",
+        "event-report"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "email"
+          },
+          {
+            "role": "sales"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "email"
+          },
+          {
+            "role": "sales"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "brief",
+            "title": {
+              "en": "Frame an event and its budget",
+              "fr": "Cadrer un événement et son budget"
+            },
+            "summary": {
+              "en": "The kind of event, the date or the window, the audience, what the company wants from it, the budget ceiling, and any figure of a past edition.",
+              "fr": "Le type d'événement, la date ou la période, le public, ce que l'entreprise en attend, le plafond budgétaire, et tout chiffre d'une édition passée."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "plan",
+            "title": {
+              "en": "Build or update the backward plan",
+              "fr": "Construire ou mettre à jour le rétroplanning"
+            },
+            "summary": {
+              "en": "The event date, the brief, the people involved and their availability, and the decisions already taken.",
+              "fr": "La date de l'événement, le cadrage, les personnes impliquées et leurs disponibilités, et les décisions déjà prises."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "compare",
+            "title": {
+              "en": "Compare venues or suppliers",
+              "fr": "Comparer des lieux ou des prestataires"
+            },
+            "summary": {
+              "en": "The quotes and offers placed in the workspace, the requirements of the brief, and the date by which the choice is needed.",
+              "fr": "Les devis et offres déposés dans l'espace de travail, les exigences du cadrage, et la date à laquelle le choix doit être fait."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "run-of-show",
+            "title": {
+              "en": "Write the run of show",
+              "fr": "Rédiger le déroulé"
+            },
+            "summary": {
+              "en": "The programme, the speakers, the venue plan or the webinar tool, the suppliers' arrival times, and who does what on the day.",
+              "fr": "Le programme, les intervenants, le plan du lieu ou l'outil de webinaire, les horaires d'arrivée des prestataires, et qui fait quoi le jour J."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "invitations",
+            "title": {
+              "en": "Draft the invitations and reminders",
+              "fr": "Rédiger les invitations et les relances"
+            },
+            "summary": {
+              "en": "The event, the audiences invited, the registration link or process, the key dates, and the tone wanted.",
+              "fr": "L'événement, les publics invités, le lien ou le processus d'inscription, les dates clés, et le registre souhaité."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "webinar",
+            "title": {
+              "en": "Prepare a webinar kit",
+              "fr": "Préparer un kit webinaire"
+            },
+            "summary": {
+              "en": "The topic, the speakers, the date, the webinar tool, the audience, and what should happen after it.",
+              "fr": "Le sujet, les intervenants, la date, l'outil de webinaire, le public, et ce qui doit se passer après."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "trade-show",
+            "title": {
+              "en": "Prepare a trade show",
+              "fr": "Préparer un salon"
+            },
+            "summary": {
+              "en": "The show, its dates and the exhibitor manual, the stand size, the budget, the goals, and who staffs the stand.",
+              "fr": "Le salon, ses dates et le guide de l'exposant, la surface du stand, le budget, les objectifs, et qui tient le stand."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "report",
+            "title": {
+              "en": "Write the post-event report",
+              "fr": "Rédiger le bilan de l'événement"
+            },
+            "summary": {
+              "en": "The brief, the registration and attendance exports, the survey answers, the final costs, the leads collected, and the team's notes.",
+              "fr": "Le cadrage, les exports d'inscriptions et de présence, les réponses au questionnaire, les coûts finaux, les contacts recueillis, et les notes de l'équipe."
+            },
+            "result": "files",
+            "timeout": "2h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "event-brief",
+      "path": "skills/event-brief",
+      "title": {
+        "en": "Event brief, goals and budget table",
+        "fr": "Cadrage, objectifs et tableau budgétaire"
+      }
+    },
+    {
+      "slug": "retro-planning",
+      "path": "skills/retro-planning",
+      "title": {
+        "en": "Backward plan, milestones and critical path",
+        "fr": "Rétroplanning, jalons et chemin critique"
+      }
+    },
+    {
+      "slug": "venue-suppliers",
+      "path": "skills/venue-suppliers",
+      "title": {
+        "en": "Comparing venues and suppliers from quotes",
+        "fr": "Comparer lieux et prestataires à partir des devis"
+      }
+    },
+    {
+      "slug": "run-of-show",
+      "path": "skills/run-of-show",
+      "title": {
+        "en": "The minute-by-minute run of show",
+        "fr": "Le déroulé minute par minute"
+      }
+    },
+    {
+      "slug": "invitations",
+      "path": "skills/invitations",
+      "title": {
+        "en": "Invitation and reminder sequence",
+        "fr": "Séquence d'invitations et de relances"
+      }
+    },
+    {
+      "slug": "webinar-kit",
+      "path": "skills/webinar-kit",
+      "title": {
+        "en": "Webinar kit: outline, rehearsal, follow-up",
+        "fr": "Kit webinaire : trame, répétition, suivi"
+      }
+    },
+    {
+      "slug": "trade-show",
+      "path": "skills/trade-show",
+      "title": {
+        "en": "Trade show plan, stand and lead capture",
+        "fr": "Plan de salon, stand et capture de contacts"
+      }
+    },
+    {
+      "slug": "event-report",
+      "path": "skills/event-report",
+      "title": {
+        "en": "Post-event report and lessons",
+        "fr": "Bilan de l'événement et enseignements"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "events",
+      "do": "agent.create",
+      "args": {
+        "agent": "events"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "events"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "events"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "events"
+      }
+    ],
+    "alive": [
+      {
+        "id": "events-present",
+        "title": {
+          "en": "The agent events is there",
+          "fr": "L'agent events est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "events"
+        },
+        "every": "1h",
+        "part": "events"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
+    "sha256": "3b7e7c760acc3599fd9b74595f1e5e6926bce3fee62ed47142312814540aa43e"
+  }
+}

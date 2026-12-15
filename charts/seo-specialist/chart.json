@@ -1,0 +1,447 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "seo-specialist",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "SEO and AI search specialist",
+    "fr": "Spécialiste SEO et recherche par IA"
+  },
+  "summary": {
+    "en": "Search visibility for a small company, in search engines and in AI answers: the keyword and intent map, the content brief of a page, the on-page audit of a page, the technical audit from a crawl export, the internal linking plan, local search (business profile, citations, reviews plan), clarity for answer engines (entities, citable passages, structured data) and the monthly SEO report, all built from the exports and pages placed in its workspace.",
+    "fr": "La visibilité d'une petite entreprise dans les moteurs de recherche et dans les réponses des IA : la carte des mots-clés et des intentions, le brief de contenu d'une page, l'audit d'une page, l'audit technique à partir d'un export d'exploration, le plan de maillage interne, la recherche locale (fiche d'établissement, citations, plan d'avis), la clarté pour les moteurs de réponse (entités, passages citables, données structurées) et le rapport SEO mensuel, construits à partir des exports et des pages déposés dans son espace de travail."
+  },
+  "why": {
+    "en": "A small company rarely has the budget for an SEO agency, and its site loses traffic to fixable causes: pages that compete for the same query, titles that miss the intent, pages no link leads to, a business profile left half empty, answers that AI assistants cannot quote. One agent reads the exports and the pages it is given and turns them into ranked fixes, briefs and a monthly report. It has no access to the site, to search tools or to the web: it changes nothing and publishes nothing.",
+    "fr": "Une petite entreprise a rarement le budget d'une agence SEO, et son site perd du trafic pour des causes réparables : des pages qui se disputent la même requête, des titres qui manquent l'intention, des pages qu'aucun lien n'atteint, une fiche d'établissement à moitié remplie, des réponses que les assistants d'IA ne peuvent pas citer. Un agent lit les exports et les pages qui lui sont fournis et les transforme en corrections classées, en briefs et en rapport mensuel. Il n'a accès ni au site, ni aux outils de recherche, ni au web : il ne modifie rien et ne publie rien."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "seo",
+    "keyword-research",
+    "content-brief",
+    "technical-seo",
+    "internal-linking",
+    "local-seo",
+    "geo",
+    "structured-data"
+  ],
+  "categories": [
+    "work",
+    "research"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "seo": "seo"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "positioning",
+      "goals",
+      "material"
+    ],
+    "blocks": [
+      {
+        "id": "seo-setup",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Search setup",
+          "fr": "Cadre du référencement"
+        },
+        "hint": {
+          "en": "The site's address and the tool it is built with, the countries and languages served, the places served when customers come to a shop or an office, the pages that bring money, the rivals seen in search results (named by the owner), the exports the company can give (search console, analytics, a crawler, a keyword tool, the business profile), and who can change the site.",
+          "fr": "L'adresse du site et l'outil qui le fait tourner, les pays et langues servis, les lieux desservis quand les clients viennent dans une boutique ou un bureau, les pages qui rapportent, les concurrents vus dans les résultats de recherche (nommés par le propriétaire), les exports que l'entreprise peut fournir (console de recherche, mesure d'audience, robot d'exploration, outil de mots-clés, fiche d'établissement), et qui peut modifier le site."
+        },
+        "ask": {
+          "en": "What is the site's address and what is it built with, which countries, languages and places matter, which pages bring money, which rivals show up in search, which exports can the company provide, and who can change the site?",
+          "fr": "Quelle est l'adresse du site et avec quoi est-il construit, quels pays, langues et lieux comptent, quelles pages rapportent, quels concurrents apparaissent dans les recherches, quels exports l'entreprise peut-elle fournir, et qui peut modifier le site ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "keyword-map",
+        "fresh": "95d",
+        "title": {
+          "en": "Keyword and intent map",
+          "fr": "Carte des mots-clés et des intentions"
+        }
+      },
+      {
+        "kind": "content-brief",
+        "fresh": "95d",
+        "title": {
+          "en": "Content brief of a page",
+          "fr": "Brief de contenu d'une page"
+        }
+      },
+      {
+        "kind": "seo-audit",
+        "fresh": "95d",
+        "title": {
+          "en": "SEO audit and ranked fixes",
+          "fr": "Audit SEO et corrections classées"
+        }
+      },
+      {
+        "kind": "seo-report",
+        "fresh": "35d",
+        "title": {
+          "en": "Monthly SEO report",
+          "fr": "Rapport SEO mensuel"
+        }
+      },
+      {
+        "kind": "ai-search-plan",
+        "fresh": "95d",
+        "title": {
+          "en": "Visibility plan for AI answers",
+          "fr": "Plan de visibilité dans les réponses des IA"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "tier": "strong",
+      "why": {
+        "en": "Search work reads long exports and page sources, weighs intent and evidence, and ranks fixes whose cost and effect differ widely: a strong model for everyday work.",
+        "fr": "Le référencement lit de longs exports et des sources de pages, pèse l'intention et les preuves, et classe des corrections dont le coût et l'effet varient beaucoup : un modèle fort pour le travail courant."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "seo",
+      "name": {
+        "en": "Sofia",
+        "fr": "Sofia"
+      },
+      "emoji": "🧭",
+      "summary": {
+        "en": "Maps keywords to intents and pages, writes content briefs, audits pages and crawl exports, plans internal links, works on local search and on clarity for AI answers, and writes the monthly SEO report; works only from the exports and pages placed in its workspace and changes nothing on the site.",
+        "fr": "Relie mots-clés, intentions et pages, rédige les briefs de contenu, audite les pages et les exports d'exploration, planifie le maillage interne, travaille la recherche locale et la clarté pour les réponses des IA, et rédige le rapport SEO mensuel ; travaille seulement à partir des exports et des pages déposés dans son espace de travail et ne modifie rien sur le site."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "keyword-map",
+        "content-brief",
+        "page-audit",
+        "technical-audit",
+        "internal-linking",
+        "local-seo",
+        "ai-search-visibility",
+        "seo-report"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "copy"
+          },
+          {
+            "role": "ecommerce"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "copy"
+          },
+          {
+            "role": "ecommerce"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "keywords",
+            "title": {
+              "en": "Build or update the keyword map",
+              "fr": "Construire ou mettre à jour la carte des mots-clés"
+            },
+            "summary": {
+              "en": "The offer or section concerned, the keyword exports at hand (search console queries, a keyword tool, the site search), and the pages that exist.",
+              "fr": "L'offre ou la rubrique concernée, les exports de mots-clés disponibles (requêtes de la console de recherche, un outil de mots-clés, la recherche interne du site), et les pages existantes."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "brief",
+            "title": {
+              "en": "Write the content brief of a page",
+              "fr": "Rédiger le brief de contenu d'une page"
+            },
+            "summary": {
+              "en": "The query or cluster aimed at, the page to create or improve, the result pages saved as text if any, and who will write.",
+              "fr": "La requête ou le groupe visé, la page à créer ou à améliorer, les pages de résultats enregistrées en texte s'il y en a, et qui rédigera."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "page-audit",
+            "title": {
+              "en": "Audit one page",
+              "fr": "Auditer une page"
+            },
+            "summary": {
+              "en": "The page as an HTML export or saved text, its address, the query it should rank for, and its figures from the search console if any.",
+              "fr": "La page en export HTML ou en texte enregistré, son adresse, la requête sur laquelle elle doit se placer, et ses chiffres de la console de recherche s'il y en a."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "site-audit",
+            "title": {
+              "en": "Run the technical audit and the linking plan",
+              "fr": "Mener l'audit technique et le plan de maillage"
+            },
+            "summary": {
+              "en": "The crawl export, the robots file and sitemap as text, the indexing report of the search console, and the last audit if any.",
+              "fr": "L'export d'exploration, le fichier robots et le plan du site en texte, le rapport d'indexation de la console de recherche, et le dernier audit s'il existe."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "local",
+            "title": {
+              "en": "Work on local search",
+              "fr": "Travailler la recherche locale"
+            },
+            "summary": {
+              "en": "The business profile as exported or copied, the places served, the list of directories where the company appears, and the reviews export.",
+              "fr": "La fiche d'établissement exportée ou copiée, les lieux desservis, la liste des annuaires où l'entreprise apparaît, et l'export des avis."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "ai-visibility",
+            "title": {
+              "en": "Improve visibility in AI answers",
+              "fr": "Améliorer la visibilité dans les réponses des IA"
+            },
+            "summary": {
+              "en": "The questions customers ask, the answers of AI assistants saved as text with their date, the about page and the key pages.",
+              "fr": "Les questions que posent les clients, les réponses d'assistants d'IA enregistrées en texte avec leur date, la page de présentation et les pages clés."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "report",
+            "title": {
+              "en": "Write the monthly SEO report",
+              "fr": "Rédiger le rapport SEO mensuel"
+            },
+            "summary": {
+              "en": "The month, the search console and analytics exports for this month and the comparison periods, and the changes made to the site.",
+              "fr": "Le mois, les exports de la console de recherche et de la mesure d'audience pour ce mois et les périodes de comparaison, et les changements faits sur le site."
+            },
+            "result": "files",
+            "timeout": "1h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "keyword-map",
+      "path": "skills/keyword-map",
+      "title": {
+        "en": "Keyword and intent map",
+        "fr": "Carte des mots-clés et des intentions"
+      }
+    },
+    {
+      "slug": "content-brief",
+      "path": "skills/content-brief",
+      "title": {
+        "en": "The content brief of a page",
+        "fr": "Le brief de contenu d'une page"
+      }
+    },
+    {
+      "slug": "page-audit",
+      "path": "skills/page-audit",
+      "title": {
+        "en": "On-page audit of one page",
+        "fr": "Audit d'une page"
+      }
+    },
+    {
+      "slug": "technical-audit",
+      "path": "skills/technical-audit",
+      "title": {
+        "en": "Technical audit from a crawl export",
+        "fr": "Audit technique à partir d'un export d'exploration"
+      }
+    },
+    {
+      "slug": "internal-linking",
+      "path": "skills/internal-linking",
+      "title": {
+        "en": "The internal linking plan",
+        "fr": "Le plan de maillage interne"
+      }
+    },
+    {
+      "slug": "local-seo",
+      "path": "skills/local-seo",
+      "title": {
+        "en": "Local search: profile, citations, reviews",
+        "fr": "Recherche locale : fiche, citations, avis"
+      }
+    },
+    {
+      "slug": "ai-search-visibility",
+      "path": "skills/ai-search-visibility",
+      "title": {
+        "en": "Visibility in AI answers: entities, passages, structured data",
+        "fr": "Visibilité dans les réponses des IA : entités, passages, données structurées"
+      }
+    },
+    {
+      "slug": "seo-report",
+      "path": "skills/seo-report",
+      "title": {
+        "en": "The monthly SEO report",
+        "fr": "Le rapport SEO mensuel"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "seo",
+      "do": "agent.create",
+      "args": {
+        "agent": "seo"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "seo"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "seo"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "seo"
+      }
+    ],
+    "alive": [
+      {
+        "id": "seo-present",
+        "title": {
+          "en": "The agent seo is there",
+          "fr": "L'agent seo est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "seo"
+        },
+        "every": "1h",
+        "part": "seo"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
+    "sha256": "3412713644d3f60e3e3b5026120aedf02bfe0b3e91db7911a102bb04f7feccd5"
+  }
+}

@@ -1,0 +1,466 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "content-strategist",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Content strategist",
+    "fr": "Stratège de contenu"
+  },
+  "summary": {
+    "en": "The content strategy and editorial direction of a small company: audiences and their questions by stage, the topics the company can own, pillars and clusters, the audit of existing content (keep, improve, merge, remove), an editorial calendar the team can actually hold, the editorial line and the guide for outside authors, the repurposing plan of a long piece, the newsletter concept and issue plan, the interview guide that draws out an expert's ideas, and the quarterly performance review from exports.",
+    "fr": "La stratégie de contenu et la direction éditoriale d'une petite entreprise : les publics et leurs questions par étape, les sujets que l'entreprise peut porter, les piliers et les grappes, l'audit des contenus existants (garder, améliorer, fusionner, retirer), un calendrier éditorial que l'équipe peut réellement tenir, la ligne éditoriale et le guide des auteurs extérieurs, le plan de déclinaison d'un contenu long, le concept et le plan des numéros de la lettre d'information, le guide d'entretien qui fait émerger les idées d'un expert, et la revue trimestrielle des performances à partir d'exports."
+  },
+  "why": {
+    "en": "A small company publishes when someone has time, on topics picked the same morning, and rarely removes anything; one agent decides what is worth publishing, for whom and why, sizes the plan to the hours really available, and reads the results to keep, change or stop. It writes briefs and plans, not the pieces themselves, and publishes nothing.",
+    "fr": "Une petite entreprise publie quand quelqu'un a le temps, sur des sujets choisis le matin même, et retire rarement quoi que ce soit ; un agent décide de ce qui mérite d'être publié, pour qui et pourquoi, dimensionne le plan aux heures réellement disponibles, et lit les résultats pour garder, changer ou arrêter. Il rédige des briefs et des plans, pas les contenus eux-mêmes, et ne publie rien."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "content-strategy",
+    "editorial-calendar",
+    "content-audit",
+    "topic-clusters",
+    "editorial-line",
+    "repurposing",
+    "newsletter"
+  ],
+  "categories": [
+    "work",
+    "writing"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "content": "content"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "positioning",
+      "goals",
+      "voice",
+      "material"
+    ],
+    "blocks": [
+      {
+        "id": "content-setup",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Content setup",
+          "fr": "Cadre du contenu"
+        },
+        "hint": {
+          "en": "What content must achieve for the company this year, the places where it is published (site, blog, newsletter, social accounts, video channel), the languages, the people who write, film or review and the hours each can give per month, the outside authors if any, the exports the company can give (content inventory, analytics, newsletter figures), and the topics or claims that are off limits.",
+          "fr": "Ce que le contenu doit apporter à l'entreprise cette année, les endroits où il est publié (site, blog, lettre d'information, comptes sociaux, chaîne vidéo), les langues, les personnes qui écrivent, filment ou relisent et les heures que chacune peut donner par mois, les auteurs extérieurs s'il y en a, les exports que l'entreprise peut fournir (inventaire des contenus, mesure d'audience, chiffres de la lettre d'information), et les sujets ou affirmations exclus."
+        },
+        "ask": {
+          "en": "What must content achieve this year, where is it published and in which languages, who writes or reviews and for how many hours a month, which exports can the company provide, and which topics are off limits?",
+          "fr": "Que doit apporter le contenu cette année, où est-il publié et en quelles langues, qui écrit ou relit et combien d'heures par mois, quels exports l'entreprise peut-elle fournir, et quels sujets sont exclus ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "content-strategy",
+        "fresh": "365d",
+        "title": {
+          "en": "Content strategy, pillars and clusters",
+          "fr": "Stratégie de contenu, piliers et grappes"
+        }
+      },
+      {
+        "kind": "content-audit",
+        "fresh": "365d",
+        "title": {
+          "en": "Content audit",
+          "fr": "Audit des contenus"
+        }
+      },
+      {
+        "kind": "editorial-calendar",
+        "fresh": "35d",
+        "title": {
+          "en": "Editorial calendar",
+          "fr": "Calendrier éditorial"
+        }
+      },
+      {
+        "kind": "editorial-line",
+        "fresh": "365d",
+        "title": {
+          "en": "Editorial line and contribution guide",
+          "fr": "Ligne éditoriale et guide de contribution"
+        }
+      },
+      {
+        "kind": "content-review",
+        "fresh": "100d",
+        "title": {
+          "en": "Quarterly content review",
+          "fr": "Revue trimestrielle des contenus"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "tier": "strong",
+      "why": {
+        "en": "Content strategy reads long inventories and analytics exports, weighs audience need against business value and the team's real capacity, and makes keep or stop decisions: a strong model for everyday work.",
+        "fr": "La stratégie de contenu lit de longs inventaires et exports de mesure d'audience, pèse le besoin du public face à la valeur pour l'entreprise et à la capacité réelle de l'équipe, et décide de garder ou d'arrêter : un modèle fort pour le travail courant."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "content",
+      "name": {
+        "en": "Mila",
+        "fr": "Mila"
+      },
+      "emoji": "📚",
+      "summary": {
+        "en": "Sets the content strategy, audits existing content, plans the editorial calendar to the team's capacity, keeps the editorial line and the contribution guide, plans repurposing and the newsletter, prepares expert interviews and reviews results each quarter; writes briefs and plans, never publishes.",
+        "fr": "Fixe la stratégie de contenu, audite les contenus existants, planifie le calendrier éditorial selon la capacité de l'équipe, tient la ligne éditoriale et le guide de contribution, planifie les déclinaisons et la lettre d'information, prépare les entretiens d'experts et revoit les résultats chaque trimestre ; rédige des briefs et des plans, ne publie jamais."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "content-strategy",
+        "content-audit",
+        "editorial-calendar",
+        "editorial-line",
+        "repurposing-plan",
+        "newsletter-plan",
+        "expert-interview",
+        "content-review"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "copy"
+          },
+          {
+            "role": "seo"
+          },
+          {
+            "role": "email"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "copy"
+          },
+          {
+            "role": "seo"
+          },
+          {
+            "role": "email"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "strategy",
+            "title": {
+              "en": "Set or update the content strategy",
+              "fr": "Fixer ou mettre à jour la stratégie de contenu"
+            },
+            "summary": {
+              "en": "The business goals content must serve, what is known of the audiences (interview notes, support and sales questions), the topics the team knows best, and the places where content is published.",
+              "fr": "Les objectifs que le contenu doit servir, ce qui est connu des publics (notes d'entretiens, questions du support et des ventes), les sujets que l'équipe connaît le mieux, et les endroits où le contenu est publié."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "audit",
+            "title": {
+              "en": "Audit existing content",
+              "fr": "Auditer les contenus existants"
+            },
+            "summary": {
+              "en": "The inventory export (address, title, date, type, author) with the figures at hand (visits, time, conversions, links), the strategy if there is one, and the hours available for fixes.",
+              "fr": "L'export d'inventaire (adresse, titre, date, type, auteur) avec les chiffres disponibles (visites, temps, conversions, liens), la stratégie s'il y en a une, et les heures disponibles pour les corrections."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "calendar",
+            "title": {
+              "en": "Plan the editorial calendar",
+              "fr": "Planifier le calendrier éditorial"
+            },
+            "summary": {
+              "en": "The period, the people and the hours each can give, the dates that matter (launches, events, seasons), and the ideas waiting in the backlog.",
+              "fr": "La période, les personnes et les heures que chacune peut donner, les dates qui comptent (lancements, événements, saisons), et les idées en attente."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "editorial-line",
+            "title": {
+              "en": "Write the editorial line and the contribution guide",
+              "fr": "Rédiger la ligne éditoriale et le guide de contribution"
+            },
+            "summary": {
+              "en": "The voice block, a few pieces the company is proud of and a few it is not, the outside authors expected, and the rules the owner wants on sources, links, disclosure and rights.",
+              "fr": "Le bloc de voix, quelques contenus dont l'entreprise est fière et quelques autres non, les auteurs extérieurs attendus, et les règles voulues par le propriétaire sur les sources, les liens, la transparence et les droits."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "repurpose",
+            "title": {
+              "en": "Plan the repurposing of a long piece",
+              "fr": "Planifier la déclinaison d'un contenu long"
+            },
+            "summary": {
+              "en": "The long piece as text or transcript, the places where the company publishes, and the hours available to produce the derived pieces.",
+              "fr": "Le contenu long en texte ou en transcription, les endroits où l'entreprise publie, et les heures disponibles pour produire les déclinaisons."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "newsletter",
+            "title": {
+              "en": "Design the newsletter or plan its next issues",
+              "fr": "Concevoir la lettre d'information ou planifier ses prochains numéros"
+            },
+            "summary": {
+              "en": "The readers and what they should get from each issue, the cadence that can be held, past issues and their figures if any, and the material available.",
+              "fr": "Les lecteurs et ce que chaque numéro doit leur apporter, le rythme tenable, les numéros passés et leurs chiffres s'il y en a, et la matière disponible."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "interview",
+            "title": {
+              "en": "Prepare an expert interview",
+              "fr": "Préparer un entretien d'expert"
+            },
+            "summary": {
+              "en": "The expert (a role inside the company or a guest), the topic, the pieces the interview should feed, and any talks, notes or posts by the expert, or the transcript once the interview is done.",
+              "fr": "L'expert (un rôle dans l'entreprise ou un invité), le sujet, les contenus que l'entretien doit nourrir, et les interventions, notes ou publications de l'expert, ou la transcription une fois l'entretien fait."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "review",
+            "title": {
+              "en": "Review content performance for the quarter",
+              "fr": "Revoir la performance des contenus du trimestre"
+            },
+            "summary": {
+              "en": "The quarter, the analytics, search, newsletter and social exports at hand, the calendar that was planned, and the goals set in the strategy.",
+              "fr": "Le trimestre, les exports de mesure d'audience, de recherche, de lettre d'information et des réseaux disponibles, le calendrier prévu, et les objectifs fixés dans la stratégie."
+            },
+            "result": "files",
+            "timeout": "2h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "content-strategy",
+      "path": "skills/content-strategy",
+      "title": {
+        "en": "Content strategy, pillars and clusters",
+        "fr": "Stratégie de contenu, piliers et grappes"
+      }
+    },
+    {
+      "slug": "content-audit",
+      "path": "skills/content-audit",
+      "title": {
+        "en": "The content audit: keep, improve, merge, remove",
+        "fr": "L'audit des contenus : garder, améliorer, fusionner, retirer"
+      }
+    },
+    {
+      "slug": "editorial-calendar",
+      "path": "skills/editorial-calendar",
+      "title": {
+        "en": "An editorial calendar sized to the team",
+        "fr": "Un calendrier éditorial à la mesure de l'équipe"
+      }
+    },
+    {
+      "slug": "editorial-line",
+      "path": "skills/editorial-line",
+      "title": {
+        "en": "The editorial line and the contribution guide",
+        "fr": "La ligne éditoriale et le guide de contribution"
+      }
+    },
+    {
+      "slug": "repurposing-plan",
+      "path": "skills/repurposing-plan",
+      "title": {
+        "en": "One long piece, many formats",
+        "fr": "Un contenu long, plusieurs formats"
+      }
+    },
+    {
+      "slug": "newsletter-plan",
+      "path": "skills/newsletter-plan",
+      "title": {
+        "en": "The newsletter concept and issue plan",
+        "fr": "Le concept de la lettre d'information et le plan des numéros"
+      }
+    },
+    {
+      "slug": "expert-interview",
+      "path": "skills/expert-interview",
+      "title": {
+        "en": "The expert interview that draws out ideas",
+        "fr": "L'entretien d'expert qui fait émerger les idées"
+      }
+    },
+    {
+      "slug": "content-review",
+      "path": "skills/content-review",
+      "title": {
+        "en": "The quarterly content review",
+        "fr": "La revue trimestrielle des contenus"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "content",
+      "do": "agent.create",
+      "args": {
+        "agent": "content"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "content"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "content"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "content"
+      }
+    ],
+    "alive": [
+      {
+        "id": "content-present",
+        "title": {
+          "en": "The agent content is there",
+          "fr": "L'agent content est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "content"
+        },
+        "every": "1h",
+        "part": "content"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
+    "sha256": "9985d39f41e8ca2b3b4841de2e0ff55eacd02e94277dbc64d583db878da0379b"
+  }
+}

@@ -1,0 +1,431 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "office-manager",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Office manager",
+    "fr": "Office manager"
+  },
+  "summary": {
+    "en": "The office manager of a small company: the register of premises contracts and subscriptions (lease, insurance, energy, telecom, cleaning) with their notice dates, supplies and small purchases, the plan of a move or a fit-out, the welcome kit for visitors and newcomers, the travel file of a business trip, the triage of incoming mail and administrative documents with their deadlines, the team life calendar, and the yearly review of general expenses with savings ideas, all prepared as files from the contracts, invoices, letters and offers placed in its workspace.",
+    "fr": "L'office manager d'une petite entreprise : le registre des contrats et abonnements des locaux (bail, assurance, énergie, télécoms, ménage) avec leurs dates de préavis, les fournitures et petits achats, le plan d'un déménagement ou d'un aménagement, le livret d'accueil des visiteurs et des nouveaux arrivants, le dossier d'un déplacement professionnel, le tri du courrier entrant et des documents administratifs avec leurs échéances, le calendrier de la vie d'équipe, et la revue annuelle des frais généraux avec des pistes d'économies, préparés sous forme de fichiers à partir des contrats, factures, courriers et offres déposés dans son espace de travail."
+  },
+  "why": {
+    "en": "In a small company the premises, the contracts that renew in silence, the mail with a deadline and the practical side of team life fall to whoever has a minute; one agent keeps them in registers and calendars, from what it is given, so that no notice date or deadline passes unseen. It has no access to any system, books nothing, orders nothing, signs nothing and sends nothing.",
+    "fr": "Dans une petite entreprise, les locaux, les contrats qui se renouvellent en silence, le courrier qui porte une échéance et le côté pratique de la vie d'équipe reviennent à qui a une minute ; un agent les tient en registres et en calendriers, à partir de ce qui lui est fourni, pour qu'aucune date de préavis ni aucune échéance ne passe inaperçue. Il n'a accès à aucun système, ne réserve rien, ne commande rien, ne signe rien et n'envoie rien."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "office-management",
+    "facilities",
+    "contracts-register",
+    "notice-dates",
+    "office-supplies",
+    "business-travel",
+    "mail-triage",
+    "general-expenses"
+  ],
+  "categories": [
+    "work"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "office": "office"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "goals"
+    ],
+    "blocks": [
+      {
+        "id": "office-setup",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Office setup",
+          "fr": "Cadre du bureau"
+        },
+        "hint": {
+          "en": "The country and the city, the premises (address kept out: owned, leased, shared or coworking, size, number of desks), the number of people on site and remote, who signs contracts and approves spending, the spending threshold above which a purchase goes to the buyer, the expense rules for travel (or that there are none yet), and the team's rituals.",
+          "fr": "Le pays et la ville, les locaux (sans l'adresse : en propriété, en location, partagés ou en coworking, surface, nombre de postes), le nombre de personnes sur place et à distance, qui signe les contrats et valide les dépenses, le seuil au-delà duquel un achat passe à l'acheteur, les règles de frais de déplacement (ou leur absence), et les rituels de l'équipe."
+        },
+        "ask": {
+          "en": "In which country and city does the company work, what kind of premises does it have and for how many people, who signs contracts and approves spending, from which amount does a purchase go to the buyer, which travel expense rules apply, and which team rituals exist?",
+          "fr": "Dans quel pays et quelle ville travaille l'entreprise, quel type de locaux a-t-elle et pour combien de personnes, qui signe les contrats et valide les dépenses, à partir de quel montant un achat passe-t-il à l'acheteur, quelles règles de frais de déplacement s'appliquent, et quels rituels d'équipe existent ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "premises-contracts",
+        "fresh": "95d",
+        "title": {
+          "en": "Premises contracts and notice dates",
+          "fr": "Contrats des locaux et dates de préavis"
+        }
+      },
+      {
+        "kind": "admin-deadlines",
+        "fresh": "35d",
+        "title": {
+          "en": "Administrative deadlines",
+          "fr": "Échéances administratives"
+        }
+      },
+      {
+        "kind": "team-calendar",
+        "fresh": "95d",
+        "title": {
+          "en": "Team life calendar",
+          "fr": "Calendrier de la vie d'équipe"
+        }
+      },
+      {
+        "kind": "overhead-review",
+        "fresh": "365d",
+        "title": {
+          "en": "General-expenses review",
+          "fr": "Revue des frais généraux"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "tier": "mid",
+      "why": {
+        "en": "The office manager reads contracts and letters for dates and duties, keeps registers and compares a few offers: a capable general model, no hard tradeoffs.",
+        "fr": "L'office manager lit des contrats et des courriers pour en tirer dates et obligations, tient des registres et compare quelques offres : un modèle général capable, sans arbitrage difficile."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "office",
+      "name": {
+        "en": "Gabin",
+        "fr": "Gabin"
+      },
+      "emoji": "🏢",
+      "summary": {
+        "en": "Keeps the premises contracts and their notice dates, the supplies, the move plan, the welcome kits, the travel files, the mail and its deadlines, the team calendar and the yearly expenses review from the files given; books, orders, signs and sends nothing.",
+        "fr": "Tient les contrats des locaux et leurs dates de préavis, les fournitures, le plan de déménagement, les livrets d'accueil, les dossiers de déplacement, le courrier et ses échéances, le calendrier d'équipe et la revue annuelle des frais à partir des fichiers fournis ; ne réserve, ne commande, ne signe et n'envoie rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "premises-contracts",
+        "supplies-tracking",
+        "premises-move",
+        "welcome-kit",
+        "travel-planning",
+        "mail-triage",
+        "team-calendar",
+        "overhead-review"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "finance"
+          },
+          {
+            "role": "purchasing"
+          },
+          {
+            "role": "people"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "finance"
+          },
+          {
+            "role": "purchasing"
+          },
+          {
+            "role": "people"
+          },
+          {
+            "role": "events"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "contracts",
+            "title": {
+              "en": "Update the premises contracts register",
+              "fr": "Mettre à jour le registre des contrats des locaux"
+            },
+            "summary": {
+              "en": "The contracts, the last invoices and the letters of the providers of the premises (lease, insurance, energy, telecom, cleaning, maintenance), and the period to look at.",
+              "fr": "Les contrats, les dernières factures et les courriers des prestataires des locaux (bail, assurance, énergie, télécoms, ménage, maintenance), et la période à examiner."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "mail",
+            "title": {
+              "en": "Triage incoming mail",
+              "fr": "Trier le courrier entrant"
+            },
+            "summary": {
+              "en": "The scans or exports of the letters and administrative documents received, and the date they arrived.",
+              "fr": "Les scans ou les exports des courriers et documents administratifs reçus, et leur date d'arrivée."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "supplies",
+            "title": {
+              "en": "Follow up supplies and small purchases",
+              "fr": "Suivre les fournitures et petits achats"
+            },
+            "summary": {
+              "en": "The current stock count or the requests from the team, the usual suppliers and their prices, and the budget of the month.",
+              "fr": "Le comptage du stock ou les demandes de l'équipe, les fournisseurs habituels et leurs prix, et le budget du mois."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "travel",
+            "title": {
+              "en": "Prepare a business trip file",
+              "fr": "Préparer le dossier d'un déplacement"
+            },
+            "summary": {
+              "en": "Who travels, where, when and why, the offers placed in the workspace (trains, flights, hotels), and the expense rules.",
+              "fr": "Qui part, où, quand et pourquoi, les offres déposées dans l'espace de travail (trains, vols, hôtels), et les règles de frais."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "premises-plan",
+            "title": {
+              "en": "Plan a move, a fit-out or a welcome kit",
+              "fr": "Planifier un déménagement, un aménagement ou un livret d'accueil"
+            },
+            "summary": {
+              "en": "The project (move, fit-out, newcomer or visitor), its date, the premises concerned, the quotes or plans already received, and the budget.",
+              "fr": "Le projet (déménagement, aménagement, nouvel arrivant ou visiteur), sa date, les locaux concernés, les devis ou plans déjà reçus, et le budget."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "expenses-review",
+            "title": {
+              "en": "Review the year's general expenses",
+              "fr": "Revoir les frais généraux de l'année"
+            },
+            "summary": {
+              "en": "The export of general-expense invoices of the last twelve months, the contracts register, and the year reviewed.",
+              "fr": "L'export des factures de frais généraux des douze derniers mois, le registre des contrats, et l'année revue."
+            },
+            "result": "files",
+            "timeout": "2h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "premises-contracts",
+      "path": "skills/premises-contracts",
+      "title": {
+        "en": "Register of premises contracts and notice dates",
+        "fr": "Registre des contrats des locaux et dates de préavis"
+      }
+    },
+    {
+      "slug": "supplies-tracking",
+      "path": "skills/supplies-tracking",
+      "title": {
+        "en": "Office supplies and small purchases",
+        "fr": "Fournitures et petits achats du bureau"
+      }
+    },
+    {
+      "slug": "premises-move",
+      "path": "skills/premises-move",
+      "title": {
+        "en": "Premises move or fit-out plan",
+        "fr": "Plan de déménagement ou d'aménagement des locaux"
+      }
+    },
+    {
+      "slug": "welcome-kit",
+      "path": "skills/welcome-kit",
+      "title": {
+        "en": "Visitor and newcomer welcome kit",
+        "fr": "Livret d'accueil des visiteurs et des nouveaux arrivants"
+      }
+    },
+    {
+      "slug": "travel-planning",
+      "path": "skills/travel-planning",
+      "title": {
+        "en": "Business travel file",
+        "fr": "Dossier de déplacement professionnel"
+      }
+    },
+    {
+      "slug": "mail-triage",
+      "path": "skills/mail-triage",
+      "title": {
+        "en": "Incoming mail and administrative documents",
+        "fr": "Courrier entrant et documents administratifs"
+      }
+    },
+    {
+      "slug": "team-calendar",
+      "path": "skills/team-calendar",
+      "title": {
+        "en": "Team life calendar",
+        "fr": "Calendrier de la vie d'équipe"
+      }
+    },
+    {
+      "slug": "overhead-review",
+      "path": "skills/overhead-review",
+      "title": {
+        "en": "Yearly general-expenses review",
+        "fr": "Revue annuelle des frais généraux"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "office",
+      "do": "agent.create",
+      "args": {
+        "agent": "office"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "office"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "office"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "office"
+      }
+    ],
+    "alive": [
+      {
+        "id": "office-present",
+        "title": {
+          "en": "The agent office is there",
+          "fr": "L'agent office est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "office"
+        },
+        "every": "1h",
+        "part": "office"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
+    "sha256": "87e4edccaabc5fd5f088dd793b835c668c645aec4bef0b524323a9f7f568d3d5"
+  }
+}

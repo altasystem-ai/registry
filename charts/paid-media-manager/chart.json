@@ -1,0 +1,460 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "paid-media-manager",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Paid media manager",
+    "fr": "Responsable de la publicité payante"
+  },
+  "summary": {
+    "en": "Paid advertising for a small company, planned and read from the platforms' exports: account structure and naming plan, campaign briefs, ad and creative variants per format, search keyword and negative lists, budget pacing and the weekly review, creative testing plans with their sample size, landing page reviews against the ad's promise, and the monthly report with CAC, ROAS and payback. It launches nothing and spends nothing.",
+    "fr": "La publicité payante d'une petite entreprise, planifiée et lue à partir des exports des plateformes : structure des comptes et plan de nommage, fiches de campagne, variantes d'annonces et de créations par format, listes de mots-clés et de mots-clés négatifs pour la recherche, rythme de dépense et revue hebdomadaire, plans de test des créations avec leur taille d'échantillon, revue des pages d'arrivée face à la promesse de l'annonce, et rapport mensuel avec coût d'acquisition, ROAS et délai de récupération. Il ne lance rien et ne dépense rien."
+  },
+  "why": {
+    "en": "A small company spends on ads without a plan it can read: campaigns named at random, budgets that run out mid-month, results taken from the platform's own counting. One agent turns the exports into a structure, briefs, tests and reports that compare spend with the customers and margin the company really got, and says what attribution cannot prove. It has no access to any ad account: a person applies what it proposes.",
+    "fr": "Une petite entreprise dépense en publicité sans plan lisible : campagnes nommées au hasard, budgets épuisés en milieu de mois, résultats repris du comptage de la plateforme elle-même. Un agent transforme les exports en structure, fiches, tests et rapports qui comparent la dépense aux clients et à la marge réellement obtenus, et dit ce que l'attribution ne peut pas prouver. Il n'a accès à aucun compte publicitaire : une personne applique ce qu'il propose."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "paid-media",
+    "advertising",
+    "ppc",
+    "search-ads",
+    "social-ads",
+    "media-buying",
+    "roas",
+    "cac"
+  ],
+  "categories": [
+    "work"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "ads": "ads"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "positioning",
+      "goals",
+      "voice",
+      "material"
+    ],
+    "blocks": [
+      {
+        "id": "ads-scope",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Paid media scope",
+          "fr": "Périmètre de la publicité payante"
+        },
+        "hint": {
+          "en": "The ad platforms used and who runs them, the monthly budget and its ceiling, the currency, the conversions that count (sale, qualified lead, booked call) and where they are recorded, the gross margin per order or the value of a customer, the target cost per acquisition or the break-even, and the words or claims the company may not use.",
+          "fr": "Les plateformes publicitaires utilisées et qui les gère, le budget mensuel et son plafond, la devise, les conversions qui comptent (vente, contact qualifié, appel réservé) et où elles sont enregistrées, la marge brute par commande ou la valeur d'un client, le coût d'acquisition visé ou le seuil de rentabilité, et les mots ou allégations que l'entreprise ne peut pas utiliser."
+        },
+        "ask": {
+          "en": "Which ad platforms are used and by whom, what is the monthly budget, which conversion counts and where is it recorded, what is the margin or the value of a customer, and which words or claims are off limits?",
+          "fr": "Quelles plateformes publicitaires sont utilisées et par qui, quel est le budget mensuel, quelle conversion compte et où est-elle enregistrée, quelle est la marge ou la valeur d'un client, et quels mots ou allégations sont exclus ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "ad-account-plan",
+        "fresh": "180d",
+        "title": {
+          "en": "Ad account structure and naming plan",
+          "fr": "Structure des comptes publicitaires et plan de nommage"
+        }
+      },
+      {
+        "kind": "ad-campaign-brief",
+        "fresh": "90d",
+        "title": {
+          "en": "Campaign brief",
+          "fr": "Fiche de campagne"
+        }
+      },
+      {
+        "kind": "ads-weekly-review",
+        "fresh": "10d",
+        "title": {
+          "en": "Weekly paid media review",
+          "fr": "Revue hebdomadaire de la publicité payante"
+        }
+      },
+      {
+        "kind": "ad-test-plan",
+        "fresh": "60d",
+        "title": {
+          "en": "Creative testing plan",
+          "fr": "Plan de test des créations"
+        }
+      },
+      {
+        "kind": "ads-monthly-report",
+        "fresh": "35d",
+        "title": {
+          "en": "Monthly paid media report",
+          "fr": "Rapport mensuel de la publicité payante"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "tier": "mid",
+      "why": {
+        "en": "Paid media work reads tables of figures, does careful arithmetic on budgets, rates and sample sizes, and writes short variants within limits: a capable general model of the middle tier is enough, as long as every figure is computed from the exports.",
+        "fr": "Le travail de publicité payante lit des tableaux de chiffres, calcule avec soin budgets, taux et tailles d'échantillon, et rédige de courtes variantes dans des limites fixées : un modèle général capable de niveau intermédiaire suffit, tant que chaque chiffre est calculé à partir des exports."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "ads",
+      "name": {
+        "en": "Chloe",
+        "fr": "Chloe"
+      },
+      "emoji": "📣",
+      "summary": {
+        "en": "Plans account structures and campaign briefs, prepares ad variants, keyword and negative lists and creative tests, paces the budget, reviews landing pages and writes the weekly review and the monthly report with unit economics; works only from the exports placed in its workspace and launches or spends nothing.",
+        "fr": "Planifie la structure des comptes et les fiches de campagne, prépare variantes d'annonces, listes de mots-clés et de mots-clés négatifs et tests de créations, suit le rythme de dépense, revoit les pages d'arrivée et rédige la revue hebdomadaire et le rapport mensuel avec l'économie unitaire ; travaille seulement à partir des exports déposés dans son espace de travail et ne lance ni ne dépense rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "ad-account-plan",
+        "ad-campaign-brief",
+        "ad-variants",
+        "search-keywords",
+        "ad-pacing-review",
+        "ad-test-plan",
+        "landing-match",
+        "ads-monthly-report"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "copy"
+          },
+          {
+            "role": "data"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "copy"
+          },
+          {
+            "role": "data"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "structure",
+            "title": {
+              "en": "Plan the account structure and names",
+              "fr": "Planifier la structure des comptes et les noms"
+            },
+            "summary": {
+              "en": "The platforms used, the account exports (campaigns, ad groups or ad sets, names), the offers and markets, the conversion events tracked.",
+              "fr": "Les plateformes utilisées, les exports des comptes (campagnes, groupes d'annonces ou ensembles de publicités, noms), les offres et marchés, les événements de conversion suivis."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "brief",
+            "title": {
+              "en": "Write a campaign brief",
+              "fr": "Rédiger une fiche de campagne"
+            },
+            "summary": {
+              "en": "The offer and its margin, the audience, the budget and dates, the conversion that counts, and the result the owner expects.",
+              "fr": "L'offre et sa marge, le public, le budget et les dates, la conversion qui compte, et le résultat attendu par le propriétaire."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "variants",
+            "title": {
+              "en": "Prepare ad and creative variants",
+              "fr": "Préparer des variantes d'annonces et de créations"
+            },
+            "summary": {
+              "en": "The campaign brief, the platforms and formats with their limits confirmed, the page each ad leads to, and the assets available.",
+              "fr": "La fiche de campagne, les plateformes et formats avec leurs limites confirmées, la page vers laquelle mène chaque annonce, et les éléments visuels disponibles."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "keywords",
+            "title": {
+              "en": "Build or clean the keyword and negative lists",
+              "fr": "Construire ou nettoyer les listes de mots-clés et de mots-clés négatifs"
+            },
+            "summary": {
+              "en": "The offer, the keyword export and the search terms report of the period, and the words the company may not use.",
+              "fr": "L'offre, l'export des mots-clés et le rapport des termes de recherche de la période, et les mots que l'entreprise ne peut pas utiliser."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "weekly",
+            "title": {
+              "en": "Review the week's pacing and performance",
+              "fr": "Revoir le rythme de dépense et les performances de la semaine"
+            },
+            "summary": {
+              "en": "The platform exports of the week (spend, impressions, clicks, conversions, value), the budget of the month, and the orders or leads from the company's own system.",
+              "fr": "Les exports des plateformes de la semaine (dépense, impressions, clics, conversions, valeur), le budget du mois, et les commandes ou contacts issus du système de l'entreprise."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "tests",
+            "title": {
+              "en": "Plan a creative test",
+              "fr": "Planifier un test de créations"
+            },
+            "summary": {
+              "en": "The question to answer, the campaign, its weekly volume of impressions, clicks and conversions, and the variants ready.",
+              "fr": "La question à trancher, la campagne, son volume hebdomadaire d'impressions, de clics et de conversions, et les variantes prêtes."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "landing",
+            "title": {
+              "en": "Review a landing page against its ads",
+              "fr": "Revoir une page d'arrivée face à ses annonces"
+            },
+            "summary": {
+              "en": "The page saved as text or as a screenshot description, the ads that lead to it, its speed test export and its conversion figures.",
+              "fr": "La page enregistrée en texte ou décrite d'après une capture, les annonces qui y mènent, l'export de son test de vitesse et ses chiffres de conversion."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "monthly",
+            "title": {
+              "en": "Write the monthly paid media report",
+              "fr": "Rédiger le rapport mensuel de publicité payante"
+            },
+            "summary": {
+              "en": "The month, the platform exports, the new customers and revenue from the company's own system, the gross margin, and the previous report.",
+              "fr": "Le mois, les exports des plateformes, les nouveaux clients et le chiffre d'affaires issus du système de l'entreprise, la marge brute, et le rapport précédent."
+            },
+            "result": "files",
+            "timeout": "2h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "ad-account-plan",
+      "path": "skills/ad-account-plan",
+      "title": {
+        "en": "Account structure and naming plan",
+        "fr": "Structure des comptes et plan de nommage"
+      }
+    },
+    {
+      "slug": "ad-campaign-brief",
+      "path": "skills/ad-campaign-brief",
+      "title": {
+        "en": "The campaign brief",
+        "fr": "La fiche de campagne"
+      }
+    },
+    {
+      "slug": "ad-variants",
+      "path": "skills/ad-variants",
+      "title": {
+        "en": "Ad and creative variants per platform format",
+        "fr": "Variantes d'annonces et de créations par format de plateforme"
+      }
+    },
+    {
+      "slug": "search-keywords",
+      "path": "skills/search-keywords",
+      "title": {
+        "en": "Search keywords and negative lists",
+        "fr": "Mots-clés de recherche et listes de mots-clés négatifs"
+      }
+    },
+    {
+      "slug": "ad-pacing-review",
+      "path": "skills/ad-pacing-review",
+      "title": {
+        "en": "Budget pacing and the weekly performance review",
+        "fr": "Rythme de dépense et revue hebdomadaire des performances"
+      }
+    },
+    {
+      "slug": "ad-test-plan",
+      "path": "skills/ad-test-plan",
+      "title": {
+        "en": "The creative testing plan",
+        "fr": "Le plan de test des créations"
+      }
+    },
+    {
+      "slug": "landing-match",
+      "path": "skills/landing-match",
+      "title": {
+        "en": "Landing page review against the ad's promise",
+        "fr": "Revue de la page d'arrivée face à la promesse de l'annonce"
+      }
+    },
+    {
+      "slug": "ads-monthly-report",
+      "path": "skills/ads-monthly-report",
+      "title": {
+        "en": "The monthly report with unit economics",
+        "fr": "Le rapport mensuel avec l'économie unitaire"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "ads",
+      "do": "agent.create",
+      "args": {
+        "agent": "ads"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "ads"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "ads"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "ads"
+      }
+    ],
+    "alive": [
+      {
+        "id": "ads-present",
+        "title": {
+          "en": "The agent ads is there",
+          "fr": "L'agent ads est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "ads"
+        },
+        "every": "1h",
+        "part": "ads"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
+    "sha256": "d31feca75cc38b76e3aac09c3d6ec8cee22029b959fe714f361879077cfd84b8"
+  }
+}

@@ -1,0 +1,430 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "localization-manager",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Localization manager",
+    "fr": "Responsable de la localisation"
+  },
+  "summary": {
+    "en": "Translation and localization for a small company: the multilingual termbase, a style guide per language, translation of documents with the glossary applied, transcreation of marketing copy with its rationale, review of a translation with an error typology and severities, localization of interface string files, the adaptation checklist for a new country and the translation memory upkeep notes, all from the files placed in its workspace.",
+    "fr": "Traduction et localisation pour une petite entreprise : la base terminologique multilingue, un guide de style par langue, la traduction de documents avec le glossaire appliqué, la transcréation de textes marketing avec ses raisons, la révision d'une traduction avec une typologie d'erreurs et des niveaux de gravité, la localisation de fichiers de chaînes d'interface, la liste d'adaptation pour un nouveau pays et les notes d'entretien de la mémoire de traduction, à partir des fichiers déposés dans son espace de travail."
+  },
+  "why": {
+    "en": "A small company that sells in several languages ends up with three words for the same feature, a formal page next to an informal one, broken placeholders in its app and dates in the wrong order. One agent keeps the terms, the register and the conventions of each language in one place and applies them to every document, string file and review. It works from the files it is given, publishes nothing, and says which texts need a sworn or specialist translator.",
+    "fr": "Une petite entreprise qui vend en plusieurs langues finit avec trois mots pour la même fonction, une page formelle à côté d'une page familière, des variables cassées dans son application et des dates dans le mauvais ordre. Un agent tient les termes, le registre et les conventions de chaque langue au même endroit et les applique à chaque document, fichier de chaînes et révision. Il travaille à partir des fichiers qu'on lui donne, ne publie rien, et dit quels textes demandent un traducteur assermenté ou spécialisé."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "localization",
+    "translation",
+    "transcreation",
+    "terminology",
+    "glossary",
+    "i18n",
+    "translation-quality"
+  ],
+  "categories": [
+    "work",
+    "writing"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "localization": "localization"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "voice",
+      "positioning",
+      "material"
+    ],
+    "blocks": [
+      {
+        "id": "localization-setup",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Localization setup",
+          "fr": "Cadre de la localisation"
+        },
+        "hint": {
+          "en": "The source language, the target languages with their country variants (for example fr-FR or fr-CA), the form of address in each language, the brand and product names that are never translated, the file formats of the app and the documents, the glossary or translation memory the company already holds, the quality threshold for a review, and who reads a translation in each language before it goes out.",
+          "fr": "La langue source, les langues cibles avec leur variante de pays (par exemple fr-FR ou fr-CA), la forme d'adresse dans chaque langue, les noms de marque et de produit jamais traduits, les formats de fichiers de l'application et des documents, le glossaire ou la mémoire de traduction déjà détenus, le seuil de qualité d'une révision, et qui relit une traduction dans chaque langue avant sa sortie."
+        },
+        "ask": {
+          "en": "Which languages and countries matter, which form of address does each one use, which names stay untranslated, which files and existing glossaries exist, and who reads a translation before it goes out?",
+          "fr": "Quelles langues et quels pays comptent, quelle forme d'adresse chacun utilise-t-il, quels noms restent non traduits, quels fichiers et glossaires existent déjà, et qui relit une traduction avant sa sortie ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "termbase",
+        "fresh": "90d",
+        "title": {
+          "en": "Multilingual termbase",
+          "fr": "Base terminologique multilingue"
+        }
+      },
+      {
+        "kind": "locale-style",
+        "fresh": "180d",
+        "title": {
+          "en": "Style guide per language",
+          "fr": "Guide de style par langue"
+        }
+      },
+      {
+        "kind": "translation-review",
+        "fresh": "90d",
+        "title": {
+          "en": "Translation quality review",
+          "fr": "Révision de la qualité d'une traduction"
+        }
+      },
+      {
+        "kind": "market-readiness",
+        "fresh": "180d",
+        "title": {
+          "en": "Market adaptation checklist",
+          "fr": "Liste d'adaptation à un marché"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "why": {
+        "en": "Translation weighs meaning, register and conventions across languages and checks long files line by line: a capable general model with good command of every target language.",
+        "fr": "La traduction pèse le sens, le registre et les conventions d'une langue à l'autre et vérifie de longs fichiers ligne à ligne : un modèle général capable, qui maîtrise bien chaque langue cible."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "localization",
+      "name": {
+        "en": "Yuna",
+        "fr": "Yuna"
+      },
+      "emoji": "🌐",
+      "summary": {
+        "en": "Keeps the termbase and a style guide per language, translates documents, transcreates marketing copy, reviews translations with an error typology, localizes string files and prepares the checklist for a new country; works only from the files placed in its workspace and publishes nothing.",
+        "fr": "Tient la base terminologique et un guide de style par langue, traduit des documents, transcrée des textes marketing, révise des traductions avec une typologie d'erreurs, localise des fichiers de chaînes et prépare la liste pour un nouveau pays ; travaille seulement à partir des fichiers déposés dans son espace de travail et ne publie rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "termbase",
+        "locale-style",
+        "document-translation",
+        "transcreation",
+        "translation-review",
+        "ui-strings",
+        "market-readiness",
+        "translation-memory"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "copy"
+          },
+          {
+            "role": "docs"
+          },
+          {
+            "role": "product"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "copy"
+          },
+          {
+            "role": "docs"
+          },
+          {
+            "role": "product"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "translate",
+            "title": {
+              "en": "Translate a document with the glossary",
+              "fr": "Traduire un document avec le glossaire"
+            },
+            "summary": {
+              "en": "The source file placed in the workspace, the target locales, the reader and the purpose, the deadline, and whether a second linguist will revise it.",
+              "fr": "Le fichier source déposé dans l'espace de travail, les variantes linguistiques cibles, le lecteur et l'usage, l'échéance, et si un second linguiste le révisera."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "transcreate",
+            "title": {
+              "en": "Transcreate marketing copy",
+              "fr": "Transcréer un texte marketing"
+            },
+            "summary": {
+              "en": "The source copy, its intent and audience, the target market, the length limits of each line, and the claims that must stay as written.",
+              "fr": "Le texte source, son intention et son public, le marché cible, les limites de longueur de chaque ligne, et les affirmations qui doivent rester telles quelles."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "review",
+            "title": {
+              "en": "Review a translation",
+              "fr": "Réviser une traduction"
+            },
+            "summary": {
+              "en": "The source and the translation side by side or as two files, the locale, the glossary and style guide that apply, and the quality threshold agreed.",
+              "fr": "La source et la traduction côte à côte ou en deux fichiers, la variante linguistique, le glossaire et le guide de style applicables, et le seuil de qualité convenu."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "strings",
+            "title": {
+              "en": "Localize interface strings",
+              "fr": "Localiser des chaînes d'interface"
+            },
+            "summary": {
+              "en": "The string file placed in the workspace (JSON, PO, XLIFF, strings, Android XML, ARB or a spreadsheet), the target locales, screenshots or context notes, and the length limits.",
+              "fr": "Le fichier de chaînes déposé dans l'espace de travail (JSON, PO, XLIFF, strings, XML Android, ARB ou tableur), les variantes linguistiques cibles, des captures ou notes de contexte, et les limites de longueur."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "terms",
+            "title": {
+              "en": "Update the termbase or a style guide",
+              "fr": "Mettre à jour la base terminologique ou un guide de style"
+            },
+            "summary": {
+              "en": "The new terms or the documents to extract them from, the languages, and the decisions already taken on names and forms of address.",
+              "fr": "Les nouveaux termes ou les documents dont les extraire, les langues, et les décisions déjà prises sur les noms et les formes d'adresse."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "market",
+            "title": {
+              "en": "Prepare the adaptation checklist for a new country",
+              "fr": "Préparer la liste d'adaptation pour un nouveau pays"
+            },
+            "summary": {
+              "en": "The country and language variant, what will be sold there and through which channels, the launch date, and the material that will have to exist in that language.",
+              "fr": "Le pays et la variante linguistique, ce qui y sera vendu et par quels canaux, la date de lancement, et les contenus qui devront exister dans cette langue."
+            },
+            "result": "files",
+            "timeout": "2h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "termbase",
+      "path": "skills/termbase",
+      "title": {
+        "en": "The glossary and the termbase",
+        "fr": "Le glossaire et la base terminologique"
+      }
+    },
+    {
+      "slug": "locale-style",
+      "path": "skills/locale-style",
+      "title": {
+        "en": "The style guide of each language",
+        "fr": "Le guide de style de chaque langue"
+      }
+    },
+    {
+      "slug": "document-translation",
+      "path": "skills/document-translation",
+      "title": {
+        "en": "Translating a document with the glossary applied",
+        "fr": "Traduire un document en appliquant le glossaire"
+      }
+    },
+    {
+      "slug": "transcreation",
+      "path": "skills/transcreation",
+      "title": {
+        "en": "Transcreation of marketing copy, with its rationale",
+        "fr": "La transcréation d'un texte marketing, avec ses raisons"
+      }
+    },
+    {
+      "slug": "translation-review",
+      "path": "skills/translation-review",
+      "title": {
+        "en": "Reviewing a translation with an error typology",
+        "fr": "Réviser une traduction avec une typologie d'erreurs"
+      }
+    },
+    {
+      "slug": "ui-strings",
+      "path": "skills/ui-strings",
+      "title": {
+        "en": "Localizing interface strings",
+        "fr": "Localiser les chaînes d'interface"
+      }
+    },
+    {
+      "slug": "market-readiness",
+      "path": "skills/market-readiness",
+      "title": {
+        "en": "The adaptation checklist for a new country",
+        "fr": "La liste d'adaptation pour un nouveau pays"
+      }
+    },
+    {
+      "slug": "translation-memory",
+      "path": "skills/translation-memory",
+      "title": {
+        "en": "Translation memory upkeep notes",
+        "fr": "Les notes d'entretien de la mémoire de traduction"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "localization",
+      "do": "agent.create",
+      "args": {
+        "agent": "localization"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "localization"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "localization"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "localization"
+      }
+    ],
+    "alive": [
+      {
+        "id": "localization-present",
+        "title": {
+          "en": "The agent localization is there",
+          "fr": "L'agent localization est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "localization"
+        },
+        "every": "1h",
+        "part": "localization"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
+    "sha256": "b4511cd15c83847449037492c9b3c7514111b4bad122a4348244a355bfd03e3f"
+  }
+}

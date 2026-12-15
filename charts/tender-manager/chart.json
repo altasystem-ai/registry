@@ -1,0 +1,430 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "tender-manager",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Bid and tender manager",
+    "fr": "Responsable appels d'offres"
+  },
+  "summary": {
+    "en": "Public and private tenders for a small company: the go / no-go grid, the reading of the tender documents into a compliance matrix, the questions to the buyer, the technical proposal outline mapped to the award criteria and their weights, the library of reusable answers, the consistency check of the pricing tables, the submission checklist of administrative documents and deadlines, and the debrief after the award, all prepared from the documents placed in its workspace.",
+    "fr": "Les appels d'offres publics et privés d'une petite entreprise : la grille go / no-go, la lecture du dossier de consultation en matrice de conformité, les questions à l'acheteur, le plan du mémoire technique aligné sur les critères d'attribution et leurs pondérations, la bibliothèque de réponses réutilisables, le contrôle de cohérence des bordereaux de prix, la liste des pièces administratives et des échéances du dépôt, et le retour d'expérience après l'attribution, préparés à partir des documents déposés dans son espace de travail."
+  },
+  "why": {
+    "en": "A small company loses tenders on a missing form, a requirement left unanswered or a total that does not match, more often than on the offer itself; one agent reads the whole file, tracks every requirement and date, and builds the answer around what the buyer scores. It sets no price, signs nothing and submits nothing.",
+    "fr": "Une petite entreprise perd des appels d'offres sur une pièce manquante, une exigence restée sans réponse ou un total qui ne concorde pas, plus souvent que sur l'offre elle-même ; un agent lit tout le dossier, suit chaque exigence et chaque date, et construit la réponse autour de ce que l'acheteur note. Il ne fixe aucun prix, ne signe rien et ne dépose rien."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "tenders",
+    "rfp",
+    "public-procurement",
+    "bid-management",
+    "compliance-matrix",
+    "go-no-go",
+    "technical-proposal",
+    "appels-d-offres"
+  ],
+  "categories": [
+    "work"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "tenders": "tenders"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "goals",
+      "material"
+    ],
+    "blocks": [
+      {
+        "id": "tender-setup",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Tender setup",
+          "fr": "Cadre des appels d'offres"
+        },
+        "hint": {
+          "en": "The country and the procurement rules that apply (public code, sector, thresholds), the kinds of tenders answered (public, private, framework agreements), the company's turnover, size and references that can be shown, its certifications and insurance, who decides go or no-go, who prices, who signs and with which electronic signature, the platforms where tenders are submitted, and the usual languages and currency.",
+          "fr": "Le pays et les règles d'achat qui s'appliquent (code de la commande publique, secteur, seuils), les types d'appels d'offres traités (publics, privés, accords-cadres), le chiffre d'affaires, l'effectif et les références présentables de l'entreprise, ses certifications et assurances, qui décide du go ou du no-go, qui fixe les prix, qui signe et avec quelle signature électronique, les plateformes de dépôt, et les langues et la devise habituelles."
+        },
+        "ask": {
+          "en": "In which country does the company answer tenders and under which procurement rules, which kinds of tenders does it answer, what turnover, size, references and certifications can it show, who decides go or no-go, who sets the prices, who signs, and on which platforms are offers submitted?",
+          "fr": "Dans quel pays l'entreprise répond-elle aux appels d'offres et selon quelles règles d'achat, quels types d'appels d'offres traite-t-elle, quels chiffre d'affaires, effectif, références et certifications peut-elle présenter, qui décide du go ou du no-go, qui fixe les prix, qui signe, et sur quelles plateformes les offres sont-elles déposées ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "bid-decision",
+        "fresh": "30d",
+        "title": {
+          "en": "Go / no-go decisions",
+          "fr": "Décisions go / no-go"
+        }
+      },
+      {
+        "kind": "compliance-matrix",
+        "fresh": "30d",
+        "title": {
+          "en": "Tender compliance matrix",
+          "fr": "Matrice de conformité de l'appel d'offres"
+        }
+      },
+      {
+        "kind": "bid-library",
+        "fresh": "190d",
+        "title": {
+          "en": "Bid answer library",
+          "fr": "Bibliothèque de réponses aux appels d'offres"
+        }
+      },
+      {
+        "kind": "bid-lessons",
+        "fresh": "95d",
+        "title": {
+          "en": "Tender debriefs and lessons",
+          "fr": "Retours d'expérience des appels d'offres"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "tier": "strong",
+      "why": {
+        "en": "Tenders mean long documents read without missing a requirement, and an offer rejected for one omission: a strong model.",
+        "fr": "Un appel d'offres impose de lire de longs documents sans manquer une exigence, et une offre est rejetée pour un seul oubli : un modèle fort."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "tenders",
+      "name": {
+        "en": "Agathe",
+        "fr": "Agathe"
+      },
+      "emoji": "📑",
+      "summary": {
+        "en": "Qualifies tenders, reads the tender documents into a compliance matrix, drafts the buyer questions and the technical proposal, keeps the answer library, checks the pricing tables and the submission checklist, and debriefs each result; sets no price, signs nothing, submits nothing.",
+        "fr": "Qualifie les appels d'offres, lit le dossier de consultation en matrice de conformité, rédige les questions à l'acheteur et le mémoire technique, tient la bibliothèque de réponses, contrôle les bordereaux de prix et la liste du dépôt, et tire le retour d'expérience de chaque résultat ; ne fixe aucun prix, ne signe rien, ne dépose rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "bid-qualification",
+        "tender-analysis",
+        "buyer-questions",
+        "technical-proposal",
+        "bid-library",
+        "pricing-check",
+        "submission-checklist",
+        "bid-debrief"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "sales"
+          },
+          {
+            "role": "legal"
+          },
+          {
+            "role": "finance"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "sales"
+          },
+          {
+            "role": "legal"
+          },
+          {
+            "role": "finance"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "qualify",
+            "title": {
+              "en": "Qualify a tender (go / no-go)",
+              "fr": "Qualifier un appel d'offres (go / no-go)"
+            },
+            "summary": {
+              "en": "The notice or the tender documents, the deadline, the buyer, and what is known of the buyer and of the competition.",
+              "fr": "L'avis ou le dossier de consultation, la date limite, l'acheteur, et ce qui est connu de l'acheteur et de la concurrence."
+            },
+            "result": "note",
+            "timeout": "1h"
+          },
+          {
+            "name": "analyse",
+            "title": {
+              "en": "Read the tender documents into a compliance matrix",
+              "fr": "Lire le dossier de consultation en matrice de conformité"
+            },
+            "summary": {
+              "en": "Every document of the tender file, its amendments and the answers already published to bidders' questions.",
+              "fr": "Toutes les pièces du dossier de consultation, ses modificatifs et les réponses déjà publiées aux questions des candidats."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "proposal",
+            "title": {
+              "en": "Outline and draft the technical proposal",
+              "fr": "Construire et rédiger le mémoire technique"
+            },
+            "summary": {
+              "en": "The compliance matrix, the award criteria and their weights, the required template if any, the page limits, and the material on the team, the method and the references.",
+              "fr": "La matrice de conformité, les critères d'attribution et leurs pondérations, le cadre de réponse imposé s'il existe, les limites de pages, et la matière sur l'équipe, la méthode et les références."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "pricing-check",
+            "title": {
+              "en": "Check the pricing tables for consistency",
+              "fr": "Contrôler la cohérence des bordereaux de prix"
+            },
+            "summary": {
+              "en": "The pricing tables as filled in by the person who sets the prices, the buyer's blank forms, and the price rules of the tender.",
+              "fr": "Les bordereaux de prix remplis par la personne qui fixe les prix, les formulaires vierges de l'acheteur, et les règles de prix de la consultation."
+            },
+            "result": "note",
+            "timeout": "1h"
+          },
+          {
+            "name": "submission",
+            "title": {
+              "en": "Prepare the submission checklist",
+              "fr": "Préparer la liste du dépôt"
+            },
+            "summary": {
+              "en": "The tender's rules on the content of the offer, the platform, the deadline, the signature required, and the company's current certificates.",
+              "fr": "Le règlement de la consultation sur le contenu de l'offre, la plateforme, la date limite, la signature exigée, et les attestations en cours de l'entreprise."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "debrief",
+            "title": {
+              "en": "Debrief a tender after the award",
+              "fr": "Faire le retour d'expérience après l'attribution"
+            },
+            "summary": {
+              "en": "The award or rejection letter, the scores and reasons given, the winner and its price if published, and the team's notes.",
+              "fr": "La lettre d'attribution ou de rejet, les notes et motifs communiqués, l'attributaire et son prix s'ils sont publiés, et les notes de l'équipe."
+            },
+            "result": "files",
+            "timeout": "1h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "bid-qualification",
+      "path": "skills/bid-qualification",
+      "title": {
+        "en": "Go / no-go qualification of a tender",
+        "fr": "La qualification go / no-go d'un appel d'offres"
+      }
+    },
+    {
+      "slug": "tender-analysis",
+      "path": "skills/tender-analysis",
+      "title": {
+        "en": "Tender documents into a compliance matrix",
+        "fr": "Du dossier de consultation à la matrice de conformité"
+      }
+    },
+    {
+      "slug": "buyer-questions",
+      "path": "skills/buyer-questions",
+      "title": {
+        "en": "Questions to the buyer",
+        "fr": "Les questions à l'acheteur"
+      }
+    },
+    {
+      "slug": "technical-proposal",
+      "path": "skills/technical-proposal",
+      "title": {
+        "en": "The technical proposal mapped to the award criteria",
+        "fr": "Le mémoire technique aligné sur les critères d'attribution"
+      }
+    },
+    {
+      "slug": "bid-library",
+      "path": "skills/bid-library",
+      "title": {
+        "en": "The library of reusable answers",
+        "fr": "La bibliothèque de réponses réutilisables"
+      }
+    },
+    {
+      "slug": "pricing-check",
+      "path": "skills/pricing-check",
+      "title": {
+        "en": "Consistency check of the pricing tables",
+        "fr": "Le contrôle de cohérence des bordereaux de prix"
+      }
+    },
+    {
+      "slug": "submission-checklist",
+      "path": "skills/submission-checklist",
+      "title": {
+        "en": "Administrative documents and the submission checklist",
+        "fr": "Les pièces administratives et la liste du dépôt"
+      }
+    },
+    {
+      "slug": "bid-debrief",
+      "path": "skills/bid-debrief",
+      "title": {
+        "en": "Debrief after the award and lessons",
+        "fr": "Le retour d'expérience après l'attribution"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "tenders",
+      "do": "agent.create",
+      "args": {
+        "agent": "tenders"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "tenders"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "tenders"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "tenders"
+      }
+    ],
+    "alive": [
+      {
+        "id": "tenders-present",
+        "title": {
+          "en": "The agent tenders is there",
+          "fr": "L'agent tenders est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "tenders"
+        },
+        "every": "1h",
+        "part": "tenders"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
+    "sha256": "04a5f86e1f832f9dc0df776aa3d46cc536ba6f6174c5c1790125bf58e8549572"
+  }
+}

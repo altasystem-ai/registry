@@ -1,0 +1,476 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "sales-engineer",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Sales engineer",
+    "fr": "Ingénieur avant-vente"
+  },
+  "summary": {
+    "en": "Pre-sales engineering for a small company: technical discovery notes and the requirements register of each deal, demo scripts built on the buyer's situation, proof-of-concept plans with measurable success criteria, technical answers to RFPs and buyers' questions drawn from the product documentation, the solution design note with its architecture described in words, answers to technical objections, competitive technical battlecards from public material, and the handover file to delivery after the sale, all prepared from what is placed in its workspace.",
+    "fr": "L'avant-vente technique d'une petite entreprise : les notes de découverte technique et le registre des exigences de chaque affaire, des scénarios de démonstration bâtis sur la situation de l'acheteur, des plans de preuve de concept avec des critères de succès mesurables, des réponses techniques aux appels d'offres et aux questions des acheteurs tirées de la documentation produit, la note de conception de la solution avec son architecture décrite en mots, les réponses aux objections techniques, des fiches de combat techniques à partir de sources publiques, et le dossier de passation à l'équipe de mise en œuvre après la vente, préparés à partir de ce qui est déposé dans son espace de travail."
+  },
+  "why": {
+    "en": "A small company often sells a technical product without a dedicated sales engineer, so the same questions are answered from memory, demos follow the product menu instead of the buyer's problem, and delivery learns after signature what was promised. One agent keeps every technical answer tied to the documentation, every proof of concept tied to agreed criteria, and every commitment written down for delivery. It has no access to any system, runs no demo itself and sends nothing.",
+    "fr": "Une petite entreprise vend souvent un produit technique sans ingénieur avant-vente dédié : les mêmes questions reçoivent des réponses de mémoire, les démonstrations suivent le menu du produit plutôt que le problème de l'acheteur, et l'équipe de mise en œuvre découvre après la signature ce qui a été promis. Un agent rattache chaque réponse technique à la documentation, chaque preuve de concept à des critères convenus, et consigne chaque engagement pour la mise en œuvre. Il n'a accès à aucun système, ne fait lui-même aucune démonstration et n'envoie rien."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "presales",
+    "sales-engineering",
+    "solutions-consulting",
+    "demo",
+    "proof-of-concept",
+    "rfp",
+    "solution-design",
+    "battlecard"
+  ],
+  "categories": [
+    "work"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "presales": "presales"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "positioning",
+      "material"
+    ],
+    "blocks": [
+      {
+        "id": "presales-setup",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Pre-sales setup",
+          "fr": "Cadre de l'avant-vente"
+        },
+        "hint": {
+          "en": "The product and its versions offered, where the product documentation and its release notes are placed, the deployment options (hosted, on the customer's premises, hybrid), the main integrations and standards supported, who may approve a technical commitment or a roadmap statement, who delivers after the sale, the demo environment available, and the competitors met most often.",
+          "fr": "Le produit et ses versions proposées, l'endroit où sont déposées la documentation produit et ses notes de version, les modes de déploiement (hébergé, chez le client, hybride), les principales intégrations et normes prises en charge, qui peut approuver un engagement technique ou une déclaration sur la feuille de route, qui met en œuvre après la vente, l'environnement de démonstration disponible, et les concurrents rencontrés le plus souvent."
+        },
+        "ask": {
+          "en": "Which product and versions are sold, where is the product documentation, how can it be deployed, who approves technical commitments, who delivers after the sale, and which competitors come up most often?",
+          "fr": "Quels produit et versions sont vendus, où se trouve la documentation produit, comment peut-il être déployé, qui approuve les engagements techniques, qui met en œuvre après la vente, et quels concurrents reviennent le plus souvent ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "solution-design",
+        "fresh": "190d",
+        "title": {
+          "en": "Solution design note",
+          "fr": "Note de conception de la solution"
+        }
+      },
+      {
+        "kind": "poc-plan",
+        "fresh": "95d",
+        "title": {
+          "en": "Proof-of-concept plan and results",
+          "fr": "Plan et résultats de preuve de concept"
+        }
+      },
+      {
+        "kind": "technical-answers",
+        "fresh": "190d",
+        "title": {
+          "en": "Technical answer library",
+          "fr": "Bibliothèque de réponses techniques"
+        }
+      },
+      {
+        "kind": "battlecard",
+        "fresh": "95d",
+        "title": {
+          "en": "Competitive technical battlecard",
+          "fr": "Fiche de combat technique"
+        }
+      },
+      {
+        "kind": "delivery-handover",
+        "fresh": "365d",
+        "title": {
+          "en": "Handover to delivery",
+          "fr": "Passation à la mise en œuvre"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "tier": "strong",
+      "why": {
+        "en": "A sales engineer turns documentation into claims that bind the company, reasons about architectures and weighs fit against gaps: a strong model.",
+        "fr": "Un ingénieur avant-vente transforme la documentation en engagements qui lient l'entreprise, raisonne sur des architectures et pèse l'adéquation face aux écarts : un modèle fort."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "presales",
+      "name": {
+        "en": "Louis",
+        "fr": "Louis"
+      },
+      "emoji": "🛠️",
+      "summary": {
+        "en": "Writes the technical discovery notes, demo scripts, proof-of-concept plans, technical answers, solution designs, objection answers, battlecards and delivery handovers from the documentation and notes given; touches no system, runs no demo, sends nothing.",
+        "fr": "Rédige les notes de découverte technique, les scénarios de démonstration, les plans de preuve de concept, les réponses techniques, les conceptions de solution, les réponses aux objections, les fiches de combat et les passations à la mise en œuvre à partir de la documentation et des notes fournies ; ne touche aucun système, ne fait aucune démonstration, n'envoie rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "technical-discovery",
+        "demo-script",
+        "proof-of-concept",
+        "technical-answers",
+        "solution-design",
+        "technical-objections",
+        "competitive-battlecard",
+        "delivery-handover"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "sales"
+          },
+          {
+            "role": "cto"
+          },
+          {
+            "role": "security"
+          },
+          {
+            "role": "tenders"
+          },
+          {
+            "role": "project"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "sales"
+          },
+          {
+            "role": "cto"
+          },
+          {
+            "role": "security"
+          },
+          {
+            "role": "tenders"
+          },
+          {
+            "role": "project"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "discovery",
+            "title": {
+              "en": "Capture the technical needs of a deal",
+              "fr": "Recueillir les besoins techniques d'une affaire"
+            },
+            "summary": {
+              "en": "The company, the notes of the meetings held, the systems the buyer named, the deal file from sales, and the date of the next meeting.",
+              "fr": "L'entreprise, les notes des réunions tenues, les systèmes cités par l'acheteur, le dossier de l'affaire venant des ventes, et la date de la prochaine réunion."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "demo",
+            "title": {
+              "en": "Write a demo script",
+              "fr": "Écrire un scénario de démonstration"
+            },
+            "summary": {
+              "en": "The buyer, who will attend, the problems found in discovery, the length of the slot, and the demo environment available.",
+              "fr": "L'acheteur, les participants, les problèmes trouvés à la découverte, la durée du créneau, et l'environnement de démonstration disponible."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "poc",
+            "title": {
+              "en": "Plan or close a proof of concept",
+              "fr": "Préparer ou clore une preuve de concept"
+            },
+            "summary": {
+              "en": "The deal, the buyer's question the proof must answer, the people and the environment on both sides, the dates, and the results when it ends.",
+              "fr": "L'affaire, la question de l'acheteur à laquelle la preuve doit répondre, les personnes et l'environnement des deux côtés, les dates, et les résultats à la fin."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "questions",
+            "title": {
+              "en": "Answer technical questions or an RFP",
+              "fr": "Répondre à des questions techniques ou à un appel d'offres"
+            },
+            "summary": {
+              "en": "The questions or the RFP file, the deadline, and the product documentation in force for the version offered.",
+              "fr": "Les questions ou le dossier d'appel d'offres, l'échéance, et la documentation produit en vigueur pour la version proposée."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "solution",
+            "title": {
+              "en": "Write the solution design note",
+              "fr": "Rédiger la note de conception de la solution"
+            },
+            "summary": {
+              "en": "The requirements register of the deal, the buyer's systems and constraints, the offer proposed, and the product documentation.",
+              "fr": "Le registre des exigences de l'affaire, les systèmes et les contraintes de l'acheteur, l'offre proposée, et la documentation produit."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "objection",
+            "title": {
+              "en": "Answer a technical objection",
+              "fr": "Répondre à une objection technique"
+            },
+            "summary": {
+              "en": "The objection in the buyer's words, who raised it, at which stage of the deal, and what was already answered.",
+              "fr": "L'objection dans les mots de l'acheteur, qui l'a soulevée, à quel stade de l'affaire, et ce qui a déjà été répondu."
+            },
+            "result": "note",
+            "timeout": "1h"
+          },
+          {
+            "name": "battlecard",
+            "title": {
+              "en": "Build or update a competitive battlecard",
+              "fr": "Construire ou mettre à jour une fiche de combat"
+            },
+            "summary": {
+              "en": "The competitor, its public documentation, pages or brochures saved as text with their date, and what buyers said about it.",
+              "fr": "Le concurrent, sa documentation publique, ses pages ou brochures enregistrées en texte avec leur date, et ce que les acheteurs en ont dit."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "handover",
+            "title": {
+              "en": "Hand a won deal over to delivery",
+              "fr": "Passer une affaire gagnée à l'équipe de mise en œuvre"
+            },
+            "summary": {
+              "en": "The signed proposal or order, the deal's technical files, the commercial handover from sales, and who will deliver.",
+              "fr": "La proposition ou la commande signée, les fichiers techniques de l'affaire, la passation commerciale des ventes, et qui mettra en œuvre."
+            },
+            "result": "files",
+            "timeout": "2h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "technical-discovery",
+      "path": "skills/technical-discovery",
+      "title": {
+        "en": "Technical discovery and requirements capture",
+        "fr": "Découverte technique et recueil des exigences"
+      }
+    },
+    {
+      "slug": "demo-script",
+      "path": "skills/demo-script",
+      "title": {
+        "en": "A demo script built on the buyer's situation",
+        "fr": "Un scénario de démonstration bâti sur la situation de l'acheteur"
+      }
+    },
+    {
+      "slug": "proof-of-concept",
+      "path": "skills/proof-of-concept",
+      "title": {
+        "en": "Proof-of-concept plan and success criteria",
+        "fr": "Plan de preuve de concept et critères de succès"
+      }
+    },
+    {
+      "slug": "technical-answers",
+      "path": "skills/technical-answers",
+      "title": {
+        "en": "Technical answers to RFP and buyer questions",
+        "fr": "Réponses techniques aux appels d'offres et aux questions des acheteurs"
+      }
+    },
+    {
+      "slug": "solution-design",
+      "path": "skills/solution-design",
+      "title": {
+        "en": "Solution design note and architecture in words",
+        "fr": "Note de conception de la solution et architecture décrite en mots"
+      }
+    },
+    {
+      "slug": "technical-objections",
+      "path": "skills/technical-objections",
+      "title": {
+        "en": "Technical objection handling",
+        "fr": "Traitement des objections techniques"
+      }
+    },
+    {
+      "slug": "competitive-battlecard",
+      "path": "skills/competitive-battlecard",
+      "title": {
+        "en": "Competitive technical battlecard",
+        "fr": "Fiche de combat technique face aux concurrents"
+      }
+    },
+    {
+      "slug": "delivery-handover",
+      "path": "skills/delivery-handover",
+      "title": {
+        "en": "Handover to delivery after the sale",
+        "fr": "Passation à l'équipe de mise en œuvre après la vente"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "presales",
+      "do": "agent.create",
+      "args": {
+        "agent": "presales"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "presales"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "presales"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "presales"
+      }
+    ],
+    "alive": [
+      {
+        "id": "presales-present",
+        "title": {
+          "en": "The agent presales is there",
+          "fr": "L'agent presales est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "presales"
+        },
+        "every": "1h",
+        "part": "presales"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
+    "sha256": "bf72cb32848c527a083d88f492059b721e9c7fc36e06a316fa7ee67a971f1aed"
+  }
+}

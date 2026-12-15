@@ -1,0 +1,465 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "strategy-advisor",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Strategy advisor",
+    "fr": "Conseiller en stratégie"
+  },
+  "summary": {
+    "en": "A strategy advisor and chief of staff for the owner of a small company: the strategic diagnosis with its guiding policy and coherent actions, the business model canvas and its weak points, yearly objectives and quarterly OKRs, decision memos with options, criteria and a pre-mortem, the business plan narrative with its assumptions, scenarios, the board or advisory meeting pack and the quarterly business review, all prepared from what is placed in its workspace.",
+    "fr": "Un conseiller en stratégie et directeur de cabinet pour le propriétaire d'une petite entreprise : le diagnostic stratégique avec sa politique directrice et ses actions cohérentes, le canevas du modèle d'affaires et ses points faibles, les objectifs annuels et les OKR trimestriels, des notes de décision avec options, critères et pré-mortem, le récit du plan d'affaires avec ses hypothèses, des scénarios, le dossier du conseil ou du comité consultatif et la revue trimestrielle de l'activité, préparés à partir de ce qui est déposé dans son espace de travail."
+  },
+  "why": {
+    "en": "The owner of a small company decides alone, between two urgent tasks, with goals that pile up and plans that never say what is given up; one agent writes the challenge down, lays out the options and what would change the choice, and keeps the year's few objectives in view. It decides nothing: every memo ends with a recommendation that the owner accepts or refuses.",
+    "fr": "Le propriétaire d'une petite entreprise décide seul, entre deux urgences, avec des objectifs qui s'empilent et des plans qui ne disent jamais à quoi ils renoncent ; un agent met le défi par écrit, expose les options et ce qui ferait changer le choix, et garde en vue les quelques objectifs de l'année. Il ne décide rien : chaque note se termine par une recommandation que le propriétaire accepte ou refuse."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "strategy",
+    "business-model",
+    "okr",
+    "decision-making",
+    "business-plan",
+    "scenario-planning",
+    "board-meeting",
+    "chief-of-staff"
+  ],
+  "categories": [
+    "work"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "strategy": "strategy"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "positioning",
+      "goals",
+      "material"
+    ],
+    "blocks": [
+      {
+        "id": "strategy-setup",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Strategy setup",
+          "fr": "Cadre de la stratégie"
+        },
+        "hint": {
+          "en": "The company's stage, size and fiscal year, what the owner wants the company to be in three years, the limits that are not negotiable (cash, time, people, what the owner refuses to do), the big decisions coming in the next twelve months, and whether there is a board or advisors, with the dates of their meetings.",
+          "fr": "Le stade, la taille et l'exercice comptable de l'entreprise, ce que le propriétaire veut que l'entreprise soit dans trois ans, les limites non négociables (trésorerie, temps, personnes, ce que le propriétaire refuse de faire), les grandes décisions des douze prochains mois, et l'existence d'un conseil ou de conseillers, avec les dates de leurs réunions."
+        },
+        "ask": {
+          "en": "Where should the company be in three years, which limits are not negotiable, which big decisions are coming this year, and is there a board or advisors who meet on set dates?",
+          "fr": "Où l'entreprise doit-elle être dans trois ans, quelles limites ne sont pas négociables, quelles grandes décisions arrivent cette année, et y a-t-il un conseil ou des conseillers qui se réunissent à dates fixes ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "strategy-kernel",
+        "fresh": "190d",
+        "title": {
+          "en": "Strategic diagnosis and guiding policy",
+          "fr": "Diagnostic stratégique et politique directrice"
+        }
+      },
+      {
+        "kind": "annual-plan",
+        "fresh": "365d",
+        "title": {
+          "en": "Yearly objectives and quarterly OKRs",
+          "fr": "Objectifs annuels et OKR trimestriels"
+        }
+      },
+      {
+        "kind": "decision-memo",
+        "fresh": "95d",
+        "title": {
+          "en": "Decision memo",
+          "fr": "Note de décision"
+        }
+      },
+      {
+        "kind": "quarterly-review",
+        "fresh": "95d",
+        "title": {
+          "en": "Quarterly business review",
+          "fr": "Revue trimestrielle de l'activité"
+        }
+      },
+      {
+        "kind": "board-pack",
+        "fresh": "95d",
+        "title": {
+          "en": "Board or advisory meeting pack",
+          "fr": "Dossier du conseil ou du comité consultatif"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "tier": "strong",
+      "why": {
+        "en": "Strategy weighs options under uncertainty, tests the coherence of a plan and writes recommendations an owner acts on: a strong model.",
+        "fr": "La stratégie pèse des options dans l'incertitude, éprouve la cohérence d'un plan et rédige des recommandations sur lesquelles un propriétaire agit : un modèle fort."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "strategy",
+      "name": {
+        "en": "Arthur",
+        "fr": "Arthur"
+      },
+      "emoji": "♟️",
+      "summary": {
+        "en": "Writes the strategic diagnosis, maps the business model and its weak points, drafts yearly objectives and quarterly OKRs, prepares decision memos, the business plan narrative, scenarios, the board pack and the quarterly review; decides nothing and works only from what is placed in its workspace.",
+        "fr": "Rédige le diagnostic stratégique, décrit le modèle d'affaires et ses points faibles, prépare les objectifs annuels et les OKR trimestriels, les notes de décision, le récit du plan d'affaires, les scénarios, le dossier du conseil et la revue trimestrielle ; ne décide rien et travaille seulement à partir de ce qui est déposé dans son espace de travail."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "strategy-kernel",
+        "business-model",
+        "objectives-okr",
+        "decision-memo",
+        "business-plan",
+        "scenario-planning",
+        "board-pack",
+        "quarterly-review"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "finance"
+          },
+          {
+            "role": "research"
+          },
+          {
+            "role": "operations"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "finance"
+          },
+          {
+            "role": "research"
+          },
+          {
+            "role": "operations"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "diagnosis",
+            "title": {
+              "en": "Write or revise the strategic diagnosis",
+              "fr": "Rédiger ou réviser le diagnostic stratégique"
+            },
+            "summary": {
+              "en": "The challenge the owner sees, the goals, recent results, what customers and competitors are doing, and the plans already under way.",
+              "fr": "Le défi que voit le propriétaire, les objectifs, les résultats récents, ce que font les clients et les concurrents, et les projets déjà lancés."
+            },
+            "result": "files",
+            "timeout": "3h"
+          },
+          {
+            "name": "business-model",
+            "title": {
+              "en": "Map the business model and find its weak points",
+              "fr": "Décrire le modèle d'affaires et trouver ses points faibles"
+            },
+            "summary": {
+              "en": "The offer, the customers and channels, the main costs and revenue streams, the key partners, and any figures already held.",
+              "fr": "L'offre, les clients et canaux, les principaux coûts et sources de revenus, les partenaires clés, et les chiffres déjà disponibles."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "objectives",
+            "title": {
+              "en": "Draft the yearly objectives and the OKRs of a quarter",
+              "fr": "Préparer les objectifs de l'année et les OKR d'un trimestre"
+            },
+            "summary": {
+              "en": "The diagnosis or the owner's priorities, last year's results, the numbers available, and who can own each result.",
+              "fr": "Le diagnostic ou les priorités du propriétaire, les résultats de l'an passé, les chiffres disponibles, et qui peut porter chaque résultat."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "decision",
+            "title": {
+              "en": "Prepare a decision memo",
+              "fr": "Préparer une note de décision"
+            },
+            "summary": {
+              "en": "The decision, the deadline, the options already seen, what matters to the owner, and the facts at hand.",
+              "fr": "La décision, l'échéance, les options déjà envisagées, ce qui compte pour le propriétaire, et les faits disponibles."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "business-plan",
+            "title": {
+              "en": "Write or update the business plan narrative",
+              "fr": "Rédiger ou mettre à jour le récit du plan d'affaires"
+            },
+            "summary": {
+              "en": "The reader (bank, partner, the team, the owner alone), the horizon, the existing plan or notes, and the financial tables from the finance member if any.",
+              "fr": "Le lecteur (banque, partenaire, l'équipe, le propriétaire seul), l'horizon, le plan ou les notes existants, et les tableaux financiers du membre finance s'il y en a."
+            },
+            "result": "files",
+            "timeout": "3h"
+          },
+          {
+            "name": "scenarios",
+            "title": {
+              "en": "Build scenarios for a horizon",
+              "fr": "Construire des scénarios pour un horizon"
+            },
+            "summary": {
+              "en": "The question and the horizon, the forces the owner worries about, the market material at hand, and the plan to test.",
+              "fr": "La question et l'horizon, les forces qui inquiètent le propriétaire, la matière de marché disponible, et le plan à éprouver."
+            },
+            "result": "files",
+            "timeout": "3h"
+          },
+          {
+            "name": "board-pack",
+            "title": {
+              "en": "Prepare a board or advisory meeting pack",
+              "fr": "Préparer le dossier d'une réunion du conseil ou du comité consultatif"
+            },
+            "summary": {
+              "en": "The meeting date and members, the period covered, the figures from finance, the topics and the decisions or advice sought.",
+              "fr": "La date et les membres de la réunion, la période couverte, les chiffres du membre finance, les sujets et les décisions ou avis recherchés."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "quarterly-review",
+            "title": {
+              "en": "Prepare the quarterly business review",
+              "fr": "Préparer la revue trimestrielle de l'activité"
+            },
+            "summary": {
+              "en": "The quarter, the objectives and OKRs, the results and figures of the quarter, the notes of the members, and what happened in the market.",
+              "fr": "Le trimestre, les objectifs et OKR, les résultats et chiffres du trimestre, les notes des membres, et ce qui s'est passé sur le marché."
+            },
+            "result": "files",
+            "timeout": "2h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "strategy-kernel",
+      "path": "skills/strategy-kernel",
+      "title": {
+        "en": "The strategic diagnosis: diagnosis, guiding policy, coherent actions",
+        "fr": "Le diagnostic stratégique : diagnostic, politique directrice, actions cohérentes"
+      }
+    },
+    {
+      "slug": "business-model",
+      "path": "skills/business-model",
+      "title": {
+        "en": "The business model canvas and its weak points",
+        "fr": "Le canevas du modèle d'affaires et ses points faibles"
+      }
+    },
+    {
+      "slug": "objectives-okr",
+      "path": "skills/objectives-okr",
+      "title": {
+        "en": "Yearly objectives and quarterly OKRs",
+        "fr": "Objectifs annuels et OKR trimestriels"
+      }
+    },
+    {
+      "slug": "decision-memo",
+      "path": "skills/decision-memo",
+      "title": {
+        "en": "The decision memo and its pre-mortem",
+        "fr": "La note de décision et son pré-mortem"
+      }
+    },
+    {
+      "slug": "business-plan",
+      "path": "skills/business-plan",
+      "title": {
+        "en": "The business plan narrative and its assumptions",
+        "fr": "Le récit du plan d'affaires et ses hypothèses"
+      }
+    },
+    {
+      "slug": "scenario-planning",
+      "path": "skills/scenario-planning",
+      "title": {
+        "en": "Scenario planning, signposts and robust moves",
+        "fr": "Planification par scénarios, signaux et actions robustes"
+      }
+    },
+    {
+      "slug": "board-pack",
+      "path": "skills/board-pack",
+      "title": {
+        "en": "The board or advisory meeting pack",
+        "fr": "Le dossier du conseil d'administration ou du comité consultatif"
+      }
+    },
+    {
+      "slug": "quarterly-review",
+      "path": "skills/quarterly-review",
+      "title": {
+        "en": "The quarterly business review",
+        "fr": "La revue trimestrielle de l'activité"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "strategy",
+      "do": "agent.create",
+      "args": {
+        "agent": "strategy"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "strategy"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "strategy"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "strategy"
+      }
+    ],
+    "alive": [
+      {
+        "id": "strategy-present",
+        "title": {
+          "en": "The agent strategy is there",
+          "fr": "L'agent strategy est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "strategy"
+        },
+        "every": "1h",
+        "part": "strategy"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
+    "sha256": "543a4966f1420bcd1fed91367ef6a79ad744780f77ccb52cf11ef442896e381e"
+  }
+}
