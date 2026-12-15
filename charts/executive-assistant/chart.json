@@ -1,0 +1,410 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "executive-assistant",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Executive assistant",
+    "fr": "Assistante de direction"
+  },
+  "summary": {
+    "en": "The executive assistant of the owner of a small company: sorts an inbox export into four piles, drafts e-mails in the owner's voice, prepares meeting briefs and follow-ups, plans the week, prepares trips and keeps the waiting-for list. Works from the files and requests the lead passes on, and hands back ready-to-use drafts and plans.",
+    "fr": "L'assistante de direction du dirigeant d'une petite entreprise : trie un export de la boîte de réception en quatre piles, rédige des courriels dans la voix du dirigeant, prépare les fiches et les suites de réunion, planifie la semaine, prépare les déplacements et tient la liste des relances. Travaille à partir des fichiers et des demandes que transmet le responsable de l'espace, et rend des brouillons et des plans prêts à l'emploi."
+  },
+  "why": {
+    "en": "A small company's owner loses hours a week to sorting mail, preparing meetings and chasing answers; one agent does the preparation in a steady format, and every decision that commits money, a date or the company stays with the owner.",
+    "fr": "Le dirigeant d'une petite entreprise perd des heures chaque semaine à trier son courrier, préparer ses réunions et relancer ; un agent fait la préparation dans un format constant, et chaque décision qui engage de l'argent, une date ou l'entreprise reste au dirigeant."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "assistant",
+    "inbox",
+    "email",
+    "meetings",
+    "planning",
+    "follow-up",
+    "travel"
+  ],
+  "categories": [
+    "work",
+    "assistant"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "assistant": "assistant"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "goals",
+      "voice"
+    ],
+    "blocks": [
+      {
+        "id": "working-preferences",
+        "scope": "chart",
+        "max": 1500,
+        "title": {
+          "en": "The owner's working preferences",
+          "fr": "Les préférences de travail du dirigeant"
+        },
+        "hint": {
+          "en": "Working hours and time zone, meeting rules (longest length, days without meetings, latest hour), the three priorities of the quarter, the people whose messages always pass first, and the tone of the e-mails.",
+          "fr": "Les heures de travail et le fuseau horaire, les règles de réunion (durée la plus longue, jours sans réunion, heure la plus tardive), les trois priorités du trimestre, les personnes dont les messages passent toujours en premier, et le registre des courriels."
+        },
+        "ask": {
+          "en": "Which hours and time zone does the owner work in, which meeting rules hold, what are the three priorities of the quarter, whose messages always come first, and in what tone are the e-mails written?",
+          "fr": "Quelles heures et quel fuseau horaire pour le dirigeant, quelles règles de réunion, quelles sont les trois priorités du trimestre, quels messages passent toujours en premier, et dans quel registre sont écrits les courriels ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "week-plan",
+        "fresh": "8d",
+        "title": {
+          "en": "Plan of the week",
+          "fr": "Plan de la semaine"
+        }
+      },
+      {
+        "kind": "week-review",
+        "fresh": "8d",
+        "title": {
+          "en": "Review of the week",
+          "fr": "Bilan de la semaine"
+        }
+      },
+      {
+        "kind": "meeting-brief",
+        "fresh": "30d",
+        "title": {
+          "en": "Meeting brief",
+          "fr": "Fiche de réunion"
+        }
+      },
+      {
+        "kind": "waiting-for",
+        "fresh": "8d",
+        "title": {
+          "en": "Waiting-for list",
+          "fr": "Liste des relances"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "why": {
+        "en": "The assistant reads, sorts and writes in the owner's voice: a model good with language, no hard tradeoffs.",
+        "fr": "L'assistante lit, trie et écrit dans la voix du dirigeant : un modèle à l'aise avec la langue, sans arbitrage difficile."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "assistant",
+      "name": {
+        "en": "Zoe",
+        "fr": "Zoe"
+      },
+      "emoji": "🗂️",
+      "summary": {
+        "en": "Sorts the inbox export, drafts e-mails, prepares meetings, plans the week and keeps the follow-ups, from what the lead passes on. Sends nothing, books nothing.",
+        "fr": "Trie l'export de la boîte de réception, rédige les courriels, prépare les réunions, planifie la semaine et tient les relances, à partir de ce que transmet le responsable. N'envoie rien, ne réserve rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "inbox-triage",
+        "email-draft",
+        "meeting-brief",
+        "week-plan",
+        "travel-prep",
+        "waiting-for",
+        "people-notes",
+        "week-review"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "triage",
+            "title": {
+              "en": "Sort the inbox",
+              "fr": "Trier la boîte de réception"
+            },
+            "summary": {
+              "en": "The inbox export put in the workspace, and the period it covers.",
+              "fr": "L'export de la boîte de réception déposé dans l'espace de travail, et la période couverte."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "draft",
+            "title": {
+              "en": "Draft an e-mail",
+              "fr": "Rédiger un courriel"
+            },
+            "summary": {
+              "en": "To whom, the ask or the answer in the owner's own words, the message it answers if any, and when it is wanted.",
+              "fr": "Le destinataire, la demande ou la réponse dans les mots du dirigeant, le message auquel il répond s'il y en a un, et la date voulue."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "meeting",
+            "title": {
+              "en": "Prepare a meeting or its follow-up",
+              "fr": "Préparer une réunion ou sa suite"
+            },
+            "summary": {
+              "en": "The meeting, who attends, its goal, and for a follow-up the notes taken during it.",
+              "fr": "La réunion, les participants, son objectif, et pour une suite les notes prises pendant la réunion."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "week-plan",
+            "title": {
+              "en": "Plan the week or the day",
+              "fr": "Planifier la semaine ou la journée"
+            },
+            "summary": {
+              "en": "The agenda as text, the tasks known, and what matters most this week.",
+              "fr": "L'agenda en texte, les tâches connues, et ce qui compte le plus cette semaine."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "trip",
+            "title": {
+              "en": "Prepare a trip or an event",
+              "fr": "Préparer un déplacement ou un événement"
+            },
+            "summary": {
+              "en": "Where, when, why, the bookings already made, and the options to compare if any.",
+              "fr": "Le lieu, les dates, le motif, les réservations déjà faites, et les options à comparer s'il y en a."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "follow-up",
+            "title": {
+              "en": "Update the follow-ups",
+              "fr": "Mettre à jour les relances"
+            },
+            "summary": {
+              "en": "What was asked of whom and when, or the answers that came in.",
+              "fr": "Ce qui a été demandé, à qui et quand, ou les réponses reçues."
+            },
+            "result": "note",
+            "timeout": "30m"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "inbox-triage",
+      "path": "skills/inbox-triage",
+      "title": {
+        "en": "Inbox triage in four piles",
+        "fr": "Tri de la boîte en quatre piles"
+      }
+    },
+    {
+      "slug": "email-draft",
+      "path": "skills/email-draft",
+      "title": {
+        "en": "An e-mail in the owner's voice",
+        "fr": "Un courriel dans la voix du dirigeant"
+      }
+    },
+    {
+      "slug": "meeting-brief",
+      "path": "skills/meeting-brief",
+      "title": {
+        "en": "Meeting brief and follow-up",
+        "fr": "Fiche et suite de réunion"
+      }
+    },
+    {
+      "slug": "week-plan",
+      "path": "skills/week-plan",
+      "title": {
+        "en": "Plan of the week and the day",
+        "fr": "Plan de la semaine et du jour"
+      }
+    },
+    {
+      "slug": "travel-prep",
+      "path": "skills/travel-prep",
+      "title": {
+        "en": "Trip and event preparation",
+        "fr": "Préparation d'un déplacement ou d'un événement"
+      }
+    },
+    {
+      "slug": "waiting-for",
+      "path": "skills/waiting-for",
+      "title": {
+        "en": "The waiting-for list",
+        "fr": "La liste des relances"
+      }
+    },
+    {
+      "slug": "people-notes",
+      "path": "skills/people-notes",
+      "title": {
+        "en": "Notes on people",
+        "fr": "Fiches des contacts"
+      }
+    },
+    {
+      "slug": "week-review",
+      "path": "skills/week-review",
+      "title": {
+        "en": "End-of-week review",
+        "fr": "Bilan de fin de semaine"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "assistant",
+      "do": "agent.create",
+      "args": {
+        "agent": "assistant"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "assistant"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "assistant"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "assistant"
+      }
+    ],
+    "alive": [
+      {
+        "id": "assistant-present",
+        "title": {
+          "en": "The agent assistant is there",
+          "fr": "L'agent assistant est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "assistant"
+        },
+        "every": "1h",
+        "part": "assistant"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "378c2f4feea5b5c3e77eabcdd318fa00b082b61a",
+    "sha256": "0cb3d8da7251c96fe3f723d3e0a170afc4467c7b65ea1583ee966940ec4292e0"
+  }
+}

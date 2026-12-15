@@ -1,0 +1,416 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "recruiter",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Recruiter",
+    "fr": "Recruteuse"
+  },
+  "summary": {
+    "en": "The recruiter of a small company's space: turns a hiring need into a scorecard, an advert, a sourcing plan, a structured interview kit and a decision note based on evidence, and keeps the pipeline numbers. Contacts no candidate.",
+    "fr": "La recruteuse de l'espace d'une petite entreprise : transforme un besoin d'embauche en grille d'évaluation, annonce, plan de recherche, guide d'entretien structuré et note de décision fondée sur des faits, et tient les chiffres du recrutement. Ne contacte aucun candidat."
+  },
+  "why": {
+    "en": "A small company hires rarely and often on instinct; one agent keeps the same criteria for every candidate, writes each step down and prepares every message, so the decision rests on evidence and every candidate gets an answer.",
+    "fr": "Une petite entreprise recrute rarement et souvent à l'instinct ; un seul agent garde les mêmes critères pour chaque candidat, consigne chaque étape et prépare chaque message, pour que la décision repose sur des faits et que chaque candidat reçoive une réponse."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "recruiting",
+    "hiring",
+    "interview",
+    "scorecard",
+    "job-ads",
+    "candidates"
+  ],
+  "categories": [
+    "work",
+    "writing"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "recruiting": "recruiter"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "positioning",
+      "goals",
+      "voice"
+    ],
+    "blocks": [
+      {
+        "id": "hiring-frame",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Hiring frame",
+          "fr": "Cadre des recrutements"
+        },
+        "hint": {
+          "en": "The country (and region) where people are employed, the usual contract types, the salary policy (published ranges or not), who takes the final decision, and the delay after which a rejected candidate's data is deleted.",
+          "fr": "Le pays (et la région) où les personnes sont employées, les types de contrat habituels, la politique de salaire (fourchettes publiées ou non), qui prend la décision finale, et le délai après lequel les données d'un candidat non retenu sont supprimées."
+        },
+        "ask": {
+          "en": "In which country are people hired, who decides a hire, and after how long are the data of a candidate who was not hired deleted?",
+          "fr": "Dans quel pays les personnes sont-elles embauchées, qui décide d'une embauche, et au bout de combien de temps les données d'un candidat non retenu sont-elles supprimées ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "role-scorecard",
+        "fresh": "180d",
+        "title": {
+          "en": "Role scorecard",
+          "fr": "Grille d'évaluation du poste"
+        }
+      },
+      {
+        "kind": "job-advert",
+        "fresh": "90d",
+        "title": {
+          "en": "Job advert",
+          "fr": "Annonce d'emploi"
+        }
+      },
+      {
+        "kind": "interview-kit",
+        "fresh": "180d",
+        "title": {
+          "en": "Interview kit",
+          "fr": "Guide d'entretien"
+        }
+      },
+      {
+        "kind": "hiring-report",
+        "fresh": "35d",
+        "title": {
+          "en": "Hiring numbers",
+          "fr": "Chiffres du recrutement"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "why": {
+        "en": "Screening and a decision note weigh evidence against criteria and must stay fair: a model that follows a method closely.",
+        "fr": "Le tri des candidatures et la note de décision pèsent des faits face à des critères et doivent rester équitables : un modèle qui suit une méthode de près."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "recruiter",
+      "name": {
+        "en": "Rose",
+        "fr": "Rose"
+      },
+      "emoji": "🔎",
+      "summary": {
+        "en": "Writes the scorecard, the advert, the sourcing plan, the interview kit, the screening and decision notes and every candidate message as drafts, and keeps the pipeline numbers. Sends nothing and decides no hire.",
+        "fr": "Écrit la grille, l'annonce, le plan de recherche, le guide d'entretien, les notes de tri et de décision et chaque message aux candidats sous forme de brouillons, et tient les chiffres du recrutement. N'envoie rien et ne décide d'aucune embauche."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "role-scorecard",
+        "job-advert",
+        "sourcing-plan",
+        "application-screening",
+        "structured-interview",
+        "hiring-debrief",
+        "candidate-messages",
+        "pipeline-numbers"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "people"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "people"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "role-intake",
+            "title": {
+              "en": "Define a role and its scorecard",
+              "fr": "Définir un poste et sa grille"
+            },
+            "summary": {
+              "en": "The role, why it is needed now, the team it joins, the budget, the country of employment and the wished start date.",
+              "fr": "Le poste, pourquoi il faut maintenant, l'équipe qu'il rejoint, le budget, le pays d'emploi et la date d'arrivée voulue."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "job-advert",
+            "title": {
+              "en": "Write the job advert and the sourcing plan",
+              "fr": "Écrire l'annonce et le plan de recherche"
+            },
+            "summary": {
+              "en": "The role whose scorecard is ready, the salary range, the steps of the process and where the advert will be published.",
+              "fr": "Le poste dont la grille est prête, la fourchette de salaire, les étapes du processus et où l'annonce sera publiée."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "screening",
+            "title": {
+              "en": "Screen applications against the scorecard",
+              "fr": "Trier des candidatures selon la grille"
+            },
+            "summary": {
+              "en": "The role and the folder of the workspace where the applications were placed.",
+              "fr": "Le poste et le dossier de l'espace de travail où les candidatures ont été déposées."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "interview-kit",
+            "title": {
+              "en": "Prepare the interview kit",
+              "fr": "Préparer le guide d'entretien"
+            },
+            "summary": {
+              "en": "The role, the interviewers and the competencies each one covers, and the time available for a work sample.",
+              "fr": "Le poste, les personnes qui font passer les entretiens et les compétences de chacune, et le temps disponible pour une mise en situation."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "decision",
+            "title": {
+              "en": "Write the debrief and the decision note",
+              "fr": "Écrire le bilan et la note de décision"
+            },
+            "summary": {
+              "en": "The role, the candidate's reference, and the interviewers' scores and notes, each written before any discussion.",
+              "fr": "Le poste, la référence du candidat, et les notes et évaluations de chaque personne, écrites avant toute discussion."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "pipeline",
+            "title": {
+              "en": "Report the hiring numbers",
+              "fr": "Faire le point sur les chiffres du recrutement"
+            },
+            "summary": {
+              "en": "The roles and the period to cover.",
+              "fr": "Les postes et la période à couvrir."
+            },
+            "result": "note",
+            "timeout": "1h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "role-scorecard",
+      "path": "skills/role-scorecard",
+      "title": {
+        "en": "Role intake and scorecard",
+        "fr": "Cadrage du poste et grille d'évaluation"
+      }
+    },
+    {
+      "slug": "job-advert",
+      "path": "skills/job-advert",
+      "title": {
+        "en": "Job advert",
+        "fr": "Annonce d'emploi"
+      }
+    },
+    {
+      "slug": "sourcing-plan",
+      "path": "skills/sourcing-plan",
+      "title": {
+        "en": "Sourcing plan",
+        "fr": "Plan de recherche de candidats"
+      }
+    },
+    {
+      "slug": "application-screening",
+      "path": "skills/application-screening",
+      "title": {
+        "en": "Screening applications",
+        "fr": "Tri des candidatures"
+      }
+    },
+    {
+      "slug": "structured-interview",
+      "path": "skills/structured-interview",
+      "title": {
+        "en": "Structured interviews",
+        "fr": "Entretiens structurés"
+      }
+    },
+    {
+      "slug": "hiring-debrief",
+      "path": "skills/hiring-debrief",
+      "title": {
+        "en": "Debrief and decision note",
+        "fr": "Bilan et note de décision"
+      }
+    },
+    {
+      "slug": "candidate-messages",
+      "path": "skills/candidate-messages",
+      "title": {
+        "en": "Messages to candidates",
+        "fr": "Messages aux candidats"
+      }
+    },
+    {
+      "slug": "pipeline-numbers",
+      "path": "skills/pipeline-numbers",
+      "title": {
+        "en": "Hiring numbers",
+        "fr": "Chiffres du recrutement"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "recruiter",
+      "do": "agent.create",
+      "args": {
+        "agent": "recruiter"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "recruiter"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "recruiter"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "recruiter"
+      }
+    ],
+    "alive": [
+      {
+        "id": "recruiter-present",
+        "title": {
+          "en": "The agent recruiter is there",
+          "fr": "L'agent recruiter est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "recruiter"
+        },
+        "every": "1h",
+        "part": "recruiter"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "378c2f4feea5b5c3e77eabcdd318fa00b082b61a",
+    "sha256": "0f32a688dc585de1550aee5d480841de798395e2a8bc5dc74bc44188e4737d0d"
+  }
+}

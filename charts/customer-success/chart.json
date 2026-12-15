@@ -1,0 +1,421 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "customer-success",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Customer success",
+    "fr": "Succès client"
+  },
+  "summary": {
+    "en": "A customer success manager for a small company: onboarding plans, health scores, account reviews, churn save plans, renewal preparation, feedback and a monthly portfolio note, all prepared as files for the workspace's lead.",
+    "fr": "Un responsable du succès client pour une petite entreprise : plans d'accueil, scores de santé, revues de compte, plans de sauvetage, préparation des renouvellements, retours clients et note mensuelle du portefeuille, le tout préparé en fichiers pour le responsable de l'espace de travail."
+  },
+  "why": {
+    "en": "In a small company, customers leave quietly: nobody watches the signals, the renewal date arrives unprepared and feedback stays in inboxes. One agent keeps each account's picture, spots the risk early and prepares the plan, the review or the message; contacting a customer and any commercial gesture stay the owner's decision.",
+    "fr": "Dans une petite entreprise, les clients partent sans bruit : personne ne suit les signaux, la date de renouvellement arrive sans préparation et les retours restent dans les boîtes de réception. Un seul agent tient l'état de chaque compte, repère le risque tôt et prépare le plan, la revue ou le message ; contacter un client et tout geste commercial restent la décision du propriétaire."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "customer-success",
+    "onboarding",
+    "churn",
+    "renewal",
+    "health-score",
+    "accounts",
+    "retention"
+  ],
+  "categories": [
+    "work"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "success": "success"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "goals",
+      "voice"
+    ],
+    "blocks": [
+      {
+        "id": "accounts",
+        "scope": "chart",
+        "max": 1500,
+        "title": {
+          "en": "Customers and contracts",
+          "fr": "Clients et contrats"
+        },
+        "hint": {
+          "en": "What customers buy and on which terms (monthly, yearly, notice period), where usage and payments can be read, the accounts that matter most, and the commercial gestures the owner allows (discount ceiling, free months, extra training).",
+          "fr": "Ce que les clients achètent et à quelles conditions (mensuel, annuel, préavis), où lire l'usage et les paiements, les comptes qui comptent le plus, et les gestes commerciaux que le propriétaire permet (plafond de remise, mois offerts, formation en plus)."
+        },
+        "ask": {
+          "en": "What do customers sign for, how long, which accounts matter most, and which gestures may be offered to keep one?",
+          "fr": "Pour quoi les clients signent-ils, pour combien de temps, quels comptes comptent le plus, et quels gestes peuvent être proposés pour en garder un ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "onboarding-plan",
+        "fresh": "90d",
+        "title": {
+          "en": "Onboarding plan",
+          "fr": "Plan d'accueil d'un client"
+        }
+      },
+      {
+        "kind": "health-review",
+        "fresh": "35d",
+        "title": {
+          "en": "Customer health review",
+          "fr": "Revue de santé des clients"
+        }
+      },
+      {
+        "kind": "account-review",
+        "fresh": "100d",
+        "title": {
+          "en": "Account review",
+          "fr": "Revue de compte"
+        }
+      },
+      {
+        "kind": "save-plan",
+        "fresh": "30d",
+        "title": {
+          "en": "Churn risk and save plan",
+          "fr": "Risque de départ et plan de sauvetage"
+        }
+      },
+      {
+        "kind": "portfolio-note",
+        "fresh": "35d",
+        "title": {
+          "en": "Monthly portfolio note",
+          "fr": "Note mensuelle du portefeuille"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "why": {
+        "en": "Reads accounts, weighs signals and writes plans and messages a customer will read: a capable general model.",
+        "fr": "Lit les comptes, pèse les signaux et écrit des plans et des messages qu'un client lira : un modèle général capable."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "success",
+      "name": {
+        "en": "Theo",
+        "fr": "Theo"
+      },
+      "emoji": "🤝",
+      "summary": {
+        "en": "Keeps the picture of each customer account, scores its health, prepares onboarding plans, account reviews, save plans and renewals as files. Contacts no customer and grants no commercial gesture.",
+        "fr": "Tient l'état de chaque compte client, en mesure la santé, prépare plans d'accueil, revues de compte, plans de sauvetage et renouvellements en fichiers. Ne contacte aucun client et n'accorde aucun geste commercial."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "onboarding-plan",
+        "health-score",
+        "account-review",
+        "churn-save",
+        "renewal-prep",
+        "customer-feedback",
+        "portfolio-note"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "support"
+          },
+          {
+            "role": "sales"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "support"
+          },
+          {
+            "role": "sales"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "onboarding",
+            "title": {
+              "en": "Prepare a new customer's onboarding plan",
+              "fr": "Préparer le plan d'accueil d'un nouveau client"
+            },
+            "summary": {
+              "en": "The customer, what was sold, the goal the customer stated during the sale, the contacts on both sides and the start date.",
+              "fr": "Le client, ce qui a été vendu, l'objectif énoncé par le client pendant la vente, les contacts des deux côtés et la date de début."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "account-review",
+            "title": {
+              "en": "Prepare an account review",
+              "fr": "Préparer une revue de compte"
+            },
+            "summary": {
+              "en": "The customer, the date of the meeting, the figures available (usage, tickets, invoices) and what the customer wants from the meeting.",
+              "fr": "Le client, la date de la réunion, les chiffres disponibles (usage, tickets, factures) et ce que le client attend de la réunion."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "churn-risk",
+            "title": {
+              "en": "Assess a churn risk and draft a save plan",
+              "fr": "Évaluer un risque de départ et préparer un plan de sauvetage"
+            },
+            "summary": {
+              "en": "The customer, the signal that raised the alarm, the customer's own words if any, and the renewal date.",
+              "fr": "Le client, le signal qui a donné l'alerte, les mots du client s'il y en a, et la date de renouvellement."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "renewal",
+            "title": {
+              "en": "Prepare a renewal",
+              "fr": "Préparer un renouvellement"
+            },
+            "summary": {
+              "en": "The customer, the renewal date, the current contract and any change the owner considers.",
+              "fr": "Le client, la date de renouvellement, le contrat en cours et tout changement envisagé par le propriétaire."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "feedback",
+            "title": {
+              "en": "Read survey results or feedback",
+              "fr": "Lire des résultats d'enquête ou des retours"
+            },
+            "summary": {
+              "en": "The answers (scores and comments), the period, and the number of customers asked.",
+              "fr": "Les réponses (notes et commentaires), la période, et le nombre de clients interrogés."
+            },
+            "result": "note",
+            "timeout": "1h"
+          },
+          {
+            "name": "portfolio",
+            "title": {
+              "en": "Write the monthly portfolio note",
+              "fr": "Écrire la note mensuelle du portefeuille"
+            },
+            "summary": {
+              "en": "The month, the list of customers with revenue, the departures and the renewals of the month.",
+              "fr": "Le mois, la liste des clients avec leur chiffre d'affaires, les départs et les renouvellements du mois."
+            },
+            "result": "files",
+            "timeout": "1h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "onboarding-plan",
+      "path": "skills/onboarding-plan",
+      "title": {
+        "en": "An onboarding plan",
+        "fr": "Un plan d'accueil"
+      }
+    },
+    {
+      "slug": "health-score",
+      "path": "skills/health-score",
+      "title": {
+        "en": "The customer health score",
+        "fr": "Le score de santé client"
+      }
+    },
+    {
+      "slug": "account-review",
+      "path": "skills/account-review",
+      "title": {
+        "en": "An account review",
+        "fr": "Une revue de compte"
+      }
+    },
+    {
+      "slug": "churn-save",
+      "path": "skills/churn-save",
+      "title": {
+        "en": "A churn risk and its save plan",
+        "fr": "Un risque de départ et son plan de sauvetage"
+      }
+    },
+    {
+      "slug": "renewal-prep",
+      "path": "skills/renewal-prep",
+      "title": {
+        "en": "Preparing a renewal",
+        "fr": "Préparer un renouvellement"
+      }
+    },
+    {
+      "slug": "customer-feedback",
+      "path": "skills/customer-feedback",
+      "title": {
+        "en": "Feedback and testimonials",
+        "fr": "Retours et témoignages"
+      }
+    },
+    {
+      "slug": "portfolio-note",
+      "path": "skills/portfolio-note",
+      "title": {
+        "en": "The monthly portfolio note",
+        "fr": "La note mensuelle du portefeuille"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "success",
+      "do": "agent.create",
+      "args": {
+        "agent": "success"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "success"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "success"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "success"
+      }
+    ],
+    "alive": [
+      {
+        "id": "success-present",
+        "title": {
+          "en": "The agent Theo is there",
+          "fr": "L'agent Theo est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "success"
+        },
+        "every": "1h",
+        "part": "success"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "378c2f4feea5b5c3e77eabcdd318fa00b082b61a",
+    "sha256": "77c9f7d451a81ca0dd209852980e95814ae748e99e7bd8a890f2bea8aad51852"
+  }
+}

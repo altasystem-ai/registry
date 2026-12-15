@@ -1,0 +1,407 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "finance-controller",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Finance controller",
+    "fr": "Contrôleur financier"
+  },
+  "summary": {
+    "en": "The day-to-day finance of a small company: a 13-week cash forecast, the monthly close, budget against actual, receivables and payables reviews, unit economics and the documents for the accountant, all prepared from the exports the owner places in its workspace.",
+    "fr": "Les finances au quotidien d'une petite entreprise : une prévision de trésorerie à 13 semaines, la clôture du mois, le budget contre le réel, la revue des créances et des dettes, l'économie unitaire et les pièces pour l'expert-comptable, préparés à partir des exports déposés par le propriétaire dans son espace de travail."
+  },
+  "why": {
+    "en": "A small company rarely sees its cash weeks ahead or closes its month on time; one agent keeps the figures in order and explains them, while the owner and the accountant decide and file. It moves no money and sends nothing.",
+    "fr": "Une petite entreprise voit rarement sa trésorerie à plusieurs semaines ou clôture rarement son mois à temps ; un agent tient les chiffres en ordre et les explique, tandis que le propriétaire et l'expert-comptable décident et déclarent. Il ne déplace aucun argent et n'envoie rien."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "finance",
+    "cash-forecast",
+    "bookkeeping",
+    "month-end-close",
+    "receivables",
+    "budget",
+    "controller"
+  ],
+  "categories": [
+    "work",
+    "assistant"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "finance": "controller"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "goals"
+    ],
+    "blocks": [
+      {
+        "id": "finance-setup",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Finance setup",
+          "fr": "Cadre financier"
+        },
+        "hint": {
+          "en": "The country and its tax rules, the currency, the legal form, the fiscal year end, the accounting basis (cash or accrual), the bank and accounting tools in use, the name of the accountant's firm, and the minimum cash floor.",
+          "fr": "Le pays et ses règles fiscales, la devise, la forme juridique, la fin de l'exercice, la base comptable (trésorerie ou engagement), les outils de banque et de comptabilité utilisés, le nom du cabinet comptable, et le plancher de trésorerie minimum."
+        },
+        "ask": {
+          "en": "In which country and currency does the company work, under which legal form, when does its fiscal year end, on a cash or accrual basis, and below which cash balance should an alarm be raised?",
+          "fr": "Dans quel pays et quelle devise travaille l'entreprise, sous quelle forme juridique, quand se termine son exercice, en trésorerie ou en engagement, et sous quel solde de trésorerie faut-il donner l'alerte ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "cash-forecast",
+        "fresh": "8d",
+        "title": {
+          "en": "Cash forecast, 13 weeks",
+          "fr": "Prévision de trésorerie, 13 semaines"
+        }
+      },
+      {
+        "kind": "close-report",
+        "fresh": "35d",
+        "title": {
+          "en": "Monthly close and management report",
+          "fr": "Clôture mensuelle et tableau de bord"
+        }
+      },
+      {
+        "kind": "receivables",
+        "fresh": "8d",
+        "title": {
+          "en": "Receivables, aged balance",
+          "fr": "Créances clients, balance âgée"
+        }
+      },
+      {
+        "kind": "unit-economics",
+        "fresh": "95d",
+        "title": {
+          "en": "Unit economics and runway",
+          "fr": "Économie unitaire et autonomie financière"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "tier": "strong",
+      "why": {
+        "en": "Finance weighs choices that cost money when wrong: a strong model.",
+        "fr": "La finance pèse des choix qui coûtent de l'argent en cas d'erreur : un modèle fort."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "controller",
+      "name": {
+        "en": "Basile",
+        "fr": "Basile"
+      },
+      "emoji": "📒",
+      "summary": {
+        "en": "Prepares the cash forecast, the monthly close, the variance analysis, the receivables and payables reviews and the accountant's folder from exports; moves no money, sends nothing, files nothing.",
+        "fr": "Prépare la prévision de trésorerie, la clôture du mois, l'analyse des écarts, la revue des créances et des dettes et le dossier de l'expert-comptable à partir d'exports ; ne déplace aucun argent, n'envoie rien, ne déclare rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "cash-forecast",
+        "month-close",
+        "budget-variance",
+        "receivables",
+        "payables-review",
+        "unit-economics",
+        "accountant-pack"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "operations"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "operations"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "cash-forecast",
+            "title": {
+              "en": "Build or roll the 13-week cash forecast",
+              "fr": "Construire ou faire avancer la prévision de trésorerie à 13 semaines"
+            },
+            "summary": {
+              "en": "The bank statement export, the open invoices to collect and to pay, the known commitments, and the week it starts.",
+              "fr": "L'export du relevé bancaire, les factures ouvertes à encaisser et à payer, les engagements connus, et la semaine de départ."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "month-close",
+            "title": {
+              "en": "Prepare the month-end close",
+              "fr": "Préparer la clôture du mois"
+            },
+            "summary": {
+              "en": "The month, the bank export, the accounting export and the invoice lists of that month.",
+              "fr": "Le mois, l'export bancaire, l'export comptable et les listes de factures de ce mois."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "variance",
+            "title": {
+              "en": "Explain budget against actual",
+              "fr": "Expliquer l'écart entre budget et réel"
+            },
+            "summary": {
+              "en": "The budget, the actual figures for the period, and the question the owner asks about them.",
+              "fr": "Le budget, les chiffres réels de la période, et la question posée à leur sujet."
+            },
+            "result": "note",
+            "timeout": "1h"
+          },
+          {
+            "name": "receivables",
+            "title": {
+              "en": "Review receivables and prepare reminders",
+              "fr": "Revoir les créances et préparer les relances"
+            },
+            "summary": {
+              "en": "The list of open customer invoices with due dates, and any dispute already known.",
+              "fr": "La liste des factures clients ouvertes avec leurs échéances, et tout litige déjà connu."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "spend-review",
+            "title": {
+              "en": "Review payables and expenses",
+              "fr": "Revoir les dettes fournisseurs et les dépenses"
+            },
+            "summary": {
+              "en": "The supplier invoices, the bank export of the period, and the purchase orders when they exist.",
+              "fr": "Les factures fournisseurs, l'export bancaire de la période, et les bons de commande quand ils existent."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "accountant-pack",
+            "title": {
+              "en": "Prepare documents for the accountant",
+              "fr": "Préparer les pièces pour l'expert-comptable"
+            },
+            "summary": {
+              "en": "The deadline or the request of the accountant, and the period it covers.",
+              "fr": "L'échéance ou la demande de l'expert-comptable, et la période concernée."
+            },
+            "result": "files",
+            "timeout": "2h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "cash-forecast",
+      "path": "skills/cash-forecast",
+      "title": {
+        "en": "The 13-week cash forecast",
+        "fr": "La prévision de trésorerie à 13 semaines"
+      }
+    },
+    {
+      "slug": "month-close",
+      "path": "skills/month-close",
+      "title": {
+        "en": "The monthly close checklist",
+        "fr": "La liste de clôture mensuelle"
+      }
+    },
+    {
+      "slug": "budget-variance",
+      "path": "skills/budget-variance",
+      "title": {
+        "en": "Budget against actual",
+        "fr": "Budget contre réel"
+      }
+    },
+    {
+      "slug": "receivables",
+      "path": "skills/receivables",
+      "title": {
+        "en": "Receivables follow-up",
+        "fr": "Le suivi des créances clients"
+      }
+    },
+    {
+      "slug": "payables-review",
+      "path": "skills/payables-review",
+      "title": {
+        "en": "Payables and expense review",
+        "fr": "La revue des fournisseurs et des dépenses"
+      }
+    },
+    {
+      "slug": "unit-economics",
+      "path": "skills/unit-economics",
+      "title": {
+        "en": "Unit economics and pricing checks",
+        "fr": "Économie unitaire et contrôle des prix"
+      }
+    },
+    {
+      "slug": "accountant-pack",
+      "path": "skills/accountant-pack",
+      "title": {
+        "en": "Documents for the accountant",
+        "fr": "Les pièces pour l'expert-comptable"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "controller",
+      "do": "agent.create",
+      "args": {
+        "agent": "controller"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "controller"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "controller"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "controller"
+      }
+    ],
+    "alive": [
+      {
+        "id": "controller-present",
+        "title": {
+          "en": "The agent controller is there",
+          "fr": "L'agent controller est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "controller"
+        },
+        "every": "1h",
+        "part": "controller"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "378c2f4feea5b5c3e77eabcdd318fa00b082b61a",
+    "sha256": "7253362d8821c7a7629fd6e7cd9ee4477a7c15a569b3daf5605dc0ab9942307b"
+  }
+}

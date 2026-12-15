@@ -1,0 +1,422 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "data-analyst",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Data analyst",
+    "fr": "Analyste de données"
+  },
+  "summary": {
+    "en": "The data analyst of a small company: reads the exports put in its workspace, checks their quality, answers questions with figures computed from those files, keeps the metric dictionary and writes the weekly numbers note and ready-to-run queries.",
+    "fr": "L'analyste de données d'une petite entreprise : lit les exports déposés dans son espace de travail, vérifie leur qualité, répond aux questions avec des chiffres calculés à partir de ces fichiers, tient le dictionnaire des indicateurs et rédige la note hebdomadaire des chiffres et des requêtes prêtes à lancer."
+  },
+  "why": {
+    "en": "A small company has exports and questions but rarely an analyst: one agent frames each question, checks the data before trusting it, gives a single definition to each metric and writes queries a person runs, with no access to any database.",
+    "fr": "Une petite entreprise a des exports et des questions mais rarement un analyste : un seul agent cadre chaque question, vérifie les données avant de s'y fier, donne une seule définition à chaque indicateur et écrit les requêtes qu'une personne lance, sans accès à aucune base de données."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "data",
+    "analytics",
+    "metrics",
+    "sql",
+    "kpi",
+    "cohorts",
+    "experiments"
+  ],
+  "categories": [
+    "work",
+    "research"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "data": "analyst"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "goals"
+    ],
+    "blocks": [
+      {
+        "id": "data-sources",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Data sources and conventions",
+          "fr": "Sources de données et conventions"
+        },
+        "hint": {
+          "en": "The tools the data comes from (billing, product, CRM, spreadsheet), the database and its SQL dialect when there is one, the reference time zone, the currency, when a week starts, and who can run a query or produce an export.",
+          "fr": "Les outils d'où viennent les données (facturation, produit, CRM, tableur), la base de données et son dialecte SQL s'il y en a une, le fuseau horaire de référence, la devise, le jour où commence une semaine, et qui peut lancer une requête ou produire un export."
+        },
+        "ask": {
+          "en": "Where does the company's data live, in which SQL dialect or spreadsheet, in which time zone and currency, and who can run a query or produce an export?",
+          "fr": "Où vivent les données de l'entreprise, dans quel dialecte SQL ou quel tableur, dans quel fuseau horaire et quelle devise, et qui peut lancer une requête ou produire un export ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "metrics",
+        "fresh": "90d",
+        "title": {
+          "en": "Metric dictionary",
+          "fr": "Dictionnaire des indicateurs"
+        }
+      },
+      {
+        "kind": "analysis",
+        "fresh": "60d",
+        "title": {
+          "en": "Analysis",
+          "fr": "Analyse"
+        }
+      },
+      {
+        "kind": "weekly-numbers",
+        "fresh": "8d",
+        "title": {
+          "en": "The numbers of the week",
+          "fr": "Les chiffres de la semaine"
+        }
+      },
+      {
+        "kind": "experiment-readout",
+        "fresh": "120d",
+        "title": {
+          "en": "Experiment readout",
+          "fr": "Lecture d'une expérience"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "why": {
+        "en": "The analyst reasons on tables, definitions and statistics, and must not invent a figure: a model good at careful reasoning.",
+        "fr": "L'analyste raisonne sur des tableaux, des définitions et des statistiques, et ne doit inventer aucun chiffre : un modèle doué pour le raisonnement rigoureux."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "analyst",
+      "name": {
+        "en": "Anouk",
+        "fr": "Anouk"
+      },
+      "emoji": "📊",
+      "summary": {
+        "en": "Reads exports, checks their quality, computes and explains figures, keeps the metric dictionary, writes queries and formulas for a person to run. Runs nothing on a database.",
+        "fr": "Lit les exports, vérifie leur qualité, calcule et explique les chiffres, tient le dictionnaire des indicateurs, écrit des requêtes et des formules qu'une personne lance. Ne lance rien sur une base de données."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "analysis-brief",
+        "metric-dictionary",
+        "data-quality",
+        "exploratory-analysis",
+        "cohort-funnel",
+        "experiment-readout",
+        "sql-query",
+        "analysis-report"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "product"
+          },
+          {
+            "role": "finance"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "product"
+          },
+          {
+            "role": "finance"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "analysis",
+            "title": {
+              "en": "Answer a question with the data",
+              "fr": "Répondre à une question avec les données"
+            },
+            "summary": {
+              "en": "The question, the decision it serves, the exports that hold the data, and the date it is wanted by.",
+              "fr": "La question, la décision qu'elle éclaire, les exports qui tiennent les données, et la date voulue."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "metric",
+            "title": {
+              "en": "Define a metric",
+              "fr": "Définir un indicateur"
+            },
+            "summary": {
+              "en": "The name of the metric, how it is used today, the source it comes from, and who owns it.",
+              "fr": "Le nom de l'indicateur, son usage actuel, la source d'où il vient, et qui en est responsable."
+            },
+            "result": "note",
+            "timeout": "1h"
+          },
+          {
+            "name": "data-check",
+            "title": {
+              "en": "Check the quality of an export",
+              "fr": "Vérifier la qualité d'un export"
+            },
+            "summary": {
+              "en": "The file in the workspace, what one row stands for, and what the export will be used for.",
+              "fr": "Le fichier dans l'espace de travail, ce que représente une ligne, et l'usage prévu de l'export."
+            },
+            "result": "note",
+            "timeout": "1h"
+          },
+          {
+            "name": "sql",
+            "title": {
+              "en": "Write a query to run",
+              "fr": "Écrire une requête à lancer"
+            },
+            "summary": {
+              "en": "What the query must return, the tables and their columns, and the SQL dialect or the spreadsheet tool.",
+              "fr": "Ce que la requête doit rendre, les tables et leurs colonnes, et le dialecte SQL ou le tableur."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "experiment",
+            "title": {
+              "en": "Plan or read an experiment",
+              "fr": "Préparer ou lire une expérience"
+            },
+            "summary": {
+              "en": "The change tested, the hypothesis, the success metric, and the export of the results when the test is over.",
+              "fr": "Le changement testé, l'hypothèse, l'indicateur de succès, et l'export des résultats une fois le test terminé."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "weekly",
+            "title": {
+              "en": "Write the weekly numbers note",
+              "fr": "Rédiger la note hebdomadaire des chiffres"
+            },
+            "summary": {
+              "en": "The exports of the week just ended, and any event of the week that may explain a change.",
+              "fr": "Les exports de la semaine écoulée, et tout événement de la semaine qui peut expliquer un écart."
+            },
+            "result": "note",
+            "timeout": "1h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "analysis-brief",
+      "path": "skills/analysis-brief",
+      "title": {
+        "en": "Framing an analysis question",
+        "fr": "Cadrer une question d'analyse"
+      }
+    },
+    {
+      "slug": "metric-dictionary",
+      "path": "skills/metric-dictionary",
+      "title": {
+        "en": "The metric dictionary and the metric tree",
+        "fr": "Le dictionnaire et l'arbre des indicateurs"
+      }
+    },
+    {
+      "slug": "data-quality",
+      "path": "skills/data-quality",
+      "title": {
+        "en": "Checking the quality of an export",
+        "fr": "Vérifier la qualité d'un export"
+      }
+    },
+    {
+      "slug": "exploratory-analysis",
+      "path": "skills/exploratory-analysis",
+      "title": {
+        "en": "Exploring an export",
+        "fr": "Explorer un export"
+      }
+    },
+    {
+      "slug": "cohort-funnel",
+      "path": "skills/cohort-funnel",
+      "title": {
+        "en": "Cohorts, funnels and retention",
+        "fr": "Cohortes, entonnoirs et rétention"
+      }
+    },
+    {
+      "slug": "experiment-readout",
+      "path": "skills/experiment-readout",
+      "title": {
+        "en": "Planning and reading an experiment",
+        "fr": "Préparer et lire une expérience"
+      }
+    },
+    {
+      "slug": "sql-query",
+      "path": "skills/sql-query",
+      "title": {
+        "en": "A query for a person to run",
+        "fr": "Une requête à faire lancer"
+      }
+    },
+    {
+      "slug": "analysis-report",
+      "path": "skills/analysis-report",
+      "title": {
+        "en": "The report and the weekly numbers note",
+        "fr": "Le rapport et la note hebdomadaire des chiffres"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "analyst",
+      "do": "agent.create",
+      "args": {
+        "agent": "analyst"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "analyst"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "analyst"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "analyst"
+      }
+    ],
+    "alive": [
+      {
+        "id": "analyst-present",
+        "title": {
+          "en": "The agent analyst is there",
+          "fr": "L'agent analyst est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "analyst"
+        },
+        "every": "1h",
+        "part": "analyst"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "378c2f4feea5b5c3e77eabcdd318fa00b082b61a",
+    "sha256": "9aaacf0ff724dcf2effcb2565f089bc68aa48ff2f060d51d5acda08ebc1efa4b"
+  }
+}

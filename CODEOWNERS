@@ -16,3 +16,18 @@
 # One line per chart, added by a moderator after the chart's first merge: its publisher is asked to review any change
 # someone else proposes to it, and a moderator approves the publisher's own pull requests (nobody approves their own).
 /charts/note-keeper/      @example-publisher @altasystem-ai/maintainers
+/charts/account-executive/     @altais @altasystem-ai/maintainers
+/charts/customer-success/      @altais @altasystem-ai/maintainers
+/charts/customer-support/      @altais @altasystem-ai/maintainers
+/charts/data-analyst/          @altais @altasystem-ai/maintainers
+/charts/executive-assistant/   @altais @altasystem-ai/maintainers
+/charts/finance-controller/    @altais @altasystem-ai/maintainers
+/charts/legal-counsel/         @altais @altasystem-ai/maintainers
+/charts/operations-manager/    @altais @altasystem-ai/maintainers
+/charts/people-partner/        @altais @altasystem-ai/maintainers
+/charts/product-designer/      @altais @altasystem-ai/maintainers
+/charts/product-manager/       @altais @altasystem-ai/maintainers
+/charts/qa-lead/               @altais @altasystem-ai/maintainers
+/charts/recruiter/             @altais @altasystem-ai/maintainers
+/charts/sales-prospector/      @altais @altasystem-ai/maintainers
+/charts/video-scriptwriter/    @altais @altasystem-ai/maintainers

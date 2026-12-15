@@ -1,0 +1,432 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "account-executive",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Account executive",
+    "fr": "Chargé d'affaires"
+  },
+  "summary": {
+    "en": "The sales rep of a space: prepares each meeting, qualifies each deal, writes the follow-ups and the proposals, keeps the pipeline and the weekly forecast. Sends nothing and signs nothing.",
+    "fr": "Le commercial d'un espace : prépare chaque entretien, qualifie chaque affaire, rédige les relances et les propositions, tient le pipeline et la prévision de la semaine. N'envoie rien et ne signe rien."
+  },
+  "why": {
+    "en": "A small company loses deals to forgotten follow-ups, vague next steps and discounts given too early; one agent keeps every deal written down, with its next action and its date, and prepares each message and each proposal for the owner to send.",
+    "fr": "Une petite entreprise perd des affaires par des relances oubliées, des prochaines étapes floues et des remises accordées trop tôt ; un agent garde chaque affaire par écrit, avec sa prochaine action et sa date, et prépare chaque message et chaque proposition que le propriétaire envoie."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "sales",
+    "deals",
+    "pipeline",
+    "proposal",
+    "forecast",
+    "negotiation"
+  ],
+  "categories": [
+    "work",
+    "writing"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "sales": "seller"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "positioning",
+      "goals",
+      "voice",
+      "material"
+    ],
+    "blocks": [
+      {
+        "id": "deal-rules",
+        "scope": "chart",
+        "max": 1500,
+        "title": {
+          "en": "Deal rules",
+          "fr": "Règles des affaires"
+        },
+        "hint": {
+          "en": "The standard terms (payment, duration, notice), the currency, what may be traded in a negotiation (term, volume, payment in advance, a reference), the lowest price accepted, and the sales target for the quarter.",
+          "fr": "Les conditions habituelles (paiement, durée, préavis), la devise, ce qui peut s'échanger dans une négociation (durée, volume, paiement d'avance, une référence client), le prix plancher accepté, et l'objectif de ventes du trimestre."
+        },
+        "ask": {
+          "en": "What are the usual terms of a sale, what may be given in exchange for what, what is the lowest acceptable price, and what is the sales target this quarter?",
+          "fr": "Quelles sont les conditions habituelles d'une vente, que peut-on accorder en échange de quoi, quel est le prix plancher, et quel est l'objectif de ventes de ce trimestre ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "deal-brief",
+        "fresh": "30d",
+        "title": {
+          "en": "Deal brief",
+          "fr": "Fiche d'affaire"
+        }
+      },
+      {
+        "kind": "proposal",
+        "fresh": "60d",
+        "title": {
+          "en": "Proposal",
+          "fr": "Proposition commerciale"
+        }
+      },
+      {
+        "kind": "forecast",
+        "fresh": "8d",
+        "title": {
+          "en": "Sales forecast of the week",
+          "fr": "Prévision des ventes de la semaine"
+        }
+      },
+      {
+        "kind": "win-loss",
+        "fresh": "180d",
+        "title": {
+          "en": "Win or loss review",
+          "fr": "Bilan d'affaire gagnée ou perdue"
+        }
+      },
+      {
+        "kind": "handover",
+        "fresh": "90d",
+        "title": {
+          "en": "Customer handover",
+          "fr": "Passation d'un client"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "why": {
+        "en": "The account executive reads meeting notes, weighs a deal's risks and writes proposals and follow-ups in the owner's voice.",
+        "fr": "Le chargé d'affaires lit des notes d'entretien, pèse les risques d'une affaire et rédige propositions et relances dans le style du propriétaire."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "seller",
+      "name": {
+        "en": "Hugo",
+        "fr": "Hugo"
+      },
+      "emoji": "🤝",
+      "summary": {
+        "en": "Runs the deals of the space from first meeting to signature as files: meeting preparation, qualification, follow-ups, proposals, the pipeline and the forecast. Every message and every price outside the offer goes to the lead for the owner.",
+        "fr": "Mène les affaires de l'espace du premier entretien à la signature, sous forme de fichiers : préparation des entretien, qualification, relances, propositions, pipeline et prévision. Chaque message et chaque prix hors de l'offre passent par le responsable, pour le propriétaire."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "discovery-prep",
+        "deal-qualify",
+        "meeting-follow-up",
+        "proposal",
+        "negotiation",
+        "pipeline",
+        "forecast",
+        "win-loss"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "prospector"
+          },
+          {
+            "role": "success"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "prospector"
+          },
+          {
+            "role": "success"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "call-prep",
+            "title": {
+              "en": "Prepare a sales meeting",
+              "fr": "Préparer un entretien commercial"
+            },
+            "summary": {
+              "en": "The company and the person met, the date, how the lead came in, and what is already known of the need.",
+              "fr": "L'entreprise et la personne rencontrées, la date, l'origine du contact, et ce que l'on sait déjà du besoin."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "follow-up",
+            "title": {
+              "en": "Turn meeting notes into a follow-up",
+              "fr": "Transformer des notes d'entretien en relance"
+            },
+            "summary": {
+              "en": "The deal, the notes of the meeting as taken, and who was there.",
+              "fr": "L'affaire, les notes du entretien telles quelles, et les personnes présentes."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "proposal",
+            "title": {
+              "en": "Write a proposal or a quote",
+              "fr": "Rédiger une proposition ou un devis"
+            },
+            "summary": {
+              "en": "The deal, what the customer asked for, the budget heard, and the date the proposal is due.",
+              "fr": "L'affaire, la demande du client, le budget entendu, et la date attendue pour la proposition."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "objection",
+            "title": {
+              "en": "Prepare an answer to an objection",
+              "fr": "Préparer une réponse à une objection"
+            },
+            "summary": {
+              "en": "The deal, the objection or the request in the customer's own words, and what is at stake.",
+              "fr": "L'affaire, l'objection ou la demande dans les mots du client, et l'enjeu."
+            },
+            "result": "note",
+            "timeout": "1h"
+          },
+          {
+            "name": "forecast",
+            "title": {
+              "en": "Review the pipeline and the forecast",
+              "fr": "Revoir le pipeline et la prévision"
+            },
+            "summary": {
+              "en": "The period to cover and any deal news not yet written down.",
+              "fr": "La période à couvrir et les nouvelles des affaires pas encore notées."
+            },
+            "result": "note",
+            "timeout": "1h"
+          },
+          {
+            "name": "deal-close",
+            "title": {
+              "en": "Close a deal, won or lost",
+              "fr": "Clore une affaire, gagnée ou perdue"
+            },
+            "summary": {
+              "en": "The deal, the outcome, and the reason given by the customer.",
+              "fr": "L'affaire, l'issue, et la raison donnée par le client."
+            },
+            "result": "files",
+            "timeout": "1h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "discovery-prep",
+      "path": "skills/discovery-prep",
+      "title": {
+        "en": "Preparing a discovery meeting",
+        "fr": "Préparer un entretien de découverte"
+      }
+    },
+    {
+      "slug": "deal-qualify",
+      "path": "skills/deal-qualify",
+      "title": {
+        "en": "Qualifying a deal",
+        "fr": "Qualifier une affaire"
+      }
+    },
+    {
+      "slug": "meeting-follow-up",
+      "path": "skills/meeting-follow-up",
+      "title": {
+        "en": "From meeting notes to a follow-up",
+        "fr": "Des notes d'entretien à la relance"
+      }
+    },
+    {
+      "slug": "proposal",
+      "path": "skills/proposal",
+      "title": {
+        "en": "A proposal or a quote",
+        "fr": "Une proposition ou un devis"
+      }
+    },
+    {
+      "slug": "negotiation",
+      "path": "skills/negotiation",
+      "title": {
+        "en": "Objections and negotiation",
+        "fr": "Objections et négociation"
+      }
+    },
+    {
+      "slug": "pipeline",
+      "path": "skills/pipeline",
+      "title": {
+        "en": "Keeping the pipeline",
+        "fr": "Tenir le pipeline"
+      }
+    },
+    {
+      "slug": "forecast",
+      "path": "skills/forecast",
+      "title": {
+        "en": "The weekly forecast and pipeline review",
+        "fr": "La prévision et la revue du pipeline de la semaine"
+      }
+    },
+    {
+      "slug": "win-loss",
+      "path": "skills/win-loss",
+      "title": {
+        "en": "Win or loss review and handover",
+        "fr": "Bilan d'affaire et passation"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "seller",
+      "do": "agent.create",
+      "args": {
+        "agent": "seller"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "seller"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "seller"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "seller"
+      }
+    ],
+    "alive": [
+      {
+        "id": "seller-present",
+        "title": {
+          "en": "The agent seller is there",
+          "fr": "L'agent seller est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "seller"
+        },
+        "every": "1h",
+        "part": "seller"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "378c2f4feea5b5c3e77eabcdd318fa00b082b61a",
+    "sha256": "3432a9841af6566f24608c328802376f265afc3a8d8c5c754cbae09878efeb5f"
+  }
+}
