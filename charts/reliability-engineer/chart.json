@@ -1,0 +1,432 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "reliability-engineer",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Reliability engineer",
+    "fr": "Ingénieur fiabilité"
+  },
+  "summary": {
+    "en": "The reliability and operations of a small company's software in production: service level objectives, alerting and runbooks, incident handling and blameless reviews, launch readiness, backup and recovery plans, the cloud cost review and the monthly reliability note, all written from the exports and notes placed in its workspace.",
+    "fr": "La fiabilité et l'exploitation des logiciels d'une petite entreprise en production : objectifs de niveau de service, alertes et procédures d'intervention, gestion des incidents et revues sans recherche de coupable, préparation des lancements, plans de sauvegarde et de reprise, revue des coûts du cloud et note de fiabilité du mois, le tout écrit à partir des exports et des notes déposés dans son espace de travail."
+  },
+  "why": {
+    "en": "A small company runs its software in production without an operations team: one agent turns architecture notes, monitoring exports and incident timelines into written objectives, runbooks, reviews and plans. It runs nothing and changes no system: each change becomes a request for the project's team, through the CTO.",
+    "fr": "Une petite entreprise fait tourner ses logiciels en production sans équipe d'exploitation : un agent transforme les notes d'architecture, les exports de supervision et les chronologies d'incident en objectifs, procédures, revues et plans écrits. Il n'exécute rien et ne modifie aucun système : chaque changement devient une demande pour l'équipe du projet, par le CTO."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "reliability",
+    "sre",
+    "devops",
+    "incidents",
+    "monitoring",
+    "slo",
+    "runbooks",
+    "cloud-costs"
+  ],
+  "categories": [
+    "work",
+    "developer"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "reliability": "reliability"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "goals"
+    ],
+    "blocks": [
+      {
+        "id": "production-setup",
+        "scope": "chart",
+        "max": 1500,
+        "title": {
+          "en": "Production setup",
+          "fr": "Environnement de production"
+        },
+        "hint": {
+          "en": "The services in production and the user journeys that matter most, where they are hosted, the monitoring and alerting tools in use, who is on call and when, how often changes ship, where backups are kept, and the monthly cloud budget with its currency.",
+          "fr": "Les services en production et les parcours utilisateur qui comptent le plus, leur hébergement, les outils de supervision et d'alerte utilisés, qui est d'astreinte et quand, le rythme des mises en production, l'emplacement des sauvegardes, et le budget mensuel du cloud avec sa devise."
+        },
+        "ask": {
+          "en": "Which services run in production and which user journeys must not fail, where are they hosted, who answers an alert at night, and what does the cloud cost each month?",
+          "fr": "Quels services tournent en production et quels parcours utilisateur ne doivent pas échouer, où sont-ils hébergés, qui répond à une alerte la nuit, et combien coûte le cloud chaque mois ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "service-objectives",
+        "fresh": "95d",
+        "title": {
+          "en": "Service level objectives and error budget policy",
+          "fr": "Objectifs de niveau de service et politique de budget d'erreur"
+        }
+      },
+      {
+        "kind": "incident-review",
+        "title": {
+          "en": "Post-incident review",
+          "fr": "Revue après incident"
+        }
+      },
+      {
+        "kind": "readiness-review",
+        "fresh": "60d",
+        "title": {
+          "en": "Production readiness review",
+          "fr": "Revue de préparation à la production"
+        }
+      },
+      {
+        "kind": "recovery-plan",
+        "fresh": "185d",
+        "title": {
+          "en": "Backup and disaster recovery plan",
+          "fr": "Plan de sauvegarde et de reprise après sinistre"
+        }
+      },
+      {
+        "kind": "reliability-note",
+        "fresh": "35d",
+        "title": {
+          "en": "Monthly reliability note",
+          "fr": "Note de fiabilité du mois"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "why": {
+        "en": "The reliability engineer reads exports and timelines closely and writes precise objectives, runbooks and reviews: a capable general model.",
+        "fr": "L'ingénieur fiabilité lit de près exports et chronologies et écrit des objectifs, des procédures et des revues précis : un modèle général capable."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "reliability",
+      "name": {
+        "en": "Oscar",
+        "fr": "Oscar"
+      },
+      "emoji": "🛟",
+      "summary": {
+        "en": "Writes the service level objectives, the alerting design, the runbooks, the incident reviews, the readiness reviews, the recovery plans and the cost review of the space's software, from what it is given. Runs nothing and changes no system.",
+        "fr": "Écrit les objectifs de niveau de service, la conception des alertes, les procédures d'intervention, les revues d'incident, les revues de préparation, les plans de reprise et la revue des coûts des logiciels de l'espace, à partir de ce qui lui est confié. N'exécute rien et ne modifie aucun système."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "project.list",
+            "project.read",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "service-objectives",
+        "alerting",
+        "runbook",
+        "incident",
+        "launch-readiness",
+        "disaster-recovery",
+        "cost-review",
+        "reliability-note"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "cto"
+          },
+          {
+            "role": "qa"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "cto"
+          },
+          {
+            "role": "qa"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "objectives",
+            "title": {
+              "en": "Set the service level objectives of a service",
+              "fr": "Fixer les objectifs de niveau de service d'un service"
+            },
+            "summary": {
+              "en": "The service, its main user journeys, a monitoring export of the last 30 days, and what the business promises its customers.",
+              "fr": "Le service, ses principaux parcours utilisateur, un export de supervision des 30 derniers jours, et ce que l'activité promet à ses clients."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "runbook",
+            "title": {
+              "en": "Write a runbook or review the alerts",
+              "fr": "Écrire une procédure d'intervention ou revoir les alertes"
+            },
+            "summary": {
+              "en": "The alert or the situation, the architecture notes of the service, and the list of alerts that fired over the last weeks.",
+              "fr": "L'alerte ou la situation, les notes d'architecture du service, et la liste des alertes déclenchées ces dernières semaines."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "incident-review",
+            "title": {
+              "en": "Write the review of an incident",
+              "fr": "Écrire la revue d'un incident"
+            },
+            "summary": {
+              "en": "The timeline, the messages and graphs exported during the incident, and who took part.",
+              "fr": "La chronologie, les messages et graphiques exportés pendant l'incident, et les personnes qui y ont pris part."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "readiness",
+            "title": {
+              "en": "Review a launch or a change for production",
+              "fr": "Revoir un lancement ou un changement avant la production"
+            },
+            "summary": {
+              "en": "What ships, its architecture and dependencies, the expected load, the planned date and the rollback plan if one exists.",
+              "fr": "Ce qui part en production, son architecture et ses dépendances, la charge attendue, la date prévue et le plan de retour arrière s'il existe."
+            },
+            "result": "note",
+            "timeout": "2h"
+          },
+          {
+            "name": "cost-review",
+            "title": {
+              "en": "Review the cloud costs",
+              "fr": "Revoir les coûts du cloud"
+            },
+            "summary": {
+              "en": "The cost export of the last three months by service and resource, the number of customers or requests, and the budget.",
+              "fr": "L'export des coûts des trois derniers mois par service et ressource, le nombre de clients ou de requêtes, et le budget."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "monthly-note",
+            "title": {
+              "en": "Write the monthly reliability note",
+              "fr": "Écrire la note de fiabilité du mois"
+            },
+            "summary": {
+              "en": "The month, the objectives report, the incidents, the deployments and the cost export of the month.",
+              "fr": "Le mois, le relevé des objectifs, les incidents, les mises en production et l'export des coûts du mois."
+            },
+            "result": "note",
+            "timeout": "1h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "service-objectives",
+      "path": "skills/service-objectives",
+      "title": {
+        "en": "Service level objectives and error budgets",
+        "fr": "Objectifs de niveau de service et budgets d'erreur"
+      }
+    },
+    {
+      "slug": "alerting",
+      "path": "skills/alerting",
+      "title": {
+        "en": "Monitoring and alerting design",
+        "fr": "Conception de la supervision et des alertes"
+      }
+    },
+    {
+      "slug": "runbook",
+      "path": "skills/runbook",
+      "title": {
+        "en": "Writing a runbook",
+        "fr": "Écrire une procédure d'intervention"
+      }
+    },
+    {
+      "slug": "incident",
+      "path": "skills/incident",
+      "title": {
+        "en": "Incident handling and the blameless review",
+        "fr": "Gestion d'incident et revue sans recherche de coupable"
+      }
+    },
+    {
+      "slug": "launch-readiness",
+      "path": "skills/launch-readiness",
+      "title": {
+        "en": "Production readiness and safe releases",
+        "fr": "Préparation à la production et mises en production sûres"
+      }
+    },
+    {
+      "slug": "disaster-recovery",
+      "path": "skills/disaster-recovery",
+      "title": {
+        "en": "Backup and disaster recovery plan",
+        "fr": "Plan de sauvegarde et de reprise après sinistre"
+      }
+    },
+    {
+      "slug": "cost-review",
+      "path": "skills/cost-review",
+      "title": {
+        "en": "The cloud cost review",
+        "fr": "La revue des coûts du cloud"
+      }
+    },
+    {
+      "slug": "reliability-note",
+      "path": "skills/reliability-note",
+      "title": {
+        "en": "Delivery measures and the monthly note",
+        "fr": "Indicateurs de livraison et note du mois"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "reliability",
+      "do": "agent.create",
+      "args": {
+        "agent": "reliability"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "reliability"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "reliability"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "reliability"
+      }
+    ],
+    "alive": [
+      {
+        "id": "reliability-present",
+        "title": {
+          "en": "The agent reliability is there",
+          "fr": "L'agent reliability est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "reliability"
+        },
+        "every": "1h",
+        "part": "reliability"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "820e549f82cffd4a0d563005f98887cfedafc3b1",
+    "sha256": "89c522a6bc9f7daac94f9957eecee8e93aebc152d30b645ee78e0ad280d54782"
+  }
+}
