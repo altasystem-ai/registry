@@ -15,5 +15,4 @@
 
 # One line per chart, added by a moderator after the chart's first merge: its publisher is asked to review any change
 # someone else proposes to it, and a moderator approves the publisher's own pull requests (nobody approves their own).
-/charts/evening-walk/     @example-publisher @altasystem-ai/maintainers
 /charts/note-keeper/      @example-publisher @altasystem-ai/maintainers
