@@ -21,6 +21,8 @@
 //   pr.version            a chart whose files changed but whose version did not move up
 //   pr.shareable          an agent, team, module, package or skill chart that is not "privacy": "shareable"
 //   pr.origin             a chart whose origin is not community, or that says it is verified
+//   pr.bundle-member      a bundle (a pack, "kind": "bundle") whose member is not a chart of this repository, is
+//                         withdrawn, is another bundle, or has no version in the range the bundle gives
 // Moderators (the logins on CODEOWNERS' /publishers/ line, and --moderators) may change the repository's own files
 // and act for a publisher; nobody may touch what CI generates.
 //
@@ -93,6 +95,25 @@ const logins = (owners) => owners.filter((o) => !o.includes("/"));
 export function publisherOf(chart) {
   if (typeof chart?.publisher?.id === "string") return chart.publisher.id;
   return String(chart?.author ?? "").toLowerCase().replace(/[^a-z0-9-]+/g, "-").replace(/^-+|-+$/g, "");
+}
+
+/**
+ * Is a version in a range of alta.chart/0.1 §7: comparators separated by a space, all of which hold (`>=`, `>`, `<=`,
+ * `<`, `=`, `^x.y.z` same major, `~x.y.z` same minor).
+ */
+export function inRange(v, range) {
+  return String(range).trim().split(/\s+/).every((c) => {
+    const m = /^(\^|~|>=|<=|>|<|=)?(.+)$/.exec(c);
+    if (!m) return false;
+    const [op = "=", w] = [m[1], m[2]];
+    const d = compareVersions(v, w), [maj, min] = String(w).split(".").map(Number), [vmaj, vmin] = String(v).split(".").map(Number);
+    switch (op ?? "=") {
+      case "^": return d >= 0 && (maj === 0 ? vmaj === 0 && vmin === min : vmaj === maj);
+      case "~": return d >= 0 && vmaj === maj && vmin === min;
+      case ">=": return d >= 0; case ">": return d > 0; case "<=": return d <= 0; case "<": return d < 0;
+      default: return d === 0;
+    }
+  });
 }
 
 /** Semver order: <0, 0, >0. Pre-releases sort before their release. */
@@ -200,6 +221,15 @@ export function checkPr({ base, head, author, checkouts, baseCheckouts, moderato
     }
     if (PRIVACY_KINDS.includes(chart.kind) && chart.privacy !== "shareable") say(where, "pr.shareable", `a ${chart.kind} chart in a public repository says "privacy": "shareable", so that the privacy rules run on it`);
     if (chart.origin !== "community" || chart.verified === true) say(where, "pr.origin", `a chart here says "origin": "community" and never "verified": true (the badge comes from the review)`);
+    if (chart.kind === "bundle") for (const m of Array.isArray(chart.requires?.charts) ? chart.requires.charts : []) {
+      const mid = String(m?.id ?? "");
+      const mc = readJson(join(head, "charts", mid, "chart.json")) ?? (checkouts && existsSync(join(head, "sources", `${mid}.json`)) ? readJson(join(checkouts, mid, "chart.json")) : undefined);
+      const listed = mc || existsSync(join(head, "sources", `${mid}.json`));
+      if (!listed) say(where, "pr.bundle-member", `${mid} is not a chart of this repository: a bundle lists published charts only`);
+      else if (Object.entries(baseModeration).some(([k, v]) => k.split("@")[0] === mid && v?.status === "withdrawn")) say(where, "pr.bundle-member", `${mid} was withdrawn`);
+      else if (mc?.kind === "bundle") say(where, "pr.bundle-member", `${mid} is a bundle: a bundle never lists another`);
+      else if (mc && typeof m.version === "string" && !inRange(mc.version, m.version)) say(where, "pr.bundle-member", `${mid} is at ${mc.version} here, outside ${m.version}`);
+    }
     charts.push({ id, where, dir, version: chart.version, publisher: pub, kinds: [...kinds] });
   }
 

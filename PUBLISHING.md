@@ -67,6 +67,15 @@ commit as their source.
 
 Either way, the folder name or the file name is the chart's `id`.
 
+## A pack: a whole service in one install
+
+A pack is a chart of kind `bundle` (alta-chart-0.1 §3, "Bundles"): its only content is `requires.charts`, 2 to 12
+charts of this repository (or pointed at from it), each with a version range. It copies nothing: each member keeps its
+own folder, role, settings and updates, and is installed as its own instance after the pack's one agreement. It has
+`"parts": []`, `"capabilities": []`, no proofs (they are generated), no `privacy` and no `locality`. A member may be
+`"optional": true`. The check of the pull request refuses a member that is not here, is withdrawn, is another pack,
+or has no version in the range (`pr.bundle-member`). See `charts/sales-team-pack/`.
+
 ## The pull request
 
 Open it from a fork. The template asks for the output of `alta lint --strict` and `alta package`. Then the checks

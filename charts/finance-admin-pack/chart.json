@@ -1,0 +1,74 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "finance-admin-pack",
+  "version": "0.1.0",
+  "kind": "bundle",
+  "title": {
+    "en": "Finance and admin",
+    "fr": "Finance et administration"
+  },
+  "summary": {
+    "en": "The back office of a small company in one install: bookkeeping, financial control, payroll preparation and, if wanted, the office.",
+    "fr": "L'arrière-boutique d'une petite entreprise en une installation : tenue des comptes, contrôle financier, préparation de la paie et, au choix, gestion du bureau."
+  },
+  "why": {
+    "en": "Each employee is a chart of its own, with its own role in the workspace: this pack installs them together, after one agreement, and copies nothing.",
+    "fr": "Chaque employé est un chart à part, avec son propre rôle dans l'espace de travail : ce pack les installe ensemble, après un seul accord, et ne copie rien."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "keywords": [
+    "pack",
+    "bookkeeping",
+    "finance",
+    "payroll",
+    "office"
+  ],
+  "categories": [
+    "work"
+  ],
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "ba6031d5bd359ba9066c810aebfae3c30d88749c",
+    "sha256": "8b80c2684fd7917f3c1d2fd0a3f6715699beeee1c68e46a21019ae8e899f31d3"
+  },
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "capabilities": [],
+  "parts": [],
+  "requires": {
+    "charts": [
+      {
+        "id": "bookkeeper",
+        "version": "^0.1.0"
+      },
+      {
+        "id": "finance-controller",
+        "version": "^0.1.0"
+      },
+      {
+        "id": "payroll-assistant",
+        "version": "^0.1.0"
+      },
+      {
+        "id": "office-manager",
+        "version": "^0.1.0",
+        "optional": true
+      }
+    ]
+  }
+}
