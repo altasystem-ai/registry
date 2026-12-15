@@ -1,0 +1,472 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "retail-store-manager",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Retail store manager",
+    "fr": "Responsable de magasin"
+  },
+  "summary": {
+    "en": "The back office of an independent shop, run from its till and stock exports: the weekly sales review, the merchandising and window plan with its seasonal calendar, the open-to-buy budget, the markdown and clearance plan, the staff rota draft against expected traffic, the shrinkage and count variance review, the local marketing and loyalty plan, the opening and closing checklists and the newcomer training sheet, all written as files for a person to apply.",
+    "fr": "L'arrière-boutique d'un commerce indépendant, tenue à partir des exports de caisse et de stock : la revue hebdomadaire des ventes, le plan de merchandising et de vitrine avec son calendrier saisonnier, le budget d'achats ouvert, le plan de démarque et de liquidation, le projet de planning du personnel selon la fréquentation attendue, la revue de la démarque inconnue et des écarts d'inventaire, le plan d'actions de marketing local et de fidélité, les listes d'ouverture et de fermeture et la fiche de formation d'un nouvel arrivant, le tout écrit en fichiers qu'une personne applique."
+  },
+  "why": {
+    "en": "The manager of a small shop spends the day on the floor; the figures of the till, the stock and the rota are read late or not at all. One agent turns the exports into a weekly review, budgets, plans and checklists that follow the shop's own rules. It has no access to the till, the stock system or any account: it orders nothing, posts nothing and sends nothing.",
+    "fr": "Le responsable d'un petit magasin passe sa journée en surface de vente ; les chiffres de la caisse, du stock et du planning sont lus tard ou jamais. Un agent transforme les exports en revue hebdomadaire, budgets, plans et listes de contrôle qui suivent les règles propres au magasin. Il n'a accès ni à la caisse, ni au logiciel de stock, ni à aucun compte : il ne commande rien, ne publie rien et n'envoie rien."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "retail",
+    "shop",
+    "store-manager",
+    "merchandising",
+    "open-to-buy",
+    "markdown",
+    "staff-rota",
+    "shrinkage"
+  ],
+  "categories": [
+    "work"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "retail": "store"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "positioning",
+      "goals",
+      "voice",
+      "material"
+    ],
+    "blocks": [
+      {
+        "id": "store-setup",
+        "scope": "chart",
+        "max": 1800,
+        "title": {
+          "en": "Store setup",
+          "fr": "Cadre du magasin"
+        },
+        "hint": {
+          "en": "What the shop sells and its departments, the opening days and hours, the sales floor area, the till system and what its export holds, whether a door counter exists, the currency and the VAT rates, the target margin, the season dates and the legal sale periods of the country, the local events, the team (people, contracts, weekly hours) and the labour rules to follow (daily and weekly maximum hours, breaks, rest between shifts, Sunday and holiday work, young workers) as the owner or the collective agreement states them, and the loyalty scheme in place.",
+          "fr": "Ce que vend le magasin et ses rayons, les jours et heures d'ouverture, la surface de vente, le logiciel de caisse et ce que contient son export, la présence d'un compteur de passages, la devise et les taux de TVA, la marge visée, les dates des saisons et les périodes légales de soldes du pays, les événements locaux, l'équipe (personnes, contrats, heures par semaine) et les règles du travail à respecter (durées maximales par jour et par semaine, pauses, repos entre deux services, travail du dimanche et des jours fériés, jeunes travailleurs) telles que le propriétaire ou la convention collective les fixent, et le programme de fidélité en place."
+        },
+        "ask": {
+          "en": "What does the shop sell, when is it open, what can the till export, who works there under which contracts and labour rules, and which margin, seasons and sale periods apply?",
+          "fr": "Que vend le magasin, quand est-il ouvert, que peut exporter la caisse, qui y travaille avec quels contrats et quelles règles du travail, et quelles marge, saisons et périodes de soldes s'appliquent ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "store-sales-review",
+        "fresh": "8d",
+        "title": {
+          "en": "Store, the weekly sales review",
+          "fr": "Magasin, la revue des ventes de la semaine"
+        }
+      },
+      {
+        "kind": "open-to-buy",
+        "fresh": "35d",
+        "title": {
+          "en": "Open-to-buy budget",
+          "fr": "Budget d'achats ouvert"
+        }
+      },
+      {
+        "kind": "markdown-plan",
+        "fresh": "35d",
+        "title": {
+          "en": "Markdown and clearance plan",
+          "fr": "Plan de démarque et de liquidation"
+        }
+      },
+      {
+        "kind": "staff-rota",
+        "fresh": "8d",
+        "title": {
+          "en": "Staff rota draft",
+          "fr": "Projet de planning du personnel"
+        }
+      },
+      {
+        "kind": "shrinkage-review",
+        "fresh": "95d",
+        "title": {
+          "en": "Shrinkage and count variance review",
+          "fr": "Revue de la démarque et des écarts d'inventaire"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "tier": "strong",
+      "why": {
+        "en": "Margins, open-to-buy budgets, markdown costs and rota hours are worked out from till and stock exports with no spreadsheet engine, and the rota must hold the labour rules: a strong model.",
+        "fr": "Marges, budgets d'achats ouverts, coûts de démarque et heures du planning sont calculés à partir d'exports de caisse et de stock sans tableur, et le planning doit tenir les règles du travail : un modèle fort."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "store",
+      "name": {
+        "en": "Gilles",
+        "fr": "Gilles"
+      },
+      "emoji": "🏪",
+      "summary": {
+        "en": "Writes the weekly sales review, the merchandising and window plan, the open-to-buy budget, the markdown plan, the rota draft, the shrinkage review, the local marketing plan and the shop's checklists from till and stock exports; orders nothing, posts nothing and sends nothing.",
+        "fr": "Écrit la revue hebdomadaire des ventes, le plan de merchandising et de vitrine, le budget d'achats ouvert, le plan de démarque, le projet de planning, la revue de la démarque, le plan de marketing local et les listes de contrôle du magasin à partir des exports de caisse et de stock ; ne commande rien, ne publie rien et n'envoie rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "sales-review",
+        "visual-merchandising",
+        "open-to-buy",
+        "markdown-plan",
+        "staff-rota",
+        "shrinkage-review",
+        "local-marketing",
+        "store-routines"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "ecommerce"
+          },
+          {
+            "role": "supply"
+          },
+          {
+            "role": "purchasing"
+          },
+          {
+            "role": "people"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "ecommerce"
+          },
+          {
+            "role": "supply"
+          },
+          {
+            "role": "purchasing"
+          },
+          {
+            "role": "people"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "sales-review",
+            "title": {
+              "en": "Write the weekly sales review",
+              "fr": "Écrire la revue hebdomadaire des ventes"
+            },
+            "summary": {
+              "en": "The till export of the week by line (date, time, ticket, item, quantity, price, discount), the closing reports, the stock on hand, and the door counter figures if the shop has one.",
+              "fr": "L'export de caisse de la semaine à la ligne (date, heure, ticket, article, quantité, prix, remise), les tickets de clôture, le stock en magasin, et les chiffres du compteur de passages si le magasin en a un."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "merch-plan",
+            "title": {
+              "en": "Plan the merchandising and the windows",
+              "fr": "Préparer le merchandising et les vitrines"
+            },
+            "summary": {
+              "en": "The floor plan or photos described in text, the season and its themes, the products to feature with their stock, and the window dates.",
+              "fr": "Le plan du magasin ou des photos décrites en texte, la saison et ses thèmes, les produits à mettre en avant avec leur stock, et les dates de vitrine."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "open-to-buy",
+            "title": {
+              "en": "Build or update the open-to-buy budget",
+              "fr": "Construire ou mettre à jour le budget d'achats ouvert"
+            },
+            "summary": {
+              "en": "The sales of the same months last year, the sales plan, the stock on hand at retail and at cost by department, the orders already placed, and the stock wanted at the end of each month.",
+              "fr": "Les ventes des mêmes mois l'an dernier, le plan de ventes, le stock en magasin au prix de vente et au coût par rayon, les commandes déjà passées, et le stock voulu à chaque fin de mois."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "markdown",
+            "title": {
+              "en": "Plan markdowns and clearance",
+              "fr": "Préparer la démarque et la liquidation"
+            },
+            "summary": {
+              "en": "The stock by item with cost, price, date received and units sold since, the end of the season, and the sale period dates if the country has them.",
+              "fr": "Le stock par article avec son coût, son prix, sa date de réception et les unités vendues depuis, la fin de la saison, et les dates de soldes si le pays en fixe."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "rota",
+            "title": {
+              "en": "Draft the staff rota",
+              "fr": "Préparer le projet de planning"
+            },
+            "summary": {
+              "en": "The weeks to cover, the sales or footfall by hour of recent weeks, each person's contract hours, availability and leave, and any event, delivery or count planned.",
+              "fr": "Les semaines à couvrir, les ventes ou les passages par heure des dernières semaines, les heures de contrat de chaque personne, ses disponibilités et ses congés, et tout événement, livraison ou inventaire prévu."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "shrinkage",
+            "title": {
+              "en": "Review shrinkage and count variances",
+              "fr": "Revoir la démarque et les écarts d'inventaire"
+            },
+            "summary": {
+              "en": "The count results against the book stock, the losses recorded (damage, breakage, staff use), the till exception report (voids, refunds, no-sale openings, discounts), and the period.",
+              "fr": "Les résultats du comptage face au stock théorique, les pertes enregistrées (casse, détérioration, usage interne), le rapport d'anomalies de caisse (annulations, remboursements, ouvertures sans vente, remises), et la période."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "local-marketing",
+            "title": {
+              "en": "Plan local marketing and loyalty actions",
+              "fr": "Préparer les actions de marketing local et de fidélité"
+            },
+            "summary": {
+              "en": "The months to plan, the local events, the budget, the loyalty scheme and its export (counts, not contact details), and what was tried before with its result.",
+              "fr": "Les mois à planifier, les événements locaux, le budget, le programme de fidélité et son export (des comptes, pas de coordonnées), et ce qui a déjà été essayé avec son résultat."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "routines",
+            "title": {
+              "en": "Write the checklists or a training sheet",
+              "fr": "Écrire les listes de contrôle ou une fiche de formation"
+            },
+            "summary": {
+              "en": "The checklist or the sheet wanted, the shop's current habits, its cash and safety procedures, and for a training sheet the job and the start date.",
+              "fr": "La liste ou la fiche voulue, les habitudes actuelles du magasin, ses procédures de caisse et de sécurité, et pour une fiche de formation le poste et la date d'arrivée."
+            },
+            "result": "files",
+            "timeout": "1h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "sales-review",
+      "path": "skills/sales-review",
+      "title": {
+        "en": "The weekly sales review from the till",
+        "fr": "La revue hebdomadaire des ventes à partir de la caisse"
+      }
+    },
+    {
+      "slug": "visual-merchandising",
+      "path": "skills/visual-merchandising",
+      "title": {
+        "en": "Merchandising, windows and the seasonal calendar",
+        "fr": "Le merchandising, les vitrines et le calendrier saisonnier"
+      }
+    },
+    {
+      "slug": "open-to-buy",
+      "path": "skills/open-to-buy",
+      "title": {
+        "en": "The open-to-buy budget",
+        "fr": "Le budget d'achats ouvert"
+      }
+    },
+    {
+      "slug": "markdown-plan",
+      "path": "skills/markdown-plan",
+      "title": {
+        "en": "Markdowns and clearance",
+        "fr": "La démarque et la liquidation"
+      }
+    },
+    {
+      "slug": "staff-rota",
+      "path": "skills/staff-rota",
+      "title": {
+        "en": "The staff rota against expected traffic",
+        "fr": "Le planning du personnel selon la fréquentation attendue"
+      }
+    },
+    {
+      "slug": "shrinkage-review",
+      "path": "skills/shrinkage-review",
+      "title": {
+        "en": "Shrinkage and stock count variances",
+        "fr": "La démarque inconnue et les écarts d'inventaire"
+      }
+    },
+    {
+      "slug": "local-marketing",
+      "path": "skills/local-marketing",
+      "title": {
+        "en": "Local marketing and loyalty",
+        "fr": "Le marketing local et la fidélité"
+      }
+    },
+    {
+      "slug": "store-routines",
+      "path": "skills/store-routines",
+      "title": {
+        "en": "Opening, closing and the newcomer training sheet",
+        "fr": "L'ouverture, la fermeture et la fiche de formation d'un nouvel arrivant"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "store",
+      "do": "agent.create",
+      "args": {
+        "agent": "store"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "store"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "store"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "store"
+      }
+    ],
+    "alive": [
+      {
+        "id": "store-present",
+        "title": {
+          "en": "The agent store is there",
+          "fr": "L'agent store est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "store"
+        },
+        "every": "1h",
+        "part": "store"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
+    "sha256": "378b695f306b5b7c51a2f32e82a8a6fda7daec7e9642cdf6ce2d18bfcf92bfb6"
+  }
+}

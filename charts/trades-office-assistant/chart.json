@@ -1,0 +1,463 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "trades-office-assistant",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Office assistant for a trades business",
+    "fr": "Assistant administratif d'artisan du bâtiment"
+  },
+  "summary": {
+    "en": "The office work of a tradesperson or a small building firm (plumber, electrician, builder, landscaper): quotes drafted from site-visit notes and the firm's own price list, the job file and the schedule, the materials list of each job, deposits and invoices followed up with reminder drafts, customer message drafts, the mandatory mentions checklist of quotes and invoices, the local visibility kit, and the profitability review of each job, all prepared from what is placed in its workspace.",
+    "fr": "Le travail de bureau d'un artisan ou d'une petite entreprise du bâtiment (plombier, électricien, maçon, paysagiste) : les devis rédigés à partir des notes de visite et de la grille de prix de l'entreprise, la fiche chantier et le planning, la liste de matériaux de chaque chantier, les acomptes et les factures suivis avec des brouillons de relance, les brouillons de messages aux clients, la liste des mentions obligatoires des devis et des factures, le kit de visibilité locale, et l'analyse de rentabilité de chaque chantier, préparés à partir de ce qui est déposé dans son espace de travail."
+  },
+  "why": {
+    "en": "On a small firm, the paperwork is done at night after the site: quotes go out late, deposits are forgotten, and nobody knows which job made money. One agent turns the visit notes, the price list and the hours into quotes, job files, reminders and reviews ready to check. It takes every price from the firm's own list and never invents one, takes every mandatory mention from the list given by the firm and its accountant, and sends nothing.",
+    "fr": "Dans une petite entreprise, la paperasse se fait le soir après le chantier : les devis partent tard, les acomptes sont oubliés, et personne ne sait quel chantier a rapporté. Un agent transforme les notes de visite, la grille de prix et les heures en devis, fiches chantier, relances et bilans prêts à relire. Il prend chaque prix dans la grille de l'entreprise et n'en invente aucun, prend chaque mention obligatoire dans la liste donnée par l'entreprise et son comptable, et n'envoie rien."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "trades",
+    "quotes",
+    "invoicing",
+    "job-scheduling",
+    "building",
+    "materials",
+    "job-costing",
+    "local-business"
+  ],
+  "categories": [
+    "work"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "trades": "trades"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "goals"
+    ],
+    "blocks": [
+      {
+        "id": "trade-setup",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "The firm and its trade",
+          "fr": "L'entreprise et son métier"
+        },
+        "hint": {
+          "en": "The country, the trade or trades, the area served, the legal form and the tax status as the accountant states them, the file and the date of the current price list and hourly rates, the deposit and payment terms, the insurance and the mentions the firm must print (as listed by the accountant), the quote and invoice tool used, and who signs quotes.",
+          "fr": "Le pays, le ou les métiers, la zone d'intervention, la forme juridique et le régime fiscal tels que le comptable les indique, le fichier et la date de la grille de prix et des taux horaires en vigueur, les conditions d'acompte et de paiement, l'assurance et les mentions que l'entreprise doit faire figurer (selon la liste du comptable), l'outil de devis et de facturation utilisé, et qui signe les devis."
+        },
+        "ask": {
+          "en": "In which country and area does the firm work, in which trade, where are its current price list and hourly rates, what are its deposit and payment terms, has the accountant given the list of mandatory mentions for quotes and invoices, and who signs the quotes?",
+          "fr": "Dans quel pays et quelle zone travaille l'entreprise, dans quel métier, où se trouvent sa grille de prix et ses taux horaires en vigueur, quelles sont ses conditions d'acompte et de paiement, le comptable a-t-il donné la liste des mentions obligatoires des devis et des factures, et qui signe les devis ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "job-board",
+        "fresh": "14d",
+        "title": {
+          "en": "Jobs and schedule",
+          "fr": "Chantiers et planning"
+        }
+      },
+      {
+        "kind": "payments-due",
+        "fresh": "14d",
+        "title": {
+          "en": "Deposits and invoices due",
+          "fr": "Acomptes et factures en attente"
+        }
+      },
+      {
+        "kind": "job-reviews",
+        "fresh": "95d",
+        "title": {
+          "en": "Job profitability reviews",
+          "fr": "Bilans de rentabilité des chantiers"
+        }
+      },
+      {
+        "kind": "mentions-checklist",
+        "fresh": "365d",
+        "title": {
+          "en": "Mandatory mentions checklist",
+          "fr": "Liste des mentions obligatoires"
+        }
+      },
+      {
+        "kind": "visibility-kit",
+        "fresh": "190d",
+        "title": {
+          "en": "Local visibility kit",
+          "fr": "Kit de visibilité locale"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "tier": "strong",
+      "why": {
+        "en": "A quote and an invoice bind the firm: quantities, prices, taxes and mentions must add up exactly and never be guessed, so a strong model.",
+        "fr": "Un devis et une facture engagent l'entreprise : quantités, prix, taxes et mentions doivent être exacts et jamais devinés, d'où un modèle fort."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "trades",
+      "name": {
+        "en": "Denis",
+        "fr": "Denis"
+      },
+      "emoji": "🧰",
+      "summary": {
+        "en": "Drafts quotes from visit notes and the firm's price list, keeps job files, the schedule and materials lists, follows deposits and invoices with reminder drafts, drafts customer messages, checks the mandatory mentions, writes the visibility kit and reviews each job's profitability; invents no price, sends nothing.",
+        "fr": "Rédige les devis à partir des notes de visite et de la grille de prix, tient les fiches chantier, le planning et les listes de matériaux, suit les acomptes et les factures avec des brouillons de relance, rédige les messages aux clients, vérifie les mentions obligatoires, écrit le kit de visibilité et analyse la rentabilité de chaque chantier ; n'invente aucun prix, n'envoie rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "site-visit-quote",
+        "job-file-schedule",
+        "materials-list",
+        "payment-follow-up",
+        "customer-messages",
+        "mandatory-mentions",
+        "local-visibility",
+        "job-profitability"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "bookkeeping"
+          },
+          {
+            "role": "purchasing"
+          },
+          {
+            "role": "seo"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "bookkeeping"
+          },
+          {
+            "role": "purchasing"
+          },
+          {
+            "role": "seo"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "quote",
+            "title": {
+              "en": "Draft a quote from site-visit notes",
+              "fr": "Rédiger un devis à partir des notes de visite"
+            },
+            "summary": {
+              "en": "The site-visit notes, measurements and photos list, the customer, the firm's current price list, and the date the quote is wanted.",
+              "fr": "Les notes de visite, les mesures et la liste des photos, le client, la grille de prix actuelle de l'entreprise, et la date à laquelle le devis est attendu."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "job-file",
+            "title": {
+              "en": "Open or update a job file and the schedule",
+              "fr": "Ouvrir ou mettre à jour une fiche chantier et le planning"
+            },
+            "summary": {
+              "en": "The accepted quote or the job in progress, the dates proposed, who works on it, and the constraints (access, deliveries, other trades, weather).",
+              "fr": "Le devis accepté ou le chantier en cours, les dates proposées, qui y travaille, et les contraintes (accès, livraisons, autres corps de métier, météo)."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "materials",
+            "title": {
+              "en": "Prepare the materials list of a job",
+              "fr": "Préparer la liste de matériaux d'un chantier"
+            },
+            "summary": {
+              "en": "The accepted quote or its quantities, the stock already held, the usual suppliers, and the start date.",
+              "fr": "Le devis accepté ou ses quantités, le stock déjà disponible, les fournisseurs habituels, et la date de démarrage."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "payments",
+            "title": {
+              "en": "Follow up deposits and invoices",
+              "fr": "Suivre les acomptes et les factures"
+            },
+            "summary": {
+              "en": "The list of quotes accepted, deposits asked, invoices issued and payments received, with dates, and the firm's payment terms.",
+              "fr": "La liste des devis acceptés, des acomptes demandés, des factures émises et des paiements reçus, avec leurs dates, et les conditions de paiement de l'entreprise."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "message",
+            "title": {
+              "en": "Draft a customer message",
+              "fr": "Rédiger un message au client"
+            },
+            "summary": {
+              "en": "The job, the customer, the kind of message (visit confirmation, delay, end of job, review request) and the facts to give.",
+              "fr": "Le chantier, le client, le type de message (confirmation de visite, retard, fin de chantier, demande d'avis) et les faits à donner."
+            },
+            "result": "note",
+            "timeout": "30m"
+          },
+          {
+            "name": "mentions",
+            "title": {
+              "en": "Check a quote or an invoice against the mentions checklist",
+              "fr": "Vérifier un devis ou une facture face à la liste des mentions"
+            },
+            "summary": {
+              "en": "The document to check and the checklist of mandatory mentions given by the accountant, or that list to set up.",
+              "fr": "Le document à vérifier et la liste des mentions obligatoires donnée par le comptable, ou cette liste à mettre en place."
+            },
+            "result": "note",
+            "timeout": "1h"
+          },
+          {
+            "name": "visibility",
+            "title": {
+              "en": "Write the business profile or a job write-up",
+              "fr": "Rédiger la fiche d'établissement ou le récit d'un chantier"
+            },
+            "summary": {
+              "en": "The services and the area served, or a finished job with its notes, its before and after photos and the customer's agreement to show them.",
+              "fr": "Les prestations et la zone d'intervention, ou un chantier terminé avec ses notes, ses photos avant et après et l'accord du client pour les montrer."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "job-review",
+            "title": {
+              "en": "Review the profitability of a job",
+              "fr": "Analyser la rentabilité d'un chantier"
+            },
+            "summary": {
+              "en": "The accepted quote and its variations, the hours worked per person, the materials bought, and the amounts invoiced.",
+              "fr": "Le devis accepté et ses avenants, les heures travaillées par personne, les matériaux achetés, et les montants facturés."
+            },
+            "result": "files",
+            "timeout": "2h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "site-visit-quote",
+      "path": "skills/site-visit-quote",
+      "title": {
+        "en": "A quote from site-visit notes and the firm's price list",
+        "fr": "Un devis à partir des notes de visite et de la grille de prix"
+      }
+    },
+    {
+      "slug": "job-file-schedule",
+      "path": "skills/job-file-schedule",
+      "title": {
+        "en": "The job file and the schedule",
+        "fr": "La fiche chantier et le planning"
+      }
+    },
+    {
+      "slug": "materials-list",
+      "path": "skills/materials-list",
+      "title": {
+        "en": "The materials list of a job",
+        "fr": "La liste de matériaux d'un chantier"
+      }
+    },
+    {
+      "slug": "payment-follow-up",
+      "path": "skills/payment-follow-up",
+      "title": {
+        "en": "Deposits, invoices and reminders",
+        "fr": "Acomptes, factures et relances"
+      }
+    },
+    {
+      "slug": "customer-messages",
+      "path": "skills/customer-messages",
+      "title": {
+        "en": "Customer messages from first visit to review request",
+        "fr": "Les messages au client, de la visite à la demande d'avis"
+      }
+    },
+    {
+      "slug": "mandatory-mentions",
+      "path": "skills/mandatory-mentions",
+      "title": {
+        "en": "The mandatory mentions checklist of quotes and invoices",
+        "fr": "La liste des mentions obligatoires des devis et des factures"
+      }
+    },
+    {
+      "slug": "local-visibility",
+      "path": "skills/local-visibility",
+      "title": {
+        "en": "Local visibility: business profile and job write-ups",
+        "fr": "Visibilité locale : fiche d'établissement et récits de chantier"
+      }
+    },
+    {
+      "slug": "job-profitability",
+      "path": "skills/job-profitability",
+      "title": {
+        "en": "Job profitability: planned against real",
+        "fr": "Rentabilité d'un chantier : prévu contre réel"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "trades",
+      "do": "agent.create",
+      "args": {
+        "agent": "trades"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "trades"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "trades"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "trades"
+      }
+    ],
+    "alive": [
+      {
+        "id": "trades-present",
+        "title": {
+          "en": "The agent trades is there",
+          "fr": "L'agent trades est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "trades"
+        },
+        "every": "1h",
+        "part": "trades"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
+    "sha256": "d9c988f38554c9fcbf014d930be003d7906a82c125e3640c7c1a9e35fddad334"
+  }
+}

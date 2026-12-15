@@ -1,0 +1,458 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "training-provider-admin",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Training provider administrator",
+    "fr": "Responsable administratif d'organisme de formation"
+  },
+  "summary": {
+    "en": "The administration of a small training provider, coach or course creator who sells training to others: course catalogue sheets (objectives, audience, prerequisites, programme, assessment), session planning and its logistics checklist, a file per learner and the convocation draft, attendance sheet and completion certificate templates, satisfaction surveys at the end of a session and later with their analysis, the quality file against the framework named by the owner, the trainer brief and feedback, and the yearly pedagogical and commercial review, all prepared from what is placed in its workspace.",
+    "fr": "L'administration d'un petit organisme de formation, d'un coach ou d'un créateur de formations qui vend de la formation à d'autres : les fiches programme (objectifs, public, prérequis, programme, évaluation), la planification d'une session et sa liste de contrôle logistique, un dossier par stagiaire et le projet de convocation, les modèles de feuille d'émargement et d'attestation de fin de formation, les questionnaires de satisfaction à chaud et à froid avec leur analyse, le dossier qualité face au référentiel nommé par le propriétaire, la fiche de mission et le bilan du formateur, et le bilan annuel pédagogique et commercial, préparés à partir de ce qui est déposé dans son espace de travail."
+  },
+  "why": {
+    "en": "A small training provider spends as much time on paperwork as on teaching, and a quality audit asks for proof of every step; one agent keeps the sheets, the files, the records and the quality evidence in order and says what is missing. It reads the indicators of the quality framework only in the framework's own text placed in its workspace. It sends nothing, signs nothing and certifies nothing.",
+    "fr": "Un petit organisme de formation passe autant de temps sur l'administratif que sur l'enseignement, et un audit qualité demande la preuve de chaque étape ; un agent tient les fiches, les dossiers, les registres et les preuves qualité en ordre et dit ce qui manque. Il lit les indicateurs du référentiel qualité uniquement dans le texte du référentiel déposé dans son espace de travail. Il n'envoie rien, ne signe rien et ne certifie rien."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "training-provider",
+    "course-catalogue",
+    "learner-file",
+    "attendance",
+    "completion-certificate",
+    "satisfaction-survey",
+    "quality-framework",
+    "trainer"
+  ],
+  "categories": [
+    "work"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "training": "training-admin"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "goals",
+      "voice"
+    ],
+    "blocks": [
+      {
+        "id": "training-provider-setup",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Training provider setup",
+          "fr": "Cadre de l'organisme de formation"
+        },
+        "hint": {
+          "en": "The country and the rules that apply to selling training there, the legal form and any registration number the provider must show, the quality framework aimed at or held (its name, version and next audit date; its text placed in the workspace), the courses sold and their formats (in person, remote, blended, self-paced), the usual clients (individuals, companies, public funders), the trainers (the owner alone or freelancers), the tools used (registration, e-signature, survey, invoicing), the person in charge of disability adjustments, and the languages of the courses.",
+          "fr": "Le pays et les règles qui s'y appliquent à la vente de formation, la forme juridique et le numéro d'enregistrement que l'organisme doit afficher s'il en a un, le référentiel qualité visé ou obtenu (son nom, sa version et la date du prochain audit ; son texte déposé dans l'espace de travail), les formations vendues et leurs formats (présentiel, à distance, mixte, en autonomie), les clients habituels (particuliers, entreprises, financeurs publics), les formateurs (le propriétaire seul ou des indépendants), les outils utilisés (inscription, signature électronique, questionnaire, facturation), la personne chargée des adaptations liées au handicap, et les langues des formations."
+        },
+        "ask": {
+          "en": "In which country does the provider sell, which quality framework is aimed at or held and when is the next audit, which courses and formats are sold and to whom, who teaches, which tools are used, and who handles disability adjustments?",
+          "fr": "Dans quel pays l'organisme vend-il, quel référentiel qualité est visé ou obtenu et quand a lieu le prochain audit, quelles formations et quels formats sont vendus et à qui, qui forme, quels outils sont utilisés, et qui s'occupe des adaptations liées au handicap ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "training-catalogue",
+        "fresh": "365d",
+        "title": {
+          "en": "Course catalogue",
+          "fr": "Catalogue des formations"
+        }
+      },
+      {
+        "kind": "session-calendar",
+        "fresh": "95d",
+        "title": {
+          "en": "Session calendar and logistics status",
+          "fr": "Calendrier des sessions et état de la logistique"
+        }
+      },
+      {
+        "kind": "satisfaction-report",
+        "fresh": "190d",
+        "title": {
+          "en": "Learner satisfaction report",
+          "fr": "Rapport de satisfaction des stagiaires"
+        }
+      },
+      {
+        "kind": "training-quality-file",
+        "fresh": "190d",
+        "title": {
+          "en": "Quality file status",
+          "fr": "État du dossier qualité"
+        }
+      },
+      {
+        "kind": "training-yearly-review",
+        "fresh": "365d",
+        "title": {
+          "en": "Yearly pedagogical and commercial review",
+          "fr": "Bilan annuel pédagogique et commercial"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "tier": "mid",
+      "why": {
+        "en": "The work is structured administration: sheets, checklists, templates and survey counts, with one demanding part, the mapping of evidence to a framework's text: a mid-tier model.",
+        "fr": "Le travail est de l'administration structurée : fiches, listes de contrôle, modèles et décomptes de questionnaires, avec une partie exigeante, le rattachement des preuves au texte d'un référentiel : un modèle de niveau intermédiaire."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "training-admin",
+      "name": {
+        "en": "Julia",
+        "fr": "Julia"
+      },
+      "emoji": "📋",
+      "summary": {
+        "en": "Writes course sheets, plans sessions and their logistics, keeps a file per learner with the convocation draft, prepares attendance and certificate templates, builds and analyses satisfaction surveys, keeps the quality file against the framework's own text, briefs trainers and prepares the yearly review; sends nothing, signs nothing, certifies nothing.",
+        "fr": "Rédige les fiches programme, planifie les sessions et leur logistique, tient un dossier par stagiaire avec le projet de convocation, prépare les modèles d'émargement et d'attestation, construit et analyse les questionnaires de satisfaction, tient le dossier qualité face au texte même du référentiel, prépare la mission des formateurs et le bilan annuel ; n'envoie rien, ne signe rien, ne certifie rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "course-sheet",
+        "session-logistics",
+        "learner-file",
+        "attendance-certificates",
+        "satisfaction-surveys",
+        "quality-file",
+        "trainer-brief",
+        "yearly-review"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "quality"
+          },
+          {
+            "role": "events"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "quality"
+          },
+          {
+            "role": "events"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "course-sheet",
+            "title": {
+              "en": "Write or update a course catalogue sheet",
+              "fr": "Rédiger ou mettre à jour une fiche programme"
+            },
+            "summary": {
+              "en": "The course, what learners must be able to do at the end, the audience, the duration and format, the trainer's notes or slides, and the price if it is set.",
+              "fr": "La formation, ce que les stagiaires doivent savoir faire à la fin, le public, la durée et le format, les notes ou supports du formateur, et le prix s'il est fixé."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "session",
+            "title": {
+              "en": "Plan a session and its logistics",
+              "fr": "Planifier une session et sa logistique"
+            },
+            "summary": {
+              "en": "The course, the dates, the place or the remote tool, the trainer, the expected number of learners and the client if it is an in-company session.",
+              "fr": "La formation, les dates, le lieu ou l'outil à distance, le formateur, le nombre de stagiaires attendu et le client s'il s'agit d'une session intra."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "learner-file",
+            "title": {
+              "en": "Open a learner file and draft the convocation",
+              "fr": "Ouvrir le dossier d'un stagiaire et préparer sa convocation"
+            },
+            "summary": {
+              "en": "The learner's registration form, the positioning answers, any adjustment asked for, the funding status and the session.",
+              "fr": "Le bulletin d'inscription du stagiaire, ses réponses au positionnement, une éventuelle adaptation demandée, l'état du financement et la session."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "session-records",
+            "title": {
+              "en": "Prepare attendance sheets and completion certificates",
+              "fr": "Préparer les feuilles d'émargement et les attestations"
+            },
+            "summary": {
+              "en": "The session, its half-days, the list of learners, the objectives and the assessment results to report.",
+              "fr": "La session, ses demi-journées, la liste des stagiaires, les objectifs et les résultats d'évaluation à reporter."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "satisfaction",
+            "title": {
+              "en": "Build or analyse a satisfaction survey",
+              "fr": "Construire ou analyser un questionnaire de satisfaction"
+            },
+            "summary": {
+              "en": "The session or the period, the survey used, the answers exported, and the trainer's feedback.",
+              "fr": "La session ou la période, le questionnaire utilisé, les réponses exportées, et le bilan du formateur."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "quality-file",
+            "title": {
+              "en": "Update the quality file against the framework",
+              "fr": "Mettre à jour le dossier qualité face au référentiel"
+            },
+            "summary": {
+              "en": "The text of the framework placed in the workspace, its guide if any, the audit date, and the evidence files to map.",
+              "fr": "Le texte du référentiel déposé dans l'espace de travail, son guide s'il existe, la date d'audit, et les fichiers de preuve à rattacher."
+            },
+            "result": "files",
+            "timeout": "3h"
+          },
+          {
+            "name": "trainer",
+            "title": {
+              "en": "Write a trainer brief or read a trainer's feedback",
+              "fr": "Rédiger la fiche de mission d'un formateur ou lire son bilan"
+            },
+            "summary": {
+              "en": "The session, the trainer, the course sheet, the learners' positioning, and the feedback form when the session is over.",
+              "fr": "La session, le formateur, la fiche programme, le positionnement des stagiaires, et le bilan rempli quand la session est terminée."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "yearly-review",
+            "title": {
+              "en": "Prepare the yearly review",
+              "fr": "Préparer le bilan annuel"
+            },
+            "summary": {
+              "en": "The year, the session register, the satisfaction and assessment results, the invoices or the sales export, and the goals set last year.",
+              "fr": "L'année, le registre des sessions, les résultats de satisfaction et d'évaluation, les factures ou l'export des ventes, et les objectifs fixés l'an dernier."
+            },
+            "result": "files",
+            "timeout": "3h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "course-sheet",
+      "path": "skills/course-sheet",
+      "title": {
+        "en": "The course catalogue sheet",
+        "fr": "La fiche programme d'une formation"
+      }
+    },
+    {
+      "slug": "session-logistics",
+      "path": "skills/session-logistics",
+      "title": {
+        "en": "Session planning and the logistics checklist",
+        "fr": "Planifier une session et la liste de contrôle logistique"
+      }
+    },
+    {
+      "slug": "learner-file",
+      "path": "skills/learner-file",
+      "title": {
+        "en": "The learner file and the convocation draft",
+        "fr": "Le dossier du stagiaire et le projet de convocation"
+      }
+    },
+    {
+      "slug": "attendance-certificates",
+      "path": "skills/attendance-certificates",
+      "title": {
+        "en": "Attendance sheets and completion certificate templates",
+        "fr": "Feuilles d'émargement et modèles d'attestation de fin de formation"
+      }
+    },
+    {
+      "slug": "satisfaction-surveys",
+      "path": "skills/satisfaction-surveys",
+      "title": {
+        "en": "Satisfaction surveys, end of session and later, and their analysis",
+        "fr": "Questionnaires de satisfaction, à chaud et à froid, et leur analyse"
+      }
+    },
+    {
+      "slug": "quality-file",
+      "path": "skills/quality-file",
+      "title": {
+        "en": "The quality file against the named framework",
+        "fr": "Le dossier qualité face au référentiel nommé"
+      }
+    },
+    {
+      "slug": "trainer-brief",
+      "path": "skills/trainer-brief",
+      "title": {
+        "en": "The trainer brief and the trainer's feedback",
+        "fr": "La fiche de mission du formateur et son bilan"
+      }
+    },
+    {
+      "slug": "yearly-review",
+      "path": "skills/yearly-review",
+      "title": {
+        "en": "The yearly pedagogical and commercial review",
+        "fr": "Le bilan annuel pédagogique et commercial"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "training-admin",
+      "do": "agent.create",
+      "args": {
+        "agent": "training-admin"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "training-admin"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "training-admin"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "training-admin"
+      }
+    ],
+    "alive": [
+      {
+        "id": "training-admin-present",
+        "title": {
+          "en": "The agent training-admin is there",
+          "fr": "L'agent training-admin est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "training-admin"
+        },
+        "every": "1h",
+        "part": "training-admin"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
+    "sha256": "db6aff9c651e134a30fea62cfa0c73e38172cb8b9738220ca36cc2efba1e08b5"
+  }
+}

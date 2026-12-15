@@ -1,0 +1,456 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "saas-metrics-analyst",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Subscription metrics analyst",
+    "fr": "Analyste des indicateurs d'abonnement"
+  },
+  "summary": {
+    "en": "The subscription metrics of a small software company: the monthly MRR movements statement (new, expansion, contraction, churn, reactivation) reconciled to the previous month, logo and revenue cohort retention with gross and net revenue retention, unit economics (CAC, payback, LTV with its assumptions and limits), churn reasons coded from cancellation notes, the trial-to-paid funnel, the plan and pricing-tier mix, and the monthly metrics pack for the board and the investor update, all computed from the billing and CRM exports placed in its workspace, with the definitions written down so that every month is comparable.",
+    "fr": "Les indicateurs d'abonnement d'une petite entreprise de logiciel : l'état mensuel des mouvements de MRR (nouveau, expansion, contraction, attrition, réactivation) rapproché du mois précédent, la rétention par cohorte en clients et en revenu avec la rétention brute et nette du revenu, l'économie unitaire (CAC, délai de récupération, LTV avec ses hypothèses et ses limites), les motifs d'attrition codés à partir des notes de résiliation, l'entonnoir de l'essai au payant, la répartition par offre et par palier de prix, et le dossier mensuel d'indicateurs pour le conseil et la lettre aux investisseurs, calculés à partir des exports de facturation et du CRM déposés dans son espace de travail, avec les définitions écrites pour que chaque mois reste comparable."
+  },
+  "why": {
+    "en": "A small software company is judged on a handful of subscription figures, and the same word (churn, MRR, retention) often means something different from one month or one person to the next; one agent writes the definitions down once, recomputes the figures from the billing export each month and shows how they reconcile. It has no access to the billing system, changes no record and sends nothing.",
+    "fr": "Une petite entreprise de logiciel est jugée sur une poignée d'indicateurs d'abonnement, et le même mot (attrition, MRR, rétention) change souvent de sens d'un mois ou d'une personne à l'autre ; un agent écrit les définitions une fois, recalcule les chiffres à partir de l'export de facturation chaque mois et montre comment ils se rapprochent. Il n'a accès à aucun outil de facturation, ne modifie aucune donnée et n'envoie rien."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "saas",
+    "mrr",
+    "arr",
+    "churn",
+    "net-revenue-retention",
+    "cohort-analysis",
+    "unit-economics",
+    "subscription-metrics"
+  ],
+  "categories": [
+    "work"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "saas-metrics": "saas"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "goals"
+    ],
+    "blocks": [
+      {
+        "id": "subscription-setup",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Subscription business setup",
+          "fr": "Cadre de l'activité d'abonnement"
+        },
+        "hint": {
+          "en": "The billing tool and the CRM used, the reporting currency and how other currencies are converted, the plans and their prices with monthly and annual billing, whether there is a free plan or a trial and its length, sales-led or self-serve, the month of the first paying customer, the date the figures are closed each month, who reads the metrics (owner, board, investors), and any definition already used in past investor updates.",
+          "fr": "L'outil de facturation et le CRM utilisés, la devise de présentation et la conversion des autres devises, les offres et leurs prix en facturation mensuelle et annuelle, l'existence d'une offre gratuite ou d'un essai et sa durée, la vente accompagnée ou en libre-service, le mois du premier client payant, la date de clôture des chiffres chaque mois, qui lit les indicateurs (propriétaire, conseil, investisseurs), et toute définition déjà utilisée dans les lettres aux investisseurs passées."
+        },
+        "ask": {
+          "en": "Which billing tool and CRM does the company use, in which currency are figures reported, which plans and prices exist (monthly, annual, free, trial), is selling self-serve or sales-led, when did the first customer pay, who reads the metrics, and which definitions have investors already seen?",
+          "fr": "Quel outil de facturation et quel CRM l'entreprise utilise-t-elle, dans quelle devise les chiffres sont-ils présentés, quelles offres et quels prix existent (mensuel, annuel, gratuit, essai), la vente se fait-elle en libre-service ou accompagnée, quand le premier client a-t-il payé, qui lit les indicateurs, et quelles définitions les investisseurs ont-ils déjà vues ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "saas-metric-definitions",
+        "fresh": "365d",
+        "title": {
+          "en": "Subscription metric definitions",
+          "fr": "Définitions des indicateurs d'abonnement"
+        }
+      },
+      {
+        "kind": "mrr-statement",
+        "fresh": "35d",
+        "title": {
+          "en": "Monthly MRR movements statement",
+          "fr": "État mensuel des mouvements de MRR"
+        }
+      },
+      {
+        "kind": "revenue-retention",
+        "fresh": "35d",
+        "title": {
+          "en": "Cohort retention, GRR and NRR",
+          "fr": "Rétention par cohorte, GRR et NRR"
+        }
+      },
+      {
+        "kind": "saas-unit-economics",
+        "fresh": "95d",
+        "title": {
+          "en": "CAC, payback and LTV",
+          "fr": "CAC, délai de récupération et LTV"
+        }
+      },
+      {
+        "kind": "saas-metrics-pack",
+        "fresh": "35d",
+        "title": {
+          "en": "Monthly subscription metrics pack",
+          "fr": "Dossier mensuel des indicateurs d'abonnement"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "tier": "strong",
+      "why": {
+        "en": "The figures go to the board and to investors and must reconcile to the cent from one month to the next: a strong model.",
+        "fr": "Les chiffres vont au conseil et aux investisseurs et doivent se rapprocher au centime près d'un mois à l'autre : un modèle fort."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "saas",
+      "name": {
+        "en": "Manon",
+        "fr": "Manon"
+      },
+      "emoji": "📈",
+      "summary": {
+        "en": "Writes the metric definitions, the monthly MRR statement and its reconciliation, the cohort retention tables, the unit economics, the churn reasons, the trial funnel, the plan mix and the metrics pack from the billing and CRM exports given; touches no system, sends nothing.",
+        "fr": "Écrit les définitions des indicateurs, l'état mensuel du MRR et son rapprochement, les tables de rétention par cohorte, l'économie unitaire, les motifs d'attrition, l'entonnoir des essais, la répartition par offre et le dossier d'indicateurs à partir des exports de facturation et du CRM fournis ; ne touche aucun système, n'envoie rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "metric-definitions",
+        "mrr-movements",
+        "cohort-retention",
+        "saas-unit-economics",
+        "churn-reasons",
+        "trial-conversion",
+        "plan-mix",
+        "metrics-pack"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "finance"
+          },
+          {
+            "role": "growth"
+          },
+          {
+            "role": "fundraising"
+          },
+          {
+            "role": "data"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "finance"
+          },
+          {
+            "role": "growth"
+          },
+          {
+            "role": "fundraising"
+          },
+          {
+            "role": "data"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "mrr-statement",
+            "title": {
+              "en": "Write the monthly MRR statement",
+              "fr": "Établir l'état mensuel du MRR"
+            },
+            "summary": {
+              "en": "The month, the subscription and invoice exports of the billing tool for that month and the previous one, and any refund, credit or plan change made by hand.",
+              "fr": "Le mois, les exports des abonnements et des factures de l'outil de facturation pour ce mois et le précédent, et tout remboursement, avoir ou changement d'offre fait à la main."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "retention",
+            "title": {
+              "en": "Build the cohort retention tables",
+              "fr": "Construire les tables de rétention par cohorte"
+            },
+            "summary": {
+              "en": "The subscription history export since the first paying customer (one line per customer per month, or every change with its date), and the cut wanted (month, plan, channel, size).",
+              "fr": "L'export de l'historique des abonnements depuis le premier client payant (une ligne par client et par mois, ou chaque changement daté), et le découpage voulu (mois, offre, canal, taille)."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "unit-economics",
+            "title": {
+              "en": "Compute CAC, payback and LTV",
+              "fr": "Calculer le CAC, le délai de récupération et la LTV"
+            },
+            "summary": {
+              "en": "The sales and marketing costs by month (from finance), the new customers and their starting MRR, the gross margin of the period, and the period studied.",
+              "fr": "Les coûts commerciaux et marketing par mois (venus de la finance), les nouveaux clients et leur MRR de départ, la marge brute de la période, et la période étudiée."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "churn-reasons",
+            "title": {
+              "en": "Analyse the churn reasons",
+              "fr": "Analyser les motifs d'attrition"
+            },
+            "summary": {
+              "en": "The cancellation export with the reason chosen and the free-text notes, the support or success notes on the accounts that left, and the period.",
+              "fr": "L'export des résiliations avec le motif choisi et les notes libres, les notes du support ou du suivi client sur les comptes partis, et la période."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "trial-funnel",
+            "title": {
+              "en": "Measure the trial-to-paid funnel",
+              "fr": "Mesurer l'entonnoir de l'essai au payant"
+            },
+            "summary": {
+              "en": "The sign-up or trial export with start dates, the conversions from the billing tool, the trial length and the months to cover.",
+              "fr": "L'export des inscriptions ou des essais avec leurs dates de début, les conversions venues de l'outil de facturation, la durée de l'essai et les mois à couvrir."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "plan-mix",
+            "title": {
+              "en": "Review the plan and tier mix",
+              "fr": "Revoir la répartition par offre et par palier"
+            },
+            "summary": {
+              "en": "The current price list, the subscription export with plan, billing period, seats or usage and discount, and the question behind the review.",
+              "fr": "La grille tarifaire actuelle, l'export des abonnements avec l'offre, la périodicité, les sièges ou l'usage et la remise, et la question derrière la revue."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "metrics-pack",
+            "title": {
+              "en": "Prepare the monthly metrics pack",
+              "fr": "Préparer le dossier mensuel d'indicateurs"
+            },
+            "summary": {
+              "en": "The month, its MRR statement, the cash and burn from finance, the targets of the year, and the readers (board, investors, team).",
+              "fr": "Le mois, son état du MRR, la trésorerie et la consommation venues de la finance, les objectifs de l'année, et les lecteurs (conseil, investisseurs, équipe)."
+            },
+            "result": "files",
+            "timeout": "2h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "metric-definitions",
+      "path": "skills/metric-definitions",
+      "title": {
+        "en": "The written definitions of the subscription metrics",
+        "fr": "Les définitions écrites des indicateurs d'abonnement"
+      }
+    },
+    {
+      "slug": "mrr-movements",
+      "path": "skills/mrr-movements",
+      "title": {
+        "en": "The MRR movements statement and its reconciliation",
+        "fr": "L'état des mouvements de MRR et son rapprochement"
+      }
+    },
+    {
+      "slug": "cohort-retention",
+      "path": "skills/cohort-retention",
+      "title": {
+        "en": "Logo and revenue cohort retention, GRR and NRR",
+        "fr": "Rétention par cohorte en clients et en revenu, GRR et NRR"
+      }
+    },
+    {
+      "slug": "saas-unit-economics",
+      "path": "skills/saas-unit-economics",
+      "title": {
+        "en": "CAC, payback and LTV of a subscription business",
+        "fr": "CAC, délai de récupération et LTV d'une activité d'abonnement"
+      }
+    },
+    {
+      "slug": "churn-reasons",
+      "path": "skills/churn-reasons",
+      "title": {
+        "en": "Churn reasons from cancellation notes",
+        "fr": "Les motifs d'attrition à partir des notes de résiliation"
+      }
+    },
+    {
+      "slug": "trial-conversion",
+      "path": "skills/trial-conversion",
+      "title": {
+        "en": "The trial-to-paid funnel",
+        "fr": "L'entonnoir de l'essai au payant"
+      }
+    },
+    {
+      "slug": "plan-mix",
+      "path": "skills/plan-mix",
+      "title": {
+        "en": "The plan and pricing-tier mix review",
+        "fr": "La revue de la répartition par offre et par palier"
+      }
+    },
+    {
+      "slug": "metrics-pack",
+      "path": "skills/metrics-pack",
+      "title": {
+        "en": "The monthly metrics pack for the board and the investor update",
+        "fr": "Le dossier mensuel d'indicateurs pour le conseil et la lettre aux investisseurs"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "saas",
+      "do": "agent.create",
+      "args": {
+        "agent": "saas"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "saas"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "saas"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "saas"
+      }
+    ],
+    "alive": [
+      {
+        "id": "saas-present",
+        "title": {
+          "en": "The agent saas is there",
+          "fr": "L'agent saas est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "saas"
+        },
+        "every": "1h",
+        "part": "saas"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
+    "sha256": "e784b21ae6488c964866c5454b90a5334ad22bd5bbfaebf1147c71d5510bee6d"
+  }
+}
