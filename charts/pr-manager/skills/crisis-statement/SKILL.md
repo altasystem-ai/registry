@@ -64,5 +64,5 @@ Questions: <spokesperson's name, role, professional contact>.
 ## Where it goes
 
 `crisis/YYYY-MM-DD-<subject>.md` with the fact log, the statement versions and the Q&A. Answer the thread at once with
-the statement and what {{owner_display}} must decide; the lead brings it to {{owner_display}}, who approves and
+the statement and what the owner must decide; the lead brings it to the owner, who approves and
 publishes.

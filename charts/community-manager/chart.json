@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "community-manager",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "kind": "agent",
   "title": {
     "en": "Community manager",
@@ -16,8 +16,8 @@
     "fr": "Une communauté lancée avec enthousiasme s'endort ou se dégrade quand personne ne tient sa raison d'être, ses règles et son rythme. Un agent tient en ordre la stratégie, les règles, l'accueil, le calendrier et les chiffres, et transforme ce que disent les membres en notes utiles à l'équipe produit. Il n'a pas accès à la plateforme de la communauté : il travaille à partir d'exports et de notes, et chaque message, avertissement ou exclusion qu'il prépare est décidé et appliqué par une personne."
   },
   "changes": {
-    "en": "A member paid to create content now moves to the role creators, as both charts state; a data protection question goes to the role privacy.",
-    "fr": "Un membre payé pour créer du contenu passe désormais au rôle creators, comme le disent les deux charts ; une question de protection des données va au rôle privacy."
+    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
+    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
   },
   "author": "altais",
   "publisher": {

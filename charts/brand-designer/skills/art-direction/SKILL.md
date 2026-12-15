@@ -22,7 +22,7 @@ description: Directs photography and illustration in words (a shot list, the moo
 - Group shots by place and light to save time; mark the five that must be done if time runs out.
 - **Releases**: every recognisable person needs a signed model release before use, a minor needs a parent's; a
   private place or a building used as a subject may need a property release. Write "release: yes" on the line;
-  {{owner_display}} obtains them.
+  the owner obtains them.
 
 ## Mood in words
 

@@ -88,7 +88,7 @@ Findability test: N of 10 right first tries (before), N of 10 (after).
 - The rules fit on one page. A rule nobody remembers is removed.
 - One kind of content has one home; other places link to it.
 - The structure is changed by its owner, through a new version of the rules, never folder by folder in silence.
-- You move nothing: the plan is carried out by a person the lead names, after {{owner_display}} agrees.
+- You move nothing: the plan is carried out by a person the lead names, after the owner agrees.
 
 ## Mistakes to avoid
 

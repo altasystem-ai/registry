@@ -74,4 +74,4 @@ Translator's note: <document> v<n>, <source locale> > <target locale>, YYYY-MM-D
 ## Where it goes
 
 `translations/<document>/<locale>.md` in the workspace; new terms to `termbase.md`; queries to `queries.md`; a line
-in `log.md`. The file goes to the lead, who brings it to {{owner_display}}.
+in `log.md`. The file goes to the lead, who brings it to the owner.

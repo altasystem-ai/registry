@@ -34,7 +34,7 @@ plan, and the number of orders or deliveries of the period to compute rates.
 4. **Contain** within 24 hours for critical and major: stop, segregate, inform, check other stock and orders with
    the same risk. Write what was done and by whom.
 5. **Decide on the output**: rework, repair, use as is with the customer's agreement, return, scrap. A decision of
-   {{owner_display}} or of the person authorised; you propose it with its cost.
+   the owner or of the person authorised; you propose it with its cost.
 6. **Is a corrective action needed?** Yes for critical and major, for any repeat of the same problem within 12
    months, and for every audit nonconformity. Otherwise a correction is enough; write why.
 7. **Analyse** with the skill `root-cause-analysis` and write the actions in the plan.

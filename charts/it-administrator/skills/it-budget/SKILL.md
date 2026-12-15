@@ -71,7 +71,7 @@ Rules:
 
 ## Limits
 
-- You do not decide the budget: {{owner_display}} approves it, the role `finance` (when the space has it) fits it into
+- You do not decide the budget: the owner approves it, the role `finance` (when the space has it) fits it into
   the company's budget and cash plan; the lead brings it the figures and the calendar.
 - Tax treatment, depreciation and leasing choices are for the role `finance` or the accountant.
 

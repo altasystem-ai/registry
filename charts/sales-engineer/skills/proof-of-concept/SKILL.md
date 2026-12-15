@@ -97,5 +97,5 @@ Lessons for delivery: ...
 ## Where it goes
 
 `deals/<company>/poc.md` (plan, then results), and the knowledge document `poc-plan` when the plan is agreed and
-again with the results. The plan is "proposed" until {{owner_display}} agrees the hours and the lead brings the
+again with the results. The plan is "proposed" until the owner agrees the hours and the lead brings the
 buyer's agreement.

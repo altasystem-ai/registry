@@ -55,8 +55,8 @@ say they are, and does not tell them what answer gets them in.
 ## Rules
 
 - Contact details never appear in your files: the owner's tool keeps them, your table keeps codes.
-- An incentive amount is proposed, never promised: {{owner_display}} decides.
-- Under 18 and vulnerable people are excluded unless {{owner_display}} sets a specific process.
+- An incentive amount is proposed, never promised: the owner decides.
+- Under 18 and vulnerable people are excluded unless the owner sets a specific process.
 - Recruiting only happy customers is named as a bias in the plan when nothing else is possible.
 
 ## Mistakes to avoid

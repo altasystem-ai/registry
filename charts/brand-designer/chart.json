@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "brand-designer",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "kind": "agent",
   "title": {
     "en": "Brand designer",
@@ -24,8 +24,8 @@
   "price": "free",
   "origin": "community",
   "changes": {
-    "en": "The voice summary of the guidelines now quotes the voice guide of the role copy instead of writing a second one; the boundary is written on both sides.",
-    "fr": "Le résumé de la voix de la charte cite désormais le guide de voix du rôle copy au lieu d'en écrire un second ; la limite est écrite des deux côtés."
+    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
+    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
   },
   "privacy": "shareable",
   "keywords": [

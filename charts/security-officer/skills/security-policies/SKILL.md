@@ -52,7 +52,7 @@ how to report in one click. One real example, anonymised.
 - 300 to 500 words per policy. A rule with "should" is rewritten with "does" or removed.
 - Every rule is something the access review, the baseline or an incident can check.
 - A policy for a framework maps each rule to the control it covers, in a last line, not in the text.
-- Approved by {{owner_display}}: the version line stays "draft" until the lead brings the approval.
+- Approved by the owner: the version line stays "draft" until the lead brings the approval.
 
 ## Mistakes to avoid
 

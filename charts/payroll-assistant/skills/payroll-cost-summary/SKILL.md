@@ -12,7 +12,7 @@ journals, so the role `finance` can use it without opening any payslip.
 
 - The year and its monthly payroll journals, or the provider's yearly totals.
 - The arrivals and departures of the year (`moves/`), and `staff.md` for teams and working time.
-- Other personnel costs the company counts in payroll cost, as {{owner_display}} or the role `finance` defines them
+- Other personnel costs the company counts in payroll cost, as the owner or the role `finance` defines them
   (benefits paid outside payroll, training, recruitment fees): a list with their source.
 - The payroll budget of the year, if any.
 

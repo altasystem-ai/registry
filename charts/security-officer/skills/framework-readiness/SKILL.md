@@ -8,7 +8,7 @@ description: Prepares a small company for ISO 27001 or SOC 2: chooses the framew
 A plan from where the company is to the first audit, with the evidence each control will need. The auditor decides;
 you prepare.
 
-## Choosing the framework (with {{owner_display}})
+## Choosing the framework (with the owner)
 
 | | ISO 27001:2022 | SOC 2 |
 |---|---|---|
@@ -50,7 +50,7 @@ Controls: N in place, N partly, N missing, N not applicable.
 
 ## Workstreams and months
 ## Evidence calendar (what, how often, who)
-## Decisions for {{owner_display}}: framework, scope, budget, audit firm
+## Decisions for the owner: framework, scope, budget, audit firm
 ```
 
 ## Rules and thresholds

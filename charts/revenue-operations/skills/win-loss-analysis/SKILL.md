@@ -69,7 +69,7 @@ changes the company can make.
 
 - Never quote a buyer by name or company in the knowledge document; quotes are short and anonymous.
 - A finding needs several deals behind it; a single striking loss goes in the notes, not in the findings.
-- Patterns by seller are shown to {{owner_display}} only with their context and sample size, as material for
+- Patterns by seller are shown to the owner only with their context and sample size, as material for
   coaching, never as a verdict.
 
 ## Mistakes to avoid

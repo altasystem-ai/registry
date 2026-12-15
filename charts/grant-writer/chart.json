@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "grant-writer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Grants and public funding manager",
@@ -426,5 +426,9 @@
     "git": "https://github.com/altasystem-ai/registry",
     "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
     "sha256": "5ba6eab1a5e17fe0401e1d70b4a547f612f42a74255edc1ec95d67381fc5f19b"
+  },
+  "changes": {
+    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
+    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
   }
 }

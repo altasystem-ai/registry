@@ -76,4 +76,4 @@ Images and press kit: <where the owner will put them>
 ## Where it goes
 
 `releases/YYYY-MM-DD-<topic>.md` marked draft, and the kit in `kit/`, with a `press-kit` document (fact sheet and
-boilerplate) written with `knowledge_write`. The lead brings the release to {{owner_display}}, who approves and sends.
+boilerplate) written with `knowledge_write`. The lead brings the release to the owner, who approves and sends.

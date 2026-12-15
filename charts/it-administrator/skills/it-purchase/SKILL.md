@@ -83,7 +83,7 @@ a finding of skill `software-register` next quarter.
 
 - You compare what is in the quotes and the facts the lead brings; you do not look up prices yourself.
 - You do not choose the supplier for commercial reasons, send requests or order: the role `purchasing` or the lead
-  does, and {{owner_display}} approves.
+  does, and the owner approves.
 
 ## Where it goes
 

@@ -66,7 +66,7 @@ Safeguards: opt-out, minimisation, short retention, pseudonymisation, access lim
 
 ## Outcome
 Basis (f) holds / does not hold / holds with these safeguards: <...>. Right to object offered: <how>.
-Review date: <YYYY-MM-DD>. Decided by: {{owner_display}}.
+Review date: <YYYY-MM-DD>. Decided by: the owner.
 ```
 
 ## Step 5: a new use of existing data (compatibility, Article 6(4))
@@ -88,7 +88,7 @@ new basis and a new notice before use.
 
 `record/basis/<processing>.md` holds steps 1 to 6 as they applied, the basis retained and the gaps. The record of
 processing gets the basis and a link. Answer the thread with the basis, how sure the reading is, and what needs
-{{owner_display}}'s decision or a professional's view.
+the owner's decision or a professional's view.
 
 ## Mistakes to avoid
 

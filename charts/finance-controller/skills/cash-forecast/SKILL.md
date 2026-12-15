@@ -66,7 +66,7 @@ Propose, in this order, with the amount each one brings and in which week:
 1. Collect: chase the overdue invoices first (skill `receivables`), ask a deposit on new orders.
 2. Time payments: pay suppliers on the due date, not before; ask a supplier for 30 more days.
 3. Cut or pause: subscriptions and spending that can stop (skill `payables-review`).
-4. Finance: an overdraft or a credit line, a factoring offer. That is a decision for {{owner_display}} with the bank
+4. Finance: an overdraft or a credit line, a factoring offer. That is a decision for the owner with the bank
    and the accountant: name it, never arrange it.
 
 ## Mistakes to avoid

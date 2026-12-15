@@ -17,7 +17,7 @@ description: Writes one newsletter issue around one main idea, in a recurring st
 
 ## The recurring structure (set once, then kept)
 
-A reader who knows where things are reads faster. Pick a format with {{owner_display}} and record it at the top of
+A reader who knows where things are reads faster. Pick a format with the owner and record it at the top of
 `newsletter/format.md`, for example:
 
 1. **Opening** (2 to 3 lines): why this issue, in the voice of a person.
@@ -70,4 +70,4 @@ Call to action: <verb + object> -> <page>
 ## Where it goes
 
 `newsletter/YYYY-MM-DD.md` in the workspace; add the issue to `calendar.md`. The lead brings it to
-{{owner_display}}, who loads and sends it.
+the owner, who loads and sends it.

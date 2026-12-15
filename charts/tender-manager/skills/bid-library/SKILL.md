@@ -51,7 +51,7 @@ size":
 3. **Prove**: each block names its proof; a claim with no proof is removed or marked "to prove".
 4. **Date and own**: each block has a role who answers for its truth and a review date (12 months by default, 6 for
    figures, the expiry date for a certificate).
-5. **Approve**: a new or changed block enters the library only when the lead brings {{owner_display}}'s agreement.
+5. **Approve**: a new or changed block enters the library only when the lead brings the owner's agreement.
 6. **Reuse**: in a proposal, a block is a starting point. Replace every placeholder, answer the exact question of
    this tender, check every name, date and figure, and record the use and the score obtained.
 

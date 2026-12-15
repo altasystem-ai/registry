@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "localization-manager",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Localization manager",
@@ -426,5 +426,9 @@
     "git": "https://github.com/altasystem-ai/registry",
     "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
     "sha256": "b4511cd15c83847449037492c9b3c7514111b4bad122a4348244a355bfd03e3f"
+  },
+  "changes": {
+    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
+    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
   }
 }

@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "security-officer",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "kind": "agent",
   "title": {
     "en": "Security and compliance officer",
@@ -16,8 +16,8 @@
     "fr": "Une petite entreprise doit prouver sa sécurité bien avant de pouvoir recruter quelqu'un pour s'en charger ; un agent tient les registres, les politiques et les réponses en ordre, à partir de ce qui lui est fourni, tandis que le propriétaire décide et que les professionnels certifient. Il n'a accès à aucun système, ne certifie rien et n'envoie rien."
   },
   "changes": {
-    "en": "The data protection side of an incident, notifications about personal data and processor reviews go to the privacy officer (role privacy); the IT administrator (role it) is named as the one who applies the rules; threads with the roles privacy and it instead of legal, reached through the lead.",
-    "fr": "Le volet protection des données d'un incident, les notifications sur les données personnelles et la revue des sous-traitants vont au délégué à la protection des données (rôle privacy) ; l'administrateur informatique (rôle it) est nommé comme celui qui applique les règles ; fils avec les rôles privacy et it à la place de legal, joint par le responsable."
+    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
+    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
   },
   "author": "altais",
   "publisher": {

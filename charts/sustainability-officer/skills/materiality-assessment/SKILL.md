@@ -52,10 +52,10 @@ Start from the ten topical areas of the ESRS, then add sector topics:
 
 **Financial materiality** (risk or opportunity for the company over short, medium and long term):
 - Magnitude: 1 negligible to 5 threatens the company. Write once, in the company's currency, what 1 to 5 mean
-  (for example a share of yearly turnover agreed with {{owner_display}}), and keep it.
+  (for example a share of yearly turnover agreed with the owner), and keep it.
 - Likelihood: 1 to 5. Score = magnitude x likelihood / 5.
 
-Threshold: a topic is material when either score is 3 or more, unless {{owner_display}} sets another threshold and
+Threshold: a topic is material when either score is 3 or more, unless the owner sets another threshold and
 says why. Write the threshold before scoring, not after.
 
 ## Steps
@@ -67,7 +67,7 @@ says why. Write the threshold before scoring, not after.
    its source (a file, a request, a figure). A line with no source is marked "assumption".
 4. **Score** each line on both axes, with a one-line reason. Keep the scores of an earlier year beside the new ones.
 5. **Short list**: material topics above the threshold, grouped, each with the reason in one sentence.
-6. **Review** with the owner: the lead brings the list; {{owner_display}} agrees, changes or adds, and the change is
+6. **Review** with the owner: the lead brings the list; the owner agrees, changes or adds, and the change is
    written with its reason.
 7. **Link**: each material topic names its indicator (skill `indicator-dashboard`), its action if any (skill
    `reduction-plan`), and its section of the report (skill `sustainability-report`).

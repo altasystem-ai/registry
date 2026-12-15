@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "content-strategist",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "kind": "agent",
   "title": {
     "en": "Content strategist",
@@ -24,8 +24,8 @@
   "price": "free",
   "origin": "community",
   "changes": {
-    "en": "The boundaries with the roles video-script and email are written on both sides (the video calendar follows the editorial calendar; the role email prepares the sending of the newsletter, it does not send it), and the role copy is named by its role key.",
-    "fr": "Les limites avec les rôles video-script et email sont écrites des deux côtés (le calendrier vidéo suit le calendrier éditorial ; le rôle email prépare l'envoi de la lettre d'information, il ne l'envoie pas), et le rôle copy est nommé par sa clé de rôle."
+    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
+    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
   },
   "privacy": "shareable",
   "keywords": [

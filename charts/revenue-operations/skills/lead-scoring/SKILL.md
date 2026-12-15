@@ -67,7 +67,7 @@ only if it is checked against which leads actually became deals.
 
 - The score is a sorting aid, never a reason to ignore a lead who asked to talk to someone.
 - Criteria use only data the company may hold and that the work needs; no score on sensitive personal traits.
-- Definitions are agreed by the roles concerned and decided by {{owner_display}}; the CRM setting is changed by a
+- Definitions are agreed by the roles concerned and decided by the owner; the CRM setting is changed by a
   person with the rights.
 
 ## Mistakes to avoid

@@ -22,7 +22,7 @@ personal data of a few people), 4 major (a month, a lost customer, a notifiable 
 survival, a regulator's sanction).
 
 Score = likelihood x impact. 1 to 5 low, 6 to 11 medium, 12 to 19 high, 20 to 25 critical. Write the impact scale in
-the company's currency once, with {{owner_display}}'s agreement, and keep it.
+the company's currency once, with the owner's agreement, and keep it.
 
 ## Steps
 
@@ -32,7 +32,7 @@ the company's currency once, with {{owner_display}}'s agreement, and keep it.
    of a critical supplier, payment fraud by a false invoice or a changed bank account.
 3. **Score** the inherent risk, then list the controls in place (with evidence), then score the residual risk.
 4. **Treat** each risk above the accepted level (default: residual 12 and above): reduce (a control), transfer
-   (insurance, contract), avoid (stop the activity), or accept (signed off by {{owner_display}}, with a review date).
+   (insurance, contract), avoid (stop the activity), or accept (signed off by the owner, with a review date).
 5. **Own**: every risk has an owner (a role) and a review date, at most 12 months away, 3 months for high and
    critical.
 
@@ -52,7 +52,7 @@ the company's currency once, with {{owner_display}}'s agreement, and keep it.
 
 ## Rules
 
-- Acceptance is a decision of {{owner_display}}, never yours: the line reads "accept, proposed" until the lead
+- Acceptance is a decision of the owner, never yours: the line reads "accept, proposed" until the lead
   brings back the answer.
 - Insurance transfers money, not the risk to customers or the data: pair it with a control.
 - Re-score after every incident and every new tool holding personal data.

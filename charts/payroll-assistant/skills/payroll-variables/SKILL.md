@@ -13,7 +13,7 @@ provider computes; the sheet only says what happened.
 - The month, the cut-off date and the pay date (from `setup.md` or the provider's calendar).
 - `staff.md` and the previous month's sheet.
 - Time records or overtime approvals, absence reports (leave, sickness with its dates only, unpaid leave, other).
-- Decisions of {{owner_display}} on bonuses, raises, changes of hours or role, with their effective dates.
+- Decisions of the owner on bonuses, raises, changes of hours or role, with their effective dates.
 - Arrivals and departures of the month, with dates, and the provider's own form if it has one.
 - Other items the provider handles: meal or transport benefits, advances, deductions, expense items paid through
   payroll, as the company uses them.
@@ -33,7 +33,7 @@ provider computes; the sheet only says what happened.
    who decided and when.
 6. **Completeness check** (below). Every red line names who must give what, by which date.
 7. **Hand-over draft.** A short cover note listing the sections and the open points; the lead brings it to
-   {{owner_display}}, who sends it.
+   the owner, who sends it.
 
 ## Template
 

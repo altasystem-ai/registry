@@ -68,4 +68,4 @@ Sequencing: exclusive / embargo / open. Decided by: <owner>, on <date>.
 
 ## Where it goes
 
-`launches/<name>.md`. The lead brings it to {{owner_display}} for the decisions in the plan.
+`launches/<name>.md`. The lead brings it to the owner for the decisions in the plan.

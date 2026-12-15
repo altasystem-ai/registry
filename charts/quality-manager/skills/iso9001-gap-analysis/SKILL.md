@@ -87,7 +87,7 @@ Scope proposed: ...   Requirements claimed not applicable: ... (reason)
 
 - Writing a full set of procedures before mapping the processes.
 - Rating 3 on intentions: no record, no rating above 1.
-- Promising a date to a customer before the plan has been agreed by {{owner_display}}.
+- Promising a date to a customer before the plan has been agreed by the owner.
 
 ## Where it goes
 

@@ -90,5 +90,5 @@ content of the certificates, and never anything that grants access to an adminis
 
 ## Where it goes
 
-`tenders/<ref>/submission.md` and `library/certificates.md`. The checklist goes to the lead; {{owner_display}} or the
+`tenders/<ref>/submission.md` and `library/certificates.md`. The checklist goes to the lead; the owner or the
 named person signs and submits.

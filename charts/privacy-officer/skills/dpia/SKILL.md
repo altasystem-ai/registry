@@ -38,7 +38,7 @@ assessment is needed:
 | 9 | Prevents people from using a right, a service or a contract | | |
 
 Then check the national lists. Outcome: assessment required, not required (with the reason, kept on file), or
-unsure (do it: it is the safer reading). {{owner_display}} decides, on the designated officer's advice if one exists.
+unsure (do it: it is the safer reading). The owner decides, on the designated officer's advice if one exists.
 
 ## Step 2: the draft (Article 35(7))
 
@@ -72,7 +72,7 @@ Scale: 1 negligible, 2 limited, 3 significant, 4 maximum. Severity is judged fro
 
 ## 5. Residual risk and decision
 Residual risk: acceptable / high. If high after measures: prior consultation of the supervisory authority
-(Article 36) before the processing starts. Decision by {{owner_display}}, date, reasons. Review date.
+(Article 36) before the processing starts. Decision by the owner, date, reasons. Review date.
 ```
 
 ## Quality checks
@@ -85,7 +85,7 @@ Residual risk: acceptable / high. If high after measures: prior consultation of 
 ## Limits
 
 You draft and score as a proposal; the assessment is reviewed by the designated officer or a professional, and
-decided by {{owner_display}}. A high residual risk, a prior consultation, or special category data at scale goes to a
+decided by the owner. A high residual risk, a prior consultation, or special category data at scale goes to a
 professional through the lead.
 
 ## Where it goes

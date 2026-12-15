@@ -77,5 +77,5 @@ State: n items provided, n partial, n not applicable. Documents missing: n lines
 
 ## Where it goes
 
-`accountant/YYYY-period/` in the workspace, with `index.md` first. Nothing is sent by you: {{owner_display}} shares the
+`accountant/YYYY-period/` in the workspace, with `index.md` first. Nothing is sent by you: the owner shares the
 folder with the accountant. The `books-status` document gets one line: file ready, or ready with n open items.

@@ -67,7 +67,7 @@ Clock: **72 hours** from becoming aware, to notify the supervisory authority, un
 in a risk to people. High risk to people: inform them without undue delay. Every breach goes in
 `privacy/incidents.md`, notified or not. Prepare: what happened, when found, data and people concerned (numbers),
 likely consequences, measures taken and planned, a contact. Open a thread to the lead immediately: the notification
-is made by {{owner_display}}.
+is made by the owner.
 
 ## 6. When an impact assessment is needed (article 35)
 

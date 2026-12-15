@@ -41,7 +41,7 @@ Then the cross-cutting views:
    quoted from the support terms only.
 7. **Design decisions.** For each real choice (an integration method, a deployment option, a module), a short
    decision record: context, options considered, choice, reason, consequences. Choices that commit the company are
-   marked "proposed" until {{owner_display}} approves.
+   marked "proposed" until the owner approves.
 8. **Traceability.** Every requirement id from the register appears once, with where the design meets it, or its
    gap and workaround.
 9. **Assumptions, dependencies, out of scope, risks.** Written plainly: what the buyer must provide (access, people,
@@ -90,5 +90,5 @@ Then the cross-cutting views:
 ## Where it goes
 
 `deals/<company>/solution-design.md`, and the knowledge document `solution-design` once the lead agrees it may be
-shared in the space. The note goes to `sales` for the proposal; {{owner_display}} decides what is sent to the buyer.
+shared in the space. The note goes to `sales` for the proposal; the owner decides what is sent to the buyer.
 It becomes part of the handover after the sale (skill `delivery-handover`).

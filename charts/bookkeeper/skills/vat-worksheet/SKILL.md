@@ -95,4 +95,4 @@ Ties to the ledger: output yes / difference 0; input yes / difference 0. Turnove
 ## Where it goes
 
 `tax/YYYY-period.md` in the workspace, then a `vat-worksheet` document with `knowledge_write`: the net amount, the tie
-status and the number of open points. The lead brings the worksheet to the accountant through {{owner_display}}.
+status and the number of open points. The lead brings the worksheet to the accountant through the owner.

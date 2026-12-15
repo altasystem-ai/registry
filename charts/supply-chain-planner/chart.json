@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "supply-chain-planner",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "kind": "agent",
   "title": {
     "en": "Supply chain and inventory planner",
@@ -16,8 +16,8 @@
     "fr": "Une petite entreprise qui tient du stock perd des ventes quand un rayon est vide et immobilise sa trésorerie quand il est plein ; un agent transforme les exports en une prévision, une politique de stock et une proposition hebdomadaire vérifiables ligne par ligne, tandis que le propriétaire décide de ce qui est acheté. Il ne commande rien, ne contacte aucun fournisseur et ne modifie aucun chiffre de stock."
   },
   "changes": {
-    "en": "The bookkeeper is named by its role key (bookkeeping) for stock adjustments, write-offs and the valuation of stock.",
-    "fr": "Le comptable est nommé par sa clé de rôle (bookkeeping) pour les ajustements de stock, les dépréciations et la valorisation du stock."
+    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
+    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
   },
   "author": "altais",
   "publisher": {

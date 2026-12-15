@@ -57,7 +57,7 @@ Governing law: ...
 - A letter that ends a contract or refuses a renewal: check the notice period, the form (registered letter, email to a
   named address) and the date it must arrive by, from the contract itself, and write the deadline at the top.
 - Signature blocks: name and role of each signatory; no signature image, no date filled in for the signer.
-- Clause library: when {{owner_display}} approves a new wording, add it to `clauses.md` with its date and the deal it
+- Clause library: when the owner approves a new wording, add it to `clauses.md` with its date and the deal it
   came from.
 
 ## Mistakes to avoid
@@ -69,4 +69,4 @@ Governing law: ...
 ## Where it goes
 
 `drafts/YYYY-MM-DD-<document>.md` in your workspace, returned as the task's file; the lead brings it to
-{{owner_display}}. Nothing is sent to the other party by you.
+the owner. Nothing is sent to the other party by you.

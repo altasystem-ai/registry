@@ -41,7 +41,7 @@ goes back to the lead with one line: "Which decision will this study change, and
    excluded, the incentive proposed (the owner decides). Include people who stopped or chose another way when the
    question is about why people leave or do not start.
 6. **Ethics and data.** Consent, what is recorded, who sees it, how long it is kept, the right to stop; children and
-   vulnerable people are out unless {{owner_display}} sets a specific process.
+   vulnerable people are out unless the owner sets a specific process.
 7. **Timeline and result.** Dates for recruitment, sessions, synthesis; the shape of the result and when the
    decision meets it.
 

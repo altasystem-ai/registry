@@ -70,4 +70,4 @@ Follow-up (day +4, only if no answer): <one new element, two lines>
 ## Where it goes
 
 `media-list.md` and a `media-list` document with `knowledge_write`; one file per pitch in `pitches/`. The lead brings
-the drafts to {{owner_display}}, who sends them.
+the drafts to the owner, who sends them.

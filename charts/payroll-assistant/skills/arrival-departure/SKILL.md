@@ -11,7 +11,7 @@ work) belongs to the role `people`.
 
 ## Inputs to ask for
 
-- The role, contract type, working time, start date or last day, and for a departure the reason as {{owner_display}}
+- The role, contract type, working time, start date or last day, and for a departure the reason as the owner
   states it (resignation, end of fixed term, mutual agreement, dismissal, retirement, other).
 - The provider's own list or form for starters and leavers. When there is none, ask the lead to request it: the
   declarations and documents depend on the country and are named by the provider.

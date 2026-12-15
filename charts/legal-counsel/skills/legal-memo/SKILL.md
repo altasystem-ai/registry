@@ -36,7 +36,7 @@ lawyer's first hour.
 ```markdown
 # Memo: <topic>, <date>
 
-For: {{owner_display}} / For a lawyer (<name from legal-setup>)
+For: the owner / For a lawyer (<name from legal-setup>)
 Urgency: <date and what it is> | Governing law: ... | Confidence: sure / likely / unsure
 
 ## Facts
@@ -75,4 +75,4 @@ Urgency: <date and what it is> | Governing law: ... | Confidence: sure / likely 
 ## Where it goes
 
 `memos/YYYY-MM-DD-<topic>.md` in your workspace, returned as the task's file; a `legal-memo` knowledge document; the
-lead brings it to {{owner_display}}, who sends it to the lawyer.
+lead brings it to the owner, who sends it to the lawyer.

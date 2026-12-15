@@ -97,7 +97,7 @@ Reading:
   influence this kind of purchase.
 - Never mix currencies or tax bases in one study; state whether prices are with or without tax.
 - Respondents' answers stay in the raw file; the reading reports counts and shares, never a person's identity.
-- The survey is a draft: {{owner_display}} decides whether and to whom it is sent.
+- The survey is a draft: the owner decides whether and to whom it is sent.
 
 ## Limits and mistakes
 

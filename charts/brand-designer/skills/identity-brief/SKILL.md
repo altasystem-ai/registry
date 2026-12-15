@@ -72,4 +72,4 @@ Rounds of concepts (usually 2 to 3 directions, then 2 rounds of refinement), dat
 
 ## Where it goes
 
-`identity/YYYY-MM-DD-brief.md`. The lead brings it to {{owner_display}}, who sends it and chooses the designer.
+`identity/YYYY-MM-DD-brief.md`. The lead brings it to the owner, who sends it and chooses the designer.

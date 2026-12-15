@@ -95,7 +95,7 @@ transmission of a communication.
 
 ## Limits
 
-You draft; {{owner_display}} approves and publishes, and the role `legal` or a lawyer reviews when the space has
+You draft; the owner approves and publishes, and the role `legal` or a lawyer reviews when the space has
 one. You do not test the website: the inventory comes from a person. National cookie guidance is "to confirm" until
 its text is in `inbox/`.
 

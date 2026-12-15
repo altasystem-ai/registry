@@ -28,7 +28,7 @@ buffer.
    approvals): at least 20 % of the lead time, more when the supplier is new.
 4. **Critical path.** The chain of dependent tasks with no slack: name it. A slip on it moves the event or costs
    money; it is watched weekly.
-5. **Decision dates.** Every decision {{owner_display}} must take is a task with a date (venue choice, budget
+5. **Decision dates.** Every decision the owner must take is a task with a date (venue choice, budget
    increase, go or no-go), set before the option or the early rate expires.
 6. **Risks.** Five to ten risks: cause, effect, likelihood and impact (low, medium, high), the action that reduces
    it, the owner, the trigger that starts plan B. Usual ones: low registrations, a speaker cancels, supplier late,

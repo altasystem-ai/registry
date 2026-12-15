@@ -38,7 +38,7 @@ Short (two pages at most), in plain words, in the languages of the main supplier
    named).
 6. **Raising concerns**: how a worker or the supplier can report a breach, and protection from retaliation.
 
-The code is a draft for {{owner_display}}; the role `legal` reviews it before it goes into contracts.
+The code is a draft for the owner; the role `legal` reviews it before it goes into contracts.
 
 ## The grid
 
@@ -55,12 +55,12 @@ The code is a draft for {{owner_display}}; the role `legal` reviews it before it
 | Medium risk | signed code, self-assessment | review every two years |
 | Low risk | code accepted in the order terms | none, unless a warning sign appears |
 
-4. **Weight in offer comparison**: a sustainability criterion with a weight {{owner_display}} agrees, scored on stated
+4. **Weight in offer comparison**: a sustainability criterion with a weight the owner agrees, scored on stated
    evidence (0 none, 1 commitment, 2 policy and data, 3 measured results with a plan). The purchasing role adds it to
    its comparison; this skill does not compare offers.
 5. **Warning signs and response**: refusal to sign, inconsistent documents, a serious allegation in the press saved in
    `inbox/`: open a thread to the lead and to the role `purchasing`; the response (ask, improve, suspend, end) is
-   decided by {{owner_display}}.
+   decided by the owner.
 
 ## Template of the grid
 

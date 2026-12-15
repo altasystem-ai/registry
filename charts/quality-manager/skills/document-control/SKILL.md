@@ -25,13 +25,13 @@ document belongs to is a column, not part of the code, so a document can move wi
 
 1. **Inventory**: list every document people use to work, with where it lives. Mark duplicates and personal copies.
 2. **Classify**: document or record, internal or external, process.
-3. **Assign**: one owner (a role) who keeps it right, one approver (the process owner or {{owner_display}}).
+3. **Assign**: one owner (a role) who keeps it right, one approver (the process owner or the owner).
 4. **Version**: a version number and date on the document itself, with a short change line. Draft versions are
    marked as drafts.
 5. **Review date**: at most 24 months for procedures, 12 for documents that change often; external documents are
    checked for a newer edition at the same rhythm.
 6. **Records**: for each record type, where it is kept, who may read it, how it is protected from loss and change,
-   and how long it is kept. The retention period is set by {{owner_display}} from contracts, law and customer
+   and how long it is kept. The retention period is set by the owner from contracts, law and customer
    requirements; you write "to confirm" until it is set, and you hand personal data questions to the role `privacy`.
 7. **Obsolete**: withdrawn versions are moved to an archive folder and marked; only the current one sits where work
    is done.
@@ -86,4 +86,4 @@ company needs it.
 ## Where it goes
 
 `documents/register.md` in the workspace. Proposed approvals and retention periods go to the lead as a short list
-for {{owner_display}}.
+for the owner.

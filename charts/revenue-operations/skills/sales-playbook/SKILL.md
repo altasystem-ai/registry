@@ -79,7 +79,7 @@ Probabilities from N closed deals between YYYY-MM-DD and YYYY-MM-DD; stages unde
 
 ## Rules
 
-- The stages and the playbook are {{owner_display}}'s decision: everything reads "proposed" until the lead brings back
+- The stages and the playbook are the owner's decision: everything reads "proposed" until the lead brings back
   the agreement. Once agreed, send the stages to the role `sales` through a thread.
 - Never change a stage's meaning silently: a new version, a date, and old deals mapped to the new stages.
 - The playbook describes how the company sells; it never invents customer stories, figures or proof points.

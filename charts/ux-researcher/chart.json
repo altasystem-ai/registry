@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "ux-researcher",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "kind": "agent",
   "title": {
     "en": "User researcher",
@@ -16,8 +16,8 @@
     "fr": "Une petite entreprise parle de temps en temps à ses utilisateurs et garde des impressions, pas des preuves : un client insistant devient « les utilisateurs veulent », et la même question est reposée un an plus tard. Un agent prépare des études qui posent les bonnes questions, transforme notes et transcriptions en thèmes qui renvoient chacun à leurs preuves, et garde ce qui a été appris facile à retrouver. Il ne recrute personne, ne mène aucune séance et n'envoie aucune enquête : il les prépare et travaille à partir de ce que le responsable et le propriétaire lui donnent."
   },
   "changes": {
-    "en": "Consent, recording and retention follow the privacy officer (role privacy) when the space has it; the market researcher is named by its role key (research).",
-    "fr": "Le consentement, l'enregistrement et la conservation suivent le délégué à la protection des données (rôle privacy) quand l'espace l'a ; le chargé d'études de marché est nommé par sa clé de rôle (research)."
+    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
+    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
   },
   "author": "altais",
   "publisher": {

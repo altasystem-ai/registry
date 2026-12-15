@@ -70,4 +70,4 @@ Follow-up to send: ...
 ## Where it goes
 
 `interviews/YYYY-MM-DD-<publication>.md`. If a message changed, update the `core-messages` document. The lead brings
-the brief to {{owner_display}} and the spokesperson.
+the brief to the owner and the spokesperson.

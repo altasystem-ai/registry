@@ -96,4 +96,4 @@ Purpose: <one sentence>
 ## Where it goes
 
 `projects/<project>/meetings/YYYY-MM-DD-<kind>.md` and `projects/<project>/actions.md`. The invitation and the notes
-to send are drafts in the same folder; the lead brings them to {{owner_display}}, who sends them.
+to send are drafts in the same folder; the lead brings them to the owner, who sends them.

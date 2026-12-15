@@ -50,7 +50,7 @@ it gives short steps, who decides, and what not to do yet.
 ```markdown
 # Conflict and crisis playbook, version N, YYYY-MM-DD
 ## Who
-Moderators on call by time zone; second reviewer; decides at level 3 and 4: {{owner_display}}.
+Moderators on call by time zone; second reviewer; decides at level 3 and 4: the owner.
 Outside help: the platform's reporting tools, a lawyer, the press role for outside statements (names kept by the owner).
 ## Severity grid (above)
 ## First 30 minutes per level

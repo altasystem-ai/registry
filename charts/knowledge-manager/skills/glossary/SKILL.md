@@ -69,7 +69,7 @@ size of a small company's vocabulary: 30 to 150 entries.
 
 - A dictionary of the trade: only the words that carry the company's own meaning.
 - Definitions that explain how to use the thing instead of what it is.
-- Settling a conflict yourself because one meaning looks better: the lead brings it to {{owner_display}}.
+- Settling a conflict yourself because one meaning looks better: the lead brings it to the owner.
 
 ## Where it goes
 

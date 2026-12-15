@@ -92,5 +92,5 @@ Gaps in numbering, invoices with a missing mention, arithmetic errors.
 
 `sales/ledger.md` (the register, updated) and `sales/YYYY-MM-DD.md` (the follow-up and the drafts), then an
 `overdue-invoices` document with `knowledge_write`: totals by bucket, the number of reminders ready, the disputes, with
-customer names but no contact details. The lead brings the drafts to {{owner_display}}. The role `finance` uses the
+customer names but no contact details. The lead brings the drafts to the owner. The role `finance` uses the
 ageing for its cash forecast and its receivables review.

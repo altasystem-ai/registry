@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "pricing-analyst",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "kind": "agent",
   "title": {
     "en": "Pricing manager",
@@ -16,8 +16,8 @@
     "fr": "Une petite entreprise fixe ses prix une fois, puis perd de la marge par des remises que personne ne suit ; un agent montre où le prix se perd entre le tarif et la facture, prépare chaque décision de prix avec ses chiffres et ses hypothèses, et rédige ce qui l'accompagne. Il ne change aucun prix, n'accorde aucune remise et n'envoie rien : le propriétaire décide et agit."
   },
   "changes": {
-    "en": "States the boundaries with the pricing research of the role research and with the shop promotions of the role ecommerce.",
-    "fr": "Dit les limites avec l'étude de prix du rôle research et avec les promotions de boutique du rôle ecommerce."
+    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
+    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
   },
   "author": "altais",
   "publisher": {

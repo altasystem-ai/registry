@@ -24,7 +24,7 @@ sets the quality criteria, scores, and keeps the approved list.
    - **A, critical**: its part or service goes into the product or service delivered, or a failure stops delivery.
    - **B, important**: affects quality indirectly (packaging, transport, calibration, software used to produce).
    - **C, minor**: no effect on conformity (office supplies). Class C is listed but not scored.
-2. **Criteria and weights** for A and B, written once and approved by {{owner_display}}:
+2. **Criteria and weights** for A and B, written once and approved by the owner:
 
 | Criterion | What is scored | Weight A | Weight B |
 |---|---|---|---|
@@ -39,7 +39,7 @@ sets the quality criteria, scores, and keeps the approved list.
 3. **Initial evaluation** before the first order of an A or B supplier: certificates as stated, sample or first
    delivery checked, questionnaire. "As stated by the supplier" until a document is in `inbox/`.
 4. **Status**: 75 and above approved; 50 to 74 conditional (a supplier action plan and a closer check of incoming
-   goods); below 50 not approved, or a decision of {{owner_display}} with a reason when there is no other source.
+   goods); below 50 not approved, or a decision of the owner with a reason when there is no other source.
 5. **Controls** per supplier: incoming inspection, certificate of conformity per batch, audit, or none, written in the
    list.
 6. **Re-evaluate** class A every year and B every two years, and at once after a major nonconformity from that
@@ -66,7 +66,7 @@ sets the quality criteria, scores, and keeps the approved list.
 
 A draft for the order or a quality agreement: the specification and its revision, acceptance criteria, documents
 expected with each delivery, notice of any change of process, material or site, handling of nonconforming goods, and
-the right to verify. The role `purchasing` and {{owner_display}} send it.
+the right to verify. The role `purchasing` and the owner send it.
 
 ## Mistakes to avoid
 
@@ -77,4 +77,4 @@ the right to verify. The role `purchasing` and {{owner_display}} send it.
 ## Where it goes
 
 `suppliers/grid.md`, `suppliers/approved-list.md`, `suppliers/<supplier>.md`. The status is proposed: it becomes
-"approved" when the lead brings back {{owner_display}}'s decision.
+"approved" when the lead brings back the owner's decision.

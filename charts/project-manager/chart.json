@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "project-manager",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "kind": "agent",
   "title": {
     "en": "Project manager",
@@ -24,8 +24,8 @@
   "price": "free",
   "origin": "community",
   "changes": {
-    "en": "The hand-overs from the roles analysis, presales, strategy and events are written as those charts state them.",
-    "fr": "Les passations venant des rôles analysis, presales, strategy et events sont écrites comme ces charts les énoncent."
+    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
+    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
   },
   "privacy": "shareable",
   "keywords": [
