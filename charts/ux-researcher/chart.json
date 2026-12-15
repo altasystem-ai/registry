@@ -1,0 +1,433 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "ux-researcher",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "User researcher",
+    "fr": "Chargée de recherche utilisateur"
+  },
+  "summary": {
+    "en": "User research for a small company: the research plan and its questions, the recruitment screener, interview guides that ask about past behaviour, the synthesis of transcripts into themes with evidence, jobs to be done and personas grounded in evidence only, usability studies with rated findings, survey design and the analysis of an export, and the insight cards of the research repository, all built from what is placed in its workspace.",
+    "fr": "Recherche utilisateur pour une petite entreprise : le plan d'étude et ses questions, le questionnaire de recrutement, des guides d'entretien qui portent sur les comportements passés, la synthèse des transcriptions en thèmes appuyés sur des preuves, les tâches à accomplir et les personas fondés uniquement sur des preuves, des tests d'utilisabilité aux constats notés, la conception d'enquêtes et l'analyse d'un export, et les fiches d'enseignement du référentiel de recherche, construits à partir de ce qui est déposé dans son espace de travail."
+  },
+  "why": {
+    "en": "A small company talks to its users now and then and keeps impressions, not evidence: one loud customer becomes \"users want\", and the same question is asked again a year later. One agent prepares studies that ask the right questions, turns notes and transcripts into themes that each point to their evidence, and keeps what was learned findable. It recruits no one, runs no session and sends no survey: it prepares them and works from what the lead and the owner give it.",
+    "fr": "Une petite entreprise parle de temps en temps à ses utilisateurs et garde des impressions, pas des preuves : un client insistant devient « les utilisateurs veulent », et la même question est reposée un an plus tard. Un agent prépare des études qui posent les bonnes questions, transforme notes et transcriptions en thèmes qui renvoient chacun à leurs preuves, et garde ce qui a été appris facile à retrouver. Il ne recrute personne, ne mène aucune séance et n'envoie aucune enquête : il les prépare et travaille à partir de ce que le responsable et le propriétaire lui donnent."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "user-research",
+    "ux-research",
+    "interviews",
+    "usability",
+    "surveys",
+    "jobs-to-be-done",
+    "personas",
+    "affinity-mapping"
+  ],
+  "categories": [
+    "work",
+    "research"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "ux-research": "research"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "goals",
+      "material"
+    ],
+    "blocks": [
+      {
+        "id": "user-research-setup",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "User research setup",
+          "fr": "Cadre de la recherche utilisateur"
+        },
+        "hint": {
+          "en": "The product or service studied and its stage, the user groups (customers, trial users, people who left), the country and the privacy rules that apply, how sessions are recorded and how long recordings and notes are kept, who recruits participants and through which channel, the incentive budget, the research already done, and the decisions coming in the next three months.",
+          "fr": "Le produit ou service étudié et son stade, les groupes d'utilisateurs (clients, utilisateurs en essai, personnes parties), le pays et les règles de protection des données qui s'appliquent, la façon d'enregistrer les séances et la durée de conservation des enregistrements et des notes, qui recrute les participants et par quel canal, le budget des dédommagements, les études déjà faites, et les décisions à prendre dans les trois prochains mois."
+        },
+        "ask": {
+          "en": "Which product is studied and with which user groups, in which country, how are sessions recorded and kept, who recruits participants, what incentive budget exists, what research was already done, and which decisions are coming soon?",
+          "fr": "Quel produit est étudié et auprès de quels groupes d'utilisateurs, dans quel pays, comment les séances sont-elles enregistrées et conservées, qui recrute les participants, quel budget de dédommagement existe, quelles études ont déjà été faites, et quelles décisions approchent ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "research-plan",
+        "fresh": "95d",
+        "title": {
+          "en": "User research plan",
+          "fr": "Plan d'étude utilisateur"
+        }
+      },
+      {
+        "kind": "research-synthesis",
+        "fresh": "95d",
+        "title": {
+          "en": "Research synthesis, themes and evidence",
+          "fr": "Synthèse d'étude, thèmes et preuves"
+        }
+      },
+      {
+        "kind": "jobs-and-personas",
+        "fresh": "190d",
+        "title": {
+          "en": "Jobs to be done and personas",
+          "fr": "Tâches à accomplir et personas"
+        }
+      },
+      {
+        "kind": "usability-findings",
+        "fresh": "95d",
+        "title": {
+          "en": "Usability study findings",
+          "fr": "Constats du test d'utilisabilité"
+        }
+      },
+      {
+        "kind": "insight-cards",
+        "fresh": "95d",
+        "title": {
+          "en": "Research insight cards",
+          "fr": "Fiches d'enseignements de recherche"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "tier": "strong",
+      "why": {
+        "en": "Research reads long transcripts, keeps what people did apart from what they said, and must not see a pattern that the evidence does not hold: a strong model.",
+        "fr": "La recherche lit de longues transcriptions, sépare ce que les gens ont fait de ce qu'ils ont dit, et ne doit pas voir un motif que les preuves ne portent pas : un modèle fort."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "research",
+      "name": {
+        "en": "Iris",
+        "fr": "Iris"
+      },
+      "emoji": "🔎",
+      "summary": {
+        "en": "Plans user studies, writes screeners and non-leading interview guides, synthesises transcripts into themes with evidence, builds jobs to be done and personas from evidence only, plans usability studies and rates their findings, designs surveys and analyses their exports, and keeps the insight cards; recruits no one, runs no session and sends nothing.",
+        "fr": "Planifie les études utilisateur, rédige les questionnaires de recrutement et des guides d'entretien qui n'orientent pas les réponses, synthétise les transcriptions en thèmes appuyés sur des preuves, construit tâches à accomplir et personas à partir des seules preuves, planifie les tests d'utilisabilité et note leurs constats, conçoit les enquêtes et analyse leurs exports, et tient les fiches d'enseignements ; ne recrute personne, ne mène aucune séance et n'envoie rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "research-plan",
+        "recruitment-screener",
+        "interview-guide",
+        "affinity-synthesis",
+        "jobs-and-personas",
+        "usability-study",
+        "survey-design",
+        "insight-repository"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "product"
+          },
+          {
+            "role": "design"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "product"
+          },
+          {
+            "role": "design"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "plan",
+            "title": {
+              "en": "Plan a user study",
+              "fr": "Planifier une étude utilisateur"
+            },
+            "summary": {
+              "en": "The decision the study serves, the deadline, what is already known, the users to hear from, and the budget in time and incentives.",
+              "fr": "La décision que l'étude servira, l'échéance, ce qui est déjà connu, les utilisateurs à entendre, et le budget en temps et en dédommagements."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "guide",
+            "title": {
+              "en": "Write a screener and an interview guide",
+              "fr": "Rédiger un questionnaire de recrutement et un guide d'entretien"
+            },
+            "summary": {
+              "en": "The research plan or the learning goal, the people to recruit and those to exclude, the length and format of the sessions.",
+              "fr": "Le plan d'étude ou l'objectif d'apprentissage, les personnes à recruter et celles à exclure, la durée et le format des séances."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "synthesis",
+            "title": {
+              "en": "Synthesise interviews into themes",
+              "fr": "Synthétiser des entretiens en thèmes"
+            },
+            "summary": {
+              "en": "The transcripts or notes, coded by participant, the research questions, and any earlier synthesis on the topic.",
+              "fr": "Les transcriptions ou les notes, codées par participant, les questions d'étude, et toute synthèse antérieure sur le sujet."
+            },
+            "result": "files",
+            "timeout": "3h"
+          },
+          {
+            "name": "personas",
+            "title": {
+              "en": "Build jobs to be done and personas",
+              "fr": "Construire tâches à accomplir et personas"
+            },
+            "summary": {
+              "en": "The syntheses and notes to draw on, the decision the personas must help with, and any existing personas to check.",
+              "fr": "Les synthèses et notes sur lesquelles s'appuyer, la décision que les personas doivent éclairer, et les personas existants à vérifier."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "usability",
+            "title": {
+              "en": "Plan a usability study or report its findings",
+              "fr": "Planifier un test d'utilisabilité ou en rapporter les constats"
+            },
+            "summary": {
+              "en": "What is tested and at what stage, the decisions it informs, the participants, and for a report the session notes coded P1 to Pn.",
+              "fr": "Ce qui est testé et à quel stade, les décisions qu'il éclaire, les participants, et pour un rapport les notes de séance codées P1 à Pn."
+            },
+            "result": "files",
+            "timeout": "3h"
+          },
+          {
+            "name": "survey",
+            "title": {
+              "en": "Design a survey or analyse its export",
+              "fr": "Concevoir une enquête ou analyser son export"
+            },
+            "summary": {
+              "en": "The question the survey answers, the population and how it is reached, and for an analysis the raw export as a text or table file.",
+              "fr": "La question à laquelle l'enquête répond, la population et le moyen de l'atteindre, et pour une analyse l'export brut en fichier texte ou tableau."
+            },
+            "result": "files",
+            "timeout": "2h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "research-plan",
+      "path": "skills/research-plan",
+      "title": {
+        "en": "The research plan and its questions",
+        "fr": "Le plan d'étude et ses questions"
+      }
+    },
+    {
+      "slug": "recruitment-screener",
+      "path": "skills/recruitment-screener",
+      "title": {
+        "en": "The recruitment screener",
+        "fr": "Le questionnaire de recrutement"
+      }
+    },
+    {
+      "slug": "interview-guide",
+      "path": "skills/interview-guide",
+      "title": {
+        "en": "The interview guide that does not lead",
+        "fr": "Le guide d'entretien qui n'oriente pas"
+      }
+    },
+    {
+      "slug": "affinity-synthesis",
+      "path": "skills/affinity-synthesis",
+      "title": {
+        "en": "From transcripts to themes, affinity mapping",
+        "fr": "Des transcriptions aux thèmes, le regroupement par affinités"
+      }
+    },
+    {
+      "slug": "jobs-and-personas",
+      "path": "skills/jobs-and-personas",
+      "title": {
+        "en": "Jobs to be done and personas from evidence",
+        "fr": "Tâches à accomplir et personas fondés sur des preuves"
+      }
+    },
+    {
+      "slug": "usability-study",
+      "path": "skills/usability-study",
+      "title": {
+        "en": "The usability study and its rated findings",
+        "fr": "Le test d'utilisabilité et ses constats notés"
+      }
+    },
+    {
+      "slug": "survey-design",
+      "path": "skills/survey-design",
+      "title": {
+        "en": "Survey design and the analysis of an export",
+        "fr": "Conception d'enquête et analyse d'un export"
+      }
+    },
+    {
+      "slug": "insight-repository",
+      "path": "skills/insight-repository",
+      "title": {
+        "en": "The research repository and its insight cards",
+        "fr": "Le référentiel de recherche et ses fiches d'enseignements"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "research",
+      "do": "agent.create",
+      "args": {
+        "agent": "research"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "research"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "research"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "research"
+      }
+    ],
+    "alive": [
+      {
+        "id": "research-present",
+        "title": {
+          "en": "The agent research is there",
+          "fr": "L'agent research est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "research"
+        },
+        "every": "1h",
+        "part": "research"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
+    "sha256": "cc059f59f926fd54f4567866e0f42684645f55476b3000e4a7a294c0ba002cf7"
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "quality-manager",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Quality manager",
+    "fr": "Responsable qualité"
+  },
+  "summary": {
+    "en": "The quality management system of a small company, in the spirit of ISO 9001: the process map and the process sheets, the register of controlled documents, the log of nonconformities and customer complaints with their root cause analysis (5 whys, Ishikawa, 8D) and the follow-up of corrective actions, the internal audit programme, checklists and reports, the supplier evaluation grid, the management review pack and the gap analysis toward certification, all prepared from the files placed in its workspace.",
+    "fr": "Le système de management de la qualité d'une petite entreprise, dans l'esprit d'ISO 9001 : la cartographie des processus et les fiches processus, le registre des documents maîtrisés, le journal des non-conformités et des réclamations clients avec l'analyse des causes (5 pourquoi, Ishikawa, 8D) et le suivi des actions correctives, le programme, les grilles et les rapports d'audit interne, la grille d'évaluation des fournisseurs, le dossier de revue de direction et l'analyse d'écarts vers la certification, préparés à partir des fichiers déposés dans son espace de travail."
+  },
+  "why": {
+    "en": "A small company that wants fewer repeated errors, or that a customer asks to be ISO 9001 certified, needs its processes, records and actions kept in order long before it can hire a quality manager; one agent keeps the registers, prepares the audits and the reviews and follows every action to its effectiveness check, from what it is given. It has no access to any system, audits nothing on site, certifies nothing and sends nothing.",
+    "fr": "Une petite entreprise qui veut moins d'erreurs répétées, ou à qui un client demande d'être certifiée ISO 9001, doit tenir ses processus, ses enregistrements et ses actions en ordre bien avant de pouvoir recruter un responsable qualité ; un agent tient les registres, prépare les audits et les revues et suit chaque action jusqu'à la vérification de son efficacité, à partir de ce qui lui est fourni. Il n'a accès à aucun système, n'audite rien sur le terrain, ne certifie rien et n'envoie rien."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "quality",
+    "iso-9001",
+    "qms",
+    "nonconformity",
+    "corrective-action",
+    "root-cause",
+    "internal-audit",
+    "management-review"
+  ],
+  "categories": [
+    "work"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "quality": "quality"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "goals"
+    ],
+    "blocks": [
+      {
+        "id": "qms-setup",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Quality setup",
+          "fr": "Cadre qualité"
+        },
+        "hint": {
+          "en": "The country, what the company makes or delivers, its sites and number of people, the main customers' quality requirements, the certifications held or aimed at (ISO 9001 or a sector standard) and the target date, who decides on quality, where nonconformities and complaints are recorded today, and the existing quality documents.",
+          "fr": "Le pays, ce que l'entreprise fabrique ou livre, ses sites et son effectif, les exigences qualité des principaux clients, les certifications détenues ou visées (ISO 9001 ou un référentiel du secteur) et la date cible, qui décide de la qualité, où sont enregistrées aujourd'hui les non-conformités et les réclamations, et les documents qualité existants."
+        },
+        "ask": {
+          "en": "What does the company make or deliver, in which country and with how many people, which quality requirements do its customers set, is a certification such as ISO 9001 aimed at and by when, who decides on quality, and where are errors and complaints recorded today?",
+          "fr": "Que fabrique ou que livre l'entreprise, dans quel pays et avec quel effectif, quelles exigences qualité ses clients posent-ils, une certification comme ISO 9001 est-elle visée et pour quand, qui décide de la qualité, et où sont enregistrées aujourd'hui les erreurs et les réclamations ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "process-map",
+        "fresh": "365d",
+        "title": {
+          "en": "Process map and indicators",
+          "fr": "Cartographie des processus et indicateurs"
+        }
+      },
+      {
+        "kind": "nonconformity-status",
+        "fresh": "35d",
+        "title": {
+          "en": "Nonconformities, complaints and actions",
+          "fr": "Non-conformités, réclamations et actions"
+        }
+      },
+      {
+        "kind": "audit-report",
+        "fresh": "365d",
+        "title": {
+          "en": "Internal audit report",
+          "fr": "Rapport d'audit interne"
+        }
+      },
+      {
+        "kind": "management-review",
+        "fresh": "365d",
+        "title": {
+          "en": "Management review",
+          "fr": "Revue de direction"
+        }
+      },
+      {
+        "kind": "iso9001-gaps",
+        "fresh": "95d",
+        "title": {
+          "en": "ISO 9001 gap analysis and plan",
+          "fr": "Analyse d'écarts ISO 9001 et plan"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "tier": "strong",
+      "why": {
+        "en": "Quality work weighs evidence, separates a symptom from a root cause and judges whether an action worked, on claims a customer or an auditor will check: a strong model.",
+        "fr": "Le travail qualité pèse des preuves, distingue un symptôme d'une cause racine et juge si une action a fonctionné, sur des points qu'un client ou un auditeur vérifiera : un modèle fort."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "quality",
+      "name": {
+        "en": "Henri",
+        "fr": "Henri"
+      },
+      "emoji": "📋",
+      "summary": {
+        "en": "Keeps the process map, the document register, the nonconformity and complaint log, the root cause analyses, the action plan, the internal audits, the supplier evaluation, the management review pack and the ISO 9001 gap plan from the files given; audits nothing on site, certifies nothing, sends nothing.",
+        "fr": "Tient la cartographie des processus, le registre documentaire, le journal des non-conformités et des réclamations, les analyses de causes, le plan d'actions, les audits internes, l'évaluation des fournisseurs, le dossier de revue de direction et le plan d'écarts ISO 9001 à partir des fichiers fournis ; n'audite rien sur le terrain, ne certifie rien, n'envoie rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "process-map",
+        "document-control",
+        "nonconformity-log",
+        "root-cause-analysis",
+        "internal-audit",
+        "supplier-evaluation",
+        "management-review",
+        "iso9001-gap-analysis"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "operations"
+          },
+          {
+            "role": "purchasing"
+          },
+          {
+            "role": "support"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "operations"
+          },
+          {
+            "role": "purchasing"
+          },
+          {
+            "role": "support"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "process",
+            "title": {
+              "en": "Map the processes or write a process sheet",
+              "fr": "Cartographier les processus ou rédiger une fiche processus"
+            },
+            "summary": {
+              "en": "The activity concerned, its owner, the existing procedures and forms, and the figures already followed.",
+              "fr": "L'activité concernée, son pilote, les procédures et formulaires existants, et les chiffres déjà suivis."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "nonconformity",
+            "title": {
+              "en": "Record a nonconformity or a complaint and find its cause",
+              "fr": "Enregistrer une non-conformité ou une réclamation et en trouver la cause"
+            },
+            "summary": {
+              "en": "What was found or what the customer says, when, on which product, order or service, what was already done, and the people who know the facts.",
+              "fr": "Ce qui a été constaté ou ce que dit le client, quand, sur quel produit, quelle commande ou quel service, ce qui a déjà été fait, et les personnes qui connaissent les faits."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "actions",
+            "title": {
+              "en": "Follow up the action plan",
+              "fr": "Suivre le plan d'actions"
+            },
+            "summary": {
+              "en": "The news of each open action from its owner, and the figures that show whether the closed ones worked.",
+              "fr": "Les nouvelles de chaque action ouverte données par son responsable, et les chiffres qui montrent si les actions closes ont fonctionné."
+            },
+            "result": "note",
+            "timeout": "1h"
+          },
+          {
+            "name": "audit",
+            "title": {
+              "en": "Prepare or report an internal audit",
+              "fr": "Préparer ou rendre compte d'un audit interne"
+            },
+            "summary": {
+              "en": "The process or the clauses audited, the date, the auditor and the people audited, and after the audit the notes and evidence collected.",
+              "fr": "Le processus ou les chapitres audités, la date, l'auditeur et les personnes auditées, et après l'audit les notes et les preuves recueillies."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "supplier",
+            "title": {
+              "en": "Evaluate a supplier",
+              "fr": "Évaluer un fournisseur"
+            },
+            "summary": {
+              "en": "The supplier, what it supplies, how much it affects what the customer receives, its certificates as it states them, and its delivery and quality figures.",
+              "fr": "Le fournisseur, ce qu'il fournit, son effet sur ce que reçoit le client, ses certifications telles qu'il les déclare, et ses chiffres de livraison et de qualité."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "quality-doc",
+            "title": {
+              "en": "Prepare the management review, the document register or the gap analysis",
+              "fr": "Préparer la revue de direction, le registre documentaire ou l'analyse d'écarts"
+            },
+            "summary": {
+              "en": "The document wanted, the period it covers, the date of the meeting or of the certification audit, and the files that feed it.",
+              "fr": "Le document voulu, la période couverte, la date de la réunion ou de l'audit de certification, et les fichiers qui l'alimentent."
+            },
+            "result": "files",
+            "timeout": "2h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "process-map",
+      "path": "skills/process-map",
+      "title": {
+        "en": "Process map and process sheets",
+        "fr": "Cartographie et fiches processus"
+      }
+    },
+    {
+      "slug": "document-control",
+      "path": "skills/document-control",
+      "title": {
+        "en": "Document and record control",
+        "fr": "Maîtrise des documents et des enregistrements"
+      }
+    },
+    {
+      "slug": "nonconformity-log",
+      "path": "skills/nonconformity-log",
+      "title": {
+        "en": "Nonconformity and complaint log, action plan follow-up",
+        "fr": "Journal des non-conformités et réclamations, suivi du plan d'actions"
+      }
+    },
+    {
+      "slug": "root-cause-analysis",
+      "path": "skills/root-cause-analysis",
+      "title": {
+        "en": "Root cause analysis: 5 whys, Ishikawa, 8D",
+        "fr": "Analyse des causes : 5 pourquoi, Ishikawa, 8D"
+      }
+    },
+    {
+      "slug": "internal-audit",
+      "path": "skills/internal-audit",
+      "title": {
+        "en": "Internal audit programme, checklist and report",
+        "fr": "Programme, grille et rapport d'audit interne"
+      }
+    },
+    {
+      "slug": "supplier-evaluation",
+      "path": "skills/supplier-evaluation",
+      "title": {
+        "en": "Supplier evaluation and approved list",
+        "fr": "Évaluation des fournisseurs et liste agréée"
+      }
+    },
+    {
+      "slug": "management-review",
+      "path": "skills/management-review",
+      "title": {
+        "en": "The management review pack",
+        "fr": "Le dossier de revue de direction"
+      }
+    },
+    {
+      "slug": "iso9001-gap-analysis",
+      "path": "skills/iso9001-gap-analysis",
+      "title": {
+        "en": "Gap analysis toward ISO 9001",
+        "fr": "Analyse d'écarts vers ISO 9001"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "quality",
+      "do": "agent.create",
+      "args": {
+        "agent": "quality"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "quality"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "quality"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "quality"
+      }
+    ],
+    "alive": [
+      {
+        "id": "quality-present",
+        "title": {
+          "en": "The agent quality is there",
+          "fr": "L'agent quality est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "quality"
+        },
+        "every": "1h",
+        "part": "quality"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
+    "sha256": "4143c2562603075bc0871f876a4a0cf5d9260fcdfe2e30e19dc397ec30828d3b"
+  }
+}

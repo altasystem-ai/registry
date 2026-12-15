@@ -1,0 +1,432 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "knowledge-manager",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Knowledge manager",
+    "fr": "Responsable de la gestion des connaissances"
+  },
+  "summary": {
+    "en": "Keeps the internal knowledge of a small company findable and current: the knowledge audit and map (what exists, where, who owns it, how fresh it is), the structure and naming rules of the shared space, procedures written from a recording transcript or notes, decision records, the glossary of the company's terms, the FAQ built from repeated questions, the review cycle of stale pages, and the handover file when someone leaves or changes role, all prepared from the file lists, exports, transcripts and notes placed in its workspace.",
+    "fr": "Garde le savoir interne d'une petite entreprise facile à retrouver et à jour : l'audit et la carte des connaissances (ce qui existe, où, qui en est responsable, de quand date la dernière mise à jour), la structure et les règles de nommage de l'espace partagé, des procédures rédigées à partir de la transcription d'un enregistrement ou de notes, les fiches de décision, le glossaire des termes de l'entreprise, la FAQ tirée des questions qui reviennent, le cycle de revue des pages périmées, et le dossier de passation quand une personne part ou change de rôle, préparés à partir des listes de fichiers, des exports, des transcriptions et des notes déposés dans son espace de travail."
+  },
+  "why": {
+    "en": "In a small company the knowledge sits in a few heads and in folders nobody tidies; the same questions come back, the reasons behind decisions are lost, and a departure takes know-how with it. One agent maps what exists, writes it down in a shape people can find, and keeps it current from what it is given. It has no access to the company's tools, moves or deletes nothing itself and sends nothing.",
+    "fr": "Dans une petite entreprise, le savoir tient dans quelques têtes et dans des dossiers que personne ne range ; les mêmes questions reviennent, les raisons des décisions se perdent, et un départ emporte un savoir-faire. Un agent cartographie ce qui existe, le met par écrit sous une forme facile à retrouver et le tient à jour à partir de ce qui lui est fourni. Il n'a accès à aucun outil de l'entreprise, ne déplace et ne supprime rien lui-même et n'envoie rien."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "knowledge-management",
+    "documentation",
+    "information-architecture",
+    "procedures",
+    "decision-records",
+    "glossary",
+    "faq",
+    "handover"
+  ],
+  "categories": [
+    "work"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "knowledge": "knowledge"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "goals",
+      "voice",
+      "material"
+    ],
+    "blocks": [
+      {
+        "id": "knowledge-setup",
+        "scope": "chart",
+        "max": 1500,
+        "title": {
+          "en": "Knowledge setup",
+          "fr": "Cadre de la gestion des connaissances"
+        },
+        "hint": {
+          "en": "Where the shared knowledge lives (file storage, wiki, chat, mailboxes), its main folders or spaces, the teams and their leads by role, the knowledge the company cannot afford to lose, the questions that come back most often, the departures or role changes coming, the languages used, and any rule on how long documents are kept.",
+          "fr": "Où se trouve le savoir partagé (stockage de fichiers, wiki, messagerie, boîtes mail), ses principaux dossiers ou espaces, les équipes et leurs responsables par rôle, le savoir que l'entreprise ne peut pas se permettre de perdre, les questions qui reviennent le plus, les départs ou changements de rôle à venir, les langues utilisées, et toute règle sur la durée de conservation des documents."
+        },
+        "ask": {
+          "en": "Where does the company keep its shared documents and notes, how are they organised today, which knowledge would hurt most if lost, which questions come back most often, is anyone leaving or changing role soon, and is there a rule on how long documents must be kept?",
+          "fr": "Où l'entreprise garde-t-elle ses documents et notes partagés, comment sont-ils organisés aujourd'hui, quel savoir ferait le plus défaut s'il était perdu, quelles questions reviennent le plus souvent, une personne part-elle ou change-t-elle de rôle bientôt, et existe-t-il une règle sur la durée de conservation des documents ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "knowledge-map",
+        "fresh": "95d",
+        "title": {
+          "en": "Knowledge map",
+          "fr": "Carte des connaissances"
+        }
+      },
+      {
+        "kind": "naming-rules",
+        "fresh": "190d",
+        "title": {
+          "en": "Structure and naming rules of the shared space",
+          "fr": "Structure et règles de nommage de l'espace partagé"
+        }
+      },
+      {
+        "kind": "glossary",
+        "fresh": "95d",
+        "title": {
+          "en": "Glossary of the company's terms",
+          "fr": "Glossaire des termes de l'entreprise"
+        }
+      },
+      {
+        "kind": "internal-faq",
+        "fresh": "95d",
+        "title": {
+          "en": "Internal FAQ",
+          "fr": "FAQ interne"
+        }
+      },
+      {
+        "kind": "knowledge-review",
+        "fresh": "95d",
+        "title": {
+          "en": "Knowledge review",
+          "fr": "Revue des connaissances"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "tier": "mid",
+      "why": {
+        "en": "The knowledge manager reads long notes, transcripts and file lists and turns them into clear, structured pages: a capable general model that follows long instructions with care.",
+        "fr": "Le responsable de la gestion des connaissances lit de longues notes, des transcriptions et des listes de fichiers et en tire des pages claires et structurées : un modèle général capable, qui suit avec soin de longues consignes."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "knowledge",
+      "name": {
+        "en": "Milo",
+        "fr": "Milo"
+      },
+      "emoji": "🧭",
+      "summary": {
+        "en": "Keeps the knowledge map, the structure and naming rules of the shared space, the procedures, the decision records, the glossary, the internal FAQ, the review cycle and the handover files from the lists, transcripts and notes given; moves or deletes nothing itself, sends nothing.",
+        "fr": "Tient la carte des connaissances, la structure et les règles de nommage de l'espace partagé, les procédures, les fiches de décision, le glossaire, la FAQ interne, le cycle de revue et les dossiers de passation à partir des listes, des transcriptions et des notes fournies ; ne déplace et ne supprime rien lui-même, n'envoie rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "knowledge-audit",
+        "information-architecture",
+        "procedure-capture",
+        "decision-records",
+        "glossary",
+        "faq-builder",
+        "review-cycle",
+        "handover-file"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "operations"
+          },
+          {
+            "role": "people"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "operations"
+          },
+          {
+            "role": "people"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "audit",
+            "title": {
+              "en": "Audit and map the company's knowledge",
+              "fr": "Auditer et cartographier le savoir de l'entreprise"
+            },
+            "summary": {
+              "en": "The file lists or exports of the shared spaces (name, folder, owner, last change date), the teams, and the questions people struggle to answer.",
+              "fr": "Les listes ou exports de fichiers des espaces partagés (nom, dossier, responsable, date de dernière modification), les équipes, et les questions auxquelles on peine à répondre."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "structure",
+            "title": {
+              "en": "Design the structure and naming rules of the shared space",
+              "fr": "Concevoir la structure et les règles de nommage de l'espace partagé"
+            },
+            "summary": {
+              "en": "The current folder tree, the tool used, the teams, the documents people search for most, and what goes wrong today.",
+              "fr": "L'arborescence actuelle, l'outil utilisé, les équipes, les documents les plus recherchés, et ce qui ne va pas aujourd'hui."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "capture",
+            "title": {
+              "en": "Write a procedure from a recording or notes",
+              "fr": "Rédiger une procédure à partir d'un enregistrement ou de notes"
+            },
+            "summary": {
+              "en": "The transcript of the recording or the notes, who explained the task, the tools by role, and who will use the procedure.",
+              "fr": "La transcription de l'enregistrement ou les notes, la personne qui a expliqué la tâche, les outils par rôle, et les futurs utilisateurs de la procédure."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "record",
+            "title": {
+              "en": "Write a decision record, a glossary entry or an FAQ",
+              "fr": "Rédiger une fiche de décision, une entrée de glossaire ou une FAQ"
+            },
+            "summary": {
+              "en": "The decision and its context, or the terms to define, or the repeated questions (from chat, mail or support exports), with their sources.",
+              "fr": "La décision et son contexte, ou les termes à définir, ou les questions répétées (exports de messagerie, de mail ou du support), avec leurs sources."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "review",
+            "title": {
+              "en": "Run the knowledge review",
+              "fr": "Mener la revue des connaissances"
+            },
+            "summary": {
+              "en": "A fresh file list or export with last change dates, the register of owners, and the period reviewed.",
+              "fr": "Une liste ou un export de fichiers récent avec les dates de dernière modification, le registre des responsables, et la période revue."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "handover",
+            "title": {
+              "en": "Prepare a handover file",
+              "fr": "Préparer un dossier de passation"
+            },
+            "summary": {
+              "en": "The person leaving or changing role, the date, who takes over, the person's notes or the transcript of a handover interview, and the list of their recurring tasks.",
+              "fr": "La personne qui part ou change de rôle, la date, qui reprend, ses notes ou la transcription d'un entretien de passation, et la liste de ses tâches récurrentes."
+            },
+            "result": "files",
+            "timeout": "2h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "knowledge-audit",
+      "path": "skills/knowledge-audit",
+      "title": {
+        "en": "Knowledge audit and knowledge map",
+        "fr": "Audit et carte des connaissances"
+      }
+    },
+    {
+      "slug": "information-architecture",
+      "path": "skills/information-architecture",
+      "title": {
+        "en": "Structure and naming rules of the shared space",
+        "fr": "Structure et règles de nommage de l'espace partagé"
+      }
+    },
+    {
+      "slug": "procedure-capture",
+      "path": "skills/procedure-capture",
+      "title": {
+        "en": "A procedure from a recording transcript or notes",
+        "fr": "Une procédure à partir d'une transcription ou de notes"
+      }
+    },
+    {
+      "slug": "decision-records",
+      "path": "skills/decision-records",
+      "title": {
+        "en": "Decision records",
+        "fr": "Les fiches de décision"
+      }
+    },
+    {
+      "slug": "glossary",
+      "path": "skills/glossary",
+      "title": {
+        "en": "The glossary of the company's terms",
+        "fr": "Le glossaire des termes de l'entreprise"
+      }
+    },
+    {
+      "slug": "faq-builder",
+      "path": "skills/faq-builder",
+      "title": {
+        "en": "An internal FAQ from repeated questions",
+        "fr": "Une FAQ interne à partir des questions répétées"
+      }
+    },
+    {
+      "slug": "review-cycle",
+      "path": "skills/review-cycle",
+      "title": {
+        "en": "Review cycle: stale pages, owners, archive rules",
+        "fr": "Cycle de revue : pages périmées, responsables, règles d'archivage"
+      }
+    },
+    {
+      "slug": "handover-file",
+      "path": "skills/handover-file",
+      "title": {
+        "en": "The handover file",
+        "fr": "Le dossier de passation"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "knowledge",
+      "do": "agent.create",
+      "args": {
+        "agent": "knowledge"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "knowledge"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "knowledge"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "knowledge"
+      }
+    ],
+    "alive": [
+      {
+        "id": "knowledge-present",
+        "title": {
+          "en": "The agent knowledge is there",
+          "fr": "L'agent knowledge est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "knowledge"
+        },
+        "every": "1h",
+        "part": "knowledge"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
+    "sha256": "3d695ba809ea74089f528aacc8fc819423fce116ecfb7651ad60ccb963c7de19"
+  }
+}
