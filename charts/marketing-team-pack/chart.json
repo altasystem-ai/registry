@@ -1,0 +1,83 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "marketing-team-pack",
+  "version": "0.1.0",
+  "kind": "bundle",
+  "title": {
+    "en": "Marketing team",
+    "fr": "Équipe marketing"
+  },
+  "summary": {
+    "en": "A small company's marketing team in one install: content plan, copy, search, e-mail and, if wanted, paid media and growth.",
+    "fr": "L'équipe marketing d'une petite entreprise en une installation : plan de contenu, rédaction, référencement, e-mail et, au choix, publicité et croissance."
+  },
+  "why": {
+    "en": "Each employee is a chart of its own, with its own role in the workspace: this pack installs them together, after one agreement, and copies nothing.",
+    "fr": "Chaque employé est un chart à part, avec son propre rôle dans l'espace de travail : ce pack les installe ensemble, après un seul accord, et ne copie rien."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "keywords": [
+    "pack",
+    "content",
+    "seo",
+    "email",
+    "team"
+  ],
+  "categories": [
+    "work"
+  ],
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "ba6031d5bd359ba9066c810aebfae3c30d88749c",
+    "sha256": "f89b918bcbb164b66f122f18006ad259631d5e03607711b9e7c5a00ff22f9328"
+  },
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "capabilities": [],
+  "parts": [],
+  "requires": {
+    "charts": [
+      {
+        "id": "content-strategist",
+        "version": "^0.1.0"
+      },
+      {
+        "id": "copywriter",
+        "version": "^0.1.0"
+      },
+      {
+        "id": "seo-specialist",
+        "version": "^0.1.0"
+      },
+      {
+        "id": "email-marketer",
+        "version": "^0.1.0"
+      },
+      {
+        "id": "paid-media-manager",
+        "version": "^0.1.0",
+        "optional": true
+      },
+      {
+        "id": "growth-marketer",
+        "version": "^0.1.0",
+        "optional": true
+      }
+    ]
+  }
+}

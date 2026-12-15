@@ -1,0 +1,69 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "people-team-pack",
+  "version": "0.1.0",
+  "kind": "bundle",
+  "title": {
+    "en": "People team",
+    "fr": "Équipe RH"
+  },
+  "summary": {
+    "en": "A small company's people team in one install: hiring, the people side of the company and training.",
+    "fr": "L'équipe RH d'une petite entreprise en une installation : recrutement, suivi des personnes et formation."
+  },
+  "why": {
+    "en": "Each employee is a chart of its own, with its own role in the workspace: this pack installs them together, after one agreement, and copies nothing.",
+    "fr": "Chaque employé est un chart à part, avec son propre rôle dans l'espace de travail : ce pack les installe ensemble, après un seul accord, et ne copie rien."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "keywords": [
+    "pack",
+    "hiring",
+    "people",
+    "training",
+    "team"
+  ],
+  "categories": [
+    "work"
+  ],
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "ba6031d5bd359ba9066c810aebfae3c30d88749c",
+    "sha256": "3bfdc90f1628495badd5933c919b25733c7c8f0cd128d5e06124915f2e64613c"
+  },
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "capabilities": [],
+  "parts": [],
+  "requires": {
+    "charts": [
+      {
+        "id": "recruiter",
+        "version": "^0.1.0"
+      },
+      {
+        "id": "people-partner",
+        "version": "^0.1.0"
+      },
+      {
+        "id": "learning-manager",
+        "version": "^0.1.0"
+      }
+    ]
+  }
+}
