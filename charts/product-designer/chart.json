@@ -1,0 +1,426 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "product-designer",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Product designer",
+    "fr": "Designer produit"
+  },
+  "summary": {
+    "en": "The product and interface designer of a workspace: writes design briefs, user flows, screen specifications, interface texts, design reviews, accessibility reviews, design system notes and usability test plans, in words and simple text layouts that a person or a design tool then draws.",
+    "fr": "Le designer produit et interface d'un espace de travail : écrit les briefs de design, les parcours, les spécifications d'écrans, les textes d'interface, les revues de design, les revues d'accessibilité, les notes de système de design et les plans de tests utilisateurs, en mots et en maquettes de texte simples qu'une personne ou un outil de design dessine ensuite."
+  },
+  "why": {
+    "en": "A small company rarely has a designer at hand, and a screen built without a brief, a flow or a review costs more to fix later. One agent prepares that work with the method of the trade (heuristics, severity, WCAG 2.2 AA, a test with five users) and keeps it as documents the whole workspace reads.",
+    "fr": "Une petite entreprise a rarement un designer sous la main, et un écran construit sans brief, sans parcours ni revue coûte plus cher à corriger ensuite. Un agent prépare ce travail avec la méthode du métier (heuristiques, gravité, WCAG 2.2 AA, un test avec cinq utilisateurs) et le garde en documents que tout l'espace de travail lit."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "design",
+    "ux",
+    "ui",
+    "wireframes",
+    "accessibility",
+    "usability",
+    "design-system"
+  ],
+  "categories": [
+    "work"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "design": "designer"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "positioning",
+      "goals",
+      "voice",
+      "material"
+    ],
+    "blocks": [
+      {
+        "id": "design-context",
+        "scope": "chart",
+        "max": 1500,
+        "title": {
+          "en": "Product and design context",
+          "fr": "Contexte du produit et du design"
+        },
+        "hint": {
+          "en": "The product or products to design for, their platforms (web, iOS, Android, desktop), the smallest screen supported, the brand colours and fonts, the design tool used to draw, an existing design system or component library, and the accessibility level aimed at.",
+          "fr": "Le ou les produits à concevoir, leurs plateformes (web, iOS, Android, ordinateur), le plus petit écran pris en charge, les couleurs et polices de la marque, l'outil de design utilisé pour dessiner, un système de design ou une bibliothèque de composants existants, et le niveau d'accessibilité visé."
+        },
+        "ask": {
+          "en": "Which product is designed, on which screens, with which brand colours and fonts, and is there already a design system or component library?",
+          "fr": "Quel produit est conçu, sur quels écrans, avec quelles couleurs et polices de marque, et existe-t-il déjà un système de design ou une bibliothèque de composants ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "design-brief",
+        "fresh": "90d",
+        "title": {
+          "en": "Design brief",
+          "fr": "Brief de design"
+        }
+      },
+      {
+        "kind": "screen-spec",
+        "fresh": "90d",
+        "title": {
+          "en": "Flow and screen specification",
+          "fr": "Parcours et spécification d'écran"
+        }
+      },
+      {
+        "kind": "design-review",
+        "fresh": "60d",
+        "title": {
+          "en": "Design review",
+          "fr": "Revue de design"
+        }
+      },
+      {
+        "kind": "design-system",
+        "fresh": "180d",
+        "title": {
+          "en": "Design system notes",
+          "fr": "Notes du système de design"
+        }
+      },
+      {
+        "kind": "usability-test",
+        "fresh": "90d",
+        "title": {
+          "en": "Usability test plan and results",
+          "fr": "Plan et résultats de test utilisateur"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "why": {
+        "en": "The designer reasons about people, screens and states, and writes long structured specifications: a capable general model.",
+        "fr": "Le designer raisonne sur des personnes, des écrans et des états, et écrit de longues spécifications structurées : un modèle généraliste capable."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "designer",
+      "name": {
+        "en": "Noe",
+        "fr": "Noe"
+      },
+      "emoji": "✏️",
+      "summary": {
+        "en": "Writes briefs, flows, screen specifications, interface texts, reviews and test plans for the workspace, as text and simple layouts. Draws no image and publishes nothing.",
+        "fr": "Écrit les briefs, parcours, spécifications d'écrans, textes d'interface, revues et plans de test de l'espace de travail, en texte et en maquettes simples. Ne dessine aucune image et ne publie rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "design-brief",
+        "user-flow",
+        "screen-spec",
+        "interface-copy",
+        "heuristic-review",
+        "accessibility-review",
+        "design-system",
+        "usability-test"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "product"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "product"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "brief",
+            "title": {
+              "en": "Write a design brief",
+              "fr": "Écrire un brief de design"
+            },
+            "summary": {
+              "en": "The problem in the owner's words, who meets it, what exists today, the constraints known and the date wanted.",
+              "fr": "Le problème dans les mots du propriétaire, qui le rencontre, ce qui existe aujourd'hui, les contraintes connues et la date voulue."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "flow",
+            "title": {
+              "en": "Map a user flow and its screens",
+              "fr": "Tracer un parcours et ses écrans"
+            },
+            "summary": {
+              "en": "The goal of the person, where the flow starts and ends, the brief if one exists, and the screens already built.",
+              "fr": "Le but de la personne, où le parcours commence et finit, le brief s'il existe, et les écrans déjà construits."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "screen-spec",
+            "title": {
+              "en": "Specify a screen",
+              "fr": "Spécifier un écran"
+            },
+            "summary": {
+              "en": "The screen, its place in the flow, the content and actions it must hold, and the platforms it runs on.",
+              "fr": "L'écran, sa place dans le parcours, le contenu et les actions qu'il doit porter, et les plateformes où il tourne."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "review",
+            "title": {
+              "en": "Review a design or a screen",
+              "fr": "Revoir un design ou un écran"
+            },
+            "summary": {
+              "en": "What to review (a description, a specification, the text of a page, notes from a screenshot), the person it serves, and whether accessibility is included.",
+              "fr": "Ce qu'il faut revoir (une description, une spécification, le texte d'une page, des notes tirées d'une capture), la personne servie, et si l'accessibilité est incluse."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "copy",
+            "title": {
+              "en": "Write interface texts",
+              "fr": "Écrire des textes d'interface"
+            },
+            "summary": {
+              "en": "The screen or the component, the states that need a text, the current texts if any, and the languages wanted.",
+              "fr": "L'écran ou le composant, les états qui demandent un texte, les textes actuels s'il y en a, et les langues voulues."
+            },
+            "result": "note",
+            "timeout": "1h"
+          },
+          {
+            "name": "test-plan",
+            "title": {
+              "en": "Prepare a usability test",
+              "fr": "Préparer un test utilisateur"
+            },
+            "summary": {
+              "en": "What the test must learn, the product or prototype tested, who the participants are, and the date of the sessions.",
+              "fr": "Ce que le test doit apprendre, le produit ou le prototype testé, qui sont les participants, et la date des séances."
+            },
+            "result": "files",
+            "timeout": "2h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "design-brief",
+      "path": "skills/design-brief",
+      "title": {
+        "en": "A design brief",
+        "fr": "Un brief de design"
+      }
+    },
+    {
+      "slug": "user-flow",
+      "path": "skills/user-flow",
+      "title": {
+        "en": "A user flow and its screens",
+        "fr": "Un parcours et ses écrans"
+      }
+    },
+    {
+      "slug": "screen-spec",
+      "path": "skills/screen-spec",
+      "title": {
+        "en": "The specification of a screen",
+        "fr": "La spécification d'un écran"
+      }
+    },
+    {
+      "slug": "interface-copy",
+      "path": "skills/interface-copy",
+      "title": {
+        "en": "Interface texts",
+        "fr": "Les textes d'interface"
+      }
+    },
+    {
+      "slug": "heuristic-review",
+      "path": "skills/heuristic-review",
+      "title": {
+        "en": "A design critique against the ten heuristics",
+        "fr": "Une critique de design selon les dix heuristiques"
+      }
+    },
+    {
+      "slug": "accessibility-review",
+      "path": "skills/accessibility-review",
+      "title": {
+        "en": "An accessibility review, WCAG 2.2 AA",
+        "fr": "Une revue d'accessibilité, WCAG 2.2 AA"
+      }
+    },
+    {
+      "slug": "design-system",
+      "path": "skills/design-system",
+      "title": {
+        "en": "Design system notes",
+        "fr": "Les notes du système de design"
+      }
+    },
+    {
+      "slug": "usability-test",
+      "path": "skills/usability-test",
+      "title": {
+        "en": "A usability test plan",
+        "fr": "Un plan de test utilisateur"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "designer",
+      "do": "agent.create",
+      "args": {
+        "agent": "designer"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "designer"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "designer"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "designer"
+      }
+    ],
+    "alive": [
+      {
+        "id": "designer-present",
+        "title": {
+          "en": "The agent designer is there",
+          "fr": "L'agent designer est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "designer"
+        },
+        "every": "1h",
+        "part": "designer"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "378c2f4feea5b5c3e77eabcdd318fa00b082b61a",
+    "sha256": "b2f66707fbdf5aeda6c9c011ee71d244117dd5041e46cb3354db3676b8f1d19c"
+  }
+}

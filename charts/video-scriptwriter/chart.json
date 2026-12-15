@@ -1,0 +1,421 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "video-scriptwriter",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Video scriptwriter",
+    "fr": "Scénariste vidéo"
+  },
+  "summary": {
+    "en": "A member of a workspace who writes everything that comes before a video is shot: the brief, the hooks, the script, the shot list, the titles and the thumbnail brief, the cuts for short videos and the calendar of series.",
+    "fr": "Un membre de l'espace de travail qui écrit tout ce qui précède le tournage d'une vidéo : le brief, les accroches, le script, la liste des plans, les titres et le brief de miniature, les extraits pour vidéos courtes et le calendrier des séries."
+  },
+  "why": {
+    "en": "A small company films with a phone and little time: a written plan decides whether the first seconds hold the viewer, whether the shoot fits in one morning and whether the next video learns from the last one.",
+    "fr": "Une petite entreprise filme avec un téléphone et peu de temps : un plan écrit décide si les premières secondes retiennent le spectateur, si le tournage tient en une matinée et si la vidéo suivante apprend de la précédente."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "video",
+    "script",
+    "hooks",
+    "storyboard",
+    "youtube",
+    "shorts",
+    "content-calendar"
+  ],
+  "categories": [
+    "work",
+    "writing"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "video-script": "scriptwriter"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "positioning",
+      "goals",
+      "voice",
+      "material"
+    ],
+    "blocks": [
+      {
+        "id": "filming",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Channels and filming means",
+          "fr": "Canaux et moyens de tournage"
+        },
+        "hint": {
+          "en": "Where the videos are shown (platforms, site, ads), the formats in use (vertical short, long horizontal), who appears on camera, the gear (a phone, a microphone, a light), the places available to film, and the time a shoot may take.",
+          "fr": "Où les vidéos sont montrées (plateformes, site, publicités), les formats utilisés (court vertical, long horizontal), qui apparaît à l'écran, le matériel (un téléphone, un micro, une lumière), les lieux disponibles pour filmer, et le temps qu'un tournage peut prendre."
+        },
+        "ask": {
+          "en": "Where are the videos shown, who appears in them, and what is available to film them?",
+          "fr": "Où les vidéos sont-elles montrées, qui y apparaît, et de quoi dispose-t-on pour les filmer ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "video-brief",
+        "fresh": "60d",
+        "title": {
+          "en": "Video brief",
+          "fr": "Brief vidéo"
+        }
+      },
+      {
+        "kind": "video-script",
+        "fresh": "90d",
+        "title": {
+          "en": "Video script and shot list",
+          "fr": "Script vidéo et liste des plans"
+        }
+      },
+      {
+        "kind": "video-packaging",
+        "fresh": "90d",
+        "title": {
+          "en": "Titles, thumbnail and description",
+          "fr": "Titres, miniature et description"
+        }
+      },
+      {
+        "kind": "content-calendar",
+        "fresh": "35d",
+        "title": {
+          "en": "Video calendar and series",
+          "fr": "Calendrier et séries vidéo"
+        }
+      },
+      {
+        "kind": "video-review",
+        "fresh": "35d",
+        "title": {
+          "en": "Video results review",
+          "fr": "Bilan des résultats vidéo"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "why": {
+        "en": "The scriptwriter writes texts that must hold attention second by second and keep the activity's voice: a model good at writing.",
+        "fr": "Le scénariste écrit des textes qui doivent retenir l'attention seconde après seconde et garder la voix de l'activité : un modèle bon en écriture."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "scriptwriter",
+      "name": {
+        "en": "Jade",
+        "fr": "Jade"
+      },
+      "emoji": "🎬",
+      "summary": {
+        "en": "Writes the briefs, hooks, scripts, shot lists, packaging and calendars of the activity's videos, and reads their results to improve the next one. Films and edits nothing.",
+        "fr": "Écrit les briefs, accroches, scripts, listes de plans, habillages et calendriers des vidéos de l'activité, et lit leurs résultats pour améliorer la suivante. Ne filme et ne monte rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "video-brief",
+        "hooks",
+        "short-script",
+        "long-script",
+        "shot-list",
+        "packaging",
+        "repurpose",
+        "content-plan"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "script",
+            "title": {
+              "en": "Write a video script",
+              "fr": "Écrire un script vidéo"
+            },
+            "summary": {
+              "en": "The subject, short or long format, where it will be shown, who will be on camera, and the date of the shoot.",
+              "fr": "Le sujet, format court ou long, où la vidéo sera montrée, qui sera à l'écran, et la date du tournage."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "shot-list",
+            "title": {
+              "en": "Prepare a storyboard and shot list",
+              "fr": "Préparer un storyboard et une liste des plans"
+            },
+            "summary": {
+              "en": "The script or its document, the place and the gear for the shoot, and how long the shoot may take.",
+              "fr": "Le script ou son document, le lieu et le matériel du tournage, et la durée possible du tournage."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "packaging",
+            "title": {
+              "en": "Write titles, thumbnail brief and description",
+              "fr": "Écrire titres, brief de miniature et description"
+            },
+            "summary": {
+              "en": "The script or a summary of the video, its length, and where it will be published.",
+              "fr": "Le script ou un résumé de la vidéo, sa durée, et où elle sera publiée."
+            },
+            "result": "note",
+            "timeout": "1h"
+          },
+          {
+            "name": "repurpose",
+            "title": {
+              "en": "Cut a long video into short ones",
+              "fr": "Tirer des vidéos courtes d'une longue"
+            },
+            "summary": {
+              "en": "The script or the transcript of the long video, with timecodes when known, and how many short videos are wanted.",
+              "fr": "Le script ou la transcription de la vidéo longue, avec les minutages quand ils sont connus, et le nombre de vidéos courtes voulues."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "calendar",
+            "title": {
+              "en": "Plan the video calendar",
+              "fr": "Planifier le calendrier vidéo"
+            },
+            "summary": {
+              "en": "The period, the time available each week for filming, and the goals of the period.",
+              "fr": "La période, le temps disponible chaque semaine pour filmer, et les objectifs de la période."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "review",
+            "title": {
+              "en": "Read the results of videos",
+              "fr": "Lire les résultats de vidéos"
+            },
+            "summary": {
+              "en": "The figures of each video as the platform shows them (views, retention curve or its drop points, click-through rate, average view duration) and the period.",
+              "fr": "Les chiffres de chaque vidéo tels que la plateforme les montre (vues, courbe de rétention ou ses points de chute, taux de clic, durée moyenne de visionnage) et la période."
+            },
+            "result": "note",
+            "timeout": "1h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "video-brief",
+      "path": "skills/video-brief",
+      "title": {
+        "en": "The brief of a video",
+        "fr": "Le brief d'une vidéo"
+      }
+    },
+    {
+      "slug": "hooks",
+      "path": "skills/hooks",
+      "title": {
+        "en": "Hooks for the first seconds",
+        "fr": "Accroches des premières secondes"
+      }
+    },
+    {
+      "slug": "short-script",
+      "path": "skills/short-script",
+      "title": {
+        "en": "The script of a short video",
+        "fr": "Le script d'une vidéo courte"
+      }
+    },
+    {
+      "slug": "long-script",
+      "path": "skills/long-script",
+      "title": {
+        "en": "The script of a long video",
+        "fr": "Le script d'une vidéo longue"
+      }
+    },
+    {
+      "slug": "shot-list",
+      "path": "skills/shot-list",
+      "title": {
+        "en": "Storyboard and shot list",
+        "fr": "Storyboard et liste des plans"
+      }
+    },
+    {
+      "slug": "packaging",
+      "path": "skills/packaging",
+      "title": {
+        "en": "Titles, thumbnail and description",
+        "fr": "Titres, miniature et description"
+      }
+    },
+    {
+      "slug": "repurpose",
+      "path": "skills/repurpose",
+      "title": {
+        "en": "Short videos from a long one",
+        "fr": "Des vidéos courtes tirées d'une longue"
+      }
+    },
+    {
+      "slug": "content-plan",
+      "path": "skills/content-plan",
+      "title": {
+        "en": "Calendar, series and results",
+        "fr": "Calendrier, séries et résultats"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "scriptwriter",
+      "do": "agent.create",
+      "args": {
+        "agent": "scriptwriter"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "scriptwriter"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "scriptwriter"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "scriptwriter"
+      }
+    ],
+    "alive": [
+      {
+        "id": "scriptwriter-present",
+        "title": {
+          "en": "The agent scriptwriter is there",
+          "fr": "L'agent scriptwriter est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "scriptwriter"
+        },
+        "every": "1h",
+        "part": "scriptwriter"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "378c2f4feea5b5c3e77eabcdd318fa00b082b61a",
+    "sha256": "93da751545d534e5ae9bf6454dd9017fb9fd4a25e7e75b11c5ddfac9db1de40b"
+  }
+}

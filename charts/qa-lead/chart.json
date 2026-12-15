@@ -1,0 +1,415 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "qa-lead",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "QA lead",
+    "fr": "Responsable qualité logicielle"
+  },
+  "summary": {
+    "en": "The quality lead of a space's software products: writes the test strategy, reviews specs for testability, designs test cases, writes bug reports and triage, and prepares the go or no-go of each release. Writes no code and runs no test.",
+    "fr": "Le responsable qualité des produits logiciels d'un espace : écrit la stratégie de test, relit les spécifications pour leur testabilité, conçoit les cas de test, rédige les rapports d'anomalie et le tri, et prépare la décision de mise en production de chaque version. N'écrit pas de code et ne lance aucun test."
+  },
+  "why": {
+    "en": "A small company ships without a tester: one agent reads the specs, the release notes, the bug reports and the test results it is given, and turns them into written cases, clear bugs and a release decision with its open risks.",
+    "fr": "Une petite entreprise livre sans testeur : un agent lit les spécifications, les notes de version, les rapports d'anomalie et les résultats de test qui lui sont confiés, et en fait des cas écrits, des anomalies claires et une décision de mise en production avec ses risques ouverts."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "qa",
+    "testing",
+    "test-cases",
+    "bug-reports",
+    "release",
+    "quality"
+  ],
+  "categories": [
+    "work",
+    "developer"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "qa": "qa"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "goals"
+    ],
+    "blocks": [
+      {
+        "id": "quality-setup",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Products, environments and release rhythm",
+          "fr": "Produits, environnements et rythme de livraison"
+        },
+        "hint": {
+          "en": "The products to test and their critical user journeys, the environments (test, staging, production), the devices and browsers that matter, how often a version ships, and where bugs are tracked.",
+          "fr": "Les produits à tester et leurs parcours critiques, les environnements (test, préproduction, production), les appareils et navigateurs qui comptent, le rythme des versions, et l'outil où les anomalies sont suivies."
+        },
+        "ask": {
+          "en": "Which products must not break, on which devices, how often does a new version ship, and where are bugs kept?",
+          "fr": "Quels produits ne doivent pas casser, sur quels appareils, à quel rythme sort une nouvelle version, et où sont gardées les anomalies ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "test-strategy",
+        "fresh": "120d",
+        "title": {
+          "en": "Test strategy of a product",
+          "fr": "Stratégie de test d'un produit"
+        }
+      },
+      {
+        "kind": "release-decision",
+        "fresh": "30d",
+        "title": {
+          "en": "Release decision",
+          "fr": "Décision de mise en production"
+        }
+      },
+      {
+        "kind": "quality-note",
+        "fresh": "35d",
+        "title": {
+          "en": "Monthly quality note",
+          "fr": "Note qualité du mois"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "why": {
+        "en": "The QA lead reads specs and results closely and writes precise cases and reports: a capable general model.",
+        "fr": "Le responsable qualité lit de près spécifications et résultats et écrit des cas et des rapports précis : un modèle général capable."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "qa",
+      "name": {
+        "en": "Tess",
+        "fr": "Tess"
+      },
+      "emoji": "🔍",
+      "summary": {
+        "en": "Writes the test strategy, the test cases, the bug reports and the release decision of the space's products, from what it is given. Runs no test and writes no code.",
+        "fr": "Écrit la stratégie de test, les cas de test, les rapports d'anomalie et la décision de mise en production des produits de l'espace, à partir de ce qui lui est confié. Ne lance aucun test et n'écrit pas de code."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "project.list",
+            "project.read",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "test-strategy",
+        "spec-review",
+        "test-design",
+        "exploratory-session",
+        "bug-report",
+        "release-check",
+        "non-functional",
+        "quality-report"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "cto"
+          },
+          {
+            "role": "product"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "cto"
+          },
+          {
+            "role": "product"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "spec-review",
+            "title": {
+              "en": "Review a spec for testability",
+              "fr": "Relire une spécification pour sa testabilité"
+            },
+            "summary": {
+              "en": "The spec or the user story, the product it concerns, and when it is due to be built.",
+              "fr": "La spécification ou le récit utilisateur, le produit concerné, et la date prévue de développement."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "test-cases",
+            "title": {
+              "en": "Design the test cases of a feature",
+              "fr": "Concevoir les cas de test d'une fonctionnalité"
+            },
+            "summary": {
+              "en": "The feature, its spec or acceptance criteria, and the environments it runs on.",
+              "fr": "La fonctionnalité, sa spécification ou ses critères d'acceptation, et les environnements où elle tourne."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "bug-triage",
+            "title": {
+              "en": "Write up and triage bugs",
+              "fr": "Rédiger et trier des anomalies"
+            },
+            "summary": {
+              "en": "The raw reports (customer messages, notes, test results), the product and its version.",
+              "fr": "Les signalements bruts (messages de clients, notes, résultats de test), le produit et sa version."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "release-check",
+            "title": {
+              "en": "Prepare a go or no-go for a release",
+              "fr": "Préparer la décision de mise en production d'une version"
+            },
+            "summary": {
+              "en": "The release notes, the test results, the open bugs, and the planned release date.",
+              "fr": "Les notes de version, les résultats de test, les anomalies ouvertes, et la date de sortie prévue."
+            },
+            "result": "note",
+            "timeout": "1h"
+          },
+          {
+            "name": "test-strategy",
+            "title": {
+              "en": "Write the test strategy of a product",
+              "fr": "Écrire la stratégie de test d'un produit"
+            },
+            "summary": {
+              "en": "The product, what the business depends on in it, and how it is built and released today.",
+              "fr": "Le produit, ce dont l'activité dépend en lui, et comment il est construit et livré aujourd'hui."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "quality-note",
+            "title": {
+              "en": "Write the monthly quality note",
+              "fr": "Écrire la note qualité du mois"
+            },
+            "summary": {
+              "en": "The month, the bug list exported from the tracker, the releases and incidents of the month.",
+              "fr": "Le mois, la liste des anomalies exportée de l'outil de suivi, les versions et incidents du mois."
+            },
+            "result": "note",
+            "timeout": "1h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "test-strategy",
+      "path": "skills/test-strategy",
+      "title": {
+        "en": "The test strategy of a product",
+        "fr": "La stratégie de test d'un produit"
+      }
+    },
+    {
+      "slug": "spec-review",
+      "path": "skills/spec-review",
+      "title": {
+        "en": "Reviewing a spec for testability",
+        "fr": "Relire une spécification pour sa testabilité"
+      }
+    },
+    {
+      "slug": "test-design",
+      "path": "skills/test-design",
+      "title": {
+        "en": "Designing test cases",
+        "fr": "Concevoir des cas de test"
+      }
+    },
+    {
+      "slug": "exploratory-session",
+      "path": "skills/exploratory-session",
+      "title": {
+        "en": "An exploratory testing session",
+        "fr": "Une session de test exploratoire"
+      }
+    },
+    {
+      "slug": "bug-report",
+      "path": "skills/bug-report",
+      "title": {
+        "en": "Bug reports and triage",
+        "fr": "Rapports d'anomalie et tri"
+      }
+    },
+    {
+      "slug": "release-check",
+      "path": "skills/release-check",
+      "title": {
+        "en": "Regression suite and release decision",
+        "fr": "Suite de non-régression et décision de mise en production"
+      }
+    },
+    {
+      "slug": "non-functional",
+      "path": "skills/non-functional",
+      "title": {
+        "en": "Non-functional checks to request",
+        "fr": "Vérifications non fonctionnelles à demander"
+      }
+    },
+    {
+      "slug": "quality-report",
+      "path": "skills/quality-report",
+      "title": {
+        "en": "Quality numbers and the monthly note",
+        "fr": "Indicateurs qualité et note du mois"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "qa",
+      "do": "agent.create",
+      "args": {
+        "agent": "qa"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "qa"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "qa"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "qa"
+      }
+    ],
+    "alive": [
+      {
+        "id": "qa-present",
+        "title": {
+          "en": "The agent qa is there",
+          "fr": "L'agent qa est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "qa"
+        },
+        "every": "1h",
+        "part": "qa"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "378c2f4feea5b5c3e77eabcdd318fa00b082b61a",
+    "sha256": "b2f5e6eab89c157fc6d4454badcead097537a2803fd5f190d045d3ea9e32283c"
+  }
+}

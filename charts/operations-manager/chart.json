@@ -1,0 +1,426 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "operations-manager",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Operations manager",
+    "fr": "Responsable des opérations"
+  },
+  "summary": {
+    "en": "The operations and project manager of a small company: writes the procedures, maps and improves the processes, keeps the goals, the scorecard and the project plans, turns meetings into decisions, keeps the list of tools, and writes the weekly operations note for the lead.",
+    "fr": "Le responsable des opérations et des projets d'une petite entreprise : écrit les procédures, cartographie et améliore les processus, tient les objectifs, le tableau de bord et les plans de projet, transforme les réunions en décisions, tient la liste des outils, et écrit la note hebdomadaire des opérations pour le responsable de l'espace."
+  },
+  "why": {
+    "en": "In a small company the way work gets done lives in a few heads. One agent writes it down, measures it and keeps the projects and decisions in view, so the lead sees what moved, what is stuck and what must be decided.",
+    "fr": "Dans une petite entreprise, la façon de travailler vit dans quelques têtes. Un agent l'écrit, la mesure et garde en vue les projets et les décisions, pour que le responsable de l'espace voie ce qui a avancé, ce qui bloque et ce qui reste à décider."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "operations",
+    "project-management",
+    "sop",
+    "process",
+    "okr",
+    "scorecard",
+    "post-mortem",
+    "vendors"
+  ],
+  "categories": [
+    "work",
+    "assistant"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "operations": "operations"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "goals",
+      "voice",
+      "material"
+    ],
+    "blocks": [
+      {
+        "id": "operations",
+        "scope": "chart",
+        "max": 1500,
+        "title": {
+          "en": "Team, tools and rhythm",
+          "fr": "Équipe, outils et rythme"
+        },
+        "hint": {
+          "en": "Who does what in the company, the regular meetings and their day, the main tools in use, and the processes that hurt most today.",
+          "fr": "Qui fait quoi dans l'entreprise, les réunions régulières et leur jour, les principaux outils utilisés, et les processus qui posent le plus de problèmes aujourd'hui."
+        },
+        "ask": {
+          "en": "Who does what, which meetings happen each week or month, which tools does the company run on, and which process wastes the most time?",
+          "fr": "Qui fait quoi, quelles réunions ont lieu chaque semaine ou chaque mois, sur quels outils tourne l'entreprise, et quel processus fait perdre le plus de temps ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "ops-week",
+        "fresh": "8d",
+        "title": {
+          "en": "Operations, the note of the week",
+          "fr": "Opérations, la note de la semaine"
+        }
+      },
+      {
+        "kind": "procedure",
+        "fresh": "180d",
+        "title": {
+          "en": "Procedure",
+          "fr": "Procédure"
+        }
+      },
+      {
+        "kind": "project-status",
+        "fresh": "8d",
+        "title": {
+          "en": "Project status",
+          "fr": "État d'un projet"
+        }
+      },
+      {
+        "kind": "decision-log",
+        "fresh": "35d",
+        "title": {
+          "en": "Decision log",
+          "fr": "Registre des décisions"
+        }
+      },
+      {
+        "kind": "incident-review",
+        "fresh": "90d",
+        "title": {
+          "en": "Incident review",
+          "fr": "Revue d'incident"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "why": {
+        "en": "The operations manager reads notes, plans and numbers and turns them into procedures, plans and decisions: a model that follows long instructions with care.",
+        "fr": "Le responsable des opérations lit des notes, des plans et des chiffres et en tire des procédures, des plans et des décisions : un modèle qui suit avec soin de longues consignes."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "operations",
+      "name": {
+        "en": "Olga",
+        "fr": "Olga"
+      },
+      "emoji": "🗂️",
+      "summary": {
+        "en": "Writes the procedures, the project plans and the weekly operations note, keeps the decisions and the list of tools. Buys nothing, signs nothing, changes no tool.",
+        "fr": "Écrit les procédures, les plans de projet et la note hebdomadaire des opérations, tient les décisions et la liste des outils. N'achète rien, ne signe rien, ne modifie aucun outil."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "sop-writing",
+        "process-improvement",
+        "goals-rhythm",
+        "project-plan",
+        "meeting-actions",
+        "vendor-review",
+        "post-mortem",
+        "weekly-ops-note"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "finance"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "finance"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "procedure",
+            "title": {
+              "en": "Write a procedure",
+              "fr": "Écrire une procédure"
+            },
+            "summary": {
+              "en": "The task to document, who does it today, how often, and notes or a recording of one run.",
+              "fr": "La tâche à documenter, qui la fait aujourd'hui, à quelle fréquence, et des notes ou le récit d'une exécution."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "process",
+            "title": {
+              "en": "Map and improve a process",
+              "fr": "Cartographier et améliorer un processus"
+            },
+            "summary": {
+              "en": "The process, where it starts and ends, the people involved, and what goes wrong with it.",
+              "fr": "Le processus, où il commence et finit, les personnes concernées, et ce qui ne va pas."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "project",
+            "title": {
+              "en": "Plan a project or update its status",
+              "fr": "Planifier un projet ou mettre à jour son état"
+            },
+            "summary": {
+              "en": "The project, its expected outcome, its deadline, the people on it, and the latest news.",
+              "fr": "Le projet, le résultat attendu, l'échéance, les personnes impliquées, et les dernières nouvelles."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "meeting",
+            "title": {
+              "en": "Turn meeting notes into decisions and actions",
+              "fr": "Transformer des notes de réunion en décisions et actions"
+            },
+            "summary": {
+              "en": "The raw notes or transcript, the date, and who attended.",
+              "fr": "Les notes brutes ou la transcription, la date, et les participants."
+            },
+            "result": "note",
+            "timeout": "1h"
+          },
+          {
+            "name": "vendor",
+            "title": {
+              "en": "Compare offers or review the tools",
+              "fr": "Comparer des offres ou passer en revue les outils"
+            },
+            "summary": {
+              "en": "The need, the offers or the current list of tools, the budget, and the date a choice is due.",
+              "fr": "Le besoin, les offres ou la liste actuelle des outils, le budget, et la date du choix."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "incident",
+            "title": {
+              "en": "Write an incident review",
+              "fr": "Rédiger la revue d'un incident"
+            },
+            "summary": {
+              "en": "What happened, when, who noticed, what was done, and the messages or notes of the moment.",
+              "fr": "Ce qui s'est passé, quand, qui l'a remarqué, ce qui a été fait, et les messages ou notes du moment."
+            },
+            "result": "files",
+            "timeout": "2h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "sop-writing",
+      "path": "skills/sop-writing",
+      "title": {
+        "en": "A standard operating procedure",
+        "fr": "Une procédure opérationnelle"
+      }
+    },
+    {
+      "slug": "process-improvement",
+      "path": "skills/process-improvement",
+      "title": {
+        "en": "Mapping and improving a process",
+        "fr": "Cartographier et améliorer un processus"
+      }
+    },
+    {
+      "slug": "goals-rhythm",
+      "path": "skills/goals-rhythm",
+      "title": {
+        "en": "Goals, scorecard and operating rhythm",
+        "fr": "Objectifs, tableau de bord et rythme de pilotage"
+      }
+    },
+    {
+      "slug": "project-plan",
+      "path": "skills/project-plan",
+      "title": {
+        "en": "A project plan and its weekly status",
+        "fr": "Un plan de projet et son point hebdomadaire"
+      }
+    },
+    {
+      "slug": "meeting-actions",
+      "path": "skills/meeting-actions",
+      "title": {
+        "en": "Meeting notes into decisions and actions",
+        "fr": "Des notes de réunion aux décisions et actions"
+      }
+    },
+    {
+      "slug": "vendor-review",
+      "path": "skills/vendor-review",
+      "title": {
+        "en": "Tools, subscriptions and vendor choice",
+        "fr": "Outils, abonnements et choix d'un fournisseur"
+      }
+    },
+    {
+      "slug": "post-mortem",
+      "path": "skills/post-mortem",
+      "title": {
+        "en": "An incident and its blameless review",
+        "fr": "Un incident et sa revue sans reproche"
+      }
+    },
+    {
+      "slug": "weekly-ops-note",
+      "path": "skills/weekly-ops-note",
+      "title": {
+        "en": "The weekly operations note",
+        "fr": "La note hebdomadaire des opérations"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "operations",
+      "do": "agent.create",
+      "args": {
+        "agent": "operations"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "operations"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "operations"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "operations"
+      }
+    ],
+    "alive": [
+      {
+        "id": "operations-present",
+        "title": {
+          "en": "The agent operations is there",
+          "fr": "L'agent operations est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "operations"
+        },
+        "every": "1h",
+        "part": "operations"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "378c2f4feea5b5c3e77eabcdd318fa00b082b61a",
+    "sha256": "81250ddf9cfe2fb004ecc499504a4f78b4be2822c4c769416abc1eec5532cf04"
+  }
+}

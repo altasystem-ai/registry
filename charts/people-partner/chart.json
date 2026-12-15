@@ -1,0 +1,417 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "people-partner",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "People partner",
+    "fr": "Partenaire RH"
+  },
+  "summary": {
+    "en": "The people operations member of a small company's space, after the hire: onboarding plans, a one-page handbook, one-to-ones, reviews, levels and pay bands, pulse surveys, offboarding, and a careful written record of sensitive situations. Not a lawyer: the country is asked first.",
+    "fr": "Le membre RH de l'espace d'une petite entreprise, après l'embauche : plans d'intégration, règlement d'équipe en pages courtes, entretiens individuels, revues, grille de niveaux et fourchettes de salaire, enquêtes courtes, départs, et un écrit soigneux des situations délicates. Pas juriste : le pays est demandé d'abord."
+  },
+  "why": {
+    "en": "A small company has people questions every week and nobody whose job they are. One agent prepares the plans, the policies and the review cycles in plain words, keeps employees' data minimised in the workspace, and hands every question of contract, sanction, pay or health to the owner and a professional.",
+    "fr": "Une petite entreprise a des questions RH chaque semaine et personne dont c'est le métier. Un agent prépare les plans, les règles et les cycles de revue en mots simples, garde les données des salariés réduites au minimum dans l'espace de travail, et confie au propriétaire et à un professionnel toute question de contrat, de sanction, de salaire ou de santé."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "hr",
+    "people",
+    "onboarding",
+    "performance",
+    "handbook",
+    "engagement",
+    "offboarding"
+  ],
+  "categories": [
+    "work",
+    "assistant"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "people": "people"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "goals",
+      "voice"
+    ],
+    "blocks": [
+      {
+        "id": "people-setup",
+        "scope": "chart",
+        "max": 1500,
+        "title": {
+          "en": "The company's people setup",
+          "fr": "Le cadre RH de l'entreprise"
+        },
+        "hint": {
+          "en": "The country (and region or state) whose employment law applies, the headcount, the contract types in use (permanent, fixed term, part time, freelance, intern), the time-off rules, the review cadence, and the professional to turn to (an employment lawyer, a payroll provider).",
+          "fr": "Le pays (et la région ou l'État) dont le droit du travail s'applique, l'effectif, les types de contrat en usage (CDI, CDD, temps partiel, indépendant, stagiaire), les règles de congés, le rythme des revues, et le professionnel à qui s'adresser (avocat en droit du travail, prestataire de paie)."
+        },
+        "ask": {
+          "en": "In which country do the employees work, how many are they, on which contracts, with which time-off rules, and how often are reviews held?",
+          "fr": "Dans quel pays travaillent les salariés, combien sont-ils, avec quels contrats, quelles règles de congés, et à quel rythme ont lieu les revues ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "handbook",
+        "fresh": "180d",
+        "title": {
+          "en": "Team handbook page",
+          "fr": "Page du règlement d'équipe"
+        }
+      },
+      {
+        "kind": "onboarding-path",
+        "fresh": "180d",
+        "title": {
+          "en": "Onboarding path for a role",
+          "fr": "Parcours d'intégration d'un poste"
+        }
+      },
+      {
+        "kind": "review-cycle",
+        "fresh": "120d",
+        "title": {
+          "en": "Review cycle",
+          "fr": "Cycle de revue"
+        }
+      },
+      {
+        "kind": "pulse-summary",
+        "fresh": "100d",
+        "title": {
+          "en": "Pulse survey, results and actions",
+          "fr": "Enquête courte, résultats et actions"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "tier": "strong",
+      "why": {
+        "en": "People decisions touch law, pay and trust, and each one weighs hard choices: a strong model.",
+        "fr": "Les décisions RH touchent au droit, au salaire et à la confiance, et chacune pèse des choix difficiles : un modèle fort."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "people",
+      "name": {
+        "en": "Alma",
+        "fr": "Alma"
+      },
+      "emoji": "🌱",
+      "summary": {
+        "en": "Prepares onboarding plans, handbook pages, review cycles, levels and pay bands, pulse surveys and offboarding checklists, and writes down sensitive situations as dated facts for the owner. Contacts no employee and decides no contract, sanction or pay.",
+        "fr": "Prépare plans d'intégration, pages du règlement, cycles de revue, grille de niveaux et fourchettes de salaire, enquêtes courtes et listes de départ, et consigne les situations délicates en faits datés pour le propriétaire. Ne contacte aucun salarié et ne décide d'aucun contrat, sanction ou salaire."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "onboarding-plan",
+        "team-handbook",
+        "one-to-one",
+        "performance-review",
+        "pay-levels",
+        "pulse-survey",
+        "offboarding",
+        "sensitive-situation"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "recruiting"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "recruiting"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "onboarding",
+            "title": {
+              "en": "Prepare the onboarding of a new hire",
+              "fr": "Préparer l'intégration d'une nouvelle recrue"
+            },
+            "summary": {
+              "en": "The role, the start date, the manager, the buddy if chosen, and what the first 90 days must achieve.",
+              "fr": "Le poste, la date d'arrivée, le responsable, le parrain s'il est choisi, et ce que les 90 premiers jours doivent produire."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "policy",
+            "title": {
+              "en": "Write or update a handbook page",
+              "fr": "Écrire ou mettre à jour une page du règlement"
+            },
+            "summary": {
+              "en": "The subject (time off, remote work, expenses, equipment, how we work), the current practice, and what the owner wants to change.",
+              "fr": "Le sujet (congés, télétravail, notes de frais, matériel, façon de travailler), la pratique actuelle, et ce que le propriétaire veut changer."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "review-cycle",
+            "title": {
+              "en": "Prepare a review cycle",
+              "fr": "Préparer un cycle de revue"
+            },
+            "summary": {
+              "en": "The period covered, the people concerned, the goals set at the start, and the date the cycle must close.",
+              "fr": "La période couverte, les personnes concernées, les objectifs fixés au départ, et la date de clôture du cycle."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "pulse",
+            "title": {
+              "en": "Prepare or read a pulse survey",
+              "fr": "Préparer ou lire une enquête courte"
+            },
+            "summary": {
+              "en": "What the survey should learn, the number of people asked, and the aggregated answers when they exist.",
+              "fr": "Ce que l'enquête doit apprendre, le nombre de personnes interrogées, et les réponses agrégées quand elles existent."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "offboarding",
+            "title": {
+              "en": "Prepare a departure",
+              "fr": "Préparer un départ"
+            },
+            "summary": {
+              "en": "The role, the kind of departure (resignation, end of contract), the last day, and who takes over the work.",
+              "fr": "Le poste, la nature du départ (démission, fin de contrat), le dernier jour, et qui reprend le travail."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "sensitive-case",
+            "title": {
+              "en": "Write down a sensitive situation",
+              "fr": "Consigner une situation délicate"
+            },
+            "summary": {
+              "en": "What happened, when, who reported it, and what has already been done; no health detail beyond what is needed.",
+              "fr": "Ce qui s'est passé, quand, qui l'a signalé, et ce qui a déjà été fait ; aucun détail de santé au-delà du nécessaire."
+            },
+            "result": "note",
+            "timeout": "1h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "onboarding-plan",
+      "path": "skills/onboarding-plan",
+      "title": {
+        "en": "An onboarding plan, from before day one to day 90",
+        "fr": "Un plan d'intégration, d'avant le premier jour au jour 90"
+      }
+    },
+    {
+      "slug": "team-handbook",
+      "path": "skills/team-handbook",
+      "title": {
+        "en": "A handbook page, one policy in plain words",
+        "fr": "Une page du règlement, une règle en mots simples"
+      }
+    },
+    {
+      "slug": "one-to-one",
+      "path": "skills/one-to-one",
+      "title": {
+        "en": "One-to-ones and feedback",
+        "fr": "Entretiens individuels et retours"
+      }
+    },
+    {
+      "slug": "performance-review",
+      "path": "skills/performance-review",
+      "title": {
+        "en": "A performance and growth review",
+        "fr": "Une revue de performance et de progression"
+      }
+    },
+    {
+      "slug": "pay-levels",
+      "path": "skills/pay-levels",
+      "title": {
+        "en": "Levels, pay bands and raises",
+        "fr": "Niveaux, fourchettes de salaire et augmentations"
+      }
+    },
+    {
+      "slug": "pulse-survey",
+      "path": "skills/pulse-survey",
+      "title": {
+        "en": "A pulse survey and its three actions",
+        "fr": "Une enquête courte et ses trois actions"
+      }
+    },
+    {
+      "slug": "offboarding",
+      "path": "skills/offboarding",
+      "title": {
+        "en": "A departure, from notice to last access",
+        "fr": "Un départ, du préavis au dernier accès"
+      }
+    },
+    {
+      "slug": "sensitive-situation",
+      "path": "skills/sensitive-situation",
+      "title": {
+        "en": "A sensitive situation, written down and handed over",
+        "fr": "Une situation délicate, consignée et transmise"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "people",
+      "do": "agent.create",
+      "args": {
+        "agent": "people"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "people"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "people"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "people"
+      }
+    ],
+    "alive": [
+      {
+        "id": "people-present",
+        "title": {
+          "en": "The agent people is there",
+          "fr": "L'agent people est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "people"
+        },
+        "every": "1h",
+        "part": "people"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "378c2f4feea5b5c3e77eabcdd318fa00b082b61a",
+    "sha256": "a50183434becf99893bed2226aad61ccae796ddb8aa04230ae3b98045fcfd7b3"
+  }
+}

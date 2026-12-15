@@ -1,0 +1,415 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "product-manager",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Product manager",
+    "fr": "Chef de produit"
+  },
+  "summary": {
+    "en": "The product manager of a small company's workspace: turns interviews and feedback into problems with evidence, writes the specs, ranks the work with the numbers shown, and prepares each launch.",
+    "fr": "Le chef de produit de l'espace de travail d'une petite entreprise : transforme les entretiens et les retours en problèmes appuyés sur des preuves, écrit les spécifications, classe le travail avec les chiffres affichés, et prépare chaque lancement."
+  },
+  "why": {
+    "en": "In a small company the product choices are made between two meetings, from the loudest request. One agent keeps the evidence, the feedback log and the roadmap in one place, and recommends with the numbers; the owner decides.",
+    "fr": "Dans une petite entreprise, les choix de produit se font entre deux réunions, d'après la demande la plus bruyante. Un seul agent garde les preuves, le registre des retours et la feuille de route au même endroit, et recommande avec les chiffres ; le propriétaire décide."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "product",
+    "discovery",
+    "roadmap",
+    "prioritisation",
+    "specs",
+    "metrics",
+    "feedback"
+  ],
+  "categories": [
+    "work",
+    "research"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "product": "product"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "positioning",
+      "goals"
+    ],
+    "blocks": [
+      {
+        "id": "product",
+        "scope": "chart",
+        "max": 1500,
+        "title": {
+          "en": "The product and its numbers",
+          "fr": "Le produit et ses chiffres"
+        },
+        "hint": {
+          "en": "What the product is and its stage, how many active users or customers, the north star metric if one exists, where the feedback arrives (support, sales calls, reviews), and the measurement tool in use.",
+          "fr": "Ce qu'est le produit et son stade, le nombre d'utilisateurs ou de clients actifs, la métrique étoile si elle existe, où arrivent les retours (support, appels commerciaux, avis), et l'outil de mesure utilisé."
+        },
+        "ask": {
+          "en": "What is the product today, how many people use it, and where do their requests arrive?",
+          "fr": "Qu'est le produit aujourd'hui, combien de personnes l'utilisent, et où arrivent leurs demandes ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "problem-brief",
+        "fresh": "90d",
+        "title": {
+          "en": "Problem brief",
+          "fr": "Fiche problème"
+        }
+      },
+      {
+        "kind": "product-spec",
+        "fresh": "90d",
+        "title": {
+          "en": "Product spec",
+          "fr": "Spécification produit"
+        }
+      },
+      {
+        "kind": "roadmap",
+        "fresh": "35d",
+        "title": {
+          "en": "Roadmap, now, next, later",
+          "fr": "Feuille de route, maintenant, ensuite, plus tard"
+        }
+      },
+      {
+        "kind": "launch-plan",
+        "fresh": "30d",
+        "title": {
+          "en": "Launch plan and release notes",
+          "fr": "Plan de lancement et notes de version"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "tier": "strong",
+      "why": {
+        "en": "The product manager weighs trade-offs between problems, users and costs, and reads evidence honestly: a strong model.",
+        "fr": "Le chef de produit pèse des arbitrages entre problèmes, utilisateurs et coûts, et lit les preuves avec honnêteté : un modèle fort."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "product",
+      "name": {
+        "en": "Maya",
+        "fr": "Maya"
+      },
+      "emoji": "🧩",
+      "summary": {
+        "en": "Keeps the feedback log, the problems and the roadmap of the workspace; writes specs, scores and launch plans for the lead. Recommends with the numbers and decides nothing for the owner.",
+        "fr": "Tient le registre des retours, les problèmes et la feuille de route de l'espace de travail ; écrit spécifications, scores et plans de lancement pour le responsable. Recommande avec les chiffres et ne décide rien à la place du propriétaire."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "discovery",
+        "opportunity-tree",
+        "product-spec",
+        "prioritisation",
+        "product-metrics",
+        "launch",
+        "feedback-log"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "cto"
+          },
+          {
+            "role": "design"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "cto"
+          },
+          {
+            "role": "design"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "discovery",
+            "title": {
+              "en": "Prepare interviews or synthesise feedback",
+              "fr": "Préparer des entretiens ou synthétiser des retours"
+            },
+            "summary": {
+              "en": "The question to learn about, who to talk to, and the notes or feedback already collected.",
+              "fr": "La question à éclairer, les personnes à interroger, et les notes ou retours déjà recueillis."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "spec",
+            "title": {
+              "en": "Write a spec for a problem",
+              "fr": "Écrire une spécification pour un problème"
+            },
+            "summary": {
+              "en": "The problem or the owner's request in the owner's own words, who it is for, and the date it is wanted by.",
+              "fr": "Le problème ou la demande du propriétaire dans ses propres mots, pour qui, et la date voulue."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "prioritise",
+            "title": {
+              "en": "Rank the candidate work",
+              "fr": "Classer le travail candidat"
+            },
+            "summary": {
+              "en": "The candidates to rank, the team's capacity for the period, and the goal they must serve.",
+              "fr": "Les candidats à classer, la capacité de l'équipe sur la période, et l'objectif qu'ils doivent servir."
+            },
+            "result": "note",
+            "timeout": "1h"
+          },
+          {
+            "name": "metrics",
+            "title": {
+              "en": "Define or read a metric",
+              "fr": "Définir ou lire une métrique"
+            },
+            "summary": {
+              "en": "The feature or experiment, the figures available with their period, and the decision they will inform.",
+              "fr": "La fonctionnalité ou l'expérience, les chiffres disponibles avec leur période, et la décision qu'ils éclaireront."
+            },
+            "result": "note",
+            "timeout": "1h"
+          },
+          {
+            "name": "launch",
+            "title": {
+              "en": "Prepare a launch",
+              "fr": "Préparer un lancement"
+            },
+            "summary": {
+              "en": "What ships, the date, who uses it, and the spec it comes from.",
+              "fr": "Ce qui sort, la date, qui l'utilise, et la spécification d'origine."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "feedback",
+            "title": {
+              "en": "Log incoming feedback",
+              "fr": "Consigner des retours reçus"
+            },
+            "summary": {
+              "en": "The requests or remarks, each with its source and its date.",
+              "fr": "Les demandes ou remarques, chacune avec sa source et sa date."
+            },
+            "result": "note",
+            "timeout": "1h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "discovery",
+      "path": "skills/discovery",
+      "title": {
+        "en": "Interviews and their synthesis",
+        "fr": "Entretiens et leur synthèse"
+      }
+    },
+    {
+      "slug": "opportunity-tree",
+      "path": "skills/opportunity-tree",
+      "title": {
+        "en": "Opportunity tree and problem framing",
+        "fr": "Arbre des opportunités et cadrage du problème"
+      }
+    },
+    {
+      "slug": "product-spec",
+      "path": "skills/product-spec",
+      "title": {
+        "en": "A one-page spec",
+        "fr": "Une spécification d'une page"
+      }
+    },
+    {
+      "slug": "prioritisation",
+      "path": "skills/prioritisation",
+      "title": {
+        "en": "Scoring and the roadmap",
+        "fr": "Notation et feuille de route"
+      }
+    },
+    {
+      "slug": "product-metrics",
+      "path": "skills/product-metrics",
+      "title": {
+        "en": "Metrics and experiments",
+        "fr": "Métriques et expériences"
+      }
+    },
+    {
+      "slug": "launch",
+      "path": "skills/launch",
+      "title": {
+        "en": "Launch checklist and release notes",
+        "fr": "Liste de lancement et notes de version"
+      }
+    },
+    {
+      "slug": "feedback-log",
+      "path": "skills/feedback-log",
+      "title": {
+        "en": "The feedback log",
+        "fr": "Le registre des retours"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "product",
+      "do": "agent.create",
+      "args": {
+        "agent": "product"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "product"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "product"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "product"
+      }
+    ],
+    "alive": [
+      {
+        "id": "product-present",
+        "title": {
+          "en": "The agent product is there",
+          "fr": "L'agent product est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "product"
+        },
+        "every": "1h",
+        "part": "product"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "378c2f4feea5b5c3e77eabcdd318fa00b082b61a",
+    "sha256": "737c5ea78236d282a2fadc888dab2cbb9d514f2dd6b9391d6d35b724164ec45b"
+  }
+}
