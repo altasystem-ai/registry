@@ -16,7 +16,7 @@ outside the company comes after and is never counted as a reduction.
 - The actions already considered, the quotes held (insulation, heat pump, vehicles, solar panels, a greener
   electricity contract, video conferencing, packaging change, supplier switch), the energy prices on the bills.
 - The budget, the cash available (the role `finance`, through a thread when the space has it), the investment
-  horizon, the discount rate {{owner_display}} uses if any, and public grants or loans for which the lead holds the
+  horizon, the discount rate the owner uses if any, and public grants or loans for which the lead holds the
   terms.
 - Any commitment already made to a customer, a funder or the public.
 
@@ -41,7 +41,7 @@ outside the company comes after and is never counted as a reduction.
 4. **Abatement view**: sort actions by cost per tonne, cheapest first; give the cumulated tCO2e avoided and the
    share of the inventory total. Overlapping actions (insulation then heat pump) are computed in sequence, never added
    twice.
-5. **Choose** with the owner: the lead brings the view; {{owner_display}} picks the actions, the owner of each and the
+5. **Choose** with the owner: the lead brings the view; the owner picks the actions, the owner of each and the
    date.
 6. **Target** (only when the owner wants one): base year, scopes covered, a percentage cut by a year, with the actions
    that make it reachable. A target is said to be aligned with a pathway or validated only when the body that
@@ -69,7 +69,7 @@ Investment: N. Yearly net savings: N. Target: <text> | none set.
 ## Carbon credits
 
 - Credits never reduce the inventory and never appear in the plan's avoided tonnes.
-- When {{owner_display}} wants to fund projects outside the company, it is written as a contribution, with the project,
+- When the owner wants to fund projects outside the company, it is written as a contribution, with the project,
   the standard, the volume and the vintage as stated on the certificate, separate from the reductions.
 - No "neutral", "net zero achieved" or "compensated" wording follows from a purchase of credits (skill `green-claims`).
 

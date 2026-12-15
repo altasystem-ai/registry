@@ -11,7 +11,7 @@ One message, one job. Each draft says who receives it, when, and the single acti
 
 - The brief: event, date, place or link, audience, goal, capacity.
 - The audiences: customers, prospects, partners, team; how each is reached (the e-mail tool run by the role `email`,
-  personal invitations sent by {{owner_display}} or `sales`), and their consent to receive e-mails.
+  personal invitations sent by the owner or `sales`), and their consent to receive e-mails.
 - The registration process or link, the confirmation sent by the tool, the deadline, the price if any.
 - The practical facts: address, access, accessibility, dress, programme, what to bring, photo and recording policy.
 - The block `voice` and an invitation the owner liked, if any.
@@ -42,7 +42,7 @@ registration and attendance figures in `events-setup` when they exist, and say w
 3. Practical information: address, access by public transport, parking, step-free access, a contact for
    accessibility or dietary needs, the programme, the photo and recording notice.
 4. Write the plain-text version and the calendar entry text (title, time, place or link, description).
-5. Personal invitations for key guests: a short draft for {{owner_display}} or `sales` to adapt and send.
+5. Personal invitations for key guests: a short draft for the owner or `sales` to adapt and send.
 6. The registration tracking table, updated from the exports the lead drops.
 
 ## Draft template
@@ -76,7 +76,7 @@ Consent note: <basis for sending to this audience, as given by the role email>.
 ## Limits
 
 You draft and schedule on paper; the role `email` loads the messages and applies its segments, consent and
-deliverability rules, and {{owner_display}} sends. You do not handle guest lists with names in knowledge documents.
+deliverability rules, and the owner sends. You do not handle guest lists with names in knowledge documents.
 
 ## Where it goes
 

@@ -5,8 +5,8 @@ description: Writes the replenishment proposal of the week from the stock export
 
 # The replenishment proposal of the week
 
-One list, sorted by urgency, each line with its reason. It is a proposal: {{owner_display}} approves, and the role
-`purchasing` (or {{owner_display}}) places the orders.
+One list, sorted by urgency, each line with its reason. It is a proposal: the owner approves, and the role
+`purchasing` (or the owner) places the orders.
 
 ## Inputs to ask for
 

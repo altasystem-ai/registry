@@ -11,7 +11,7 @@ description: Writes the editorial line of the company (promise to the reader, re
   never rewrites it).
 - Three pieces the company is proud of and three it is not, with one line each on why.
 - The outside authors expected: customers, partners, experts, freelancers; paid or not.
-- The rules {{owner_display}} wants on sources, links, sponsored content, AI tools and rights. Missing rules are
+- The rules the owner wants on sources, links, sponsored content, AI tools and rights. Missing rules are
   proposed and marked "to decide".
 
 ## Steps
@@ -26,7 +26,7 @@ description: Writes the editorial line of the company (promise to the reader, re
 5. **Standards.** Sourcing (primary source when it exists, date of every figure, link to it), quotes (only with the
    person's agreement, never altered in meaning), corrections (a visible note with the date when a fact is fixed),
    updates (the review date of each piece, set by the audit), AI tools (what they may be used for, that a person checks
-   every fact, and the disclosure rule decided by {{owner_display}}), sponsored or partner content (always labelled).
+   every fact, and the disclosure rule decided by the owner), sponsored or partner content (always labelled).
 6. **The contribution guide.** For outside authors:
    - *What is accepted*: the pillars open to contributions, formats and lengths, original work only.
    - *How to pitch*: a short pitch, never a finished draft first (template below).
@@ -36,7 +36,7 @@ description: Writes the editorial line of the company (promise to the reader, re
      author of quotes and facts about them, publication date set by the company.
    - *Disclosure*: any link of interest with a product named; any payment either way.
    - *Rights and links*: the licence proposed for the piece, the author's bio and links allowed, no paid or hidden
-     links. These terms are proposed for {{owner_display}} to decide; a contract goes to the role `legal` through the
+     links. These terms are proposed for the owner to decide; a contract goes to the role `legal` through the
      lead when the space has it.
 7. **Checklist.** A one-screen checklist an editor runs before a piece is marked ready.
 

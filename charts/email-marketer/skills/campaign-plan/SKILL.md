@@ -8,7 +8,7 @@ description: Writes the brief of a one-off e-mail campaign (goal, audience segme
 ## Inputs to ask for
 
 - The goal in a number: orders, bookings, sign-ups, revenue, by when.
-- The offer exactly as approved by {{owner_display}}: price, discount, conditions, end date and time with time zone.
+- The offer exactly as approved by the owner: price, discount, conditions, end date and time with time zone.
 - The segments available (`segments.md`) and their sizes.
 - The campaigns and newsletters already planned (`calendar.md`), and the frequency cap from `email-setup`.
 
@@ -48,7 +48,7 @@ Then check, for each segment, how many marketing e-mails a person may receive in
 2. Choose the segment from behaviour and recency, then list the exclusions.
 3. Lay out the e-mails and their dates; check the calendar and the cap.
 4. Write the brief, then add the sends to `calendar.md`.
-5. List what {{owner_display}} must approve.
+5. List what the owner must approve.
 
 ## Mistakes to avoid
 

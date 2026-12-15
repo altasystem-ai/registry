@@ -68,7 +68,7 @@ does more harm than none.
 - No claim about a competitor's weakness that a source does not support; no word about its people.
 - A competitor's figure is quoted with its unit, its conditions and its date, as published.
 - The card is internal. A comparison sent to a buyer is a separate draft, checked for fairness and accuracy, and
-  {{owner_display}} decides whether it leaves the company.
+  the owner decides whether it leaves the company.
 
 ## Mistakes to avoid
 

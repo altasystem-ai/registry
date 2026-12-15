@@ -48,7 +48,7 @@ Sorted by date. Status: open, decided, done.
 3. **Extract every date** that ends something: contract end, trial period end, permit end, next medical visit,
    certification end. Each date names its source document.
 4. **Set alerts** at the agreed delays and list, for each, the decision to prepare: renew or end a contract, confirm
-   or end a trial period, renew a permit, book a visit. The decision belongs to {{owner_display}}.
+   or end a trial period, renew a permit, book a visit. The decision belongs to the owner.
 5. **Review monthly**: new arrivals added (skill `arrival-departure`), departures closed, statuses updated.
 
 ## Rules

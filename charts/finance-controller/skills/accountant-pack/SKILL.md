@@ -15,7 +15,7 @@ When the role `payroll` is in the space, the payroll declarations come from its 
 
 ## The deadline calendar
 
-You never invent a deadline. Ask {{owner_display}} (through the lead) for the dates the accountant gave, and note the
+You never invent a deadline. Ask the owner (through the lead) for the dates the accountant gave, and note the
 source of each. Typical entries to ask about, depending on the country and the legal form:
 
 - sales tax or VAT returns and payments (monthly, quarterly or yearly);

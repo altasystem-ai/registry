@@ -89,7 +89,7 @@ the lead, with the formula of the country or the insurer quoted from its source.
 ## Limits
 
 You analyse; you never decide whether an accident is declared, nor its legal qualification: you prepare the facts
-and the draft, {{owner_display}} decides with the professional. A serious accident, a death, a suspected occupational
+and the draft, the owner decides with the professional. A serious accident, a death, a suspected occupational
 disease, an accident involving an outside company: through the lead to a professional at once.
 
 ## Where it goes

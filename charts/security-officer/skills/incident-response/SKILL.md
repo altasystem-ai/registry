@@ -14,7 +14,7 @@ everything with the time.
 # Incident response plan, version N, YYYY-MM-DD
 
 ## Who
-Incident lead: <role>, backup <role>. Decides on shutdowns and notifications: {{owner_display}}.
+Incident lead: <role>, backup <role>. Decides on shutdowns and notifications: the owner.
 Outside help: IT provider, insurer's hotline, lawyer, data protection authority (names and numbers kept by the owner).
 
 ## What counts as an incident
@@ -52,7 +52,7 @@ of a personal data breach that is a risk to people, and the people themselves wi
 high; NIS2, for companies in its scope, an early warning within 24 hours and a notification within 72 hours; contracts
 with customers and the cyber insurance policy often set their own deadlines. When personal data may be involved, the
 role `privacy` (when the space has it) decides whether it is a personal data breach and drafts the notifications; you
-give it the technical facts. Otherwise you draft. {{owner_display}} decides and sends, with a lawyer when needed.
+give it the technical facts. Otherwise you draft. The owner decides and sends, with a lawyer when needed.
 
 ## The incident log
 

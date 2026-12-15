@@ -44,7 +44,7 @@ Topics:
 3. **Prove**: each section names its proof; a claim with no proof is removed or marked "to prove".
 4. **Date and own**: each section has a role who answers for its truth and a review date (12 months by default, 6
    for figures, at once when a person leaves or a figure changes).
-5. **Approve**: a new or changed section enters the library only when the lead brings {{owner_display}}'s agreement.
+5. **Approve**: a new or changed section enters the library only when the lead brings the owner's agreement.
 6. **Reuse**: in an application, a section is a starting point. Replace every placeholder, answer the exact question
    of this call in its words and its length, check every name, date and figure, and record the use and the result.
 

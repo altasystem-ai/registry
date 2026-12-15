@@ -14,7 +14,7 @@ owner is not on the dashboard yet: it is on the list of indicators to set up.
   `esg-questionnaire`).
 - The files for each period: energy and fuel bills, travel and freight exports, waste records, water bills, purchase
   ledger, workforce figures as held by whoever keeps them, the status of the plan's actions.
-- The targets {{owner_display}} has set, if any.
+- The targets the owner has set, if any.
 
 ## Choosing indicators
 

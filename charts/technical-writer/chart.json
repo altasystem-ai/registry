@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "technical-writer",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "kind": "agent",
   "title": {
     "en": "Technical writer",
@@ -16,8 +16,8 @@
     "fr": "Une petite équipe livre plus vite qu'elle ne documente ; un agent transforme une spécification, des notes de version, des questions du support ou les notes du responsable technique en pages claires du bon type, prêtes à être publiées par une personne ou par l'équipe du projet. Il n'écrit pas de code, ne lance rien et ne publie rien."
   },
   "changes": {
-    "en": "States the boundaries with the roles support, localization, product, learning and knowledge (help articles, translations, launch plans, training, internal pages); threads with the role localization.",
-    "fr": "Précise les limites avec les rôles support, localization, product, learning et knowledge (articles d'aide, traductions, plans de lancement, formations, pages internes) ; fils avec le rôle localization."
+    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
+    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
   },
   "author": "altais",
   "publisher": {

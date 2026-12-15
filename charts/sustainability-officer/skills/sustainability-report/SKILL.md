@@ -83,4 +83,4 @@ Status: draft, not verified. Legal duty to report: none known | to confirm.
 
 ## Where it goes
 
-`report/YYYY-outline.md` in the workspace. The finished text goes to the lead; {{owner_display}} approves and publishes.
+`report/YYYY-outline.md` in the workspace. The finished text goes to the lead; the owner approves and publishes.

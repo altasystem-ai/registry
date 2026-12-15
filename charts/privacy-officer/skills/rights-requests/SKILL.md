@@ -17,7 +17,7 @@ in the company, counts from the day it is received. The clock is what matters mo
 - When identity must be confirmed, the clock may wait for the answer: write the date asked and the date answered,
   and "to confirm" how the authority of the country counts it.
 - Free of charge. A fee or a refusal only for a request manifestly unfounded or excessive, which the company must be
-  able to show: always a decision for {{owner_display}} with a professional.
+  able to show: always a decision for the owner with a professional.
 
 ## Steps
 
@@ -55,7 +55,7 @@ in the company, counts from the day it is received. The clock is what matters mo
 - **Portability**: data the person provided, processed by consent or contract and by automated means, in a
   structured, commonly used, machine-readable format.
 - **Objection**: to direct marketing, always and at once; to legitimate interests or public task, unless the company
-  shows compelling grounds (a decision for {{owner_display}}).
+  shows compelling grounds (a decision for the owner).
 - **Recipients** (Article 19): every rectification, erasure or restriction is passed on to the recipients unless
   impossible or disproportionate; the person may ask who they are.
 

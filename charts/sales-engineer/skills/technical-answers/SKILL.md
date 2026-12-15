@@ -37,7 +37,7 @@ Use the buyer's codes when the RFP gives them; otherwise these:
 - **Configuration**: available through documented settings or setup work; say what and who does it.
 - **Integration**: met by a documented interface or a named partner product; say which, and who builds it.
 - **Workaround**: met another way; say how and what differs from the request.
-- **Roadmap**: planned, not available. Written only with {{owner_display}}'s approval, with "no commitment on date"
+- **Roadmap**: planned, not available. Written only with the owner's approval, with "no commitment on date"
   unless the owner approves a date.
 - **Not supported**: said plainly, with the alternative if one exists.
 
@@ -98,4 +98,4 @@ Not supported or workaround: N (listed below, to read before sending).
 
 `answers/YYYY-MM-DD-<buyer>.md` and `answers/library.md`, then the knowledge document `technical-answers`
 (approved answers only), superseding the previous one. The answer file goes to the lead, or to `tenders` for a
-formal tender; {{owner_display}} approves and sends.
+formal tender; the owner approves and sends.

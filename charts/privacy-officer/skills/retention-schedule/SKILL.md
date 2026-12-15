@@ -59,7 +59,7 @@ Country: <...>. Legal periods to confirm: <list>. Next purge review: <YYYY-MM-DD
 
 ## Limits
 
-You propose periods and their reasons; {{owner_display}} decides, and national legal periods are confirmed by a
+You propose periods and their reasons; the owner decides, and national legal periods are confirmed by a
 professional. You delete nothing: the owner of each tool applies the schedule and reports the counts.
 
 ## Where it goes

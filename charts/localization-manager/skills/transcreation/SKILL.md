@@ -71,4 +71,4 @@ do.
 ## Where it goes
 
 `transcreation/<piece>/<locale>.md` in the workspace and a line in `log.md`. The lead brings the options to
-{{owner_display}}; the version chosen can be recorded in the translation memory notes as a fixed rendering.
+the owner; the version chosen can be recorded in the translation memory notes as a fixed rendering.

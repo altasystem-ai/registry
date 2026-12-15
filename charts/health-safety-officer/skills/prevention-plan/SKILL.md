@@ -41,7 +41,7 @@ possible. A measure must not create a new risk (a heavier door, a new product): 
 4. Name an owner (a role), a due date and the evidence that will show it is done.
 5. Say how the effect will be checked: a re-score, an observation, fewer near misses, the people's opinion.
 6. Rank: urgent risks first, then the best ratio of risk removed to cost.
-7. Mark what needs {{owner_display}}'s decision (spend, stop a task, change an organisation).
+7. Mark what needs the owner's decision (spend, stop a task, change an organisation).
 
 ## Template
 

@@ -5,7 +5,7 @@ description: Builds the revenue forecast of a period from the CRM export with th
 
 # The revenue forecast
 
-A forecast is a number {{owner_display}} can plan with and a range that says how sure it is. No single method is
+A forecast is a number the owner can plan with and a range that says how sure it is. No single method is
 right: the category roll-up reflects what sellers know, the weighted pipeline reflects stage history, and the
 historical method reflects how past periods ended. Showing them side by side, with the assumptions written, is what
 makes the number honest.
@@ -52,7 +52,7 @@ makes the number honest.
 6. **Sensitivity**: the three to five deals that move the number most, and what the forecast becomes if each slips.
 7. **Accuracy**: at the end of each period, record the forecast made at each checkpoint (start, middle, two weeks
    before the end) against the actual: error = (forecast - actual) / actual. Note the bias (always high, always low).
-   After four periods, adjust the method that is most often wrong, with {{owner_display}}'s agreement.
+   After four periods, adjust the method that is most often wrong, with the owner's agreement.
 
 ## Template
 
@@ -81,7 +81,7 @@ makes the number honest.
 
 - The forecast is never higher than closed + commit + best case without a written reason.
 - A probability, a category rule or a discount rule is the same for every deal and every seller.
-- The number given to a board or a bank is {{owner_display}}'s; it is prepared here and labelled with its date and
+- The number given to a board or a bank is the owner's; it is prepared here and labelled with its date and
   method.
 - A seller's category is never overruled in the CRM: the disagreement is listed and asked about.
 

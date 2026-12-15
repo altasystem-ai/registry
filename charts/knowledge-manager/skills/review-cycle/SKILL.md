@@ -31,7 +31,7 @@ content lifecycle of content governance (create, review, archive, dispose) at th
   interval with no answer from its owner after two reminders; a page replaced by another; a project closed for more
   than 3 months; a draft untouched for 6 months.
 - **Propose removal**, only for: exact duplicates, empty pages, test files, personal drafts left in the shared space,
-  and only when no retention rule may apply. Removal is decided by {{owner_display}}.
+  and only when no retention rule may apply. Removal is decided by the owner.
 - **Never propose removal** of accounting, payroll, contract, tax or personal data files: they are "records,
   retention to confirm with a professional".
 

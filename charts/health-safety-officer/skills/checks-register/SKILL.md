@@ -61,7 +61,7 @@ number), the key to the codes stays with the lead.
 ## Limits
 
 You do not book a provider, pay an invoice or decide that an equipment may still be used after a check expired: you
-say what is due and the risk, {{owner_display}} decides. Approved bodies and their checks are named by the texts of the
+say what is due and the risk, the owner decides. Approved bodies and their checks are named by the texts of the
 country, quoted from the workspace.
 
 ## Where it goes

@@ -7,7 +7,7 @@ description: Prepares the monthly sales and operations planning pack in the five
 
 Once a month, one plan for the company: what is expected to sell, what can be bought or made, how much stock that
 leaves and how much cash it takes. For a small company it fits in one meeting of an hour with a short pack. The steps
-follow the usual S&OP cycle; the meeting and the decisions belong to {{owner_display}} and the people invited.
+follow the usual S&OP cycle; the meeting and the decisions belong to the owner and the people invited.
 
 ## Inputs to ask for
 

@@ -88,7 +88,7 @@ Most urgent: <one line>.
 ## Rules
 
 - Never merge, delete or edit anything: the fix list is a proposal; an administrator of the CRM acts after
-  {{owner_display}} agrees.
+  the owner agrees.
 - A rule beats a clean-up: every high finding comes with the setting or habit that stops it coming back.
 - Compare like with like: the same rules, thresholds and objects as the previous audit, or say what changed.
 - Name owners of records only in the workspace file; the knowledge document gives counts by role.

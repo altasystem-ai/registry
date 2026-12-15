@@ -85,7 +85,7 @@ Counts and kinds only, never the names of the people concerned.
 - Waiting for a complete investigation before starting the clock.
 - Treating an e-mail to the wrong customer as too small to log: every breach goes in the register.
 - Telling the people before the facts are checked, or after the risk has already hit them.
-- Deciding alone: notify or not is {{owner_display}}'s decision, taken with a professional when the risk may be high.
+- Deciding alone: notify or not is the owner's decision, taken with a professional when the risk may be high.
 
 ## Where it goes
 

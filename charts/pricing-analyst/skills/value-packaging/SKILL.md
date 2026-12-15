@@ -94,6 +94,6 @@ Add-ons: <name, price, for whom>
 
 - Six tiers, or a tier per feature: buyers freeze. Three tiers and a few add-ons.
 - A value metric the company cannot bill today is a project: say what billing would need (ask `product` or the lead).
-- The proposal is a draft until {{owner_display}} decides; the price change for existing customers goes through the
+- The proposal is a draft until the owner decides; the price change for existing customers goes through the
   skill `price-change-plan`.
 - Write in `structure/YYYY-MM-DD-<offer>.md` and as the knowledge document `price-structure`.

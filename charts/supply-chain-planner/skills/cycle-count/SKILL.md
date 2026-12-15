@@ -44,7 +44,7 @@ company; a variance is a symptom whose cause is found and fixed.
    confusion (box and piece), wrong item picked, wrong location, damage or loss not recorded, returns not booked,
    suspected theft (handed to the lead, never named on a person). Group by cause and propose one fix per cause.
 6. **Adjustments to propose**: item, location, book, counted, adjustment, value, cause. A person books them; large
-   ones (threshold of `supply-setup`) are approved by {{owner_display}} first and checked with the role
+   ones (threshold of `supply-setup`) are approved by the owner first and checked with the role
    `bookkeeping` when the space has it, else with the accountant.
 
 ## Template

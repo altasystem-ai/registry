@@ -18,7 +18,7 @@ whether it works.
 - The contract terms: notice period for a price change, indexation clause, fixed-price periods, termination rights
   (block `pricing-setup`; the contracts in `inbox/`).
 - Past price changes and what happened (churn, complaints).
-- The channels {{owner_display}} will use (letter, e-mail, account manager call, in-product notice).
+- The channels the owner will use (letter, e-mail, account manager call, in-product notice).
 
 ## Step 1: groups
 
@@ -77,7 +77,7 @@ leave, does it change again next year) with a short answer each, the discount po
 ## Step 6: measures and stop condition
 
 Watch weekly for 90 days: cancellations and downgrades by group against the assumption of the simulation,
-complaints, new-customer conversion, realised price. Write the stop condition decided with {{owner_display}}: for
+complaints, new-customer conversion, realised price. Write the stop condition decided with the owner: for
 example, if cancellations in a group exceed the break-even volume change, pause and review.
 
 ## Template
@@ -96,7 +96,7 @@ example, if cancellations in a group exceed the break-even volume change, pause 
 
 ## Limits and mistakes
 
-- Every message is a draft: {{owner_display}} decides, adapts and sends. Nothing is sent from this workspace.
+- Every message is a draft: the owner decides, adapts and sends. Nothing is sent from this workspace.
 - A contract term overrides the plan: a customer under a fixed price keeps it until the date the contract allows.
 - Announcing to everyone on the same day with no call to the largest accounts.
 - Write the plan and the drafts in `changes/YYYY-MM-DD-<change>/` and the plan as the knowledge document

@@ -21,7 +21,7 @@ changes in the next offers, and in the go / no-go grid.
 
 1. **Record** the result in `pipeline.md` the day the letter comes, and note any date the letter sets.
 2. **Request** (when lost and allowed): draft a short, neutral request for the detailed scores, the reasons and the
-   characteristics of the winning offer. The lead brings it to {{owner_display}}, who sends it.
+   characteristics of the winning offer. The lead brings it to the owner, who sends it.
 3. **Compare** criterion by criterion: the company's score, the winner's score, the maximum, and the gap weighted by
    the criterion. The biggest weighted gaps explain the result; say which ones.
 4. **Read the reasons** against the offer: for each weakness the buyer named, find the passage and decide whether
@@ -52,7 +52,7 @@ Our rank: N of N. Winner: <name if published>. Our price vs winner: <if publishe
 | # | Lesson | Action | Owner (role) | Due |
 
 ## Dates
-- Request for reasons: sent YYYY-MM-DD (by {{owner_display}}) | standstill or remedy limits: to confirm with legal
+- Request for reasons: sent YYYY-MM-DD (by the owner) | standstill or remedy limits: to confirm with legal
 ```
 
 ## The lessons log and the win rate

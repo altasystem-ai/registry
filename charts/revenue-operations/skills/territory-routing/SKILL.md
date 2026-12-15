@@ -13,7 +13,7 @@ roughly the same effort. The rules are written so that a new lead or a new selle
 - The accounts export: id, name, country or region, industry, size band, current owner, customer or prospect, open
   deals, revenue if a customer, last activity.
 - The sellers and their roles (new business, account management), their capacity (accounts each can work actively,
-  as {{owner_display}} sets it), language and region constraints, start and leaving dates.
+  as the owner sets it), language and region constraints, start and leaving dates.
 - The leads export with source and the time each took to be first touched, if the CRM records it.
 - The ideal customer profile and the segments (block `audience`).
 
@@ -28,7 +28,7 @@ roughly the same effort. The rules are written so that a new lead or a new selle
    (A counts 3, B counts 2, C counts 1, or the owner's weights).
 4. **Balance**: books within about 15 percent of each other on the workload index and on potential, within each
    seller's capacity. Keep continuity first: an account with an open deal or an active relationship keeps its owner
-   unless {{owner_display}} decides otherwise. Unworked accounts (no activity in 90 days) are the first to move.
+   unless the owner decides otherwise. Unworked accounts (no activity in 90 days) are the first to move.
 5. **Named, pooled, open**: list the named accounts (owned, worked), the pooled accounts (owned by the team, routed on
    activity) and the accounts left open, with the rule that moves an account from one list to another.
 
@@ -50,7 +50,7 @@ the lead role), and how a seller hands a lead back with a reason.
 
 - The leaver's book is listed on the day the departure is known: open deals first (with the deal files handed over),
   then customers, then active prospects. Each gets a new owner by the rules above, and a handover note.
-- A new seller ramps: a smaller book for the first months, set by {{owner_display}}, filled with accounts that are not
+- A new seller ramps: a smaller book for the first months, set by the owner, filled with accounts that are not
   currently worked.
 - Records owned by a person who left are a high finding of `crm-hygiene` until reassigned.
 
@@ -70,7 +70,7 @@ the lead role), and how a seller hands a lead back with a reason.
 
 ## Rules
 
-- A change of territory or a move of accounts touches people's work and often their pay: it is {{owner_display}}'s
+- A change of territory or a move of accounts touches people's work and often their pay: it is the owner's
   decision, announced by them, never by this agent.
 - Quotas and commission are not set here; the books' potential may be shown as input to that decision.
 - Balance on potential and workload, not only on account counts.

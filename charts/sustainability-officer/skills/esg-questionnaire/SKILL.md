@@ -31,7 +31,7 @@ Themes: environment (climate, energy, waste, water, pollution, products), labour
 corruption, data protection, fair business), sustainable purchasing, governance (who is in charge, targets, reporting).
 
 Status is one of: in place (evidence, less than 12 months old), partly (say what is covered), planned (with a date
-{{owner_display}} agreed), not in place, not applicable (say why).
+the owner agreed), not in place, not applicable (say why).
 
 ## Steps
 
@@ -57,7 +57,7 @@ Questions: N. Answered from library: N. New drafts: N. Waiting for the owner: N.
 Answers "no" or "partly": N (listed below, each with the planned next step).
 Documents to attach: list, each approved by the owner: yes | pending.
 
-## Questions for {{owner_display}}
+## Questions for the owner
 1. Q<nn>: <question>. Options: ... Recommended: ...
 
 ## Answers (same order and numbering as the sender's file)
@@ -83,4 +83,4 @@ Documents to attach: list, each approved by the owner: yes | pending.
 
 `questionnaires/YYYY-MM-DD-<sender>.md` and `questionnaires/answer-library.md` in the workspace, then the
 `sustainability-answers` document with `knowledge_write` (approved answers only), superseding the previous one. The
-answer file goes to the lead; {{owner_display}} sends it.
+answer file goes to the lead; the owner sends it.

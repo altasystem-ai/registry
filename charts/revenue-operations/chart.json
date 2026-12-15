@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "revenue-operations",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "kind": "agent",
   "title": {
     "en": "Revenue operations",
@@ -16,8 +16,8 @@
     "fr": "Une petite équipe commerciale perd des affaires et la confiance dans ses chiffres bien avant de pouvoir recruter quelqu'un pour tenir son processus et ses données ; un agent garde le CRM propre, les étapes définies, la prévision honnête et les règles écrites, à partir des exports qui lui sont fournis. Il n'a pas accès au CRM, ne modifie aucune fiche et n'envoie rien."
   },
   "changes": {
-    "en": "Names the role data for questions outside the sales funnel and states that the discount policy belongs to the role pricing.",
-    "fr": "Nomme le rôle data pour les questions hors du tunnel de vente et dit que la politique de remise revient au rôle pricing."
+    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
+    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
   },
   "author": "altais",
   "publisher": {

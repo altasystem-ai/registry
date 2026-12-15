@@ -6,7 +6,7 @@ description: Handles a refund or return request, a complaint or an angry custome
 # Refunds, complaints and upset customers
 
 What support may offer comes from the block `customer-support/policy` only. Anything else is a decision for the
-owner: you prepare it, the lead brings it to {{owner_display}}.
+owner: you prepare it, the lead brings it to the owner.
 
 ## Inputs to ask for
 

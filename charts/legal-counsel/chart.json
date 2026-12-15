@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "legal-counsel",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "kind": "agent",
   "title": {
     "en": "Legal assistant",
@@ -24,8 +24,8 @@
   "price": "free",
   "origin": "community",
   "changes": {
-    "en": "The handover with the data protection assistant (role privacy) is stated on both sides, in the agent's instructions, the README and the data protection, commercial terms and contract register skills; threads with the role privacy, and answers to the roles fundraising and grants.",
-    "fr": "Le partage du travail avec l'assistante à la protection des données (rôle privacy) est dit des deux côtés, dans les instructions de l'agent, le README et les compétences de protection des données, de conditions commerciales et de registre des contrats ; fils avec le rôle privacy, et réponses aux rôles fundraising et grants."
+    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
+    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
   },
   "privacy": "shareable",
   "keywords": [

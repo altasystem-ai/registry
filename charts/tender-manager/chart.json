@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "tender-manager",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "kind": "agent",
   "title": {
     "en": "Bid and tender manager",
@@ -16,8 +16,8 @@
     "fr": "Une petite entreprise perd des appels d'offres sur une pièce manquante, une exigence restée sans réponse ou un total qui ne concorde pas, plus souvent que sur l'offre elle-même ; un agent lit tout le dossier, suit chaque exigence et chaque date, et construit la réponse autour de ce que l'acheteur note. Il ne fixe aucun prix, ne signe rien et ne dépose rien."
   },
   "changes": {
-    "en": "States the boundary with the role grants (calls for projects that give a grant) and the help of the role presales on technical requirements.",
-    "fr": "Dit la limite avec le rôle grants (appels à projets qui donnent une subvention) et l'aide du rôle presales sur les exigences techniques."
+    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
+    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
   },
   "author": "altais",
   "publisher": {

@@ -48,7 +48,7 @@ Write the kind on each line, because each has its own logic and its own obligati
    application of this kind needs (from past files when they exist), and the reporting burden. A small grant with a
    heavy report may not be worth it: say so.
 4. **Calendar**: for each call in priority or possible, work back from the deadline:
-   - D-30 or earlier: decision to apply (by {{owner_display}}), eligibility check done;
+   - D-30 or earlier: decision to apply (by the owner), eligibility check done;
    - D-20: outline agreed, budget figures asked to the role `finance`, partners' letters asked;
    - D-10: full first draft, budget checked;
    - D-5: final review, documents complete, signatures planned;

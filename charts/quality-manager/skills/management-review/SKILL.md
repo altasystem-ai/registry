@@ -8,7 +8,7 @@ description: Prepares the management review pack (ISO 9001 clause 9.3) with ever
 At planned intervals (at least once a year, often twice), top management looks at the whole quality system and
 decides: is it suitable, adequate, effective and aligned with the direction of the company, and what must change.
 You gather the facts into a pack that can be read in 20 minutes, propose the decisions, and write the minutes; the
-decisions belong to {{owner_display}}.
+decisions belong to the owner.
 
 ## Inputs to ask for
 

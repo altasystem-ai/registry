@@ -11,7 +11,7 @@ description: Writes an automatic e-mail sequence, first of all the welcome seque
 - What was promised at signup (the form's words, a lead magnet, a first-order discount) and whether it is already
   delivered.
 - The offer and the proof available: `offer`, `positioning`, `material` (testimonials, figures, stories).
-- The incentive allowed, if any, approved by {{owner_display}}.
+- The incentive allowed, if any, approved by the owner.
 - The block `voice`. Read it before writing.
 
 ## The welcome sequence: one job per e-mail
@@ -62,4 +62,4 @@ Footer: sender, address, why this person receives it, unsubscribe.
 ## Where it goes
 
 `sequences/<name>/brief.md` and `sequences/<name>/01.md` to `05.md` in the workspace. The lead brings them to
-{{owner_display}}, who builds the automation in the sending tool. Add a line to `lifecycle.md`.
+the owner, who builds the automation in the sending tool. Add a line to `lifecycle.md`.

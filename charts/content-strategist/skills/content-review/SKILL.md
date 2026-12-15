@@ -55,7 +55,7 @@ Planned <n>, published <n>; hours planned <h>, spent <h>. Slipped: ...
 - Every figure names its export and period; no figure is reported without its definition the first time.
 - Correlation is not cause: a rise after an update is "followed", not "caused", unless something else rules it out.
 - Each decision is something a person can do next quarter, with its owner role.
-- Two pages at most before the tables; the reader is the lead and {{owner_display}}.
+- Two pages at most before the tables; the reader is the lead and the owner.
 
 ## Limits
 

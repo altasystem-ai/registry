@@ -14,7 +14,7 @@ read before a call.
 - The discounts given today (skill `pricing-diagnosis`), their reasons as sellers state them, and the deals lost on
   price (ask `sales`).
 - Who approves discounts today and up to how much (block `pricing-setup`).
-- The margin floor: the lowest contribution margin {{owner_display}} accepts, with `finance`.
+- The margin floor: the lowest contribution margin the owner accepts, with `finance`.
 - The standard terms: payment terms, contract length, billing frequency, minimum order.
 
 ## Steps
@@ -34,8 +34,8 @@ read before a call.
    |---|---|---|
    | 0 to <a> % | the seller | an allowed reason, written in the quote |
    | <a> to <b> % | the sales lead or the lead | an allowed reason and its get |
-   | <b> to floor | {{owner_display}} | written justification, margin shown |
-   | below floor | not quoted | unless {{owner_display}} decides an exception, recorded |
+   | <b> to floor | the owner | written justification, margin shown |
+   | below floor | not quoted | unless the owner decides an exception, recorded |
 
    The thresholds come from the diagnosis: set the first level so that most of today's earned discounts fit, and the
    last so that the leaks found need an approval.

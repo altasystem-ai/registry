@@ -38,7 +38,7 @@ Every tool has one owner, a role, not "everyone". Devices go in the same registe
    multi-factor. Without those, a finding.
 6. **Unused**: no sign-in for 90 days, propose removal (and save the licence cost).
 7. **Contractors**: an account past the contract end date is high.
-8. Write the decisions asked of {{owner_display}}: one line each, "remove", "keep with reason", "downgrade".
+8. Write the decisions asked of the owner: one line each, "remove", "keep with reason", "downgrade".
 
 ## Template of the review
 
@@ -66,7 +66,7 @@ Tools reviewed: N of M in the register. Accounts: N. Findings: N high, N medium,
 
 - Reviewing only the main suite: payroll, bank, domain registrar and code hosting matter as much.
 - Copying full user lists into a shared document: knowledge gets counts and roles, the workspace keeps the detail.
-- Removing accesses yourself: you propose, {{owner_display}} decides, an admin acts.
+- Removing accesses yourself: you propose, the owner decides, an admin acts.
 
 ## Where it goes
 

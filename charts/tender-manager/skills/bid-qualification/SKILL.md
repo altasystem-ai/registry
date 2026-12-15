@@ -7,7 +7,7 @@ description: Qualifies a public or private tender with a scored go / no-go grid 
 
 A tender costs days of work. The best bid managers say no often and early: a company that answers everything wins
 little. The grid makes the choice explicit, comparable from one tender to the next, and owned by
-{{owner_display}}, who decides.
+the owner, who decides.
 
 ## Inputs to ask for
 
@@ -34,7 +34,7 @@ Eliminating criteria (gate 1):
 ## The scored grid (gate 2)
 
 Each criterion is scored 0 to 3 (0 no, 1 weak, 2 fair, 3 strong), with one line of evidence. Weights are a default;
-{{owner_display}} may change them once, and they then stay the same for every tender.
+the owner may change them once, and they then stay the same for every tender.
 
 | Criterion | Weight | Questions |
 |---|---|---|
@@ -50,7 +50,7 @@ Each criterion is scored 0 to 3 (0 no, 1 weak, 2 fair, 3 strong), with one line 
 | Cost of the answer | 1 | Days of work, site visit, samples, translations (lower score for higher cost) |
 
 Total = sum of (score x weight), out of 63. Default reading: 45 and above go, 30 to 44 discuss (go only with the
-conditions named), under 30 no-go. Any criterion at 0 with weight 3 is a no-go unless {{owner_display}} decides
+conditions named), under 30 no-go. Any criterion at 0 with weight 3 is a no-go unless the owner decides
 otherwise and says why.
 
 Win probability is written as a range with its reasons ("low, 10 to 20%: incumbent in place for 6 years, price is
@@ -64,7 +64,7 @@ Win probability is written as a range with its reasons ("low, 10 to 20%: incumbe
    guessing; an unknown on a weight-3 criterion is a question for `sales` or the lead.
 4. Estimate the effort: days per person until the deadline, and the date by which each contributor is needed.
 5. Write the conditions of a go: a partner to find, a question to ask the buyer, a clause to clear with `legal`.
-6. Write the note and the `bid-decision` document. The decision is {{owner_display}}'s; record it when the lead
+6. Write the note and the `bid-decision` document. The decision is the owner's; record it when the lead
    brings it.
 
 ## Template of the note
@@ -103,4 +103,4 @@ Decided by <role> on YYYY-MM-DD: <go | no-go>. Reason: ...
 ## Where it goes
 
 `tenders/<ref>/qualification.md` and a line in `pipeline.md`, then the `bid-decision` document with
-`knowledge_write`. The note goes to the lead; {{owner_display}} decides.
+`knowledge_write`. The note goes to the lead; the owner decides.

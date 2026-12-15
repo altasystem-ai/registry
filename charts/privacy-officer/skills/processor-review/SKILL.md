@@ -81,7 +81,7 @@ thread to the lead with a recommendation (no objection, ask questions, object).
 Processor review: <supplier>, YYYY-MM-DD
 Role: processor / separate controller / joint controller.
 Agreement: complete / gaps (<points>). Transfers: <countries, safeguard>.
-Recommendation: use / use after <conditions> / do not use. Decided by {{owner_display}}.
+Recommendation: use / use after <conditions> / do not use. Decided by the owner.
 For the role legal: <clauses to ask for>. For the role security: <questions>.
 ```
 

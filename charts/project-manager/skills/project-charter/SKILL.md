@@ -18,7 +18,7 @@ this serve, and what is true when it is done?"
 ## Inputs to ask for
 
 1. The trigger: why this project, why now, what happens if it is not done.
-2. The sponsor: the one person who decides on scope, dates and budget (usually {{owner_display}}).
+2. The sponsor: the one person who decides on scope, dates and budget (usually the owner).
 3. The outcome wanted and how it will be measured.
 4. The deadline, and whether it is fixed (an event, a contract) or wished.
 5. The budget or the time the team can give, and what is already decided.

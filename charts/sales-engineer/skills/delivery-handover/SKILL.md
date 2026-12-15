@@ -28,7 +28,7 @@ to explain it all again and delivery does not discover a promise in month two.
    integration, workaround) and its source. For each gap: what the buyer was told and what was agreed.
 4. **Promised versus documented and signed.** Flag every commitment that is outside the signed scope, beyond the
    documentation, or a roadmap statement. Each flag goes to the lead with options (deliver it as a change, clarify
-   with the buyer, accept the cost); {{owner_display}} decides.
+   with the buyer, accept the cost); the owner decides.
 5. **Assumptions and buyer's part.** What the buyer must provide and by when: people by role, access to systems,
    data and its quality, decisions, test time. These are the first risks of the project.
 6. **Open questions and risks.** Each with an owner and a date; the risks seen in the sale (a doubtful integration,

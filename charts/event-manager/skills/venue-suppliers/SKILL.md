@@ -11,7 +11,7 @@ A cheaper quote is often a smaller scope. Compare on the same need, the same hea
 
 - The brief: date, headcount (expected and maximum), format, accessibility and safety needs, budget line.
 - The quotes, offers, floor plans and terms placed in `inbox/`, each with its date and validity.
-- The criteria that matter to {{owner_display}} beyond price (location, image, flexibility, sustainability).
+- The criteria that matter to the owner beyond price (location, image, flexibility, sustainability).
 
 ## Steps
 
@@ -81,7 +81,7 @@ day and their hours.
 ## Limits
 
 You read quotes and contracts for event logistics; you do not give legal advice on their clauses. A clause that
-looks unusual is flagged for {{owner_display}} and, where needed, a lawyer. You request no quote and place no option:
+looks unusual is flagged for the owner and, where needed, a lawyer. You request no quote and place no option:
 the questions and requests are drafts for the lead.
 
 ## Where it goes

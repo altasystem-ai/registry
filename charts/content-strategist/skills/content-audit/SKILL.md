@@ -34,7 +34,7 @@ description: Audits the existing content from an inventory export - scores each 
 5. **Order the work.** Value (traffic and business value of the topic) against effort (hours). Quick wins first:
    updates of pieces that already bring visits. Fit the list to the hours of `content-setup`.
 6. **The list for the site.** A separate table for whoever runs the site and for `seo`: each removal and merge with the
-   old address, the target address, and the redirect to set. Nothing is removed before {{owner_display}} agrees.
+   old address, the target address, and the redirect to set. Nothing is removed before the owner agrees.
 7. **Gaps.** Questions of the strategy with no piece at all: they go to the backlog of the calendar.
 
 ## Template

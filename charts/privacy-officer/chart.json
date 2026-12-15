@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "privacy-officer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Data protection assistant",
@@ -427,5 +427,9 @@
     "git": "https://github.com/altasystem-ai/registry",
     "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
     "sha256": "e9b9cd6f0d7f7572b39b41e3adc1de4f5b71c25b522c55e7ac80d4306ebc1f6a"
+  },
+  "changes": {
+    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
+    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
   }
 }

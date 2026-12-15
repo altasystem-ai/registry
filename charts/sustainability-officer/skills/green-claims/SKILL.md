@@ -69,7 +69,7 @@ Country and audience: <country>, consumers | businesses. Rules to confirm with a
 - Never propose a claim stronger than the evidence, nor "neutral", "climate positive", "eco-friendly" or "zero
   impact" for the company or a product.
 - A figure in a claim matches the inventory or the source file exactly, with its scope and year.
-- A rewording is a draft: the text's author and {{owner_display}} decide.
+- A rewording is a draft: the text's author and the owner decide.
 
 ## Mistakes to avoid
 

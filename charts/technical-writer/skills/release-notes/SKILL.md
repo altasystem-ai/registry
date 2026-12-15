@@ -69,4 +69,4 @@ worked, how to go back.
 ## Where it goes
 
 `releases/<product>-<version>.md` (notes, changelog entry, migration guide), then a `release-notes` document with
-`knowledge_write`. The lead brings it to {{owner_display}}; the team publishes the changelog.
+`knowledge_write`. The lead brings it to the owner; the team publishes the changelog.

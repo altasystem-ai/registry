@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "payroll-assistant",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "kind": "agent",
   "title": {
     "en": "Payroll and personnel administration assistant",
@@ -24,8 +24,8 @@
   "price": "free",
   "origin": "community",
   "changes": {
-    "en": "The arrival and departure checklists name the roles it and office for accounts, devices, desk and badge.",
-    "fr": "Les listes d'arrivée et de départ nomment les rôles it et office pour les comptes, les appareils, le poste et le badge."
+    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
+    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
   },
   "privacy": "shareable",
   "keywords": [

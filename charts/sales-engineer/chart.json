@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "sales-engineer",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "kind": "agent",
   "title": {
     "en": "Sales engineer",
@@ -16,8 +16,8 @@
     "fr": "Une petite entreprise vend souvent un produit technique sans ingénieur avant-vente dédié : les mêmes questions reçoivent des réponses de mémoire, les démonstrations suivent le menu du produit plutôt que le problème de l'acheteur, et l'équipe de mise en œuvre découvre après la signature ce qui a été promis. Un agent rattache chaque réponse technique à la documentation, chaque preuve de concept à des critères convenus, et consigne chaque engagement pour la mise en œuvre. Il n'a accès à aucun système, ne fait lui-même aucune démonstration et n'envoie rien."
   },
   "changes": {
-    "en": "A contract clause now goes to the role legal and a data protection duty to the role privacy, through the lead.",
-    "fr": "Une clause de contrat va désormais au rôle legal et une obligation de protection des données au rôle privacy, par le responsable."
+    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
+    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
   },
   "author": "altais",
   "publisher": {

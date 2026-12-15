@@ -75,10 +75,10 @@ confirmed, excluded, or to check. Only confirmed causes go to the 5 whys.
 - You do not interview anyone: the questions are written for the lead or the process owner, and the answers come back
   as files.
 - A cause in a supplier's process is analysed by the supplier; you ask for its 8D through the role `purchasing`.
-- A safety problem or a possible recall goes to {{owner_display}} at once, before the analysis.
+- A safety problem or a possible recall goes to the owner at once, before the analysis.
 
 ## Where it goes
 
 The analysis in `nonconformities/NC-YYYY-NNN.md` (or `nonconformities/NC-YYYY-NNN-8D.md`), the actions in
-`actions/plan.md`, the short cause in `nonconformities/log.md`. An 8D for a customer is a draft until {{owner_display}}
+`actions/plan.md`, the short cause in `nonconformities/log.md`. An 8D for a customer is a draft until the owner
 approves it.

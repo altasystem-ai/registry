@@ -35,7 +35,7 @@ team decides inside the tolerances of the charter, the sponsor outside them.
    Every estimate names its author; yours are labelled "to confirm".
 5. **Options**: at least two besides "accept as is": refuse, defer to a later phase, accept with a trade (drop or
    shrink another deliverable of equal effort), accept with more time or budget. For a customer project, note
-   whether the change is billable under the contract, and leave the price to {{owner_display}}.
+   whether the change is billable under the contract, and leave the price to the owner.
 6. **Route the decision**: inside the tolerances, the accountable person of the project decides; beyond them, or
    when a must-have deliverable or a customer price changes, the sponsor decides. You recommend; you never decide.
 7. **Update** once decided: the change log, the charter version if the scope changed, the plan and a new dated
@@ -88,4 +88,4 @@ team decides inside the tolerances of the charter, the sponsor outside them.
 
 `projects/<project>/changes.md`, then a `change-log` document with `knowledge.write` after each decision (open
 requests, decisions, cumulative impact on dates and cost). The answer to the requester is a draft that the lead
-brings to {{owner_display}}.
+brings to the owner.

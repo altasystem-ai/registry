@@ -72,4 +72,4 @@ Total 0. Current 0 | 1-30 0 | 31-60 0 | 61-90 0 | 90+ 0. DSO 0 days (last month 
 ## Where it goes
 
 `receivables/YYYY-MM-DD.md` with the drafts, then a `receivables` document with `knowledge_write` holding the aged
-totals, the DSO and the next actions, without contact details. The lead brings the drafts to {{owner_display}}.
+totals, the DSO and the next actions, without contact details. The lead brings the drafts to the owner.

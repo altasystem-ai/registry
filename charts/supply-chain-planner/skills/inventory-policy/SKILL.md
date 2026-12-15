@@ -46,7 +46,7 @@ the file each input comes from, so that a person can redo the line on paper.
    demand during lead time, an order quantity of several years for a C item. Explain or correct.
 4. Compute the totals: safety stock value, target average stock value, compared with today's stock value.
 5. Show the cost of service: for the A items, the safety stock value at 95 %, 97 % and 99 %, so that
-   {{owner_display}} can choose the service level knowing its price.
+   the owner can choose the service level knowing its price.
 
 ## Template
 
@@ -88,4 +88,4 @@ Safety stock value: ... | Target average stock: ... | Stock today: ... | Default
 ## Where it goes
 
 `policy/YYYY-MM.md` and the parameter columns of `items.md`. The weekly proposal (skill `replenishment-proposal`)
-reads them. The service level choice is a decision of {{owner_display}}, brought by the lead.
+reads them. The service level choice is a decision of the owner, brought by the lead.

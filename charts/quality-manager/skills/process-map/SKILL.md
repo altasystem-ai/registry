@@ -67,7 +67,7 @@ Support: People and skills | Equipment and measurement | Documents and informati
 
 - Two or three per process, no more: at least one on the output for the customer (on-time delivery, first-time
   right, complaints per 100 orders) and one on efficiency or risk when it is useful.
-- Each has a formula, a data source that exists, a frequency and a target set by {{owner_display}}. An indicator
+- Each has a formula, a data source that exists, a frequency and a target set by the owner. An indicator
   without a source is written "source to create" and not reported.
 - Link the targets to the quality objectives (clause 6.2): measurable, monitored, communicated, dated.
 - Prefer rates to counts, and always show the trend over at least six points before saying "better" or "worse".

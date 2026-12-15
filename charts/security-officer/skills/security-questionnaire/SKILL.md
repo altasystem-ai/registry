@@ -24,7 +24,7 @@ dated.
 ```
 
 Status is one of: in place (evidence, less than 12 months old), partly (say what is covered), planned (with a date
-{{owner_display}} agreed), not in place, not applicable (say why).
+the owner agreed), not in place, not applicable (say why).
 
 ## Steps
 
@@ -46,7 +46,7 @@ Status is one of: in place (evidence, less than 12 months old), partly (say what
 Questions: N. Answered from library: N. New drafts: N. Waiting for the owner: N.
 Answers "no" or "partly": N (listed below, with the plan to share if asked).
 
-## Questions for {{owner_display}}
+## Questions for the owner
 1. Q<nn>: <question>. Options: ... Recommended: ...
 
 ## Answers (same order and numbering as the customer's file)
@@ -70,4 +70,4 @@ Answers "no" or "partly": N (listed below, with the plan to share if asked).
 
 `questionnaires/YYYY-MM-DD-<customer>.md` and `questionnaires/answer-library.md` in the workspace, then the
 `answer-library` document with `knowledge_write` (approved answers only), superseding the previous one. The answer
-file goes to the lead; {{owner_display}} sends it.
+file goes to the lead; the owner sends it.

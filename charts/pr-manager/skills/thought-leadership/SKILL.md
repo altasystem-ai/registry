@@ -65,5 +65,5 @@ No sales pitch on stage: organisers reject proposals that read like a product de
 
 ## Where it goes
 
-`opinion/YYYY-MM-DD-<title>.md`. The lead brings the outline or the proposal to {{owner_display}} and the author, who
+`opinion/YYYY-MM-DD-<title>.md`. The lead brings the outline or the proposal to the owner and the author, who
 write, approve and submit.

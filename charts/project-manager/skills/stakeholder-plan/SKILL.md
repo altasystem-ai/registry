@@ -78,4 +78,4 @@ assessment matrix in the PMI style.
 ## Where it goes
 
 `projects/<project>/stakeholders.md`, drafts in `projects/<project>/drafts/`. A summary of the communication plan goes
-into the `project-charter` document. The lead brings every draft to {{owner_display}}, who sends it.
+into the `project-charter` document. The lead brings every draft to the owner, who sends it.

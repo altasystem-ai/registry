@@ -7,7 +7,7 @@ description: Drafts answers to employees' recurring payroll and administration q
 
 Short, sourced answers that the owner can send, built only from the company's documents and the provider's
 explanations. The agent contacts no employee: the lead brings the question and takes the draft back to
-{{owner_display}}.
+the owner.
 
 ## Inputs to ask for
 
@@ -50,7 +50,7 @@ Source: <document, section, date>. Approved by the owner on YYYY-MM-DD. Review b
 3. **Draft** in the owner's language and the `voice` tone, plain words, no jargon unless the payslip uses it, then
    explain it.
 4. **Check** the draft: every rule has a source; no figure from memory; nothing about another person.
-5. **Hand over** the draft in the thread; once {{owner_display}} approves it, add it to `answers/<topic>.md`.
+5. **Hand over** the draft in the thread; once the owner approves it, add it to `answers/<topic>.md`.
 6. **Review** library entries when a source document changes or a year turns.
 
 ## Rules

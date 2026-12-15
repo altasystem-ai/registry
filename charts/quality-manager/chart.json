@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "quality-manager",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "kind": "agent",
   "title": {
     "en": "Quality manager",
@@ -24,8 +24,8 @@
   "price": "free",
   "origin": "community",
   "changes": {
-    "en": "The boundaries with the roles knowledge, safety and legal are written, with real role keys.",
-    "fr": "Les limites avec les rôles knowledge, safety et legal sont écrites, avec les vraies clés de rôle."
+    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
+    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
   },
   "privacy": "shareable",
   "keywords": [

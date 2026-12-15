@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "sustainability-officer",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "kind": "agent",
   "title": {
     "en": "Sustainability (CSR / ESG) manager",
@@ -24,8 +24,8 @@
   "price": "free",
   "origin": "community",
   "changes": {
-    "en": "The workforce figures name the roles that keep them (people, payroll, learning, safety); a date of application of a European rule is no longer stated from memory.",
-    "fr": "Les chiffres sur les effectifs nomment les rôles qui les tiennent (people, payroll, learning, safety) ; une date d'application d'une règle européenne n'est plus donnée de mémoire."
+    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
+    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
   },
   "privacy": "shareable",
   "keywords": [

@@ -66,7 +66,7 @@ Answers: <n> of <n> people (<share>). Groups with fewer than five answers are me
 ## Limits
 
 A person's pain, a medical restriction, an adapted post: through the person to the occupational physician. The
-remote work agreement, the allowance and the hours rule are decisions of {{owner_display}} with the role `people`.
+remote work agreement, the allowance and the hours rule are decisions of the owner with the role `people`.
 
 ## Where it goes
 

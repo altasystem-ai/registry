@@ -35,7 +35,7 @@ question removes a risk or a doubt for the company without giving away its strat
 ```markdown
 # Questions to the buyer: <buyer>, ref <ref>. Deadline for questions: YYYY-MM-DD HH:MM. Channel: <as the rules say>
 
-## Drafts for {{owner_display}}'s agreement
+## Drafts for the owner's agreement
 | # | Source (doc, art., page) | Quote | Question | Why it matters (internal, not sent) | Decision: ask, assume, hold |
 
 ## Text to send (only the questions agreed)
@@ -49,8 +49,8 @@ Q1. <Document>, article <n>, page <p>: "<quote>". <Question>?
 
 - The column "why it matters" stays internal: it never goes in the text sent.
 - Neutral wording: no complaint, no name of a competitor, no hint of the company's price.
-- No contact with the buyer outside the channel the tender allows, and no question sent before {{owner_display}}
-  agrees: the lead brings the text and {{owner_display}} or the named person sends it.
+- No contact with the buyer outside the channel the tender allows, and no question sent before the owner
+  agrees: the lead brings the text and the owner or the named person sends it.
 - Check every answer published, including those to other bidders' questions: they bind all offers.
 
 ## Mistakes to avoid

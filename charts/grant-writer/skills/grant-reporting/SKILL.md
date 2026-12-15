@@ -68,13 +68,13 @@ auditor, say so early: it takes time.
 
 When the project moves beyond what the agreement allows without asking (dates, budget shifts, partner, activity),
 draft the request before the change: what, why, the effect on objectives and budget, the new timeline. The lead
-brings it to {{owner_display}}, who signs and sends.
+brings it to the owner, who signs and sends.
 
 ## Rules
 
 - Report what happened, with proof. A result not reached is written as such, with the reason and what was done.
 - Same figures as the accounts, same indicators as the application.
-- The report is a draft until {{owner_display}} approves and signs it; you send nothing.
+- The report is a draft until the owner approves and signs it; you send nothing.
 
 ## Mistakes to avoid
 

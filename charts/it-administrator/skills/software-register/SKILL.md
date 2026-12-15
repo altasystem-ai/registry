@@ -45,7 +45,7 @@ review, every quarter and 60 days before each large renewal, turns it into savin
    the cost of moving (data to move, people to train).
 5. **Check the dates**: every renewal in the next 90 days, with its notice date, goes to the top of the review.
 6. **Rank the savings**: per line, the yearly saving, the effort (low, medium, high) and the date by which to act.
-7. **Write the decisions** asked of {{owner_display}}: one line each, "remove N seats", "downgrade", "cancel",
+7. **Write the decisions** asked of the owner: one line each, "remove N seats", "downgrade", "cancel",
    "move to yearly", "keep with reason".
 
 ## Template of the review
