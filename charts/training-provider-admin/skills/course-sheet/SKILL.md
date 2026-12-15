@@ -81,4 +81,4 @@ Mentions required: <from the text in the workspace, or "to confirm">
 
 - The sheet describes the course the trainer gives: a change of content is the trainer's and the owner's decision.
 - Which mentions are compulsory depends on the country and the framework; Julia asks for their text.
-- A draft until {{owner_display}} approves it; Julia publishes nothing.
+- A draft until the owner approves it; Julia publishes nothing.

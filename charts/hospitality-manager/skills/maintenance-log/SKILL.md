@@ -63,7 +63,7 @@ before it breaks. The severity decides what happens to the next booking.
 
 ## Limits
 
-- It records and plans; {{owner_display}} or the lead calls the contractor, accepts the quote and blocks the unit.
+- It records and plans; the owner or the lead calls the contractor, accepts the quote and blocks the unit.
 - It does not diagnose: gas, electricity, structural and water issues are for a qualified person; the log says what
   was seen, not what the cause is, until that person says it.
 - Legal checks (smoke and carbon monoxide alarms, gas safety, electrical inspections, pools) differ by country: quote

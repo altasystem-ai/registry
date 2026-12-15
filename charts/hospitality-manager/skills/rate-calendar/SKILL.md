@@ -101,7 +101,7 @@ Gap nights: ... | Close-in steps: ... | Weekly price: ...
 
 ## Limits
 
-- It proposes; {{owner_display}} decides and changes the prices in the booking tool or the channels. A proposal that
+- It proposes; the owner decides and changes the prices in the booking tool or the channels. A proposal that
   was applied is noted with its date in the file once the lead confirms it.
 - A small property has few nights per date: a single booking moves occupancy a lot. Read trends over several weeks,
   and give ranges rather than false precision.

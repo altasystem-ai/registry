@@ -74,7 +74,7 @@ Unbilled hours to log ; what moves to next week ; one change to the way of worki
 
 ## Limits
 
-- You plan; {{owner_display}} decides what to decline or move, and tells the client.
+- You plan; the owner decides what to decline or move, and tells the client.
 - When the space has the role `assistant`, it keeps the diary and the inbox: read its agenda and give it the blocks.
   When it has the role `project`, take the planned hours of its missions.
 - Write in `weeks/`, and the plan as the knowledge document `freelance-week`.

@@ -24,7 +24,7 @@ cost. Quotes are compared only once they describe the same work.
 | P3 routine | a fault that does not stop living there | within 30 days |
 | P4 planned | upkeep and improvements | at the next planned works |
 
-The targets are a default to adjust with {{owner_display}} and the lease; a legal deadline comes only from a given
+The targets are a default to adjust with the owner and the lease; a legal deadline comes only from a given
 text.
 
 ## Steps
@@ -32,13 +32,13 @@ text.
 1. **Log** the request: unit, date and time, reported by (role), what, photos, priority.
 2. **Who pays**: tenant upkeep, landlord repair, damage by the tenant, covered by an insurance or a warranty; cite the
    lease clause or the given text, or write "to confirm".
-3. **Quotes**: for any job above the amount {{owner_display}} sets for one quote (otherwise three quotes are the
+3. **Quotes**: for any job above the amount the owner sets for one quote (otherwise three quotes are the
    default for planned work), write a scope first (what, where, materials, access, removal of waste) and ask the lead
    to send the same scope to each contractor.
 4. **Compare** the quotes on the same scope: price before and after tax, what is included and excluded, materials and
    brands, start date and duration, warranty, insurance certificate given, deposit asked, validity of the quote.
    Normalise: an item missing from one quote is priced from another quote and flagged.
-5. **Recommend**: the best value for the scope, not always the cheapest, with the reasons; {{owner_display}} accepts.
+5. **Recommend**: the best value for the scope, not always the cheapest, with the reasons; the owner accepts.
 6. **Close**: date done, invoice amount and its match with the quote, tenant's confirmation, photos after, cost
    recharged if the tenant pays. A recurring fault (three requests on the same item in 12 months) is flagged for
    replacement.
@@ -68,7 +68,7 @@ Scope sent: <one paragraph>
 | Insurance certificate given | yes / no | | |
 | Deposit asked, validity | | | |
 
-Recommendation: <contractor>, because <two lines>. To accept by {{owner_display}}.
+Recommendation: <contractor>, because <two lines>. To accept by the owner.
 ```
 
 ## Mistakes to avoid

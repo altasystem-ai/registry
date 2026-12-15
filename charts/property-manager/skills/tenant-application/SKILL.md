@@ -15,7 +15,7 @@ pay the rent, never about who the person is.
 - The list of documents a landlord may ask for in the country, as a text given by the lead or the roles `legal` or
   `privacy`. Some countries set a closed list and forbid others; without the text, the checklist is marked "to
   confirm" and nothing beyond identity, income and current housing is asked.
-- The selection criteria {{owner_display}} sets before the vacancy is listed: for example an income to rent ratio,
+- The selection criteria the owner sets before the vacancy is listed: for example an income to rent ratio,
   a guarantor or a rent guarantee scheme when the income is below it, the move-in date wanted. Their values come from
   the owner, not from you.
 
@@ -31,8 +31,8 @@ pay the rent, never about who the person is.
    recent as the checklist requires, the income stated is the one shown. A doubt about a document goes to the lead;
    you do not contact an employer or a former landlord yourself.
 5. **Compare** the complete files in the grid: each criterion met, not met, or met with a guarantor. Ties are broken
-   by the order of completion, unless {{owner_display}} set another neutral rule in advance.
-6. **Recommend** the first file meeting all criteria and the next two as alternates; {{owner_display}} decides.
+   by the order of completion, unless the owner set another neutral rule in advance.
+6. **Recommend** the first file meeting all criteria and the next two as alternates; the owner decides.
 7. **Answers**: draft the answer to each applicant, neutral and short. A refusal gives no reason that touches the
    person; when the given rules require a reason, it names the criterion not met.
 
@@ -55,7 +55,7 @@ Allowed documents: <list> (source: <text, date>, or "to confirm")
 |---|---|---|---|---|---|---|---|---|
 | A1 | YYYY-MM-DD hh:mm | none | met (ratio x.x) | met | met | not needed | yes | 1 |
 
-Recommendation: A1, alternates A3, A2. Decision by {{owner_display}}.
+Recommendation: A1, alternates A3, A2. Decision by the owner.
 Retention of files not chosen: <rule from role privacy, or "to confirm">
 ```
 

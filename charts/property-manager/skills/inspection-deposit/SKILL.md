@@ -76,4 +76,4 @@ Deductions without evidence (removed): <list>
 ## Where it goes
 
 `inspections/<unit>-YYYY-MM-DD-<in or out>.md` and `deposits/<unit>-YYYY-MM-DD.md` in the workspace. The statement is a
-draft for {{owner_display}}; the role `bookkeeping` gets the final amounts. A contested deduction goes to the lead.
+draft for the owner; the role `bookkeeping` gets the final amounts. A contested deduction goes to the lead.

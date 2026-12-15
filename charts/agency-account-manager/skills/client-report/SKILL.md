@@ -73,5 +73,5 @@ A client report answers the client's question ("is this working, and what do I n
 
 ## Limits
 
-The report and the agenda are drafts for {{owner_display}}, who sends them. Written in
+The report and the agenda are drafts for the owner, who sends them. Written in
 `clients/<client>/reports/YYYY-MM.md` and as the knowledge document `client-report` (results, decisions, actions).

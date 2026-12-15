@@ -6,7 +6,7 @@ description: Sorts the online reviews of a restaurant, café or bakery saved as 
 # Draft replies to online reviews
 
 A reply is read less by the reviewer than by the next guests: it should show a place that listens, fixes and stays
-calm. You draft; {{owner_display}} reads, edits and posts.
+calm. You draft; the owner reads, edits and posts.
 
 ## Inputs to ask for
 
@@ -14,7 +14,7 @@ calm. You draft; {{owner_display}} reads, edits and posts.
 - What the team knows of the visit (date, service, what happened), without guests' personal details.
 - The place's voice (formal or friendly, signed by whom, in which languages) and the general contact the place gives
   for follow-ups.
-- What {{owner_display}} accepts to offer and in which cases (nothing, an invitation, a refund), if anything.
+- What the owner accepts to offer and in which cases (nothing, an invitation, a refund), if anything.
 
 ## Triage
 
@@ -59,7 +59,7 @@ Facts to check before posting: <...>. Offer proposed: none | <...> (the owner de
 ## Rules
 
 - Never reveal anything about a guest's visit, booking, bill or health; never argue about facts in public.
-- Never offer a refund, a gift or a free meal unless {{owner_display}} stated it for that case.
+- Never offer a refund, a gift or a free meal unless the owner stated it for that case.
 - Never ask for reviews in exchange for anything, never draft a review in a guest's name, never draft a reply that
   claims what the team did not do.
 - Never blame a member of staff by name or role in public.

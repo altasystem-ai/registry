@@ -78,5 +78,5 @@ Terms: payment within N days, late payment terms per the country's rules (to con
   role `legal` (through the lead) when it is there, or to a lawyer for a large mission.
 - When the space has the role `sales`, it owns the proposal: hand it the five headings, the estimate and the
   capacity. When it has the role `project`, hand it the signed statement of work.
-- Nothing is sent: the draft goes to the lead, {{owner_display}} sends it.
+- Nothing is sent: the draft goes to the lead, the owner sends it.
 - Write in `proposals/` and add the lead to `pipeline.md` at stage "proposal".

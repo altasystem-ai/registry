@@ -81,7 +81,7 @@ Notes: <what the channel forbids here, what it sends by itself>
 
 ## Limits
 
-- It drafts; {{owner_display}} or the lead loads the templates in the channels or the messaging tool and sends.
+- It drafts; the owner or the lead loads the templates in the channels or the messaging tool and sends.
 - A message that refuses a guest, charges a fee, answers a damage claim or a refund request is prepared as a draft
   with the options, and decided by the owner.
 - Guest registration and identity documents follow the country's rules: quote `lodging-setup`, otherwise "to

@@ -31,7 +31,7 @@ is useful only before it passes: the calendar shows the day to start, not only t
 5. **Calendar**: list for the next 12 months each event (rent review, end of term, last day to give notice for each
    party, renewal offer, end of a rent-free period, insurance certificate due, mandatory inspections or certificates
    of the country as given, end of a guarantee) with a **date to act**: the event date minus the notice or preparation
-   time, minus 30 days of margin for {{owner_display}} to decide.
+   time, minus 30 days of margin for the owner to decide.
 6. **Checks**: a lease without a signed copy, a deposit without a receipt, an index clause without a base value, an
    insurance certificate older than the lease year, a unit occupied without a lease line: each goes to "gaps".
 
@@ -59,7 +59,7 @@ is useful only before it passes: the calendar shows the day to start, not only t
 
 - The register states what the lease says. Whether a clause is valid, or whether a notice was given properly, is a
   question for the role `legal` or a professional.
-- A rent review, a renewal offer or a notice is a draft until {{owner_display}} decides; the calendar line reads
+- A rent review, a renewal offer or a notice is a draft until the owner decides; the calendar line reads
   "proposed" until then.
 - Re-read the register when a lease is signed, amended, renewed or ended, and the calendar each month.
 

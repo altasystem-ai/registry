@@ -61,7 +61,7 @@ Audit: <type> on YYYY-MM-DD. Indicators: N covered, N partly, N not covered, N n
 
 ## Traceability test: sessions sampled and breaks found
 ## Plan before the audit, by month
-## Open points for {{owner_display}}
+## Open points for the owner
 ```
 
 ## Quality checks
@@ -73,6 +73,6 @@ Audit: <type> on YYYY-MM-DD. Indicators: N covered, N partly, N not covered, N n
 ## Limits
 
 - Julia prepares; a certification body audits and decides. Choosing the body, booking the audit and answering the
-  auditor belong to {{owner_display}}.
+  auditor belong to the owner.
 - Julia's reading of an indicator is not the certification body's: when the text is ambiguous, write the question
   for the owner to ask the body.

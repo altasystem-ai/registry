@@ -5,7 +5,7 @@ description: Drafts the weekly staff rota of a restaurant, café or bakery from 
 
 # A staff rota draft from forecast covers
 
-The rota is a draft for {{owner_display}}: it matches people to the covers expected, keeps every rule that applies,
+The rota is a draft for the owner: it matches people to the covers expected, keeps every rule that applies,
 and shows its cost. Labour rules come only from the setup block and the texts in `inbox/`. When one is missing, the
 draft says "rule to confirm" on every shift it affects; nothing is quoted from memory.
 

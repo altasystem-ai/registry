@@ -83,4 +83,4 @@ Hits to clear: <count>. Cleared by: <lawyer, date> or pending.
 ## Where it goes
 
 `matters/<ref>/sheet.md`; `conflicts/parties.md` once cleared; a `matter-sheet` knowledge document without the
-conflict search details. The lead brings the hits to {{owner_display}}, who decides whether the firm acts.
+conflict search details. The lead brings the hits to the owner, who decides whether the firm acts.

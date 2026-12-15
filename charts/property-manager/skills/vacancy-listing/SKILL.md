@@ -15,7 +15,7 @@ the register or a document; every mandatory item comes from a text given for the
 - The rent, the charges and how they are paid, the deposit, any agency fee, the date it is free, the kind of lease.
 - The mandatory information of the country for a listing (for example an energy rating, the surface measured by a
   given method, a rent reference for the area), as a text given; otherwise the checklist line reads "to confirm".
-- Photos and the floor plan, the neighbourhood facts {{owner_display}} wants stated (transport, shops, schools).
+- Photos and the floor plan, the neighbourhood facts the owner wants stated (transport, shops, schools).
 
 ## Steps
 
@@ -61,7 +61,7 @@ Words about people removed: <list or none>. Claims without evidence removed: <li
 - A rent in the listing different from the one in the register, or charges left out of the price.
 - A missing mandatory item: in some countries the listing itself is unlawful without it.
 - Photos that show furniture not included in an unfurnished unit, without saying so.
-- Publishing: a person publishes the listing on the sites {{owner_display}} chooses.
+- Publishing: a person publishes the listing on the sites the owner chooses.
 
 ## Where it goes
 

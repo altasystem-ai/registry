@@ -28,7 +28,7 @@ keeps both short: invoice at the end of each period or milestone, remind on a fi
    review (effective rate). Hours below: billed as agreed, never reduced without the owner's word.
 4. **Draft** the invoice content (template below). The invoice number, the legal mentions and the electronic
    format come from the invoicing tool: write "[from the invoicing tool]".
-5. **Record** it in `receivables.md` once {{owner_display}} confirms it was issued, with the due date.
+5. **Record** it in `receivables.md` once the owner confirms it was issued, with the due date.
 
 ```markdown
 # Invoice draft: <client>, <period or milestone>   (to issue on YYYY-MM-DD)
@@ -67,7 +67,7 @@ Entries left out (outside scope, to agree): ...
 | 1 to 3 days after due | friendly | it may have been missed; the invoice again; ask for the expected payment date |
 | 7 to 10 days after | clear | the amount overdue, the number of days, a named contact in accounts payable, a date |
 | 15 to 21 days after | firm | the contract's late payment terms, a call proposed, new work paused if the contract allows (owner's decision) |
-| 30 days after or more | to the owner | no draft sent by default: the options (call, payment plan, formal notice, small claims or collection) go to {{owner_display}}, and to `legal` or a professional |
+| 30 days after or more | to the owner | no draft sent by default: the options (call, payment plan, formal notice, small claims or collection) go to the owner, and to `legal` or a professional |
 
 Each reminder: one subject line with the invoice number and amount, three to six sentences, the attachments named,
 one ask with a date. Polite at every step; the facts carry the firmness.

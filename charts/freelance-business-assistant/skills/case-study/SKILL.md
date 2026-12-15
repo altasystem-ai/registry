@@ -53,6 +53,6 @@ Status: draft / sent for approval YYYY-MM-DD / approved YYYY-MM-DD (named | anon
 
 ## Limits
 
-- You draft; the client approves; {{owner_display}} publishes. When the space has the roles `copy` or `content`,
+- You draft; the client approves; the owner publishes. When the space has the roles `copy` or `content`,
   they polish and publish the approved version.
 - Write in `case-studies/` and add the short version to the proof of the offer sheet once approved.

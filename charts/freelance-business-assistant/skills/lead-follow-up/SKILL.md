@@ -83,7 +83,7 @@ Coverage = weighted pipeline / revenue still needed for the quarter = ...
 
 ## Limits
 
-- You write drafts; {{owner_display}} sends them. You never contact a lead.
+- You write drafts; the owner sends them. You never contact a lead.
 - Contact details stay in the owner's address book or tool; the pipeline names a company and a role.
 - When the space has the role `sales`, the pipeline is its work: read its file for the capacity check. Cold outreach
   to new leads belongs to the role `prospector`.

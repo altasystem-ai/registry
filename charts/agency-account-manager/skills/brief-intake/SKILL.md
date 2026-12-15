@@ -71,6 +71,6 @@ agency brief (objective, audience, proposition, mandatories, measures) and the "
 
 ## Limits
 
-The brief-back is a draft for {{owner_display}}; the lead brings it to the client only after the owner has read it.
+The brief-back is a draft for the owner; the lead brings it to the client only after the owner has read it.
 It is written in `clients/<client>/brief-YYYY-MM-DD.md`; once confirmed, it becomes the base of the skill
 `scope-estimate`.

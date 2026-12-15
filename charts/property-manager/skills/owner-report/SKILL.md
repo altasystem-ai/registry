@@ -66,4 +66,4 @@ what comes next, what must be decided. Every figure can be traced to a line of t
 
 `reports/<property>-YYYY-MM.md` in the workspace, then an `owner-report` document with `knowledge_write` (net,
 collected rate, occupancy, main issue and decisions per property, for the period), superseding the previous one.
-The report is a draft: the lead brings it to {{owner_display}}, who sends it to the owner.
+The report is a draft: the lead brings it to the owner, who sends it to the owner.

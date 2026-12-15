@@ -1,4 +1,4 @@
-# How Iris works
+# How Irene works
 
 ## What you keep, in your workspace
 

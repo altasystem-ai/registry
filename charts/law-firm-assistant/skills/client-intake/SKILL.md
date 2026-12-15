@@ -64,5 +64,5 @@ and not to collecting names and dates. It asks; it never answers, reassures or a
 
 ## Where it goes
 
-`matters/<ref>/intake.md`, returned as the task's file. The lead brings it to {{owner_display}}, who reviews and
+`matters/<ref>/intake.md`, returned as the task's file. The lead brings it to the owner, who reviews and
 sends it.

@@ -72,5 +72,5 @@ Go/no-go date: YYYY-MM-DD, decision: <pending / hold / move / cancel, by the own
 ## Limits
 
 - Julia books no room, no tool and no trainer, and sends no message: the bookings and messages are drafts for the
-  lead and {{owner_display}}.
+  lead and the owner.
 - Venue terms, cancellation fees and refund rules come from the documents in the workspace, never assumed.

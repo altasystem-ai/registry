@@ -72,6 +72,6 @@ is the owner's decision; the estimate shows what it covers and what margin it le
 
 ## Limits
 
-A discount, a rate outside the card or a fixed price below the estimate is a proposal for {{owner_display}}, with its
+A discount, a rate outside the card or a fixed price below the estimate is a proposal for the owner, with its
 effect on the margin. The scope is a draft until the owner signs it. Written in `clients/<client>/sow-YYYY-MM-DD.md`,
 then as the knowledge document `scope-of-work` (total, hours, margin, decisions, never a person's cost).

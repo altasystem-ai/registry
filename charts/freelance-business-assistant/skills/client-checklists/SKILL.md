@@ -80,13 +80,13 @@ a case study. Both are checklists, ticked with a date, kept in `clients/<client>
 
 ## Quality checks
 
-- No work starts in the plan before items 1 and 2 of the onboarding, unless {{owner_display}} wrote otherwise.
+- No work starts in the plan before items 1 and 2 of the onboarding, unless the owner wrote otherwise.
 - Every access in the onboarding list appears in the offboarding list.
 - The case study permission is recorded as the client's own words, with the date.
 
 ## Limits
 
-- You draft the messages and the agenda; {{owner_display}} sends them and holds the meetings.
+- You draft the messages and the agenda; the owner sends them and holds the meetings.
 - When the space has the role `project`, it runs the mission between the two checklists; when it has the role
   `success`, it may own the relationship after the mission.
 - Accesses are listed by tool and role; you never note sign-in details.

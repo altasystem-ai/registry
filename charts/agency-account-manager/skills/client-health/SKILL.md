@@ -65,5 +65,5 @@ Each colour names the facts behind it.
 
 ## Limits
 
-Whether to renew, re-price or part ways is {{owner_display}}'s decision; every message to the client is a draft.
+Whether to renew, re-price or part ways is the owner's decision; every message to the client is a draft.
 Written in `clients/<client>/health.md` and as the knowledge document `client-health`.

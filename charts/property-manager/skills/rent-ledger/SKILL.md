@@ -13,7 +13,7 @@ its date. The tone stays courteous at every step; the facts get more precise, no
 - The register (skill `lease-register`): rent, charges, payment day of each unit.
 - The bank export of the month, or the list of payments received (date, amount, payer reference).
 - The previous month's ledger, any payment plan agreed, and what each tenant already said about a late payment.
-- The reminder steps and delays {{owner_display}} wants, and the steps the lease or the given rules require before a
+- The reminder steps and delays the owner wants, and the steps the lease or the given rules require before a
   formal notice. Without them, propose the ladder below and mark the delays "proposed".
 
 ## Steps
@@ -30,10 +30,10 @@ its date. The tone stays courteous at every step; the facts get more precise, no
    - Step 2, after about two weeks: a reminder with the statement of account, an offer to talk about a payment plan.
    - Step 3, after about a month: a firm reminder stating the amounts, the lease clause, and that the next step may be
      formal; the guarantor is informed only if the lease and the given rules allow it.
-   - Step 4: handed to the lead for {{owner_display}} and a professional (formal notice, guarantor claim, insurance
+   - Step 4: handed to the lead for the owner and a professional (formal notice, guarantor claim, insurance
      against unpaid rent, court). You do not draft a formal notice.
 5. **Payment plan**: when a tenant asks, draft a plan: the debt, the instalments on top of the current rent, the dates,
-   what happens if one is missed. {{owner_display}} decides.
+   what happens if one is missed. The owner decides.
 6. **Receipts**: a rent receipt is prepared only for a month paid in full; a partial payment gets a statement of
    payment, not a receipt, unless the given rules say otherwise.
 
@@ -62,7 +62,7 @@ Kind regards,
 
 ## Rules
 
-- Every step is a draft; {{owner_display}} decides whether and when it is sent.
+- Every step is a draft; the owner decides whether and when it is sent.
 - No threat the owner cannot or may not carry out, no contact with an employer, a neighbour or a relative, no
   publication of a debt: these are harassment in many countries. Contact only the tenant, and the guarantor when the
   lease and the given rules allow it.

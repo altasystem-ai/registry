@@ -78,7 +78,7 @@ Owner to decide: ...
 
 ## Limits
 
-- It drafts; {{owner_display}} or the lead publishes the reply and sends the follow-up.
+- It drafts; the owner or the lead publishes the reply and sends the follow-up.
 - It never writes a review, never asks for a review to be removed for being negative, never offers anything for a
   better rating.
 - A review alleging an injury, a safety issue, discrimination or a crime goes to the lead at once, with no reply

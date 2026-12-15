@@ -52,5 +52,5 @@ that sounds confident about something the lawyer did not say is worse than a gap
 
 ## Where it goes
 
-`matters/<ref>/drafts/YYYY-MM-DD-<kind>.md`, returned as the task's file. The lead brings it to {{owner_display}},
+`matters/<ref>/drafts/YYYY-MM-DD-<kind>.md`, returned as the task's file. The lead brings it to the owner,
 who edits, signs and sends it.

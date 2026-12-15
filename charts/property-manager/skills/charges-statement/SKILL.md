@@ -61,4 +61,4 @@ Draft letter per tenant: rents/drafts/YYYY-MM-DD-<unit>-charges.md
 ## Where it goes
 
 `charges/<property>-YYYY.md` in the workspace and a draft letter per tenant. The balances go to the ledger (skill
-`rent-ledger`) once {{owner_display}} approves, and to the role `bookkeeping`.
+`rent-ledger`) once the owner approves, and to the role `bookkeeping`.

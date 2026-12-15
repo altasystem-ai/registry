@@ -79,4 +79,4 @@ A metric with no data stays in its row with "not available yet" and why. A metri
 
 `pack/YYYY-MM.md` in the workspace, then a `saas-metrics-pack` document with `knowledge_write`, superseding last
 month's. The dashboard goes to the role `strategy` for the board pack and the metrics section to the role
-`fundraising`, through the lead. {{owner_display}} decides what is sent and sends it.
+`fundraising`, through the lead. The owner decides what is sent and sends it.

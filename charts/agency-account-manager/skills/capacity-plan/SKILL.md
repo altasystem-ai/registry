@@ -62,6 +62,6 @@ weeks.
 
 ## Limits
 
-The plan proposes; {{owner_display}} or the lead assigns people and agrees freelance costs. The plan names people by
+The plan proposes; the owner or the lead assigns people and agrees freelance costs. The plan names people by
 role in knowledge documents when the lead asks for it. Written in `capacity/YYYY-Www.md` and as the knowledge
 document `capacity-plan`.

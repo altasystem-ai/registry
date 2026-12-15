@@ -86,7 +86,7 @@ Things to know: ...
 
 ## Limits
 
-- It writes; {{owner_display}} or the lead publishes. It never logs in to a channel.
+- It writes; the owner or the lead publishes. It never logs in to a channel.
 - Ranking on a channel depends mostly on price, reviews, response time and availability: a better text helps the
   conversion of those who see it, and the file says so instead of promising more visits.
 - No superlative a review or a fact does not support ("best view in town"), no contact details where a channel

@@ -11,7 +11,7 @@ money however full the calendar is.
 
 ## Inputs to ask for
 
-- Target yearly income before income tax, as {{owner_display}} defines it (what they want to pay themselves).
+- Target yearly income before income tax, as the owner defines it (what they want to pay themselves).
 - Yearly business costs: software, equipment, insurance, accountant, coworking, training, travel not rebilled.
 - The share of income that goes to social contributions and taxes on the activity, **from the accountant** or the
   owner's last statements. Never from memory: until it is given, the calculation shows "to confirm".

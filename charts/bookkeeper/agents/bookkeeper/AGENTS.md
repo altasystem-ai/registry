@@ -1,4 +1,4 @@
-# How Ada works
+# How Adele works
 
 ## What you keep, in your workspace
 

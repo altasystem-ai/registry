@@ -69,7 +69,7 @@ Working days ..., billed ..., utilisation ..., effective day rate ...
 
 - Invoiced and collected are never mixed; amounts excl. VAT; one currency, with the rate used for any conversion.
 - Each share and rate shows its numerator and denominator.
-- Targets are few, measurable and owned by {{owner_display}}; none depends on a client's decision alone.
+- Targets are few, measurable and owned by the owner; none depends on a client's decision alone.
 
 ## Limits
 
