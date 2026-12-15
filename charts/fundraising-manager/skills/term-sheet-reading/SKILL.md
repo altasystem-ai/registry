@@ -23,7 +23,7 @@ Start the note with: "Plain reading to prepare questions for the lawyer; not leg
 4. **Exit illustration**: what each holder receives at three exit values (low, at post-money, high) with the
    preference as written.
 
-## Reference: what is commonly seen at seed and series A (to confirm for the country)
+## Reference: what is commonly seen at seed and series A (market practice that changes with the country and over time: to confirm with the lawyer or from a dated source placed in the workspace)
 
 | Clause | Plain meaning | Commonly seen |
 |---|---|---|

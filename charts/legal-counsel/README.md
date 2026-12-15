@@ -6,11 +6,16 @@ the contract register and the data protection register, and prepares the questio
 and gives no legal advice: it asks for the country and the governing law first, says what it is unsure of, and never
 cites a law, an article or a case it was not given.
 
+When the data protection assistant (chart `privacy-officer`, role `privacy`) is in the same space, the record of
+processing, the data subject requests, the breach register, the impact assessments, the processor register and the
+privacy and cookie notices are kept there; this agent keeps the contract register, the wording of contracts and
+processing agreements, national rules and what goes to a lawyer, and answers the questions the role `privacy` sends.
+
 ## The agent
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `counsel` (Marius) | answers the workspace's lead through threads (tasks `contract-review`, `nda-check`, `draft`, `redline`, `privacy`, `legal-memo`) and keeps its files in its own workspace | the need `mind`, tier `strong` | read, write and edit in its workspace, read the workspace's knowledge, write four kinds of documents, propose its block `legal-setup`, threads with the lead; no internet, no channel, no shell, no secrets |
+| `counsel` (Marius) | answers the workspace's lead through threads (tasks `contract-review`, `nda-check`, `draft`, `redline`, `privacy`, `legal-memo`) and keeps its files in its own workspace | the need `mind`, tier `strong` | read, write and edit in its workspace, read the workspace's knowledge, write four kinds of documents, propose its block `legal-setup`, threads with the lead and the role `privacy`, answers the roles `fundraising` and `grants`; no internet, no channel, no shell, no secrets |
 
 ## Skills
 
@@ -32,6 +37,9 @@ cites a law, an article or a case it was not given.
 - It reads the workspace's blocks `offer`, `audience`, `goals` and `material`, and its own block `legal-setup` (the
   country and the governing law by default, the legal form, where the templates are kept, the lawyer to send to).
 - It writes the documents `contract-review`, `contract-register`, `privacy-register` and `legal-memo`.
+- Natural partners: the role `privacy`, which keeps the data protection files and sends the clauses and national rules
+  to check; the roles `fundraising` and `grants`, which send a term sheet, corporate documents or a grant agreement to
+  read.
 
 ## Working rules
 
@@ -52,11 +60,17 @@ questions pour un avocat. Ce n'est pas un avocat et il ne donne aucun conseil ju
 le droit applicable, dit ce dont il n'est pas sûr, et ne cite jamais une loi, un article ou une décision qu'on ne lui a
 pas fournis.
 
+Quand l'assistante à la protection des données (chart `privacy-officer`, rôle `privacy`) est dans le même espace, le
+registre des traitements, les demandes des personnes, le registre des violations, les analyses d'impact, le registre
+des sous-traitants et les textes d'information sur la confidentialité et les cookies sont tenus par elle ; cet agent
+garde le registre des contrats, la rédaction des contrats et des accords de sous-traitance, les règles nationales et
+ce qui part chez un avocat, et répond aux questions que lui envoie le rôle `privacy`.
+
 ## L'agent
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `counsel` (Marius) | répond au responsable de l'espace de travail par des fils (tâches `contract-review`, `nda-check`, `draft`, `redline`, `privacy`, `legal-memo`) et tient ses fichiers dans son propre espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace, lire le savoir de l'espace de travail, écrire quatre types de documents, proposer son bloc `legal-setup`, fils avec le responsable ; ni Internet, ni canal, ni terminal, ni secrets |
+| `counsel` (Marius) | répond au responsable de l'espace de travail par des fils (tâches `contract-review`, `nda-check`, `draft`, `redline`, `privacy`, `legal-memo`) et tient ses fichiers dans son propre espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace, lire le savoir de l'espace de travail, écrire quatre types de documents, proposer son bloc `legal-setup`, fils avec le responsable et le rôle `privacy`, répond aux rôles `fundraising` et `grants` ; ni Internet, ni canal, ni terminal, ni secrets |
 
 ## Compétences
 
@@ -79,6 +93,9 @@ pas fournis.
   (le pays et le droit applicable par défaut, la forme juridique, l'endroit où sont gardés les modèles, l'avocat à qui
   envoyer les dossiers).
 - Il écrit les documents `contract-review`, `contract-register`, `privacy-register` et `legal-memo`.
+- Partenaires naturels : le rôle `privacy`, qui tient les dossiers de protection des données et envoie les clauses et
+  les règles nationales à vérifier ; les rôles `fundraising` et `grants`, qui envoient une lettre d'intention, des
+  documents de la société ou une convention de subvention à lire.
 
 ## Règles de travail
 

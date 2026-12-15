@@ -40,7 +40,8 @@ who runs it, after the owner agrees.
   `ads-monthly-report`.
 - Natural partners: the roles `copy` (message, voice and final words of ads and pages) and `data` (deeper analysis,
   reconciliation, test readings). Organic search, e-mail and the shop's pages stay with the roles `seo`, `email` and
-  `ecommerce`.
+  `ecommerce`. The growth model and the experiments on the product, onboarding, retention and referral stay with the
+  role `growth`.
 
 ## En français
 
@@ -85,4 +86,5 @@ d'un compte est écrite comme une liste de changements pour la personne qui le g
   `ads-monthly-report`.
 - Partenaires naturels : les rôles `copy` (message, ton et mots définitifs des annonces et des pages) et `data`
   (analyse approfondie, rapprochement, lecture des tests). Le référencement naturel, l'e-mail et les pages de la
-  boutique restent aux rôles `seo`, `email` et `ecommerce`.
+  boutique restent aux rôles `seo`, `email` et `ecommerce`. Le modèle de croissance et les expériences sur le produit,
+  la prise en main, la fidélisation et le parrainage restent au rôle `growth`.

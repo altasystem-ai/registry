@@ -1,6 +1,6 @@
 ---
 name: vendor-review
-description: Keeps the list of tools and subscriptions (owner, users, cost, renewal date, notice period), flags renewals and unused seats, and compares three offers for a need on criteria and weights written before reading the offers, with the total cost and the exit clause. Use for "which tool should we take", "compare suppliers", "our subscriptions", "renewal", "we pay too much for software", "vendor selection". Not for improving the process the tool serves (skill process-improvement). The agent buys, cancels and signs nothing.
+description: Keeps the list of tools and subscriptions (owner, users, cost, renewal date, notice period), flags renewals and unused seats, and compares three offers for a need on criteria and weights written before reading the offers, with the total cost and the exit clause. Use for "which tool should we take", "compare suppliers", "our subscriptions", "renewal", "we pay too much for software", "vendor selection". Not for improving the process the tool serves (skill process-improvement). The choice of a new software against written requirements belongs to the role `analysis`, and the requests for quotation, supplier checks and orders to the role `purchasing`, when the space has them. The agent buys, cancels and signs nothing.
 ---
 
 # Tools, subscriptions and the choice of a vendor
@@ -18,9 +18,14 @@ description: Keeps the list of tools and subscriptions (owner, users, cost, rene
 - At each monthly review: renewals in the next 60 days, seats paid but unused, two tools doing the same job, tools
   with no owner. Each finding becomes a line "to decide" for the lead, with the date by which the decision is due
   (renewal date minus the notice period, minus a week).
-- Costs come from the lead or the finance member; you do not read accounts or invoices yourself.
+- Costs come from the lead or the role `finance`; you do not read accounts or invoices yourself.
+- A tool chosen by the role `analysis` after a selection is added to the list with its owner, seats and renewal.
 
 ## Comparing offers
+
+When the space has the role `purchasing`, the requests for quotation, the supplier checks, the negotiation and the
+order are its own, and the selection of a new software against written requirements belongs to the role `analysis`:
+the lead brings the need to them. The comparison below is for a small need when they are absent.
 
 1. **Write the need** in three lines: the problem, who uses it, what must be true in 3 months.
 2. **Write the criteria and their weights before reading the offers**, so the choice is not bent toward a favourite.
@@ -60,8 +65,8 @@ What the owner must decide: ...
 - You buy, subscribe, cancel, sign and accept nothing, and you contact no vendor: the lead brings the choice to the
   owner, who acts.
 - A price you were not given is "unknown", never estimated as fact.
-- Check the renewal clause of any contract above a few hundred a year; an automatic renewal with 90 days' notice is
-  the most common surprise.
+- Check the renewal clause of any contract above a few hundred a year; an automatic renewal with a long notice period
+  is a common surprise.
 
 ## Where it goes
 

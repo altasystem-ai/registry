@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "qa-lead",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "QA lead",
@@ -14,6 +14,10 @@
   "why": {
     "en": "A small company ships without a tester: one agent reads the specs, the release notes, the bug reports and the test results it is given, and turns them into written cases, clear bugs and a release decision with its open risks.",
     "fr": "Une petite entreprise livre sans testeur : un agent lit les spécifications, les notes de version, les rapports d'anomalie et les résultats de test qui lui sont confiés, et en fait des cas écrits, des anomalies claires et une décision de mise en production avec ses risques ouverts."
+  },
+  "changes": {
+    "en": "States the boundary with the reliability engineer (role reliability): production, incidents, launch readiness and the four delivery measures are computed there once; threads with the role reliability.",
+    "fr": "Précise la limite avec l'ingénieur fiabilité (rôle reliability) : la production, les incidents, la préparation d'un lancement et les quatre mesures de livraison sont calculées là une seule fois ; fils avec le rôle reliability."
   },
   "author": "altais",
   "publisher": {
@@ -192,6 +196,9 @@
           },
           {
             "role": "product"
+          },
+          {
+            "role": "reliability"
           }
         ],
         "open": [
@@ -203,6 +210,9 @@
           },
           {
             "role": "product"
+          },
+          {
+            "role": "reliability"
           }
         ],
         "tasks": [

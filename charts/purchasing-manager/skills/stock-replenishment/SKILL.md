@@ -5,6 +5,11 @@ description: Reviews stock from the exports and proposes what to reorder: reorde
 
 # Stock and replenishment
 
+When the role `supply` is in the space, the forecast, the classes, safety stocks, reorder points and quantities are
+computed there once (its document `replenishment-proposal`): this skill then reads the approved proposal, checks it
+against open orders, minimum orders, pack sizes and price breaks, and turns it into order drafts with
+`order-receiving`. Without a `supply` role, every step below is done here.
+
 ## Inputs to ask for
 
 - The stock export: item, quantity on hand, unit cost, location, last movement date.

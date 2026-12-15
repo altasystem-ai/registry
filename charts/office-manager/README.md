@@ -38,7 +38,9 @@ covers are confirmed by them. Every date and amount it writes comes from a docum
 - Writes the documents `premises-contracts`, `admin-deadlines`, `team-calendar` and `overhead-review`.
 - Natural partners: the role `purchasing`, for purchases above the threshold and new suppliers; the role `finance`,
   for payments and the spend export; the role `people`, for arrivals and departures; the role `events`, for
-  off-sites and large events; the role `assistant`, which keeps the owner's own diary and trips.
+  off-sites and large events; the role `assistant`, which keeps the owner's own diary and trips. Through the lead:
+  the role `bookkeeping`, for supplier invoices to check and pay; the role `it`, for a newcomer's accounts and devices
+  and the network of a move; the role `safety`, for the register of the premises' mandatory checks.
 
 ## En français
 
@@ -83,4 +85,6 @@ porte la mention « à confirmer ».
 - Partenaires naturels : le rôle `purchasing`, pour les achats au-delà du seuil et les nouveaux fournisseurs ; le rôle
   `finance`, pour les paiements et l'export des dépenses ; le rôle `people`, pour les arrivées et les départs ; le
   rôle `events`, pour les séminaires et les grands événements ; le rôle `assistant`, qui tient l'agenda et les
-  déplacements du dirigeant.
+  déplacements du dirigeant. Par le responsable : le rôle `bookkeeping`, pour les factures fournisseurs à contrôler et
+  à payer ; le rôle `it`, pour les comptes et les appareils d'un nouvel arrivant et le réseau d'un déménagement ; le
+  rôle `safety`, pour le registre des vérifications obligatoires des locaux.

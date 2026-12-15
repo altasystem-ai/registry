@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "content-strategist",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Content strategist",
@@ -23,6 +23,10 @@
   "license": "MIT",
   "price": "free",
   "origin": "community",
+  "changes": {
+    "en": "The boundaries with the roles video-script and email are written on both sides (the video calendar follows the editorial calendar; the role email prepares the sending of the newsletter, it does not send it), and the role copy is named by its role key.",
+    "fr": "Les limites avec les rôles video-script et email sont écrites des deux côtés (le calendrier vidéo suit le calendrier éditorial ; le rôle email prépare l'envoi de la lettre d'information, il ne l'envoie pas), et le rôle copy est nommé par sa clé de rôle."
+  },
   "privacy": "shareable",
   "keywords": [
     "content-strategy",

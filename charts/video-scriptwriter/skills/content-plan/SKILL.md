@@ -10,7 +10,9 @@ description: Plans the video calendar and its series (pillars, formats, a cadenc
 ### Inputs
 
 The block `goals`, `audience`, `offer`, the block `video-scriptwriter/filming` (who films, when, how long), the last
-`video-review` document, and the time the owner can give each week.
+`video-review` document, and the time the owner can give each week. When the space has the role `content`, its
+`editorial-calendar` document comes first: the video calendar takes its dates, pillars and campaigns from it and does
+not plan a second one.
 
 ### Steps
 
@@ -41,12 +43,16 @@ Cadence: <n> shorts / week, <n> long / month | Shoot days: <dates>
 Use only the figures the lead gives, with their source and period. Compare a video with the activity's own previous
 videos of the same format, never with another channel.
 
+The healthy sign is the median of the activity's own last videos of the same format (at least 5); until there are
+5, write "no baseline yet" and compare only from one video to the next. A platform's published average is used only
+when it is in a source placed in the workspace, with its date.
+
 | Signal | Where to look | Healthy sign | What it says to change |
 |---|---|---|---|
-| Click-through rate | impressions to views | 4 to 10 % on a long video channel; below 2 % is weak | title and thumbnail |
-| Retention at 30 s (long) | retention curve | 70 % or more | first 30 s do not match the promise |
-| 3 s hold (short) | viewed vs swiped | 60 % or more | hook, first frame |
-| Average percentage viewed (short) | | 70 % or more on under 30 s | length, tension |
+| Click-through rate | impressions to views | at or above the median of the same format | title and thumbnail |
+| Retention at 30 s (long) | retention curve | at or above the median of the same format | first 30 s do not match the promise |
+| 3 s hold (short) | viewed vs swiped | at or above the median of the same format | hook, first frame |
+| Average percentage viewed (short) | | at or above the median of the same format | length, tension |
 | Steep drop | curve falls over 5 points in a few seconds | | a slow part, an intro, a broken promise at that timecode |
 | Bump | curve rises | | rewatched: a moment to reuse as a short or a hook |
 | Flat end | curve holds to the end | | the open loop works; keep the structure |

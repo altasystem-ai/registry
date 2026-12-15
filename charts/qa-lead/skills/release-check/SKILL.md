@@ -62,4 +62,5 @@ Smoke in production within 15 minutes; error rate and key journey numbers watche
 ## Where it goes
 
 `releases/<product>-<version>.md`, and a `knowledge_write` document of kind `release-decision`. Answer the thread
-with the recommendation and the open risks in five lines.
+with the recommendation and the open risks in five lines. When the release changes how the product runs and the
+space has the role `reliability`, open a thread to it for its readiness review; the release decision quotes it.

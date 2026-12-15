@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "partnerships-manager",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Partnerships manager",
@@ -14,6 +14,10 @@
   "why": {
     "en": "A small company signs partners by chance and rarely knows which ones bring revenue; one agent chooses whom to approach and why, writes what to offer and to say, and keeps the score of each partner. It contacts nobody and signs nothing: any term that binds the company is the owner's decision.",
     "fr": "Une petite entreprise signe des partenaires au hasard et sait rarement lesquels rapportent ; un agent choisit qui approcher et pourquoi, écrit quoi offrir et quoi dire, et tient le bilan de chaque partenaire. Il ne contacte personne et ne signe rien : tout terme qui engage l'entreprise est une décision du propriétaire."
+  },
+  "changes": {
+    "en": "Creators, influencers and affiliate publishers of content now belong to the role creators; business partners stay here, as both charts state.",
+    "fr": "Les créateurs, les influenceurs et les affiliés qui publient du contenu relèvent désormais du rôle creators ; les partenaires d'affaires restent ici, comme le disent les deux charts."
   },
   "author": "altais",
   "publisher": {

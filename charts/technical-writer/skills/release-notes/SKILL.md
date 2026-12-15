@@ -12,8 +12,8 @@ what it means for them) and the **changelog entry** (for everyone, complete, dat
 
 ## Inputs to ask for
 
-The version number and date, the list of changes (tickets, merged changes, the team's notes, `project_read` reports
-and git titles), the known breaking changes, the deprecations and their end date, the security fixes and whether
+The version number and date, the launch plan of the role `product` when the space has it, the list of changes
+(tickets, merged changes, the team's notes, `project_read` reports and git titles), the known breaking changes, the deprecations and their end date, the security fixes and whether
 they may be described in detail yet.
 
 ## Steps

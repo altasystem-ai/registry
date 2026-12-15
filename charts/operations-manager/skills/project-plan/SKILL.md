@@ -1,9 +1,16 @@
 ---
 name: project-plan
-description: Writes the plan of a project (outcome, scope and out of scope, milestones, a small RACI, a risk register with likelihood and impact, the critical path) and its weekly status in green, amber or red with a written rule for each colour. Use for "plan this project", "project kickoff", "who is responsible for", "what are the risks", "status update", "are we on track". Not for a recurring task (skill sop-writing) nor for the company's goals (skill goals-rhythm).
+description: Writes the plan of a project (outcome, scope and out of scope, milestones, a small RACI, a risk register with likelihood and impact, the critical path) and its weekly status in green, amber or red with a written rule for each colour. Use for "plan this project", "project kickoff", "who is responsible for", "what are the risks", "status update", "are we on track". Not for a recurring task (skill sop-writing) nor for the company's goals (skill goals-rhythm). A project with a sponsor, an end date and several people goes to the role `project` when the space has it.
 ---
 
 # A project plan and its weekly status
+
+## Which projects
+
+A small internal piece of work with no sponsor (moving a shared folder, changing a supplier of office supplies)
+stays here. A piece of work with a sponsor, an end date and several people is a project: when the space has the role
+`project`, it goes to it, through the lead, and the weekly note reads its status reports instead of keeping a second
+plan. When one of its projects ends, what becomes recurring comes back as a draft procedure (skill `sop-writing`).
 
 ## Ask for
 

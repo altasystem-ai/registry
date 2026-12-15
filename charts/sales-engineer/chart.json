@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "sales-engineer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Sales engineer",
@@ -14,6 +14,10 @@
   "why": {
     "en": "A small company often sells a technical product without a dedicated sales engineer, so the same questions are answered from memory, demos follow the product menu instead of the buyer's problem, and delivery learns after signature what was promised. One agent keeps every technical answer tied to the documentation, every proof of concept tied to agreed criteria, and every commitment written down for delivery. It has no access to any system, runs no demo itself and sends nothing.",
     "fr": "Une petite entreprise vend souvent un produit technique sans ingénieur avant-vente dédié : les mêmes questions reçoivent des réponses de mémoire, les démonstrations suivent le menu du produit plutôt que le problème de l'acheteur, et l'équipe de mise en œuvre découvre après la signature ce qui a été promis. Un agent rattache chaque réponse technique à la documentation, chaque preuve de concept à des critères convenus, et consigne chaque engagement pour la mise en œuvre. Il n'a accès à aucun système, ne fait lui-même aucune démonstration et n'envoie rien."
+  },
+  "changes": {
+    "en": "A contract clause now goes to the role legal and a data protection duty to the role privacy, through the lead.",
+    "fr": "Une clause de contrat va désormais au rôle legal et une obligation de protection des données au rôle privacy, par le responsable."
   },
   "author": "altais",
   "publisher": {

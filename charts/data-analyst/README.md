@@ -12,7 +12,7 @@ aggregate. It gives no figure it did not compute from a file it read.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `analyst` (Anouk) | answers the space's lead, and the `product` and `finance` members when present, through threads (tasks `analysis`, `metric`, `data-check`, `sql`, `experiment`, `weekly`) | the need `mind` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; no channel, no shell, no browser, no web, no secrets |
+| `analyst` (Anouk) | answers the space's lead, and the `product`, `growth` and `finance` members when present, through threads (tasks `analysis`, `metric`, `data-check`, `sql`, `experiment`, `weekly`) | the need `mind` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -33,7 +33,9 @@ aggregate. It gives no figure it did not compute from a file it read.
 - Reads the blocks `offer`, `audience`, `goals`, and its own block `data-sources` (tools, SQL dialect, time zone,
   currency, start of the week).
 - Writes the documents `metrics`, `analysis`, `weekly-numbers`, `experiment-readout`.
-- Works alone; works better beside the `product` and `finance` roles.
+- Works alone; works better beside the `product`, `growth` and `finance` roles. It keeps the metric dictionary and
+  reads experiments; the product's choice of what to measure stays with `product`, the growth experiments with
+  `growth`.
 
 ## What it never does on its own
 
@@ -56,7 +58,7 @@ et demande un agrégat. Il ne donne aucun chiffre qu'il n'a pas calculé à part
 
 | Agent | Fait | Modèle | Permissions |
 |---|---|---|---|
-| `analyst` (Anouk) | répond au responsable de l'espace, et aux membres `product` et `finance` s'ils sont là, par des fils (tâches `analysis`, `metric`, `data-check`, `sql`, `experiment`, `weekly`) | le besoin `mind` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; ni canal, ni terminal, ni navigateur, ni web, ni secrets |
+| `analyst` (Anouk) | répond au responsable de l'espace, et aux membres `product`, `growth` et `finance` s'ils sont là, par des fils (tâches `analysis`, `metric`, `data-check`, `sql`, `experiment`, `weekly`) | le besoin `mind` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; ni canal, ni terminal, ni navigateur, ni web, ni secrets |
 
 ### Compétences
 
@@ -77,7 +79,9 @@ et demande un agrégat. Il ne donne aucun chiffre qu'il n'a pas calculé à part
 - Lit les blocs `offer`, `audience`, `goals`, et son propre bloc `data-sources` (outils, dialecte SQL, fuseau
   horaire, devise, premier jour de la semaine).
 - Écrit les documents `metrics`, `analysis`, `weekly-numbers`, `experiment-readout`.
-- Fonctionne seul ; fonctionne mieux à côté des rôles `product` et `finance`.
+- Fonctionne seul ; fonctionne mieux à côté des rôles `product`, `growth` et `finance`. Il tient le dictionnaire des
+  métriques et lit les expériences ; le choix de ce que le produit mesure reste à `product`, les expériences de
+  croissance à `growth`.
 
 ### Ce qu'il ne fait jamais seul
 

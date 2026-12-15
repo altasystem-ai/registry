@@ -28,7 +28,8 @@ the end of probation too).
    "what is the evidence?". Check for recency, halo, similarity and leniency bias, and for gaps by gender, age or
    part time. No quota of ratings and no forced ranking.
 6. **Growth plan**: one strength to use more, one or two skills to build, the support given (a course, a mentor, a
-   project), a date to look at it again.
+   project), a date to look at it again. A course goes to the role `learning`, when the space has it, as a need
+   without the rating; its skills matrix is never an input of the review.
 7. Write the cycle (calendar and empty forms, no names) to the space as a `review-cycle` document with
    `knowledge_write`; the filled forms stay in `reviews/YYYY-<period>/`.
 

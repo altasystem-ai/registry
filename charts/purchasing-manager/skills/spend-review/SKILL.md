@@ -1,9 +1,13 @@
 ---
 name: spend-review
-description: Reviews twelve months of spend by supplier and category (the 80/20, tail spend, maverick purchases), keeps the calendar of supplier contracts and renewals with their notice dates, lists the renewals of the next 90 days, and ranks savings ideas by value and effort. Use for "where does our money go", "spend analysis", "which contracts renew", "notice period", "save on purchases", "too many suppliers", "renouvellement". Not for checking duplicate payments or paying invoices (the finance role does that).
+description: Reviews twelve months of spend by supplier and category (the 80/20, tail spend, maverick purchases), keeps the calendar of supplier contracts and renewals with their notice dates, lists the renewals of the next 90 days, and ranks savings ideas by value and effort. Use for "where does our money go", "spend analysis", "which contracts renew", "notice period", "save on purchases", "too many suppliers", "renouvellement". Not for checking duplicate payments or paying invoices (the role bookkeeping, or the role finance when the space has no bookkeeper), nor for the general expenses of the office and the premises contracts (the role office).
 ---
 
 # Spend review and renewal calendar
+
+When the role `office` is in the space, the general expenses of the office and the premises contracts are reviewed
+there (its skills `overhead-review`, `premises-contracts`); this review covers the rest of the purchases and the
+supplier contracts.
 
 ## Inputs to ask for
 

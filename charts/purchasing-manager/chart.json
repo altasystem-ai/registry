@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "purchasing-manager",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Purchasing manager",
@@ -23,6 +23,10 @@
   "license": "MIT",
   "price": "free",
   "origin": "community",
+  "changes": {
+    "en": "The handover with the supply chain planner (role supply), the bookkeeper (role bookkeeping) and the office manager (role office) is stated as their charts state it, in the agent's instructions, the README and the stock, receiving and spend skills; threads with the role supply.",
+    "fr": "Le partage du travail avec le planificateur de la chaîne d'approvisionnement (rôle supply), l'aide-comptable (rôle bookkeeping) et l'office manager (rôle office) est dit comme le disent leurs charts, dans les instructions de l'agent, le README et les compétences de stock, de réception et de dépenses ; fils avec le rôle supply."
+  },
   "privacy": "shareable",
   "keywords": [
     "purchasing",
@@ -198,6 +202,9 @@
           },
           {
             "role": "operations"
+          },
+          {
+            "role": "supply"
           }
         ],
         "open": [
@@ -209,6 +216,9 @@
           },
           {
             "role": "operations"
+          },
+          {
+            "role": "supply"
           }
         ],
         "tasks": [

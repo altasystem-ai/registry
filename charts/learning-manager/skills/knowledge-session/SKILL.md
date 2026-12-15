@@ -8,7 +8,9 @@ description: Prepares the kit of an internal knowledge-sharing session given by 
 ## When
 
 Task `knowledge-session`: a skill held by one person (a single point of knowledge in the matrix), a new tool, a
-lesson from a project, a departure coming, or a regular series the owner wants.
+lesson from a project, a departure coming, or a regular series the owner wants. Before a departure, the written
+handover file belongs to the role `knowledge` when the space has it: the session teaches what that file holds, and
+its handout points to the file.
 
 ## Ask for
 

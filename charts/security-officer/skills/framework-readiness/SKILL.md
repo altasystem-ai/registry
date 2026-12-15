@@ -68,4 +68,5 @@ Controls: N in place, N partly, N missing, N not applicable.
 ## Where it goes
 
 `framework/<framework>-gaps.md` in the workspace; the top gaps join the risk register, approved policies feed the
-answer library. Questions of law (privacy criteria, contracts) go to the role `legal` when the space has it.
+answer library. The privacy criteria go to the role `privacy`, and contract questions to the role `legal`, when the
+space has them.

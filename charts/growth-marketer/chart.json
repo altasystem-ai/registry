@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "growth-marketer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Growth marketer",
@@ -23,6 +23,10 @@
   "license": "MIT",
   "price": "free",
   "origin": "community",
+  "changes": {
+    "en": "The boundary with the role ads is written on both sides; the e-mail partner is named by its role key.",
+    "fr": "La limite avec le rôle ads est écrite des deux côtés ; le partenaire e-mail est nommé par sa clé de rôle."
+  },
   "privacy": "shareable",
   "keywords": [
     "growth",

@@ -20,7 +20,7 @@ access; this member is the colleague who works by method from what it is given, 
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `seo` (Sofia) | answers the space's lead through threads (tasks `keywords`, `brief`, `page-audit`, `site-audit`, `local`, `ai-visibility`, `report`), keeps its files in its workspace, writes search documents for the space | the need `mind`, a strong model | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `copy` and `ecommerce`; no channel, no shell, no browser, no web, no secrets |
+| `seo` (Sofia) | answers the space's lead through threads (tasks `keywords`, `brief`, `page-audit`, `site-audit`, `local`, `ai-visibility`, `report`), keeps its files in its workspace, writes search documents for the space | the need `mind`, a strong model | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `copy`, `ecommerce` and `content`; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -43,7 +43,8 @@ access; this member is the colleague who works by method from what it is given, 
   the site).
 - Writes the documents `keyword-map`, `content-brief`, `seo-audit`, `seo-report` and `ai-search-plan`.
 - Natural partners: the role `copy` (writes the pages from the briefs and the new titles from the audits) and the role
-  `ecommerce` (product and category pages of the shop). Market studies stay with the role `research`.
+  `ecommerce` (product and category pages of the shop). The role `content` decides what is published and when, and
+  asks which page owns a query; the keyword map stays here. Market studies stay with the role `research`.
 
 ## En français
 
@@ -70,7 +71,7 @@ comme des données d'entrée.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `seo` (Sofia) | répond au responsable de l'espace par des fils (tâches `keywords`, `brief`, `page-audit`, `site-audit`, `local`, `ai-visibility`, `report`), tient ses fichiers dans son espace de travail, écrit des documents de référencement pour l'espace | le besoin `mind`, un modèle fort | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `copy` et `ecommerce` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
+| `seo` (Sofia) | répond au responsable de l'espace par des fils (tâches `keywords`, `brief`, `page-audit`, `site-audit`, `local`, `ai-visibility`, `report`), tient ses fichiers dans son espace de travail, écrit des documents de référencement pour l'espace | le besoin `mind`, un modèle fort | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `copy`, `ecommerce` et `content` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
 
 ### Compétences
 
@@ -93,5 +94,6 @@ comme des données d'entrée.
   disponibles, qui peut modifier le site).
 - Écrit les documents `keyword-map`, `content-brief`, `seo-audit`, `seo-report` et `ai-search-plan`.
 - Partenaires naturels : le rôle `copy` (rédige les pages à partir des briefs et les nouveaux titres à partir des
-  audits) et le rôle `ecommerce` (pages produits et catégories de la boutique). Les études de marché restent au rôle
-  `research`.
+  audits) et le rôle `ecommerce` (pages produits et catégories de la boutique). Le rôle `content` décide de ce qui est
+  publié et quand, et demande quelle page porte une requête ; la carte des mots-clés reste ici. Les études de marché
+  restent au rôle `research`.

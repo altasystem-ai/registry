@@ -8,7 +8,7 @@ metrics before the build and reads the results honestly, and prepares each launc
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `product` (Maya) | answers the workspace's lead through threads (tasks `discovery`, `spec`, `prioritise`, `metrics`, `launch`, `feedback`), keeps the feedback log, the problems, the opportunity tree, the roadmap and the metrics in its workspace | the need `mind`, tier `strong` | read, write and edit in its workspace, read and write the workspace's knowledge, threads with the lead, `cto` and `design`; no channel, no shell, no web, no secrets |
+| `product` (Maya) | answers the workspace's lead through threads (tasks `discovery`, `spec`, `prioritise`, `metrics`, `launch`, `feedback`), keeps the feedback log, the problems, the opportunity tree, the roadmap and the metrics in its workspace | the need `mind`, tier `strong` | read, write and edit in its workspace, read and write the workspace's knowledge, threads with the lead, `cto`, `design` and `ux-research`; no channel, no shell, no web, no secrets |
 
 ## Skills
 
@@ -28,8 +28,10 @@ metrics before the build and reads the results honestly, and prepares each launc
 - Reads the blocks `offer`, `audience`, `positioning`, `goals`, and its own block `product` (the product, its stage,
   its numbers, where feedback arrives), which it proposes and the owner confirms.
 - Writes four kinds of documents: `problem-brief`, `product-spec`, `roadmap`, `launch-plan`.
-- Works with `cto` (an accepted spec goes over as the owner's request) and `design` when those charts are installed;
-  nothing breaks when they are absent.
+- Works with `cto` (an accepted spec goes over as the owner's request), `design` and `ux-research` (the evidence,
+  and the studies that need more method) when those charts are installed; nothing breaks when they are absent. The
+  metric dictionary and the reading of experiments belong to the role `data`, the delivery plan to the role
+  `project`, the release notes to the role `docs`, when the space has them.
 
 ## Working rules
 
@@ -50,7 +52,7 @@ résultats avec honnêteté, et prépare chaque lancement. Il recommande ; le pr
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `product` (Maya) | répond au responsable de l'espace de travail par des fils (tâches `discovery`, `spec`, `prioritise`, `metrics`, `launch`, `feedback`), tient le registre des retours, les problèmes, l'arbre des opportunités, la feuille de route et les métriques dans son espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace, lire et écrire les connaissances de l'espace de travail, fils avec le responsable, `cto` et `design` ; pas de canal, pas de shell, pas de web, pas de secrets |
+| `product` (Maya) | répond au responsable de l'espace de travail par des fils (tâches `discovery`, `spec`, `prioritise`, `metrics`, `launch`, `feedback`), tient le registre des retours, les problèmes, l'arbre des opportunités, la feuille de route et les métriques dans son espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace, lire et écrire les connaissances de l'espace de travail, fils avec le responsable, `cto`, `design` et `ux-research` ; pas de canal, pas de shell, pas de web, pas de secrets |
 
 ### Compétences
 
@@ -71,8 +73,10 @@ résultats avec honnêteté, et prépare chaque lancement. Il recommande ; le pr
 - Lit les blocs `offer`, `audience`, `positioning`, `goals`, et son propre bloc `product` (le produit, son stade, ses
   chiffres, où arrivent les retours), qu'il propose et que le propriétaire confirme.
 - Écrit quatre sortes de documents : `problem-brief`, `product-spec`, `roadmap`, `launch-plan`.
-- Travaille avec `cto` (une spécification acceptée lui est transmise comme demande du propriétaire) et `design` quand
-  ces charts sont installés ; rien ne casse quand ils sont absents.
+- Travaille avec `cto` (une spécification acceptée lui est transmise comme demande du propriétaire), `design` et
+  `ux-research` (les preuves, et les études qui demandent plus de méthode) quand ces charts sont installés ; rien ne
+  casse quand ils sont absents. Le dictionnaire des métriques et la lecture des expériences reviennent au rôle
+  `data`, le plan de livraison au rôle `project`, les notes de version au rôle `docs`, quand l'espace les a.
 
 ### Règles de travail
 

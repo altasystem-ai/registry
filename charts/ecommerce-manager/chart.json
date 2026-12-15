@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "ecommerce-manager",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "E-commerce manager",
@@ -14,6 +14,10 @@
   "why": {
     "en": "A small shop rarely has someone who reads its funnel, its margins and its stock every week; one agent turns the exports into page fixes, reorders and three actions a week, while a person applies them in the back office. It has no access to the shop itself.",
     "fr": "Une petite boutique a rarement quelqu'un qui lit chaque semaine son tunnel, ses marges et son stock ; un agent transforme les exports en corrections de fiches, en réassorts et en trois actions par semaine, tandis qu'une personne les applique dans l'administration de la boutique. Il n'a aucun accès à la boutique elle-même."
+  },
+  "changes": {
+    "en": "The stock review states its boundary with the supply chain planner (role supply), which plans the stock once when it is in the space; threads with the role supply; the purchasing and search roles are named; the conversion review no longer quotes benchmark ranges from memory.",
+    "fr": "La revue de stock précise sa limite avec le planificateur des approvisionnements (rôle supply), qui planifie le stock une seule fois quand il est dans l'espace ; fils avec le rôle supply ; les rôles achats et référencement sont nommés ; la revue de conversion ne cite plus de fourchettes de référence de mémoire."
   },
   "author": "altais",
   "publisher": {
@@ -211,6 +215,9 @@
           },
           {
             "role": "email"
+          },
+          {
+            "role": "supply"
           }
         ],
         "open": [
@@ -222,6 +229,9 @@
           },
           {
             "role": "email"
+          },
+          {
+            "role": "supply"
           }
         ],
         "tasks": [

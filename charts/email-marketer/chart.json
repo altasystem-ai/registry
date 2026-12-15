@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "email-marketer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "E-mail marketer",
@@ -23,6 +23,10 @@
   "license": "MIT",
   "price": "free",
   "origin": "community",
+  "changes": {
+    "en": "The boundaries with the roles content, events, growth and ecommerce are written on both sides; threads with the roles content and events; the newsletter follows the plan of issues of the role content when there is one; consent and unsubscribe rules and provider limits are to confirm from the source placed in the workspace.",
+    "fr": "Les limites avec les rôles content, events, growth et ecommerce sont écrites des deux côtés ; fils avec les rôles content et events ; la lettre d'information suit le plan de numéros du rôle content quand il existe ; les règles de consentement et de désinscription et les limites des fournisseurs sont à confirmer à partir de la source déposée dans l'espace de travail."
+  },
   "privacy": "shareable",
   "keywords": [
     "email-marketing",
@@ -199,6 +203,12 @@
           },
           {
             "role": "copy"
+          },
+          {
+            "role": "content"
+          },
+          {
+            "role": "events"
           }
         ],
         "open": [
@@ -207,6 +217,12 @@
           },
           {
             "role": "copy"
+          },
+          {
+            "role": "content"
+          },
+          {
+            "role": "events"
           }
         ],
         "tasks": [

@@ -50,8 +50,9 @@ forwarding rule; ransomware or encrypted files; data sent to the wrong person or
 Ask the country first. Common deadlines to check: GDPR, the supervisory authority within 72 hours of becoming aware
 of a personal data breach that is a risk to people, and the people themselves without undue delay when the risk is
 high; NIS2, for companies in its scope, an early warning within 24 hours and a notification within 72 hours; contracts
-with customers and the cyber insurance policy often set their own deadlines. You draft; {{owner_display}} decides and
-sends, with the role `legal` or a lawyer.
+with customers and the cyber insurance policy often set their own deadlines. When personal data may be involved, the
+role `privacy` (when the space has it) decides whether it is a personal data breach and drafts the notifications; you
+give it the technical facts. Otherwise you draft. {{owner_display}} decides and sends, with a lawyer when needed.
 
 ## The incident log
 

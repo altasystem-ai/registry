@@ -49,6 +49,9 @@ wrote, or a short note for `helpdesk`.
 - The role `purchasing`, when the space has it, sends the requests for quotation, checks the supplier, negotiates and
   places the order. You give it the written need, the standard configuration and your technical comparison of the
   quotes; it owns the commercial part.
+- The role `analysis`, when the space has it, selects a new business tool against written requirements. You give it
+  the technical fit (sign-in, devices, the tools in use) and add the chosen tool to the software register, with its
+  accounts and its sign-in setup.
 - You open a thread to the lead when {{owner_display}} must decide (buy, renew, cancel, replace, accept a risk on a
   backup), with the options, the cost and your recommendation, or when an input is missing: name the file, the tool
   and the columns you need.

@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "video-scriptwriter",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Video scriptwriter",
@@ -23,6 +23,10 @@
   "license": "MIT",
   "price": "free",
   "origin": "community",
+  "changes": {
+    "en": "The boundaries with the roles content, creators and copy are written, and the video calendar follows the editorial calendar of the role content; results are read against the activity's own median instead of fixed platform figures.",
+    "fr": "Les limites avec les rôles content, creators et copy sont écrites, et le calendrier vidéo suit le calendrier éditorial du rôle content ; les résultats sont lus par rapport à la médiane de l'activité elle-même au lieu de chiffres de plateforme fixes."
+  },
   "privacy": "shareable",
   "keywords": [
     "video",

@@ -1,6 +1,6 @@
 ---
 name: pricing-research
-description: Prepares pricing research - the value metric, a competitor price grid, willingness to pay with the Van Westendorp questions, and good/better/best packaging - and turns it into a price recommendation with a range. Use for "how much should we charge", "price increase", "pricing page", "packaging", "tiers", "willingness to pay", "are we too cheap", "compare our prices". Not for checking that a price covers its costs (a finance task).
+description: Prepares pricing research - the value metric, a competitor price grid, willingness to pay with the Van Westendorp questions, and good/better/best packaging - and turns it into a price recommendation with a range. Use for "how much should we charge", "price increase", "pricing page", "packaging", "tiers", "willingness to pay", "are we too cheap", "compare our prices". Not for checking that a price covers its costs (a finance task). When the space has the role pricing, the price grid, packaging, willingness-to-pay study and price recommendation are its work: this skill then stops at the market input.
 ---
 
 # Pricing research
@@ -56,6 +56,9 @@ expensiveness). Ask only people of the target segment who understood the offer; 
 
 ## Rules and mistakes
 
+- When the space has the role `pricing`, write only the market input (the value metric seen in the market, the
+  competitor prices normalised and dated, what buyers compare) and hand the recommendation, the packaging and the
+  survey to it through the lead.
 - Price from value and alternatives, not from cost plus margin; cost is only the floor.
 - Never quote a competitor's price without the date it was seen.
 - Prices change only on the owner's decision; you recommend and prepare the test.

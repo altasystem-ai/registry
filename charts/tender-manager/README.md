@@ -39,7 +39,8 @@ written in the tender file or the setup is marked to be confirmed.
 - Writes the documents `bid-decision`, `compliance-matrix`, `bid-library` and `bid-lessons`.
 - Natural partners: the role `sales`, for the buyer relationship and private requests for proposal; the role `legal`,
   for the contract terms of a tender; the role `finance`, for the financial documents and the cost data of the
-  person who prices.
+  person who prices. Through the lead: the role `presales` answers technical requirements from the product
+  documentation; a call for projects that gives a grant belongs to the role `grants`.
 
 ## En français
 
@@ -84,4 +85,6 @@ toute règle absente du dossier de consultation et du cadrage est marquée à co
 - Écrit les documents `bid-decision`, `compliance-matrix`, `bid-library` et `bid-lessons`.
 - Partenaires naturels : le rôle `sales`, pour la relation avec l'acheteur et les appels d'offres privés ; le rôle
   `legal`, pour les clauses contractuelles d'un appel d'offres ; le rôle `finance`, pour les pièces financières et les
-  données de coûts de la personne qui fixe les prix.
+  données de coûts de la personne qui fixe les prix. Par le responsable : le rôle `presales` répond aux exigences
+  techniques à partir de la documentation du produit ; un appel à projets qui donne une subvention revient au rôle
+  `grants`.

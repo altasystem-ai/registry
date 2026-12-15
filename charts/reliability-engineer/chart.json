@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "reliability-engineer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Reliability engineer",
@@ -14,6 +14,10 @@
   "why": {
     "en": "A small company runs its software in production without an operations team: one agent turns architecture notes, monitoring exports and incident timelines into written objectives, runbooks, reviews and plans. It runs nothing and changes no system: each change becomes a request for the project's team, through the CTO.",
     "fr": "Une petite entreprise fait tourner ses logiciels en production sans équipe d'exploitation : un agent transforme les notes d'architecture, les exports de supervision et les chronologies d'incident en objectifs, procédures, revues et plans écrits. Il n'exécute rien et ne modifie aucun système : chaque changement devient une demande pour l'équipe du projet, par le CTO."
+  },
+  "changes": {
+    "en": "States the boundaries with the roles qa, security, privacy, it and operations: testing before release, security incidents, personal data, the backups of office data and the incidents of daily work.",
+    "fr": "Précise les limites avec les rôles qa, security, privacy, it et operations : tests avant la mise en production, incidents de sécurité, données personnelles, sauvegardes des données bureautiques et incidents du travail quotidien."
   },
   "author": "altais",
   "publisher": {

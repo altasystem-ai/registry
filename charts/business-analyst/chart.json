@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "business-analyst",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Business analyst",
@@ -14,6 +14,10 @@
   "why": {
     "en": "A small company buys a tool or changes a process from a list of wishes, and finds the missing need after the contract is signed. One agent writes down the problem, who is concerned, what the process must become, what the solution must do and how to check it, the options with their costs and benefits, and the scenarios the users test before saying yes. It interviews no one and buys nothing: it prepares the questions, the grids and the plans, and works from what the lead and the owner give it.",
     "fr": "Une petite entreprise achète un outil ou change un processus à partir d'une liste de souhaits, et découvre le besoin oublié une fois le contrat signé. Un agent écrit le problème, qui est concerné, ce que le processus doit devenir, ce que la solution doit faire et comment le vérifier, les options avec leurs coûts et leurs bénéfices, et les scénarios que les utilisateurs testent avant de dire oui. Il n'interroge personne et n'achète rien : il prépare les questions, les grilles et les plans, et travaille à partir de ce que le responsable et le propriétaire lui donnent."
+  },
+  "changes": {
+    "en": "Names the roles it and purchasing for the technical fit, the software register, the accounts and the order of a chosen tool.",
+    "fr": "Nomme les rôles it et purchasing pour l'adéquation technique, le registre des logiciels, les comptes et la commande d'un outil choisi."
   },
   "author": "altais",
   "publisher": {

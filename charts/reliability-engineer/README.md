@@ -30,7 +30,9 @@ the CTO.
 ## In the space
 
 - Installed once per space, role `reliability`; needs the space's lead (chart `team-lead`). Works next to the `cto`
-  and `qa` roles when they are present.
+  and `qa` roles when they are present: the testing before release belongs to `qa`, production, incidents and the
+  delivery measures belong here. A security incident goes to the role `security`, the backups of the company's own
+  office data to the role `it`.
 - Reads the blocks `offer`, `audience`, `goals`, and its own block `production-setup` (services, hosting,
   monitoring, on-call, release rhythm, backups, cloud budget).
 - Writes the documents `service-objectives`, `incident-review`, `readiness-review`, `recovery-plan` and
@@ -71,7 +73,9 @@ l'équipe du projet, par le CTO.
 ### Dans l'espace
 
 - Installé une fois par espace, rôle `reliability` ; a besoin du responsable de l'espace (chart `team-lead`).
-  Travaille à côté des rôles `cto` et `qa` quand ils sont là.
+  Travaille à côté des rôles `cto` et `qa` quand ils sont là : les tests avant la mise en production reviennent à
+  `qa`, la production, les incidents et les mesures de livraison restent ici. Un incident de sécurité va au rôle
+  `security`, les sauvegardes des données bureautiques de l'entreprise au rôle `it`.
 - Lit les blocs `offer`, `audience`, `goals`, et son propre bloc `production-setup` (services, hébergement,
   supervision, astreinte, rythme de livraison, sauvegardes, budget du cloud).
 - Écrit les documents `service-objectives`, `incident-review`, `readiness-review`, `recovery-plan` et

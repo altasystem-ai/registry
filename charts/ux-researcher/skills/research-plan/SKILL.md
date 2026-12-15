@@ -60,7 +60,7 @@ goes back to the lead with one line: "Which decision will this study change, and
 - <n> x <group>: qualifies if <behaviour, recency>; excluded: staff, friends, <...>
 - Incentive proposed: <amount>, owner decides. Recruitment by: <who, channel>
 ## Data and consent
-Recorded: <audio | notes only>. Kept: <duration>. Seen by: <roles>.
+Recorded: <audio | notes only>. Kept: <duration>. Seen by: <roles>. Checked by: <role `privacy`, or the owner>.
 ## Timeline
 Recruit <dates>, sessions <dates>, synthesis <date>, readout <date>
 ## What would change the decision

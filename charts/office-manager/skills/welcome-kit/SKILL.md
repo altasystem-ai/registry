@@ -1,6 +1,6 @@
 ---
 name: welcome-kit
-description: Prepares the welcome of visitors and newcomers on the practical side: the visitor sheet (access, reception, safety, wifi for guests), the newcomer kit (practical guide of the office, first-day plan, equipment and access checklist, who to ask for what) and the arrival checklist for each person, before, on and after the first day. Use for "someone arrives Monday", "welcome booklet", "onboarding practical", "visitor instructions", "livret d'accueil", "arrivée". Not for the employment contract, pay or training plan (the people role), nor for creating accounts in tools (the person in charge of IT).
+description: Prepares the welcome of visitors and newcomers on the practical side: the visitor sheet (access, reception, safety, wifi for guests), the newcomer kit (practical guide of the office, first-day plan, equipment and access checklist, who to ask for what) and the arrival checklist for each person, before, on and after the first day. Use for "someone arrives Monday", "welcome booklet", "onboarding practical", "visitor instructions", "livret d'accueil", "arrivée". Not for the employment contract, pay or training plan (the people role), nor for creating accounts in tools (the role it, or the person in charge of IT when the space has no such role).
 ---
 
 # Visitor and newcomer welcome kit
@@ -35,14 +35,14 @@ contact by role), the rules of the place (badge, photos, confidential areas).
 |---|---|---|
 | D-14 | equipment list confirmed with the manager; order or reuse decided (purchase above threshold goes to `purchasing`) | office |
 | D-7 | desk ready, keys or badge requested, name on the mailbox or door if used, welcome note drafted | office |
-| D-7 | accounts asked to the person in charge of IT | manager |
+| D-7 | accounts and devices asked to the role `it` (or the person in charge of IT) | manager |
 | D-3 | first-day plan sent to the manager for the newcomer, lunch booked by a person | office |
 | D-day | welcome at the door, tour, guide given, safety tour, lunch with the team | manager, office |
 | D+7 | short check: what is missing, what was unclear in the guide | office |
 | D+30 | guide updated from the remarks | office |
 
 The departure of a person is the same list reversed: equipment back, keys and badge back, name removed, the role
-`people` and the person in charge of IT told through the lead.
+`people` and the role `it` (or the person in charge of IT) told through the lead.
 
 ## Template of an arrival file
 

@@ -7,6 +7,11 @@ description: Runs the monthly close checklist from the bank and accounting expor
 
 Goal: a month closed within 10 working days, with every difference explained or listed, and a one-page report.
 
+When the role `bookkeeping` is in the space, the books' side of the close is its work (its skill `month-end-books`):
+lines 1 to 4 and 8 of the checklist below are taken from its hand-over note (`books-status`) and its reconciliation
+files, not done again here; a line it left open stays open in the report. This skill then adds the review, the
+management report and the questions. Without a `bookkeeping` role, every line is done here.
+
 ## Inputs to ask for
 
 - The bank export of the month for each account, and the bank's closing balance on the statement.

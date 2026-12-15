@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "seo-specialist",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "SEO and AI search specialist",
@@ -23,6 +23,10 @@
   "license": "MIT",
   "price": "free",
   "origin": "community",
+  "changes": {
+    "en": "The boundary with the role content is written on both sides, and threads with the role content are added.",
+    "fr": "La limite avec le rôle content est écrite des deux côtés, et des fils avec le rôle content sont ajoutés."
+  },
   "privacy": "shareable",
   "keywords": [
     "seo",
@@ -211,6 +215,9 @@
           },
           {
             "role": "ecommerce"
+          },
+          {
+            "role": "content"
           }
         ],
         "open": [
@@ -222,6 +229,9 @@
           },
           {
             "role": "ecommerce"
+          },
+          {
+            "role": "content"
           }
         ],
         "tasks": [

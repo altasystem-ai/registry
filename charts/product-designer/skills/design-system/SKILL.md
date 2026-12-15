@@ -70,4 +70,5 @@ banner, empty state, skeleton, navigation (top or side bar, bottom bar on mobile
 ## Where it goes
 
 `system.md`, then `knowledge_write` kind `design-system`, superseding the previous version. When the brand colours
-or fonts change, propose the update of the `design-context` block with `knowledge_propose`.
+or fonts change, propose the update of the `design-context` block with `knowledge_propose`. The brand values
+themselves come from the role `brand` when the workspace has it: ask it, never redefine them here.

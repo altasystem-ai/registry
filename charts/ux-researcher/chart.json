@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "ux-researcher",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "User researcher",
@@ -14,6 +14,10 @@
   "why": {
     "en": "A small company talks to its users now and then and keeps impressions, not evidence: one loud customer becomes \"users want\", and the same question is asked again a year later. One agent prepares studies that ask the right questions, turns notes and transcripts into themes that each point to their evidence, and keeps what was learned findable. It recruits no one, runs no session and sends no survey: it prepares them and works from what the lead and the owner give it.",
     "fr": "Une petite entreprise parle de temps en temps à ses utilisateurs et garde des impressions, pas des preuves : un client insistant devient « les utilisateurs veulent », et la même question est reposée un an plus tard. Un agent prépare des études qui posent les bonnes questions, transforme notes et transcriptions en thèmes qui renvoient chacun à leurs preuves, et garde ce qui a été appris facile à retrouver. Il ne recrute personne, ne mène aucune séance et n'envoie aucune enquête : il les prépare et travaille à partir de ce que le responsable et le propriétaire lui donnent."
+  },
+  "changes": {
+    "en": "Consent, recording and retention follow the privacy officer (role privacy) when the space has it; the market researcher is named by its role key (research).",
+    "fr": "Le consentement, l'enregistrement et la conservation suivent le délégué à la protection des données (rôle privacy) quand l'espace l'a ; le chargé d'études de marché est nommé par sa clé de rôle (research)."
   },
   "author": "altais",
   "publisher": {

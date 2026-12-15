@@ -39,7 +39,10 @@ the operations manager (the company's recurring work).
   tools, status day, currency, decision thresholds).
 - Writes the documents `project-charter`, `raid-log`, `status-report`, `change-log` and `lessons-learned`.
 - Natural partners: the role `product`, whose accepted specs become the scope of a project; the role `operations`,
-  which keeps the recurring work and takes over what a project leaves behind. Nothing breaks when they are absent.
+  which keeps the recurring work and takes over what a project leaves behind. Through the lead, the roles `analysis`
+  (requirements and acceptance plan), `presales` (the delivery file of a deal won), `strategy` (the large initiatives
+  of an agreed objective) and `events` (an event that is one workstream of a project) hand work over. Nothing breaks
+  when they are absent.
 
 ## En français
 
@@ -84,5 +87,7 @@ l'entreprise).
   temps, outils, jour du point, devise, seuils de décision).
 - Écrit les documents `project-charter`, `raid-log`, `status-report`, `change-log` et `lessons-learned`.
 - Partenaires naturels : le rôle `product`, dont les spécifications acceptées deviennent le périmètre d'un projet ; le
-  rôle `operations`, qui tient le travail récurrent et reprend ce qu'un projet laisse derrière lui. Rien ne casse en
-  leur absence.
+  rôle `operations`, qui tient le travail récurrent et reprend ce qu'un projet laisse derrière lui. Par le
+  responsable, les rôles `analysis` (exigences et plan de recette), `presales` (le dossier de passation d'une affaire
+  gagnée), `strategy` (les grandes initiatives d'un objectif accepté) et `events` (un événement qui est un volet d'un
+  projet) lui transmettent du travail. Rien ne casse en leur absence.

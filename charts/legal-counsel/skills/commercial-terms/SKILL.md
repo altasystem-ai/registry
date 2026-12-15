@@ -5,6 +5,10 @@ description: Checks or drafts the website and commercial texts of a small compan
 
 # Website and commercial terms
 
+When the role `privacy` is in the space, the privacy notice and the cookie notice are drafted there from its record
+(its skill `privacy-notices`); this skill then checks the terms of sale or service and the site legal notice, and
+reads the privacy texts only to check that they match the terms.
+
 ## When to use
 
 A site or an app goes live, the company starts selling in a new country, a new offer changes the price model, or the

@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "data-analyst",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Data analyst",
@@ -14,6 +14,10 @@
   "why": {
     "en": "A small company has exports and questions but rarely an analyst: one agent frames each question, checks the data before trusting it, gives a single definition to each metric and writes queries a person runs, with no access to any database.",
     "fr": "Une petite entreprise a des exports et des questions mais rarement un analyste : un seul agent cadre chaque question, vérifie les données avant de s'y fier, donne une seule définition à chaque indicateur et écrit les requêtes qu'une personne lance, sans accès à aucune base de données."
+  },
+  "changes": {
+    "en": "States the boundaries with the roles product, growth, ux-research, analysis, ads, seo and finance; threads with the role growth.",
+    "fr": "Précise les limites avec les rôles product, growth, ux-research, analysis, ads, seo et finance ; fils avec le rôle growth."
   },
   "author": "altais",
   "publisher": {
@@ -199,6 +203,9 @@
           },
           {
             "role": "finance"
+          },
+          {
+            "role": "growth"
           }
         ],
         "open": [
@@ -210,6 +217,9 @@
           },
           {
             "role": "finance"
+          },
+          {
+            "role": "growth"
           }
         ],
         "tasks": [

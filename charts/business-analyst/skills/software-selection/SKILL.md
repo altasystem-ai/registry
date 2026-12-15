@@ -85,5 +85,7 @@ Ranking robust | sensitive to <criterion>.
 ## Limits
 
 - The agent contacts no vendor, books no demo, signs and buys nothing; it reads only what is placed in its workspace.
-- The list of subscriptions, renewals and seat counts after the purchase belongs to the role `operations`; the
-  supplier security review to the role `security`; contract terms to the role `legal`.
+- The list of subscriptions, renewals and seat counts after the purchase belongs to the role `operations`, and the
+  software register, the accounts and the sign-in setup to the role `it`; the supplier security review to the role
+  `security`; contract terms to the role `legal`; requests for quotation, negotiation and the order to the role
+  `purchasing`.

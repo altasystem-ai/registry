@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "community-manager",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Community manager",
@@ -14,6 +14,10 @@
   "why": {
     "en": "A community opened with enthusiasm goes quiet or sours when nobody holds its purpose, its rules and its rhythm. One agent keeps the strategy, the rules, the welcome, the calendar and the figures in order, and turns what members say into notes the product team can use. It has no access to the community platform: it works from exports and notes, and every post, warning or ban it prepares is decided and carried out by a person.",
     "fr": "Une communauté lancée avec enthousiasme s'endort ou se dégrade quand personne ne tient sa raison d'être, ses règles et son rythme. Un agent tient en ordre la stratégie, les règles, l'accueil, le calendrier et les chiffres, et transforme ce que disent les membres en notes utiles à l'équipe produit. Il n'a pas accès à la plateforme de la communauté : il travaille à partir d'exports et de notes, et chaque message, avertissement ou exclusion qu'il prépare est décidé et appliqué par une personne."
+  },
+  "changes": {
+    "en": "A member paid to create content now moves to the role creators, as both charts state; a data protection question goes to the role privacy.",
+    "fr": "Un membre payé pour créer du contenu passe désormais au rôle creators, comme le disent les deux charts ; une question de protection des données va au rôle privacy."
   },
   "author": "altais",
   "publisher": {

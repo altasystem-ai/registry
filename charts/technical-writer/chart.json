@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "technical-writer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Technical writer",
@@ -14,6 +14,10 @@
   "why": {
     "en": "A small team ships faster than it documents; one agent turns a spec, release notes, support questions or the technical lead's notes into clear pages of the right kind, ready for a person or the project's team to publish. It writes no code, runs nothing and publishes nothing.",
     "fr": "Une petite équipe livre plus vite qu'elle ne documente ; un agent transforme une spécification, des notes de version, des questions du support ou les notes du responsable technique en pages claires du bon type, prêtes à être publiées par une personne ou par l'équipe du projet. Il n'écrit pas de code, ne lance rien et ne publie rien."
+  },
+  "changes": {
+    "en": "States the boundaries with the roles support, localization, product, learning and knowledge (help articles, translations, launch plans, training, internal pages); threads with the role localization.",
+    "fr": "Précise les limites avec les rôles support, localization, product, learning et knowledge (articles d'aide, traductions, plans de lancement, formations, pages internes) ; fils avec le rôle localization."
   },
   "author": "altais",
   "publisher": {
@@ -202,6 +206,9 @@
           },
           {
             "role": "support"
+          },
+          {
+            "role": "localization"
           }
         ],
         "open": [
@@ -213,6 +220,9 @@
           },
           {
             "role": "support"
+          },
+          {
+            "role": "localization"
           }
         ],
         "tasks": [

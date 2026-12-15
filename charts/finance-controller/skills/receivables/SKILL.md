@@ -5,6 +5,13 @@ description: Builds the aged balance of customer invoices, sets each late invoic
 
 # Receivables follow-up
 
+When the role `bookkeeping` is in the space, it allocates the payments, ages the open invoices against the ledger and
+drafts the reminders (its skill `customer-invoices`, document `overdue-invoices`). This skill then sets the collection
+policy (the ladder below, the customers handled personally, the step at which orders go on hold), computes DSO and
+concentration, and decides with the owner on disputes, payment plans and what goes to a professional; the matching
+and the drafts are taken from the bookkeeper's file, not done twice. Without a `bookkeeping` role, every step below is
+done here.
+
 ## Inputs to ask for
 
 - The list of open customer invoices: number, customer, issue date, due date, amount, amount paid.

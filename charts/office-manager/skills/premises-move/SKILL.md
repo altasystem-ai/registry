@@ -27,7 +27,7 @@ counted back from the move date, with one owner per line.
    - D-6 to D-4 months: notice of the current lease and its date, decision, works planned.
    - D-3 months: quotes for movers, furniture and works; telecom and internet ordered early (lines can take weeks);
      insurance for the new premises.
-   - D-2 months: floor plan and seating, IT and network plan with the person in charge, change of address list.
+   - D-2 months: floor plan and seating, IT and network plan with the role `it` (or the person in charge of IT), change of address list.
    - D-1 month: packing plan by team, labels, what is thrown away or given, keys and badges.
    - Move week: day plan hour by hour, who is on site, what is reachable.
    - D+1 month: snag list, return of the old premises (inventory, keys, deposit), address changes done.

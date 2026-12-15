@@ -10,6 +10,10 @@ description: Prepares a customer interview guide that asks about past behaviour 
 Before a spec, when the problem is a guess; after a batch of interviews or a pile of feedback, to turn it into
 problems. Five interviews with the same kind of user is the floor before calling a pattern.
 
+When the space has the role `ux-research`, a study that needs more method (several rounds or segments, a usability
+test of the live product, a benchmark) goes to it through a thread; quick discovery calls stay here, and it can
+provide the guide and synthesise these notes with its own.
+
 ## Inputs to ask for
 
 - The learning goal in one question ("why do trial users stop after day 3?").

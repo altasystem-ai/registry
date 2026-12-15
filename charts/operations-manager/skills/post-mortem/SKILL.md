@@ -1,6 +1,6 @@
 ---
 name: post-mortem
-description: Writes the blameless review of an incident (a late delivery, a lost order, a site down, a wrong invoice sent): timeline, impact, root cause with five whys, what went well, what went badly, where luck helped, and actions with owners and dates. Use for "what went wrong", "post-mortem", "incident report", "retrospective of the problem", "make sure it does not happen again". Not for a project's regular retrospective of progress (skill project-plan).
+description: Writes the blameless review of an incident (a late delivery, a lost order, a site down, a wrong invoice sent): timeline, impact, root cause with five whys, what went well, what went badly, where luck helped, and actions with owners and dates. Use for "what went wrong", "post-mortem", "incident report", "retrospective of the problem", "make sure it does not happen again". Not for the retrospective of a project (role `project`, when the space has it) nor for an incident of a software service (role `reliability`, when the space has it). An incident during a project is reviewed here; the role `project` logs its impact on the plan.
 ---
 
 # An incident and its blameless review
@@ -67,6 +67,8 @@ Three lines: what happened, the impact, the main cause.
 - No customer's personal data in the review: count them, do not list them.
 - The actions go to `actions.md` and are followed in the weekly note until done.
 - A procedure the review changes is updated (skill `sop-writing`).
+- A problem that comes back after its actions are done goes to the role `quality`, when the space has it, for a
+  nonconformity file.
 
 ## Where it goes
 

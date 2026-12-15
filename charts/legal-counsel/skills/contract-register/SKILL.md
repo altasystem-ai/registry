@@ -15,6 +15,10 @@ what the company is bound by.
 1. The signed contract (or the latest version and the signature date).
 2. The owner of the contract in the company: the person who knows the supplier or the customer.
 
+When the role `office` keeps the register of premises contracts, or the role `purchasing` the calendar of supplier
+contracts, their dates are copied here with their source rather than computed a second time; this register stays the
+one list of what binds the company, and the reading of a clause stays here.
+
 ## The register
 
 `register.md`, one line per contract, sorted by next action date:

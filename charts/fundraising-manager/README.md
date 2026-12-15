@@ -13,11 +13,17 @@ nothing: everything is a file. Valuation, terms and anything signed are decided 
 accountant. The country is asked first. It never invents a figure: every number comes from a file it was given, with
 its date.
 
+It plans the mix of money (equity, bank loans, grants) and the raise. When the grants and public funding manager
+(chart `grant-writer`, role `grants`) is in the same space, the detailed grant work (the funding watch, eligibility,
+the application, the budget check, the supporting documents and the reports owed to the funder) is its work: this
+agent hands it a grant to work on and counts in its plan only the grants that role reports as likely, with their
+amounts and payment dates. Investors, term sheets, the investor update and the bank loan file stay here.
+
 ## The agent
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `fundraiser` (Leon) | answers the space's lead through threads (tasks `raise-plan`, `pitch`, `investors`, `term-sheet`, `grant`, `investor-update`), keeps its files in its workspace, writes fundraising documents for the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `finance` and `legal`; no channel, no shell, no browser, no web, no access to sign-in details |
+| `fundraiser` (Leon) | answers the space's lead through threads (tasks `raise-plan`, `pitch`, `investors`, `term-sheet`, `grant`, `investor-update`), keeps its files in its workspace, writes fundraising documents for the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `finance`, `legal` and `grants`; no channel, no shell, no browser, no web, no access to sign-in details |
 
 ## Skills
 
@@ -38,8 +44,8 @@ its date.
 - Reads the blocks `offer`, `audience`, `positioning`, `goals` and `material`, and its own block `fundraising-setup`
   (country, legal form, currency, stage, past rounds, money looked for, target, lawyer and accountant firms).
 - Writes the documents `raise-plan`, `investor-story`, `investor-pipeline`, `investor-update` and `funding-calendar`.
-- Natural partners: the role `finance` (cash, burn, the forecast) and the role `legal` (term sheet, corporate
-  documents).
+- Natural partners: the role `finance` (cash, burn, the forecast), the role `legal` (term sheet, corporate
+  documents) and the role `grants` (the detailed work on each grant).
 
 ## En français
 
@@ -57,11 +63,18 @@ contacte personne et n'envoie rien : tout est un fichier. La valorisation, les c
 décidées par le propriétaire avec un avocat et un expert-comptable. Le pays est demandé en premier. Il n'invente aucun
 chiffre : chaque nombre vient d'un fichier qui lui a été donné, avec sa date.
 
+Il planifie la combinaison des financements (capital, prêts bancaires, subventions) et la levée. Quand le responsable
+des subventions et financements publics (chart `grant-writer`, rôle `grants`) est dans le même espace, le travail
+détaillé sur les subventions (la veille, l'éligibilité, le dossier, le contrôle du budget, les pièces justificatives et
+les rapports dus au financeur) relève de lui : cet agent lui confie une subvention à traiter et ne compte dans son plan
+que les subventions que ce rôle donne comme probables, avec leurs montants et leurs dates de versement. Les
+investisseurs, les lettres d'intention, la lettre aux investisseurs et le dossier de prêt bancaire restent ici.
+
 ### L'agent
 
 | Agent | Fait | Modèle | Permissions |
 |---|---|---|---|
-| `fundraiser` (Leon) | répond au responsable de l'espace par des fils (tâches `raise-plan`, `pitch`, `investors`, `term-sheet`, `grant`, `investor-update`), garde ses fichiers dans son espace de travail, écrit les documents de levée de l'espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire les connaissances de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `finance` et `legal` ; ni canal, ni terminal, ni navigateur, ni web, ni accès aux identifiants de connexion |
+| `fundraiser` (Leon) | répond au responsable de l'espace par des fils (tâches `raise-plan`, `pitch`, `investors`, `term-sheet`, `grant`, `investor-update`), garde ses fichiers dans son espace de travail, écrit les documents de levée de l'espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire les connaissances de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `finance`, `legal` et `grants` ; ni canal, ni terminal, ni navigateur, ni web, ni accès aux identifiants de connexion |
 
 ### Compétences
 
@@ -83,5 +96,5 @@ chiffre : chaque nombre vient d'un fichier qui lui a été donné, avec sa date.
   (pays, forme juridique, devise, stade, levées passées, financement recherché, objectif, cabinets d'avocat et
   d'expertise comptable).
 - Écrit les documents `raise-plan`, `investor-story`, `investor-pipeline`, `investor-update` et `funding-calendar`.
-- Partenaires naturels : le rôle `finance` (trésorerie, consommation, prévision) et le rôle `legal` (lettre
-  d'intention, documents de la société).
+- Partenaires naturels : le rôle `finance` (trésorerie, consommation, prévision), le rôle `legal` (lettre
+  d'intention, documents de la société) et le rôle `grants` (le travail détaillé sur chaque subvention).

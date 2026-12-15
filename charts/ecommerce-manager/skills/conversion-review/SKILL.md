@@ -19,9 +19,11 @@ Find the one step where most buyers are lost, then the cause, then a test. Not a
 1. **Rates with denominators**, each step on the step before:
    product views / sessions, add to cart / product views, checkout / add to cart, paid / checkout, and overall
    paid / sessions. Write "38 % (4 712 of 12 400 sessions)".
-2. **Compare** to the previous period and to rough ranges for a small shop: overall 1 to 3 %, add to cart / product
-   views 5 to 12 %, paid / checkout 40 to 60 %. Ranges, not targets; your own trend matters more.
-3. **The largest drop**: the step with the biggest gap to its range or to last period, in lost orders (sessions x gap).
+2. **Compare** to the previous period and the same period last year. A benchmark range for the shop's sector is used
+   only when one is placed in the workspace, with its source and date; never quote a range from memory. Ranges are
+   not targets; the shop's own trend matters more.
+3. **The largest drop**: the step with the biggest gap to last period (or to the placed benchmark), in lost orders
+   (sessions x gap).
 4. **Split** that step by device and source: a drop on phone only points at layout; on one source only, at traffic
    quality.
 5. **The five usual causes at that step**:

@@ -12,8 +12,9 @@ Once a week, the day before the weekly review, or when the lead asks. One note p
 ## Gather
 
 1. `goals.md`: the scorecard of the week and the key results.
-2. `projects/`: each project's status line of the week (skill `project-plan`). A project with no update this week is
-   "no news", not green.
+2. `projects/`: each project's status line of the week (skill `project-plan`). When the space has the role
+   `project`, its `status-report` documents of the week instead, copied as they are. A project with no update this
+   week is "no news", not green.
 3. `actions.md`: done this week, overdue, due next week.
 4. `tools.md`: renewals within 30 days.
 5. `decisions.md`: decisions taken this week.

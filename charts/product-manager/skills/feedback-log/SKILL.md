@@ -16,6 +16,10 @@ declined.
 For each item: the words of the request, the source (support, sales, interview, review, owner, team), the date, who
 (first name or role and company type, plan, paying or not). Never a contact detail.
 
+When the space has them, the role `support` hands over its bug reports and the product changes of its review, the
+role `community` its feedback digest, and the role `ux-research` its insight cards: each item keeps that role as its
+source.
+
 ## The file (`feedback-log.md`)
 
 ```markdown

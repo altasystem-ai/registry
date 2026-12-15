@@ -40,7 +40,8 @@ price is the owner's decision; until then it is written "proposed" in every file
 - Natural partners: the role `sales`, which owns the deal, the price and the commercial handover; the role `tenders`,
   which owns formal tenders and their submission; the role `security`, which answers for the company's own
   controls and certificates; the role `cto`, which owns the product and its roadmap; the role `project`, which
-  receives the handover and delivers.
+  receives the handover and delivers. Through the lead: a contract clause goes to the role `legal`, a data
+  protection duty to the role `privacy`.
 
 ## En français
 
@@ -88,4 +89,5 @@ dans chaque fichier.
 - Partenaires naturels : le rôle `sales`, qui porte l'affaire, le prix et la passation commerciale ; le rôle
   `tenders`, qui porte les appels d'offres formels et leur dépôt ; le rôle `security`, qui répond des mesures et des
   certifications propres à l'entreprise ; le rôle `cto`, qui porte le produit et sa feuille de route ; le rôle
-  `project`, qui reçoit la passation et met en œuvre.
+  `project`, qui reçoit la passation et met en œuvre. Par le responsable : une clause de contrat va au rôle `legal`,
+  une obligation de protection des données au rôle `privacy`.

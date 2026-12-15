@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "learning-manager",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Learning and development manager",
@@ -23,6 +23,10 @@
   "license": "MIT",
   "price": "free",
   "origin": "community",
+  "changes": {
+    "en": "The boundaries with the roles safety, knowledge and recruiting are written as those charts state them, with real role keys.",
+    "fr": "Les limites avec les rôles safety, knowledge et recruiting sont écrites comme ces charts les énoncent, avec les vraies clés de rôle."
+  },
   "privacy": "shareable",
   "keywords": [
     "training",

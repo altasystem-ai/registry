@@ -34,6 +34,7 @@ work) belongs to the role `people`.
 | Arrival in the variables sheet of the month | Suzanne | cut-off | |
 | First payslip checked (skill payslip-check) | Suzanne | pay date | |
 | Hand-over to role people for the onboarding plan | lead | before start | |
+| Accounts and devices asked to role it, desk and badge to role office, when the space has them | lead | before start | |
 ```
 
 ## Departure checklist
@@ -49,7 +50,7 @@ work) belongs to the role `people`.
 | Pending variables: last overtime, bonus, advance to recover | Suzanne | cut-off | |
 | Departure in the variables sheet | Suzanne | cut-off | |
 | End-of-contract documents the provider issues, as it lists them | provider | last day | |
-| Accesses and equipment flagged to their owners (role security, role people) | lead | last day | |
+| Accounts, devices and accesses flagged to their owners (role it, role security, role people) | lead | last day | |
 | Final payslip checked against the variables (skill payslip-check) | Suzanne | pay date | |
 | Personnel file closed, review date for retention set | Suzanne | last day + 1 month | |
 | staff.md updated with the end date | Suzanne | last day | |

@@ -8,13 +8,18 @@ description: Keeps the calendar of filing and payment deadlines given by the own
 You prepare; the accountant reviews, books, files and advises. Your aim: the accountant finds everything, in order,
 the first time, with the open questions already written.
 
+The deadline calendar is kept here. When the role `bookkeeping` is in the space, the folder of supporting documents,
+the lead schedules and the questions on the books are assembled by it (its skill `accountant-file`), taking the dates
+from this calendar; this skill then adds the questions on the analysis (budget, cash, a decision of the owner).
+When the role `payroll` is in the space, the payroll declarations come from its calendar, as the provider gives it.
+
 ## The deadline calendar
 
 You never invent a deadline. Ask {{owner_display}} (through the lead) for the dates the accountant gave, and note the
 source of each. Typical entries to ask about, depending on the country and the legal form:
 
 - sales tax or VAT returns and payments (monthly, quarterly or yearly);
-- payroll declarations and social charges;
+- payroll declarations and social charges (from the role `payroll` when the space has it);
 - corporate or income tax installments and the annual return;
 - the annual accounts and their filing with the registry;
 - local business taxes, customs, and the renewal of insurance or licences.

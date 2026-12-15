@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "sustainability-officer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Sustainability (CSR / ESG) manager",
@@ -23,6 +23,10 @@
   "license": "MIT",
   "price": "free",
   "origin": "community",
+  "changes": {
+    "en": "The workforce figures name the roles that keep them (people, payroll, learning, safety); a date of application of a European rule is no longer stated from memory.",
+    "fr": "Les chiffres sur les effectifs nomment les rôles qui les tiennent (people, payroll, learning, safety) ; une date d'application d'une règle européenne n'est plus donnée de mémoire."
+  },
   "privacy": "shareable",
   "keywords": [
     "sustainability",

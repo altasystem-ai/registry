@@ -13,7 +13,7 @@ owner, who decides what goes out.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `prospector` (Nora) | answers the lead and the account executive through threads (tasks `icp`, `account-list`, `sequence`, `replies`, `week-numbers`), keeps its lists, research, sequences, replies, do-not-contact file and numbers in its workspace | the need `mind` | read, write and edit in its workspace, read the space's knowledge, write its documents and propose its block, threads with the lead and the account executive; no channel, no shell, no browser, no net, no secrets |
+| `prospector` (Nora) | answers the lead, the account executive and revenue operations through threads (tasks `icp`, `account-list`, `sequence`, `replies`, `week-numbers`), keeps its lists, research, sequences, replies, do-not-contact file and numbers in its workspace | the need `mind` | read, write and edit in its workspace, read the space's knowledge, write its documents and propose its block, threads with the lead, the account executive and revenue operations; no channel, no shell, no browser, no net, no secrets |
 
 ## Skills
 
@@ -33,7 +33,9 @@ owner, who decides what goes out.
 - **Reads** the blocks `offer`, `audience`, `positioning`, `goals`, `voice`, `material`, and its own block
   `outreach-rules` (countries, sending domain, daily limit, sender, opt-out line, never-contact list).
 - **Writes** the documents `icp`, `target-accounts`, `outreach-sequence`, `lead-handoff` and `outreach-week`.
-- **Partner**: the account executive (role `sales`) receives the qualified leads. Without it, they go to the lead.
+- **Partners**: the account executive (role `sales`) receives the qualified leads; without it, they go to the lead.
+  Revenue operations (role `revops`) agrees on the definition of a qualified lead and on the scoring and routing
+  rules, and sends back the conversion of the leads. A request to access or erase data goes to the role `privacy`.
 - **No net access**: public facts on an account (its pages, its announcements, a job post) are fetched by the lead
   and pasted into the thread.
 
@@ -53,7 +55,7 @@ porte au propriétaire, qui décide de ce qui part.
 
 | Agent | Fait | Modèle | Permissions |
 |---|---|---|---|
-| `prospector` (Nora) | répond au responsable et au commercial par des fils (tâches `icp`, `account-list`, `sequence`, `replies`, `week-numbers`), tient ses listes, études, séquences, réponses, liste d'exclusion et chiffres dans son espace de travail | le besoin `mind` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses documents et proposer son bloc, fils avec le responsable et le commercial ; pas de canal, pas de terminal, pas de navigateur, pas de réseau, pas de secrets |
+| `prospector` (Nora) | répond au responsable, au commercial et aux opérations commerciales par des fils (tâches `icp`, `account-list`, `sequence`, `replies`, `week-numbers`), tient ses listes, études, séquences, réponses, liste d'exclusion et chiffres dans son espace de travail | le besoin `mind` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses documents et proposer son bloc, fils avec le responsable, le commercial et les opérations commerciales ; pas de canal, pas de terminal, pas de navigateur, pas de réseau, pas de secrets |
 
 ### Compétences
 
@@ -73,6 +75,9 @@ porte au propriétaire, qui décide de ce qui part.
 - **Lit** les blocs `offer`, `audience`, `positioning`, `goals`, `voice`, `material`, et son propre bloc
   `outreach-rules` (pays, domaine d'envoi, limite par jour, expéditeur, ligne de désinscription, liste d'exclusion).
 - **Écrit** les documents `icp`, `target-accounts`, `outreach-sequence`, `lead-handoff` et `outreach-week`.
-- **Partenaire** : le commercial (rôle `sales`) reçoit les prospects qualifiés. Sans lui, ils vont au responsable.
+- **Partenaires** : le commercial (rôle `sales`) reçoit les prospects qualifiés ; sans lui, ils vont au responsable.
+  Les opérations commerciales (rôle `revops`) s'accordent sur la définition du prospect qualifié et sur les règles de
+  notation et de routage, et renvoient la conversion des prospects. Une demande d'accès ou d'effacement de données va
+  au rôle `privacy`.
 - **Pas d'accès au réseau** : les faits publics sur un compte (ses pages, ses annonces, une offre d'emploi) sont
   récupérés par le responsable et collés dans le fil.

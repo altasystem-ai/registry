@@ -12,7 +12,8 @@ The guidelines let someone who has never met the company produce an asset that l
 - The platform, the colour and type systems (`platform.md`, `system/`). Missing ones are written first.
 - The logo files that exist and their versions (described: file type, colour version, proportions).
 - Examples of the brand in use, described, good and bad.
-- The `voice` block, for the voice summary.
+- The `voice` block, for the voice summary, and the document `voice-guide` of the role `copy` when the space has it:
+  the summary quotes them, it does not write a second voice guide.
 
 ## Chapters (one file each, in this order)
 

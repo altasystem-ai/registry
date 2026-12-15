@@ -7,8 +7,8 @@ actually hold, keeps the editorial line and the guide for outside authors, plans
 newsletter concept and its issues, prepares the interviews that draw out an expert's ideas, and reviews the results
 each quarter.
 
-It writes strategies, briefs, plans and reviews, not the pieces themselves: pages and texts are written by the copy
-role, the team or outside authors. It works from the space's knowledge and the exports placed in its workspace
+It writes strategies, briefs, plans and reviews, not the pieces themselves: pages and texts are written by the role
+`copy`, the team or outside authors. It works from the space's knowledge and the exports placed in its workspace
 (content inventory, analytics, search and newsletter figures, transcripts). It has no web access and no channel: it
 publishes nothing, removes nothing and sends nothing. A removal, a redirect or a published date is decided by the
 owner and done by whoever runs the site.
@@ -41,8 +41,9 @@ owner and done by whoever runs the site.
 - Writes the documents `content-strategy`, `content-audit`, `editorial-calendar`, `editorial-line` and
   `content-review`.
 - Natural partners: the role `copy`, which writes the pages and texts; the role `seo`, which owns the keyword map and
-  the briefs for search; the role `email`, which writes and sends the newsletter. Video and press requests go to the
-  lead for the roles `video-script` and `press`.
+  the briefs for search; the role `email`, which writes the newsletter and prepares its sending. Video and press
+  requests go to the lead for the roles `video-script` and `press`; the video calendar follows the editorial
+  calendar.
 
 ## En français
 
@@ -54,7 +55,7 @@ des auteurs extérieurs, planifie la déclinaison d'un contenu long, le concept 
 numéros, prépare les entretiens qui font émerger les idées d'un expert, et revoit les résultats chaque trimestre.
 
 Il rédige des stratégies, des briefs, des plans et des revues, pas les contenus eux-mêmes : pages et textes sont écrits
-par le rôle de rédaction, l'équipe ou des auteurs extérieurs. Il travaille à partir du savoir de l'espace et des
+par le rôle `copy`, l'équipe ou des auteurs extérieurs. Il travaille à partir du savoir de l'espace et des
 exports déposés dans son espace de travail (inventaire des contenus, mesure d'audience, chiffres de recherche et de la
 lettre d'information, transcriptions). Il n'a ni accès au web ni canal : il ne publie rien, ne retire rien et n'envoie
 rien. Un retrait, une redirection ou une date de publication sont décidés par le propriétaire et faits par la personne
@@ -88,5 +89,6 @@ qui gère le site.
 - Écrit les documents `content-strategy`, `content-audit`, `editorial-calendar`, `editorial-line` et
   `content-review`.
 - Partenaires naturels : le rôle `copy`, qui écrit les pages et les textes ; le rôle `seo`, qui tient la carte des
-  mots-clés et les briefs pour la recherche ; le rôle `email`, qui rédige et envoie la lettre d'information. Les
-  demandes vidéo et presse passent par le responsable vers les rôles `video-script` et `press`.
+  mots-clés et les briefs pour la recherche ; le rôle `email`, qui rédige la lettre d'information et prépare son envoi.
+  Les demandes vidéo et presse passent par le responsable vers les rôles `video-script` et `press` ; le calendrier
+  vidéo suit le calendrier éditorial.

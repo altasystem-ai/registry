@@ -9,7 +9,7 @@ no customer: every message is a draft in its workspace, and a commercial gesture
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `success` (Theo) | answers the workspace's lead through threads (tasks `onboarding`, `account-review`, `churn-risk`, `renewal`, `feedback`, `portfolio`), keeps `accounts.md` and one file per piece of work | the need `mind` | read, write and edit in its workspace, read the space's knowledge, write its documents, propose its block, threads with the lead, support and sales; no channel, no shell, no browser, no web, no secrets |
+| `success` (Theo) | answers the workspace's lead through threads (tasks `onboarding`, `account-review`, `churn-risk`, `renewal`, `feedback`, `portfolio`), keeps `accounts.md` and one file per piece of work | the need `mind` | read, write and edit in its workspace, read the space's knowledge, write its documents, propose its block, threads with the lead, support, sales and revenue operations; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -29,8 +29,9 @@ no customer: every message is a draft in its workspace, and a commercial gesture
 - **Reads** the blocks `offer`, `audience`, `goals`, `voice`, and its own block `accounts` (contracts, notice
   periods, where figures come from, the gestures the owner allows), which it may propose and the owner confirms.
 - **Writes** the documents `onboarding-plan`, `health-review`, `account-review`, `save-plan`, `portfolio-note`.
-- **Partners**: answers and opens threads with the roles `support` and `sales` when those charts are installed;
-  nothing breaks without them.
+- **Partners**: answers and opens threads with the roles `support`, `sales` and `revops` when those charts are
+  installed; nothing breaks without them. Through the lead: the role `growth` works on cohorts, the role `community`
+  on the company's community, the role `pricing` on price changes; named customer accounts stay here.
 
 ## Working rules
 
@@ -50,7 +51,7 @@ geste commercial est la décision du propriétaire.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `success` (Theo) | répond au responsable de l'espace de travail par des fils (tâches `onboarding`, `account-review`, `churn-risk`, `renewal`, `feedback`, `portfolio`), tient `accounts.md` et un fichier par travail | le besoin `mind` | lire, écrire et modifier dans son espace, lire la connaissance de l'espace, écrire ses documents, proposer son bloc, fils avec le responsable, le support et les ventes ; pas de canal, pas de terminal, pas de navigateur, pas de web, pas de secrets |
+| `success` (Theo) | répond au responsable de l'espace de travail par des fils (tâches `onboarding`, `account-review`, `churn-risk`, `renewal`, `feedback`, `portfolio`), tient `accounts.md` et un fichier par travail | le besoin `mind` | lire, écrire et modifier dans son espace, lire la connaissance de l'espace, écrire ses documents, proposer son bloc, fils avec le responsable, le support, les ventes et les opérations commerciales ; pas de canal, pas de terminal, pas de navigateur, pas de web, pas de secrets |
 
 ### Compétences
 
@@ -70,8 +71,10 @@ geste commercial est la décision du propriétaire.
 - **Lit** les blocs `offer`, `audience`, `goals`, `voice`, et son propre bloc `accounts` (contrats, préavis, d'où
   viennent les chiffres, les gestes permis par le propriétaire), qu'il peut proposer et que le propriétaire confirme.
 - **Écrit** les documents `onboarding-plan`, `health-review`, `account-review`, `save-plan`, `portfolio-note`.
-- **Partenaires** : répond aux fils des rôles `support` et `sales` et leur en ouvre quand ces charts sont installés ;
-  rien ne casse sans eux.
+- **Partenaires** : répond aux fils des rôles `support`, `sales` et `revops` et leur en ouvre quand ces charts sont
+  installés ; rien ne casse sans eux. Par le responsable : le rôle `growth` travaille sur les cohortes, le rôle
+  `community` sur la communauté de l'entreprise, le rôle `pricing` sur les changements de prix ; les comptes clients
+  nommés restent ici.
 
 ### Règles de travail
 

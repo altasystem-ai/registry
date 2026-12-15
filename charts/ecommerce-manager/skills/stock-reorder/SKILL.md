@@ -1,17 +1,23 @@
 ---
 name: stock-reorder
-description: Reviews stock by reference: days of cover, reorder point from lead time demand plus safety stock, the order list for suppliers, ABC classes, and dead stock with what to do with it. Use for "what to reorder", "stock alerts", "when do we run out", "too much stock", "dead stock", "ABC analysis", "purchase order draft". Not for the promotion price of dead stock (skill pricing-promotions), only its list.
+description: Reviews stock by reference: days of cover, reorder point from lead time demand plus safety stock, the order list for suppliers, ABC classes, and dead stock with what to do with it. Use for "what to reorder", "stock alerts", "when do we run out", "too much stock", "dead stock", "ABC analysis", "purchase order draft". Not for the promotion price of dead stock (skill pricing-promotions), only its list. When the role supply is in the space, it reads the supply plan instead of recomputing it.
 ---
 
 # Stock and reordering
 
 Never out of stock on what sells, never cash sleeping in what does not.
 
+When the space has the role `supply`, the stock planning is done there once: its forecast, its reorder points and
+its replenishment proposal of the week are the source, and this review reads them instead of recomputing them. It
+keeps the shop's side: the stock alerts of the shop, the products not to push, the overstock to sell through with a
+promotion. The approved orders are placed by the role `purchasing` when the space has it, otherwise by the owner.
+
 ## Inputs to ask for
 
 - Stock export by SKU (on hand, reserved, incoming with date).
 - Units sold per SKU per day over the last 90 days (orders export), and days out of stock in that period.
 - Per supplier: lead time in days, minimum order quantity, order days, unit cost.
+- When the role `supply` is in the space: its latest `replenishment-proposal` and `inventory-health` documents.
 
 ## Steps
 
@@ -46,4 +52,5 @@ Stock value: ... | Orders proposed: ... | Out of stock now: ...
 
 ## Where it goes
 
-`stock/YYYY-Www.md` and the `stock-plan` knowledge document. A purchase order is a draft; the owner orders.
+`stock/YYYY-Www.md` and the `stock-plan` knowledge document. A purchase order is a draft; `purchasing` or the owner
+orders. The promotion and launch calendar goes to `supply` by a thread before its forecast.

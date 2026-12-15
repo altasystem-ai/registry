@@ -1,6 +1,6 @@
 ---
 name: review-cycle
-description: Keeps the register of pages, owners and review intervals by kind of page, and runs the periodic knowledge review from a fresh file export: stale pages per owner, pages with no owner, duplicates, broken words, and archive or removal proposals under written archive rules. Use for "which pages are out of date", "content review", "stale docs", "who owns this page", "clean up the wiki", "archive old files", "retention". Not for the first full inventory (skill knowledge-audit) nor for deciding how long records must legally be kept (a professional).
+description: Keeps the register of pages, owners and review intervals by kind of page, and runs the periodic knowledge review from a fresh file export: stale pages per owner, pages with no owner, duplicates, broken words, and archive or removal proposals under written archive rules. Use for "which pages are out of date", "content review", "stale docs", "who owns this page", "clean up the wiki", "archive old files", "retention". Not for the first full inventory (skill knowledge-audit) nor for deciding how long records must legally be kept (a professional), nor for the controlled documents of the role `quality`, when the space has it.
 ---
 
 # Review cycle: stale pages, owners, archive rules

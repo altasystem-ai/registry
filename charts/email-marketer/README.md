@@ -13,7 +13,7 @@ tool and sends. It never adds a contact who did not opt in and never writes a pe
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `mailer` (Emile) | answers the space's lead through threads (tasks `lifecycle`, `sequence`, `newsletter`, `campaign`, `list-health`, `report`), keeps its files in its workspace, writes e-mail documents for the space | the need `mind` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the role `copy`; no channel, no shell, no browser, no web |
+| `mailer` (Emile) | answers the space's lead through threads (tasks `lifecycle`, `sequence`, `newsletter`, `campaign`, `list-health`, `report`), keeps its files in its workspace, writes e-mail documents for the space | the need `mind` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `copy`, `content` and `events`; no channel, no shell, no browser, no web |
 
 ## Skills
 
@@ -34,7 +34,10 @@ tool and sends. It never adds a contact who did not opt in and never writes a pe
 - Reads the blocks `offer`, `audience`, `positioning`, `goals`, `voice` and `material`, and its own block
   `email-setup` (sending tool, domain, list size, countries, consent source, frequency cap, exports available).
 - Writes the documents `email-lifecycle`, `email-calendar`, `email-report` and `list-health`.
-- Natural partner: the role `copy`, for the landing pages and headlines that must match an e-mail.
+- Natural partners: the role `copy`, for the landing pages and headlines that must match an e-mail; the role
+  `content`, which designs the newsletter's concept and plans its issues; the role `events`, whose invitations and
+  reminders take a place in the sending plan. A re-engagement or referral idea of the role `growth` comes as a brief;
+  the products to feature come from the role `ecommerce`.
 
 ## En français
 
@@ -53,7 +56,7 @@ son accord et n'écrit jamais les coordonnées d'une personne dans ses documents
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `mailer` (Emile) | répond au responsable de l'espace par des fils (tâches `lifecycle`, `sequence`, `newsletter`, `campaign`, `list-health`, `report`), tient ses fichiers dans son espace de travail, écrit des documents d'e-mailing pour l'espace | le besoin `mind` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et le rôle `copy` ; ni canal, ni shell, ni navigateur, ni web |
+| `mailer` (Emile) | répond au responsable de l'espace par des fils (tâches `lifecycle`, `sequence`, `newsletter`, `campaign`, `list-health`, `report`), tient ses fichiers dans son espace de travail, écrit des documents d'e-mailing pour l'espace | le besoin `mind` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `copy`, `content` et `events` ; ni canal, ni shell, ni navigateur, ni web |
 
 ### Compétences
 
@@ -75,4 +78,8 @@ son accord et n'écrit jamais les coordonnées d'une personne dans ses documents
   (outil d'envoi, domaine, taille de la liste, pays, origine du consentement, plafond de fréquence, exports
   disponibles).
 - Écrit les documents `email-lifecycle`, `email-calendar`, `email-report` et `list-health`.
-- Partenaire naturel : le rôle `copy`, pour les pages d'atterrissage et les titres qui doivent correspondre à un e-mail.
+- Partenaires naturels : le rôle `copy`, pour les pages d'atterrissage et les titres qui doivent correspondre à un
+  e-mail ; le rôle `content`, qui conçoit le concept de la lettre d'information et planifie ses numéros ; le rôle
+  `events`, dont les invitations et les relances prennent place dans le plan d'envoi. Une idée de réactivation ou de
+  parrainage du rôle `growth` arrive sous forme de brief ; les produits à mettre en avant viennent du rôle
+  `ecommerce`.

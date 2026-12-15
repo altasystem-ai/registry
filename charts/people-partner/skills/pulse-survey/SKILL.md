@@ -26,7 +26,9 @@ Task `pulse`. Every quarter is enough for a small company; a full survey once a 
 4. **Reading**: participation rate (below 60% is itself a finding); per question, the share of 4 and 5 answers and
    the share of 1 and 2; change since last time; for eNPS (0 to 10: "would you recommend working here?"), promoters
    9 to 10 minus detractors 0 to 6. Themes of the open answers, counted, quoted only if no one can be recognised.
-5. **Three actions**, no more: each with an owner, a date and how the team will see it.
+5. **Three actions**, no more: each with an owner, a date and how the team will see it. When answers point to
+   workload, pressure or conflict built into the work, share the aggregated themes with the role `safety`, when the
+   space has it, for its assessment of psychosocial risks; never an answer or a comment.
 6. Draft the message to the team: what we heard, what we will do, what we will not do and why, the next survey date.
 7. Write the results and actions to the space as a `pulse-summary` with `knowledge_write`.
 

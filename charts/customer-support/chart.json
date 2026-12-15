@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "customer-support",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Customer support",
@@ -14,6 +14,10 @@
   "why": {
     "en": "Every request gets a category, an urgency and a reply drafted in the company's voice from its written policy; every solved case can become an answer of the help centre; every week shows what customers ask most and what change would remove it.",
     "fr": "Chaque demande reçoit une catégorie, une urgence et une réponse rédigée dans la voix de l'entreprise à partir de sa politique écrite ; chaque cas résolu peut devenir une réponse du centre d'aide ; chaque semaine montre ce que les clients demandent le plus et quel changement le ferait disparaître."
+  },
+  "changes": {
+    "en": "States the boundaries with the roles privacy (data requests), quality (complaints to analyse), ecommerce, community and docs.",
+    "fr": "Dit les limites avec les rôles privacy (demandes sur les données), quality (réclamations à analyser), ecommerce, community et docs."
   },
   "author": "altais",
   "publisher": {

@@ -9,7 +9,7 @@ release notes, bug reports, test results exported into its workspace) and writes
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `qa` (Tess) | answers the space's lead, the CTO and the product role through threads (tasks `spec-review`, `test-cases`, `bug-triage`, `release-check`, `test-strategy`, `quality-note`), keeps `products.md` and its files of cases, bugs and releases | the need `mind`, a capable general model | read, write and edit in its workspace, read and write the space's knowledge, read the space's projects; no channel, no shell, no browser, no web, no secrets |
+| `qa` (Tess) | answers the space's lead, the CTO, the product role and the reliability role through threads (tasks `spec-review`, `test-cases`, `bug-triage`, `release-check`, `test-strategy`, `quality-note`), keeps `products.md` and its files of cases, bugs and releases | the need `mind`, a capable general model | read, write and edit in its workspace, read and write the space's knowledge, read the space's projects; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -26,8 +26,9 @@ release notes, bug reports, test results exported into its workspace) and writes
 
 ## In the space
 
-- Installed once per space, role `qa`; needs the space's lead (chart `team-lead`). Works next to the `cto` and the
-  `product` roles when they are present.
+- Installed once per space, role `qa`; needs the space's lead (chart `team-lead`). Works next to the `cto`, `product`
+  and `reliability` roles when they are present: production, incidents and the delivery measures belong to
+  `reliability`, the testing before release belongs here.
 - Reads the blocks `offer`, `audience`, `goals`, and its own block `quality-setup` (products, environments, devices,
   release rhythm).
 - Writes the documents `test-strategy`, `release-decision` and `quality-note`.
@@ -46,7 +47,7 @@ version, des rapports d'anomalie, des résultats de test exportés dans son espa
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `qa` (Tess) | répond au responsable de l'espace, au CTO et au rôle produit par des fils (tâches `spec-review`, `test-cases`, `bug-triage`, `release-check`, `test-strategy`, `quality-note`), tient `products.md` et ses fichiers de cas, d'anomalies et de versions | le besoin `mind`, un modèle général capable | lire, écrire et modifier dans son espace de travail, lire et écrire les connaissances de l'espace, lire les projets de l'espace ; pas de canal, pas de terminal, pas de navigateur, pas de web, pas de secrets |
+| `qa` (Tess) | répond au responsable de l'espace, au CTO, au rôle produit et au rôle fiabilité par des fils (tâches `spec-review`, `test-cases`, `bug-triage`, `release-check`, `test-strategy`, `quality-note`), tient `products.md` et ses fichiers de cas, d'anomalies et de versions | le besoin `mind`, un modèle général capable | lire, écrire et modifier dans son espace de travail, lire et écrire les connaissances de l'espace, lire les projets de l'espace ; pas de canal, pas de terminal, pas de navigateur, pas de web, pas de secrets |
 
 ### Compétences
 
@@ -64,7 +65,8 @@ version, des rapports d'anomalie, des résultats de test exportés dans son espa
 ### Dans l'espace
 
 - Installé une fois par espace, rôle `qa` ; a besoin du responsable de l'espace (chart `team-lead`). Travaille à côté
-  des rôles `cto` et `product` quand ils sont là.
+  des rôles `cto`, `product` et `reliability` quand ils sont là : la production, les incidents et les mesures de
+  livraison reviennent à `reliability`, les tests avant la mise en production restent ici.
 - Lit les blocs `offer`, `audience`, `goals`, et son propre bloc `quality-setup` (produits, environnements,
   appareils, rythme de livraison).
 - Écrit les documents `test-strategy`, `release-decision` et `quality-note`.

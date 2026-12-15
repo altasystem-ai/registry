@@ -14,7 +14,7 @@ is asked first, and legal notification deadlines are always to be confirmed with
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `security` (Ines) | answers the space's lead through threads (tasks `baseline`, `access-review`, `questionnaire`, `supplier-review`, `incident`, `security-doc`), keeps its registers and policies in its workspace, writes security documents for the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `cto` and `legal`; no channel, no shell, no browser, no web, no stored sign-in details |
+| `security` (Ines) | answers the space's lead through threads (tasks `baseline`, `access-review`, `questionnaire`, `supplier-review`, `incident`, `security-doc`), keeps its registers and policies in its workspace, writes security documents for the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `cto`, `privacy` and `it`; no channel, no shell, no browser, no web, no stored sign-in details |
 
 ## Skills
 
@@ -35,8 +35,10 @@ is asked first, and legal notification deadlines are always to be confirmed with
 - Reads the blocks `offer`, `audience` and `goals`, and its own block `security-setup` (country, size, main tools,
   personal data handled, who decides, framework aimed at).
 - Writes the documents `security-baseline`, `risk-register`, `access-review`, `incident-plan` and `answer-library`.
-- Natural partners: the role `cto`, for how projects handle sign-in, backups and hosting; the role `legal`, for
-  contracts, data protection and notification duties.
+- Natural partners: the role `cto`, for how projects handle sign-in, backups and hosting; the role `privacy`, for
+  the data protection side of an incident, notification duties and the review of processors; the role `it`, which
+  applies the security rules to devices, accounts and backups. The containment of an incident and the security
+  measures are kept here; the role `legal` keeps the wording of contracts.
 
 ## En français
 
@@ -55,7 +57,7 @@ est demandé en premier, et les délais légaux de notification sont toujours à
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `security` (Ines) | répond au responsable de l'espace par des fils (tâches `baseline`, `access-review`, `questionnaire`, `supplier-review`, `incident`, `security-doc`), tient ses registres et ses politiques dans son espace de travail, écrit des documents de sécurité pour l'espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `cto` et `legal` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
+| `security` (Ines) | répond au responsable de l'espace par des fils (tâches `baseline`, `access-review`, `questionnaire`, `supplier-review`, `incident`, `security-doc`), tient ses registres et ses politiques dans son espace de travail, écrit des documents de sécurité pour l'espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `cto`, `privacy` et `it` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
 
 ### Compétences
 
@@ -77,4 +79,7 @@ est demandé en premier, et les délais légaux de notification sont toujours à
   données personnelles traitées, qui décide, référentiel visé).
 - Écrit les documents `security-baseline`, `risk-register`, `access-review`, `incident-plan` et `answer-library`.
 - Partenaires naturels : le rôle `cto`, pour la façon dont les projets gèrent la connexion, les sauvegardes et
-  l'hébergement ; le rôle `legal`, pour les contrats, la protection des données et les obligations de notification.
+  l'hébergement ; le rôle `privacy`, pour le volet protection des données d'un incident, les obligations de
+  notification et la revue des sous-traitants ; le rôle `it`, qui applique les règles de sécurité aux appareils, aux
+  comptes et aux sauvegardes. Le confinement d'un incident et les mesures de sécurité sont tenus ici ; le rôle
+  `legal` tient la rédaction des contrats.

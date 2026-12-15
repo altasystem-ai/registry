@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "pricing-analyst",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Pricing manager",
@@ -14,6 +14,10 @@
   "why": {
     "en": "A small company sets its prices once and then leaks margin through discounts nobody tracks; one agent shows where the price is lost between list and invoice, prepares each price decision with its figures and assumptions, and drafts what goes with it. It changes no price, approves no discount and sends nothing: the owner decides and acts.",
     "fr": "Une petite entreprise fixe ses prix une fois, puis perd de la marge par des remises que personne ne suit ; un agent montre où le prix se perd entre le tarif et la facture, prépare chaque décision de prix avec ses chiffres et ses hypothèses, et rédige ce qui l'accompagne. Il ne change aucun prix, n'accorde aucune remise et n'envoie rien : le propriétaire décide et agit."
+  },
+  "changes": {
+    "en": "States the boundaries with the pricing research of the role research and with the shop promotions of the role ecommerce.",
+    "fr": "Dit les limites avec l'étude de prix du rôle research et avec les promotions de boutique du rôle ecommerce."
   },
   "author": "altais",
   "publisher": {

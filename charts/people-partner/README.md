@@ -10,7 +10,7 @@ the owner and a professional.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `people` (Alma) | answers the space's lead and the recruiting member through threads (tasks `onboarding`, `policy`, `review-cycle`, `pulse`, `offboarding`, `sensitive-case`), keeps its files in its workspace, writes team-level documents to the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read and write the space's knowledge, propose the block `people-setup`, threads; no channel, no shell, no browser, no web, no secrets |
+| `people` (Alma) | answers the space's lead and the role `recruiting` through threads (tasks `onboarding`, `policy`, `review-cycle`, `pulse`, `offboarding`, `sensitive-case`), keeps its files in its workspace, writes team-level documents to the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read and write the space's knowledge, propose the block `people-setup`, threads; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -29,6 +29,12 @@ the owner and a professional.
 
 - Installed once per space, role `people`; needs the space's lead (`team-lead`). Works with the role `recruiting`
   when present: the recruiter hands over a signed hire.
+- Next to other members, when the space has them: the role `learning` writes the learning path of a role, placed
+  inside the onboarding plan, and the courses a review showed are needed; the role `payroll` does the paperwork of an
+  arrival or a departure and the payslips, from what this chart hands it; the roles `it` and `office` prepare the
+  accesses and the equipment from the arrival and departure dates; the role `safety` gives the safety induction of a
+  role and hands over any case about one named person; the role `knowledge` writes the handover of knowledge when
+  someone leaves. Threads with the roles `recruiting`, `learning` and `payroll`; the others through the lead.
 - Reads the space blocks `offer`, `goals`, `voice`, and its own block `people-setup` (country, headcount, contract
   types, time-off rules, review cadence, the professional to turn to).
 - Writes for the space: `handbook`, `onboarding-path`, `review-cycle`, `pulse-summary`. These documents describe the
@@ -55,7 +61,7 @@ va au propriétaire et à un professionnel.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `people` (Alma) | répond au responsable de l'espace et au membre recrutement par fils (tâches `onboarding`, `policy`, `review-cycle`, `pulse`, `offboarding`, `sensitive-case`), garde ses fichiers dans son espace de travail, écrit pour l'espace des documents sur l'équipe | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire et écrire la connaissance de l'espace, proposer le bloc `people-setup`, fils ; pas de canal, pas de terminal, pas de navigateur, pas de web, pas de secrets |
+| `people` (Alma) | répond au responsable de l'espace et au rôle `recruiting` par fils (tâches `onboarding`, `policy`, `review-cycle`, `pulse`, `offboarding`, `sensitive-case`), garde ses fichiers dans son espace de travail, écrit pour l'espace des documents sur l'équipe | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire et écrire la connaissance de l'espace, proposer le bloc `people-setup`, fils ; pas de canal, pas de terminal, pas de navigateur, pas de web, pas de secrets |
 
 ### Compétences
 
@@ -74,6 +80,13 @@ va au propriétaire et à un professionnel.
 
 - Installé une fois par espace, rôle `people` ; demande le responsable de l'espace (`team-lead`). Travaille avec le
   rôle `recruiting` quand il est présent : le recruteur transmet une embauche signée.
+- À côté des autres membres, quand l'espace les a : le rôle `learning` écrit le parcours d'apprentissage d'un poste,
+  placé dans le plan d'intégration, et les formations qu'une revue a montrées nécessaires ; le rôle `payroll` fait les
+  formalités d'une arrivée ou d'un départ et les bulletins, à partir de ce que cette chart lui transmet ; les rôles
+  `it` et `office` préparent les accès et le matériel à partir des dates d'arrivée et de départ ; le rôle `safety`
+  donne l'accueil sécurité d'un poste et transmet tout cas qui concerne une personne nommée ; le rôle `knowledge`
+  écrit la passation des connaissances quand quelqu'un part. Fils avec les rôles `recruiting`, `learning` et
+  `payroll` ; les autres par le responsable.
 - Lit les blocs de l'espace `offer`, `goals`, `voice`, et son propre bloc `people-setup` (pays, effectif, types de
   contrat, règles de congés, rythme des revues, professionnel à qui s'adresser).
 - Écrit pour l'espace : `handbook`, `onboarding-path`, `review-cycle`, `pulse-summary`. Ces documents décrivent

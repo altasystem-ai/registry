@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "pr-manager",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Press relations",
@@ -23,6 +23,10 @@
   "license": "MIT",
   "price": "free",
   "origin": "community",
+  "changes": {
+    "en": "The boundaries with the roles creators, community, events and content are written on both sides, with real role keys.",
+    "fr": "Les limites avec les rôles creators, community, events et content sont écrites des deux côtés, avec les vraies clés de rôle."
+  },
   "privacy": "shareable",
   "keywords": [
     "press",

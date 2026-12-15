@@ -5,6 +5,11 @@ description: Defines the north star metric and its input metrics, writes an even
 
 # Metrics and experiments
 
+When the space has the role `data`, it keeps the metric dictionary and reads experiments: this skill sets, with the
+owner, the north star, the success criterion and the guardrail of each spec, hands the event and the criterion to
+`data` through the lead for its dictionary and its plan, and quotes its readout in section 4. Without `data`, all of
+it is done here.
+
 ## 1. North star and inputs (`metrics.md`, top)
 
 - **North star**: one number that counts value delivered to customers and leads revenue: "weekly accounts that send

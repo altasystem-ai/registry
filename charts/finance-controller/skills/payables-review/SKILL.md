@@ -5,6 +5,12 @@ description: Reviews supplier invoices and spending from the exports: three-way 
 
 # Payables and expense review
 
+When the role `bookkeeping` is in the space, the intake check of each supplier bill, the duplicate checks, the
+two-way and three-way match, the hold on changed bank details and the payment calendar are its work (its skill
+`supplier-bills`, document `payment-calendar`). This skill then keeps the spending review: the subscriptions list,
+unusual spending patterns, spend against budget, and the payment calendar checked against the cash floor. Without a
+`bookkeeping` role, every step below is done here.
+
 ## Inputs to ask for
 
 - The supplier invoices received (number, supplier, date, due date, amount, tax).

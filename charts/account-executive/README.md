@@ -13,7 +13,7 @@ discount or a contract term goes to the space's lead as a decision for the owner
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `seller` (Hugo) | answers the space's lead through threads (tasks `call-prep`, `follow-up`, `proposal`, `objection`, `forecast`, `deal-close`), keeps the pipeline and the deal files, writes the space's sales documents | the need `mind` | read, write and edit in its workspace, read the space's knowledge, write its own kinds of documents, propose its block; threads with the lead, the prospector and the success role; no channel, no shell, no browser, no web, no secrets |
+| `seller` (Hugo) | answers the space's lead through threads (tasks `call-prep`, `follow-up`, `proposal`, `objection`, `forecast`, `deal-close`), keeps the pipeline and the deal files, writes the space's sales documents | the need `mind` | read, write and edit in its workspace, read the space's knowledge, write its own kinds of documents, propose its block; threads with the lead, the prospector, the success role and presales; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -34,8 +34,10 @@ discount or a contract term goes to the space's lead as a decision for the owner
 - Reads the blocks `offer`, `audience`, `positioning`, `goals`, `voice`, `material`, and its own block `deal-rules` (standard
   terms, what may be traded, the floor price, the quarterly target).
 - Writes the documents `deal-brief`, `proposal`, `forecast`, `win-loss` and `handover`.
-- Works with the `prospector` role (receives qualified leads) and the `success` role (hands won customers over) when
-  their charts are installed; nothing breaks when they are not.
+- Works with the `prospector` role (receives qualified leads), the `success` role (hands won customers over) and the
+  `presales` role (the technical side of a deal) when their charts are installed; nothing breaks when they are not.
+- Through the lead: the stage definitions agreed with the `revops` role, formal tenders to the `tenders` role, the
+  discount policy of the `pricing` role, deals from the `partnerships` role and event leads from the `events` role.
 
 ## En français
 
@@ -52,7 +54,7 @@ une remise ou une condition de contrat va au responsable de l'espace, comme une 
 
 | Agent | Fait | Modèle | Permissions |
 |---|---|---|---|
-| `seller` (Hugo) | répond au responsable de l'espace par des fils (tâches `call-prep`, `follow-up`, `proposal`, `objection`, `forecast`, `deal-close`), tient le pipeline et les fiches d'affaires, rédige les documents commerciaux de l'espace | le besoin `mind` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres types de documents, proposer son bloc ; fils avec le responsable, la prospection et le suivi client ; pas de canal, pas de terminal, pas de navigateur, pas de web, pas de secrets |
+| `seller` (Hugo) | répond au responsable de l'espace par des fils (tâches `call-prep`, `follow-up`, `proposal`, `objection`, `forecast`, `deal-close`), tient le pipeline et les fiches d'affaires, rédige les documents commerciaux de l'espace | le besoin `mind` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres types de documents, proposer son bloc ; fils avec le responsable, la prospection, le suivi client et l'avant-vente ; pas de canal, pas de terminal, pas de navigateur, pas de web, pas de secrets |
 
 ### Compétences
 
@@ -74,5 +76,9 @@ une remise ou une condition de contrat va au responsable de l'espace, comme une 
 - Lit les blocs `offer`, `audience`, `positioning`, `goals`, `voice`, `material`, et son propre bloc `deal-rules` (conditions
   habituelles, ce qui peut s'échanger, le prix plancher, l'objectif du trimestre).
 - Écrit les documents `deal-brief`, `proposal`, `forecast`, `win-loss` et `handover`.
-- Travaille avec le rôle `prospector` (reçoit les contacts qualifiés) et le rôle `success` (lui confie les clients
-  gagnés) quand leurs charts sont installés ; rien ne casse quand ils ne le sont pas.
+- Travaille avec le rôle `prospector` (reçoit les contacts qualifiés), le rôle `success` (lui confie les clients
+  gagnés) et le rôle `presales` (le volet technique d'une affaire) quand leurs charts sont installés ; rien ne casse
+  quand ils ne le sont pas.
+- Par le responsable : les étapes convenues avec le rôle `revops`, les appels d'offres formels au rôle `tenders`, la
+  politique de remise du rôle `pricing`, les affaires du rôle `partnerships` et les contacts d'événements du rôle
+  `events`.

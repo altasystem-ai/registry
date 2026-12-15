@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "market-researcher",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Market researcher",
@@ -23,6 +23,10 @@
   "license": "MIT",
   "price": "free",
   "origin": "community",
+  "changes": {
+    "en": "The boundaries with the roles pricing, ux-research and strategy are written on both sides; threads with the role strategy; pricing research stops at the market input when the space has the role pricing.",
+    "fr": "Les limites avec les rôles pricing, ux-research et strategy sont écrites des deux côtés ; fils avec le rôle strategy ; l'étude de prix s'arrête aux données de marché quand l'espace a le rôle pricing."
+  },
   "privacy": "shareable",
   "keywords": [
     "market-research",
@@ -209,6 +213,9 @@
           },
           {
             "role": "sales"
+          },
+          {
+            "role": "strategy"
           }
         ],
         "open": [
@@ -220,6 +227,9 @@
           },
           {
             "role": "sales"
+          },
+          {
+            "role": "strategy"
           }
         ],
         "tasks": [

@@ -35,6 +35,9 @@ it prepares, the space's lead brings the work to the owner, and a person acts.
 
 ## Limits
 
+A gap that the role `learning` names as needing a hire, not training, reaches the agent through the lead as a role
+intake.
+
 Hiring and anti-discrimination law differs by country: the agent asks the country first and is not an employment
 lawyer. A contract, a dispute or any doubt about discrimination goes to a qualified adviser. Facts from outside (a
 salary benchmark, a board's rules) are brought by the lead: the agent has no web access.
@@ -76,6 +79,9 @@ travail au propriétaire, et une personne agit.
   réduites au nécessaire, et sont signalées pour suppression quand le délai est passé.
 
 ### Limites
+
+Un écart que le rôle `learning` désigne comme demandant une embauche, et non une formation, arrive à l'agent par le
+responsable sous forme de cadrage de poste.
 
 Le droit de l'embauche et de la non-discrimination change d'un pays à l'autre : l'agent demande d'abord le pays et
 n'est pas juriste en droit du travail. Un contrat, un litige ou tout doute sur une discrimination va à un conseil
