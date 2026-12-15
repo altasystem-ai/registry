@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="dark light">
 <meta name="referrer" content="no-referrer">
-<title>Agent Charts catalogue (alpha)</title>
-<meta name="description" content="The community catalogue of Agent Charts: agents, skills and content packs, each one a folder of data that Alta OS installs only after its owner agrees.">
+<title>Agent Charts store (alpha)</title>
+<meta name="description" content="The community store of Agent Charts: agents, skills and content packs, each one a folder of data that Alta OS installs only after its owner agrees.">
 <style>
 :root{--bg:#0b0d12;--surface:#131720;--surface2:#191e29;--border:#2a3140;--text:#e8e6e3;--muted:#a5acb9;--accent:#d9b46a;--accent-strong:#e8c98a;--on-accent:#14110a;--code:#c3cad6;--code-bg:#0f1218;
 --b-com-fg:#c9cfda;--b-com-bd:#3e4657;--b-com-bg:transparent;--b-ver-fg:#ebcf94;--b-ver-bd:#8a7240;--b-ver-bg:rgba(217,180,106,.12);
@@ -115,9 +115,9 @@ footer p{margin:0 0 6px;max-width:80ch}
 </style>
 </head>
 <body>
-<a class="skip" id="skip" href="#main">Skip to the catalogue</a>
+<a class="skip" id="skip" href="#main">Skip to the store</a>
 <header class="top"><div class="wrap">
-  <p class="brand"><a href="#/" id="home"><span id="t-title">Agent Charts catalogue</span></a> <span class="pill" id="t-alpha">alpha</span></p>
+  <p class="brand"><a href="#/" id="home"><span id="t-title">Agent Charts store</span></a> <span class="pill" id="t-alpha">alpha</span></p>
   <div class="controls">
     <button type="button" class="btn" id="lang" lang="fr">Français</button>
     <button type="button" class="btn" id="theme">Light</button>
@@ -127,7 +127,7 @@ footer p{margin:0 0 6px;max-width:80ch}
   <div class="wrap">
     <section id="view-list" aria-labelledby="h-list">
       <div class="intro">
-        <h1 class="sr" id="h-list">Agent Charts catalogue</h1>
+        <h1 class="sr" id="h-list">Agent Charts store</h1>
         <p id="t-intro"></p>
         <ul class="links" id="t-links"></ul>
       </div>
@@ -152,17 +152,16 @@ footer p{margin:0 0 6px;max-width:80ch}
 (function () {
   var INDEX_URL = "/index.json";
   var KEY = "9ZhYvqjxN8D5/YEKLou0o7QKsr8xO9ZVLQIasUHq4nc=";
-  var KEY_URL = "https://raw.githubusercontent.com/altasystem-ai/registry/main/index-key.pub";
   var REPO_URL = "https://github.com/altasystem-ai/registry";
   var DOCS_URL = "https://docs.altasystem.ai/marketplace/";
   var STORE_LANG = "alta-catalogue-lang", STORE_THEME = "alta-catalogue-theme";
 
   var S = {
     en: {
-      colon: ": ", title: "Agent Charts catalogue", alpha: "alpha", skip: "Skip to the catalogue",
+      colon: ": ", title: "Agent Charts store", alpha: "alpha", skip: "Skip to the store",
       langSwitch: "Français", langSwitchLabel: "Afficher en français",
       themeToLight: "Light", themeToDark: "Dark", themeLabelLight: "Switch to the light theme", themeLabelDark: "Switch to the dark theme",
-      intro: "The community catalogue of Agent Charts: agents, skills and content packs that people outside Alta publish. A chart is a folder of data, not a program: Alta OS installs one only after the owner of the machine agrees, and checks it again there before anything happens. A badge is a signal from the checks and the moderators; the boundary stays the consent step on the machine.",
+      intro: "The community store of Agent Charts: agents, skills and content packs that people outside Alta publish. A chart is a folder of data, not a program: Alta OS installs one only after the owner of the machine agrees, and checks it again there before anything happens. A badge is a signal from the checks and the moderators; the boundary stays the consent step on the machine.",
       linkIndex: "Machine-readable index (index.json)", linkDocs: "Documentation", linkPublish: "Publish a chart", linkReport: "Report a chart",
       search: "Search", searchPh: "Title, summary or keyword", kind: "Kind", allKinds: "All kinds", category: "Category", allCats: "All categories",
       sort: "Sort", sortAsc: "Name, A to Z", sortDesc: "Name, Z to A",
@@ -208,15 +207,15 @@ footer p{margin:0 0 6px;max-width:80ch}
       noCaps: "None: data only.", risk: "Risk level, computed from the chart:", riskW: { low: "low", medium: "medium", high: "high" },
       consent: "The owner's machine checks the chart again, shows its plan and runs nothing before its owner agrees.",
       versions: "Versions", source: "Source", digest: "Tree digest", changes: "Changes",
-      install: "Install", installText: "With the catalogue added (see “Use it”), download the chart, then install it. The machine shows its plan and runs nothing before its owner agrees.",
+      install: "Install", installText: "Download the chart, then install it. The machine shows its plan and runs nothing before its owner agrees.",
       installBlocked: "alta pull refuses it and says why:",
       replacedBy: "Replaced by", report: "Report this chart", publisherTier: { community: "community publisher", verified: "verified publisher", official: "official publisher" },
       copy: "Copy", copied: "Copied", copyFail: "Select the text to copy it", copyLabel: function (w) { return "Copy: " + w; },
       useTitle: "Use it",
-      use1: "alta knows this catalogue by default, as “alta”, without its key. Fetch the key, then add the catalogue again with it:",
+      use1: "alta knows this store from the start, as the repository named “alta”, with the public key of its index. Fetching the index checks its signature:",
       useKey: "Public key of the index (ed25519, file index-key.pub):",
       use2: "Then search it and pull a chart:",
-      use3: "This version of alta stores the signature next to the index and says “signature present, not checked in this version”; it never says “verified” for it. Nothing talks to this catalogue until alta repo update or alta pull is typed: no install count, no telemetry.",
+      use3: "alta repo update checks the signature of the index with that key and refuses an index whose signature is missing or does not hold. Nothing talks to this store until alta repo update or alta pull is typed: no install count, no telemetry.",
       foot1: "Official charts, written by Alta, are in Alta's own repository, not here. No badge here means a chart is harmless: a check is a signal, and the boundary stays the consent step on the machine.",
       foot2: "This page reads only /index.json from this site: no cookie, no tracking.",
       generated: function (d) { return "Index generated on " + d + "."; },
@@ -224,10 +223,10 @@ footer p{margin:0 0 6px;max-width:80ch}
       cats: { assistant: "Assistant", writing: "Writing", research: "Research", media: "Media", home: "Home", work: "Work", developer: "Developer", system: "System" }
     },
     fr: {
-      colon: " : ", title: "Catalogue des Agent Charts", alpha: "alpha", skip: "Aller au catalogue",
+      colon: " : ", title: "Magasin des Agent Charts", alpha: "alpha", skip: "Aller au magasin",
       langSwitch: "English", langSwitchLabel: "Show in English",
       themeToLight: "Clair", themeToDark: "Sombre", themeLabelLight: "Passer au thème clair", themeLabelDark: "Passer au thème sombre",
-      intro: "Le catalogue communautaire des Agent Charts : des agents, des compétences et des paquets de contenu publiés par des personnes extérieures à Alta. Un chart est un dossier de données, pas un programme : Alta OS n'en installe un qu'après l'accord du propriétaire de la machine, et le vérifie de nouveau sur place avant toute action. Un badge est un signal des contrôles et des modérateurs ; la limite reste l'étape de consentement sur la machine.",
+      intro: "Le magasin communautaire des Agent Charts : des agents, des compétences et des paquets de contenu publiés par des personnes extérieures à Alta. Un chart est un dossier de données, pas un programme : Alta OS n'en installe un qu'après l'accord du propriétaire de la machine, et le vérifie de nouveau sur place avant toute action. Un badge est un signal des contrôles et des modérateurs ; la limite reste l'étape de consentement sur la machine.",
       linkIndex: "Index lisible par machine (index.json)", linkDocs: "Documentation", linkPublish: "Publier un chart", linkReport: "Signaler un chart",
       search: "Rechercher", searchPh: "Titre, résumé ou mot-clé", kind: "Type", allKinds: "Tous les types", category: "Catégorie", allCats: "Toutes les catégories",
       sort: "Trier", sortAsc: "Nom, de A à Z", sortDesc: "Nom, de Z à A",
@@ -273,15 +272,15 @@ footer p{margin:0 0 6px;max-width:80ch}
       noCaps: "Aucune : des données seulement.", risk: "Niveau de risque, calculé à partir du chart :", riskW: { low: "faible", medium: "moyen", high: "élevé" },
       consent: "La machine du propriétaire vérifie de nouveau le chart, montre son plan et n'exécute rien avant l'accord de son propriétaire.",
       versions: "Versions", source: "Source", digest: "Empreinte de l'arborescence", changes: "Changements",
-      install: "Installer", installText: "Une fois le catalogue ajouté (voir « Utiliser »), télécharger le chart, puis l'installer. La machine montre son plan et n'exécute rien avant l'accord de son propriétaire.",
+      install: "Installer", installText: "Télécharger le chart, puis l'installer. La machine montre son plan et n'exécute rien avant l'accord de son propriétaire.",
       installBlocked: "alta pull le refuse et dit pourquoi :",
       replacedBy: "Remplacé par", report: "Signaler ce chart", publisherTier: { community: "éditeur de la communauté", verified: "éditeur vérifié", official: "éditeur officiel" },
       copy: "Copier", copied: "Copié", copyFail: "Sélectionner le texte pour le copier", copyLabel: function (w) { return "Copier : " + w; },
       useTitle: "Utiliser",
-      use1: "alta connaît ce catalogue par défaut, sous le nom « alta », sans sa clé. Récupérer la clé, puis ajouter de nouveau le catalogue avec elle :",
+      use1: "alta connaît ce magasin dès le départ, sous le nom de dépôt « alta », avec la clé publique de son index. Récupérer l'index vérifie sa signature :",
       useKey: "Clé publique de l'index (ed25519, fichier index-key.pub) :",
       use2: "Ensuite, y chercher et télécharger un chart :",
-      use3: "Cette version d'alta garde la signature à côté de l'index et indique « signature présente, non vérifiée dans cette version » ; elle ne la dit jamais « vérifiée ». Rien ne contacte ce catalogue tant que alta repo update ou alta pull n'est pas tapé : aucun compteur d'installations, aucune télémétrie.",
+      use3: "alta repo update vérifie la signature de l'index avec cette clé et refuse un index dont la signature manque ou ne tient pas. Rien ne contacte ce magasin tant que alta repo update ou alta pull n'est pas tapé : aucun compteur d'installations, aucune télémétrie.",
       foot1: "Les charts officiels, écrits par Alta, sont dans le dépôt d'Alta, pas ici. Aucun badge ici ne signifie qu'un chart est sans danger : un contrôle est un signal, et la limite reste l'étape de consentement sur la machine.",
       foot2: "Cette page ne lit que /index.json sur ce site : aucun cookie, aucun pistage.",
       generated: function (d) { return "Index généré le " + d + "."; },
@@ -616,7 +615,7 @@ footer p{margin:0 0 6px;max-width:80ch}
   function renderUse() {
     var T = t(), u = $("use"); clear(u);
     add(u, el("h2", { id: "h-use", text: T.useTitle }), el("p", { text: T.use1 }),
-      copyBlock("curl -fsSLO " + KEY_URL + "\nalta repo remove alta\nalta repo add alta https://registry.altasystem.ai/index.json --key index-key.pub\nalta repo update alta", T.useTitle),
+      copyBlock("alta repo update", T.useTitle),
       el("p", { text: T.useKey }), copyBlock(KEY, "index-key.pub"),
       el("p", { text: T.use2 }), copyBlock("alta search notes\nalta pull note-keeper\nalta install note-keeper", "alta search"),
       el("p", { "class": "muted small", text: T.use3 }));
