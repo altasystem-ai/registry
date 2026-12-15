@@ -1,0 +1,425 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "technical-writer",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Technical writer",
+    "fr": "Rédactrice technique"
+  },
+  "summary": {
+    "en": "The product and technical documentation of a small company: the documentation plan, getting-started tutorials, how-to guides, reference pages, the README, release notes and the changelog, the style guide and the documentation review, written as files from the material it is given.",
+    "fr": "La documentation produit et technique d'une petite entreprise : le plan de documentation, les tutoriels de prise en main, les guides pratiques, les pages de référence, le README, les notes de version et le journal des modifications, le guide de style et la relecture de la documentation, rédigés en fichiers à partir des éléments confiés."
+  },
+  "why": {
+    "en": "A small team ships faster than it documents; one agent turns a spec, release notes, support questions or the technical lead's notes into clear pages of the right kind, ready for a person or the project's team to publish. It writes no code, runs nothing and publishes nothing.",
+    "fr": "Une petite équipe livre plus vite qu'elle ne documente ; un agent transforme une spécification, des notes de version, des questions du support ou les notes du responsable technique en pages claires du bon type, prêtes à être publiées par une personne ou par l'équipe du projet. Il n'écrit pas de code, ne lance rien et ne publie rien."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "documentation",
+    "technical-writing",
+    "release-notes",
+    "changelog",
+    "api-reference",
+    "style-guide",
+    "tutorials"
+  ],
+  "categories": [
+    "work",
+    "writing"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "docs": "docs"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "voice",
+      "material"
+    ],
+    "blocks": [
+      {
+        "id": "docs-setup",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Products, readers and documentation set",
+          "fr": "Produits, lecteurs et ensemble documentaire"
+        },
+        "hint": {
+          "en": "The products to document and their current versions, who reads the documentation (end users, administrators, developers), where it is published and in which format, the languages, how versions are numbered, and who checks a page before it goes out.",
+          "fr": "Les produits à documenter et leurs versions actuelles, qui lit la documentation (utilisateurs, administrateurs, développeurs), où elle est publiée et dans quel format, les langues, la numérotation des versions, et la personne qui relit une page avant sa publication."
+        },
+        "ask": {
+          "en": "Which products need documentation, who reads it, where and in which format is it published, in which languages, and who checks a page before it goes out?",
+          "fr": "Quels produits ont besoin d'une documentation, qui la lit, où et dans quel format est-elle publiée, dans quelles langues, et qui relit une page avant sa publication ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "docs-plan",
+        "fresh": "120d",
+        "title": {
+          "en": "Documentation plan and content inventory",
+          "fr": "Plan de documentation et inventaire des contenus"
+        }
+      },
+      {
+        "kind": "docs-style",
+        "fresh": "365d",
+        "title": {
+          "en": "Documentation style guide and glossary",
+          "fr": "Guide de style de la documentation et glossaire"
+        }
+      },
+      {
+        "kind": "release-notes",
+        "fresh": "35d",
+        "title": {
+          "en": "Release notes of the latest version",
+          "fr": "Notes de version de la dernière version"
+        }
+      },
+      {
+        "kind": "docs-report",
+        "fresh": "35d",
+        "title": {
+          "en": "Documentation review and numbers",
+          "fr": "Revue et indicateurs de la documentation"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "why": {
+        "en": "The technical writer reads specs and notes closely and writes exact, plain pages: a capable general model.",
+        "fr": "La rédactrice technique lit de près spécifications et notes et écrit des pages exactes et simples : un modèle général capable."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "docs",
+      "name": {
+        "en": "Lucie",
+        "fr": "Lucie"
+      },
+      "emoji": "📘",
+      "summary": {
+        "en": "Writes the documentation plan, tutorials, how-to guides, reference pages, READMEs, release notes and the style guide of the space's products, from what it is given. Writes no code, runs nothing, publishes nothing.",
+        "fr": "Écrit le plan de documentation, les tutoriels, les guides pratiques, les pages de référence, les README, les notes de version et le guide de style des produits de l'espace, à partir de ce qui lui est confié. N'écrit pas de code, ne lance rien, ne publie rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "project.list",
+            "project.read",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "docs-plan",
+        "tutorial",
+        "how-to-guide",
+        "reference-page",
+        "readme",
+        "release-notes",
+        "style-guide",
+        "docs-review"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "cto"
+          },
+          {
+            "role": "support"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "cto"
+          },
+          {
+            "role": "support"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "docs-plan",
+            "title": {
+              "en": "Plan the documentation of a product",
+              "fr": "Planifier la documentation d'un produit"
+            },
+            "summary": {
+              "en": "The product, the existing pages or their list, the readers, and the top questions customers ask.",
+              "fr": "Le produit, les pages existantes ou leur liste, les lecteurs, et les questions les plus posées par les clients."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "write-page",
+            "title": {
+              "en": "Write a documentation page",
+              "fr": "Rédiger une page de documentation"
+            },
+            "summary": {
+              "en": "The kind of page (tutorial, how-to guide, reference, README), the source material (spec, API description, notes), and the reader.",
+              "fr": "Le type de page (tutoriel, guide pratique, référence, README), les éléments sources (spécification, description d'API, notes), et le lecteur."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "release-notes",
+            "title": {
+              "en": "Write the release notes of a version",
+              "fr": "Rédiger les notes de version"
+            },
+            "summary": {
+              "en": "The version, the list of changes (tickets, merged changes, the team's notes), the release date, and any breaking change known.",
+              "fr": "La version, la liste des changements (tickets, modifications fusionnées, notes de l'équipe), la date de sortie, et toute rupture de compatibilité connue."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "docs-review",
+            "title": {
+              "en": "Review existing documentation",
+              "fr": "Relire une documentation existante"
+            },
+            "summary": {
+              "en": "The pages to review, the source they must match, the support questions of the period, and the search or page numbers when available.",
+              "fr": "Les pages à relire, la source à laquelle elles doivent correspondre, les questions du support de la période, et les chiffres de recherche ou de pages quand ils existent."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "style-guide",
+            "title": {
+              "en": "Write or update the style guide",
+              "fr": "Écrire ou mettre à jour le guide de style"
+            },
+            "summary": {
+              "en": "The existing pages to learn from, the terms in use, and the voice of the brand when it is set.",
+              "fr": "Les pages existantes dont s'inspirer, les termes en usage, et la voix de la marque quand elle est définie."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "docs-question",
+            "title": {
+              "en": "Answer a question about the documentation",
+              "fr": "Répondre à une question sur la documentation"
+            },
+            "summary": {
+              "en": "The question, the product, and what the answer will decide.",
+              "fr": "La question, le produit, et ce que la réponse décidera."
+            },
+            "result": "note",
+            "timeout": "1h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "docs-plan",
+      "path": "skills/docs-plan",
+      "title": {
+        "en": "The documentation plan and content inventory",
+        "fr": "Le plan de documentation et l'inventaire des contenus"
+      }
+    },
+    {
+      "slug": "tutorial",
+      "path": "skills/tutorial",
+      "title": {
+        "en": "The getting-started tutorial",
+        "fr": "Le tutoriel de prise en main"
+      }
+    },
+    {
+      "slug": "how-to-guide",
+      "path": "skills/how-to-guide",
+      "title": {
+        "en": "The how-to guide",
+        "fr": "Le guide pratique"
+      }
+    },
+    {
+      "slug": "reference-page",
+      "path": "skills/reference-page",
+      "title": {
+        "en": "Reference pages for an API, a command or a setting",
+        "fr": "Les pages de référence d'une API, d'une commande ou d'un réglage"
+      }
+    },
+    {
+      "slug": "readme",
+      "path": "skills/readme",
+      "title": {
+        "en": "The README of a project",
+        "fr": "Le README d'un projet"
+      }
+    },
+    {
+      "slug": "release-notes",
+      "path": "skills/release-notes",
+      "title": {
+        "en": "Release notes, changelog and migration guide",
+        "fr": "Notes de version, journal des modifications et guide de migration"
+      }
+    },
+    {
+      "slug": "style-guide",
+      "path": "skills/style-guide",
+      "title": {
+        "en": "The documentation style guide",
+        "fr": "Le guide de style de la documentation"
+      }
+    },
+    {
+      "slug": "docs-review",
+      "path": "skills/docs-review",
+      "title": {
+        "en": "Documentation review and numbers",
+        "fr": "Revue et indicateurs de la documentation"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "docs",
+      "do": "agent.create",
+      "args": {
+        "agent": "docs"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "docs"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "docs"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "docs"
+      }
+    ],
+    "alive": [
+      {
+        "id": "docs-present",
+        "title": {
+          "en": "The agent docs is there",
+          "fr": "L'agent docs est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "docs"
+        },
+        "every": "1h",
+        "part": "docs"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "820e549f82cffd4a0d563005f98887cfedafc3b1",
+    "sha256": "4f79dd14797ee6c79f925ba4bc9b26d12621f6ec9dbf0b2a4e67d679f5f7871b"
+  }
+}

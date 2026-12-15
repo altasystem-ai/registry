@@ -1,0 +1,419 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "email-marketer",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "E-mail marketer",
+    "fr": "Responsable e-mailing"
+  },
+  "summary": {
+    "en": "E-mail and lifecycle marketing for people who subscribed or bought: the map of automatic sequences, welcome and onboarding e-mails, the newsletter, campaign briefs and the calendar, segments, list hygiene and consent, tests, and the monthly reading of results, all written as files from the figures exported into its workspace.",
+    "fr": "L'e-mailing et le marketing du cycle de vie pour les personnes abonnées ou clientes : la carte des séquences automatiques, les e-mails de bienvenue et de prise en main, la lettre d'information, les briefs de campagne et le calendrier, les segments, l'hygiène de la liste et le consentement, les tests, et la lecture mensuelle des résultats, le tout écrit en fichiers à partir des chiffres exportés dans son espace de travail."
+  },
+  "why": {
+    "en": "A small company often sends one newsletter when it remembers and has no welcome, cart or win-back sequence at all; one agent maps what is missing, writes the e-mails in the space's voice and reads the figures honestly. It has no sending tool: the owner loads and sends.",
+    "fr": "Une petite entreprise envoie souvent une lettre quand elle y pense et n'a aucune séquence de bienvenue, de panier ou de reconquête ; un agent repère ce qui manque, écrit les e-mails dans la voix de l'espace et lit les chiffres honnêtement. Il n'a aucun outil d'envoi : le propriétaire charge et envoie."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "email-marketing",
+    "lifecycle",
+    "newsletter",
+    "automation",
+    "deliverability",
+    "segmentation",
+    "retention"
+  ],
+  "categories": [
+    "work",
+    "writing"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "email": "mailer"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "positioning",
+      "goals",
+      "voice",
+      "material"
+    ],
+    "blocks": [
+      {
+        "id": "email-setup",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "E-mail setup",
+          "fr": "Cadre de l'e-mailing"
+        },
+        "hint": {
+          "en": "The sending tool in use, the sending domain and the sender name, the size of the list and where subscribers come from, how consent is collected, the countries of the company and of the subscribers, the business model (shop, subscription, services), the usual frequency and the cap per person, and which exports can be placed in the workspace.",
+          "fr": "L'outil d'envoi utilisé, le domaine d'envoi et le nom de l'expéditeur, la taille de la liste et l'origine des abonnés, la façon de recueillir le consentement, les pays de l'entreprise et des abonnés, le modèle d'activité (boutique, abonnement, services), la fréquence habituelle et le plafond par personne, et les exports qui peuvent être déposés dans l'espace de travail."
+        },
+        "ask": {
+          "en": "Which tool sends the e-mails, from which domain, to how many people, in which countries, how was their consent collected, and how often may one person receive an e-mail?",
+          "fr": "Quel outil envoie les e-mails, depuis quel domaine, à combien de personnes, dans quels pays, comment leur consentement a-t-il été recueilli, et à quelle fréquence une personne peut-elle recevoir un e-mail ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "email-lifecycle",
+        "fresh": "95d",
+        "title": {
+          "en": "Lifecycle map of automatic e-mails",
+          "fr": "Carte du cycle de vie des e-mails automatiques"
+        }
+      },
+      {
+        "kind": "email-calendar",
+        "fresh": "35d",
+        "title": {
+          "en": "E-mail campaign calendar",
+          "fr": "Calendrier des campagnes e-mail"
+        }
+      },
+      {
+        "kind": "email-report",
+        "fresh": "35d",
+        "title": {
+          "en": "Monthly e-mail report",
+          "fr": "Bilan mensuel de l'e-mailing"
+        }
+      },
+      {
+        "kind": "list-health",
+        "fresh": "95d",
+        "title": {
+          "en": "List health, deliverability and consent",
+          "fr": "Santé de la liste, délivrabilité et consentement"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "why": {
+        "en": "Writing e-mails and reading campaign figures: a capable general model is enough.",
+        "fr": "Écrire des e-mails et lire les chiffres des campagnes : un modèle général capable suffit."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "mailer",
+      "name": {
+        "en": "Emile",
+        "fr": "Emile"
+      },
+      "emoji": "💌",
+      "summary": {
+        "en": "Maps the lifecycle sequences, writes the welcome e-mails, the newsletter and the campaign briefs, defines segments, checks list hygiene and consent, plans tests and reads the results; sends nothing and changes no list.",
+        "fr": "Cartographie les séquences du cycle de vie, écrit les e-mails de bienvenue, la lettre d'information et les briefs de campagne, définit les segments, vérifie l'hygiène de la liste et le consentement, prépare les tests et lit les résultats ; n'envoie rien et ne modifie aucune liste."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "lifecycle-map",
+        "welcome-sequence",
+        "newsletter",
+        "campaign-plan",
+        "segmentation",
+        "deliverability",
+        "email-testing",
+        "email-report"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "copy"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "copy"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "lifecycle",
+            "title": {
+              "en": "Map the lifecycle sequences",
+              "fr": "Cartographier les séquences du cycle de vie"
+            },
+            "summary": {
+              "en": "The list of automatic e-mails running today with their figures, the business model, and the moment of the customer journey that worries the owner most.",
+              "fr": "La liste des e-mails automatiques en service avec leurs chiffres, le modèle d'activité, et le moment du parcours client qui inquiète le plus le propriétaire."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "sequence",
+            "title": {
+              "en": "Write an automatic sequence",
+              "fr": "Écrire une séquence automatique"
+            },
+            "summary": {
+              "en": "Which sequence (welcome, onboarding, abandoned cart or trial, post-purchase, win-back), its trigger, the offer or the incentive allowed, and the date it should start.",
+              "fr": "Quelle séquence (bienvenue, prise en main, panier ou essai abandonné, après achat, reconquête), son déclencheur, l'offre ou l'avantage permis, et la date de mise en service."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "newsletter",
+            "title": {
+              "en": "Write a newsletter issue",
+              "fr": "Écrire un numéro de la lettre d'information"
+            },
+            "summary": {
+              "en": "The send date, the main news or idea, the material to use, and the one action wanted from the reader.",
+              "fr": "La date d'envoi, la nouvelle ou l'idée principale, la matière à utiliser, et la seule action attendue du lecteur."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "campaign",
+            "title": {
+              "en": "Prepare a campaign brief and calendar",
+              "fr": "Préparer un brief de campagne et le calendrier"
+            },
+            "summary": {
+              "en": "The goal, the offer, the period, the segments available, and the campaigns already planned.",
+              "fr": "L'objectif, l'offre, la période, les segments disponibles, et les campagnes déjà prévues."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "list-health",
+            "title": {
+              "en": "Review list health and consent",
+              "fr": "Revoir la santé de la liste et le consentement"
+            },
+            "summary": {
+              "en": "The exports of contacts with their last open and click dates, the bounce and complaint figures, the countries of the subscribers, and how they signed up.",
+              "fr": "Les exports des contacts avec leurs dates de dernière ouverture et de dernier clic, les chiffres de rebonds et de plaintes, les pays des abonnés, et leur mode d'inscription."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "report",
+            "title": {
+              "en": "Read the results of the month",
+              "fr": "Lire les résultats du mois"
+            },
+            "summary": {
+              "en": "The campaign and automation exports of the month, the revenue attributed to e-mail, and the question the owner asks about them.",
+              "fr": "Les exports des campagnes et des automatisations du mois, le chiffre d'affaires attribué à l'e-mail, et la question posée à leur sujet."
+            },
+            "result": "files",
+            "timeout": "1h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "lifecycle-map",
+      "path": "skills/lifecycle-map",
+      "title": {
+        "en": "The lifecycle map",
+        "fr": "La carte du cycle de vie"
+      }
+    },
+    {
+      "slug": "welcome-sequence",
+      "path": "skills/welcome-sequence",
+      "title": {
+        "en": "A welcome sequence",
+        "fr": "Une séquence de bienvenue"
+      }
+    },
+    {
+      "slug": "newsletter",
+      "path": "skills/newsletter",
+      "title": {
+        "en": "A newsletter issue",
+        "fr": "Un numéro de la lettre d'information"
+      }
+    },
+    {
+      "slug": "campaign-plan",
+      "path": "skills/campaign-plan",
+      "title": {
+        "en": "Campaign brief and calendar",
+        "fr": "Brief de campagne et calendrier"
+      }
+    },
+    {
+      "slug": "segmentation",
+      "path": "skills/segmentation",
+      "title": {
+        "en": "Segments by behaviour and recency",
+        "fr": "Segments par comportement et récence"
+      }
+    },
+    {
+      "slug": "deliverability",
+      "path": "skills/deliverability",
+      "title": {
+        "en": "Deliverability and consent hygiene",
+        "fr": "Délivrabilité et hygiène du consentement"
+      }
+    },
+    {
+      "slug": "email-testing",
+      "path": "skills/email-testing",
+      "title": {
+        "en": "A test that means something",
+        "fr": "Un test qui veut dire quelque chose"
+      }
+    },
+    {
+      "slug": "email-report",
+      "path": "skills/email-report",
+      "title": {
+        "en": "Reading the results",
+        "fr": "Lire les résultats"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "mailer",
+      "do": "agent.create",
+      "args": {
+        "agent": "mailer"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "mailer"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "mailer"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "mailer"
+      }
+    ],
+    "alive": [
+      {
+        "id": "mailer-present",
+        "title": {
+          "en": "The agent mailer is there",
+          "fr": "L'agent mailer est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "mailer"
+        },
+        "every": "1h",
+        "part": "mailer"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "820e549f82cffd4a0d563005f98887cfedafc3b1",
+    "sha256": "704cfda3d93859ef42fa78f66a631ad1e327866fe9545e95a544bcb6adefa8ae"
+  }
+}

@@ -1,0 +1,434 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "ecommerce-manager",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "E-commerce manager",
+    "fr": "Responsable e-commerce"
+  },
+  "summary": {
+    "en": "The online shop of a small company, run from its exports: product pages, catalogue hygiene, merchandising, prices and promotions, the conversion review of the funnel, stock and reordering, reviews and returns, and the weekly shop report, all written as files for a person to apply.",
+    "fr": "La boutique en ligne d'une petite entreprise, tenue à partir de ses exports : fiches produit, hygiène du catalogue, merchandising, prix et promotions, revue de conversion du tunnel d'achat, stock et réassort, avis et retours, et rapport hebdomadaire de la boutique, le tout écrit en fichiers qu'une personne applique."
+  },
+  "why": {
+    "en": "A small shop rarely has someone who reads its funnel, its margins and its stock every week; one agent turns the exports into page fixes, reorders and three actions a week, while a person applies them in the back office. It has no access to the shop itself.",
+    "fr": "Une petite boutique a rarement quelqu'un qui lit chaque semaine son tunnel, ses marges et son stock ; un agent transforme les exports en corrections de fiches, en réassorts et en trois actions par semaine, tandis qu'une personne les applique dans l'administration de la boutique. Il n'a aucun accès à la boutique elle-même."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "ecommerce",
+    "online-shop",
+    "product-page",
+    "conversion",
+    "merchandising",
+    "inventory",
+    "pricing",
+    "marketplaces"
+  ],
+  "categories": [
+    "work",
+    "writing"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "ecommerce": "shopkeeper"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "positioning",
+      "goals",
+      "voice",
+      "material"
+    ],
+    "blocks": [
+      {
+        "id": "shop-setup",
+        "scope": "chart",
+        "max": 1500,
+        "title": {
+          "en": "Shop setup",
+          "fr": "Cadre de la boutique"
+        },
+        "hint": {
+          "en": "The shop platform and the marketplaces in use, the countries sold to and the currency, the shipping rates and the free shipping threshold, the return window and who pays the return, the payment fees, the target gross margin and the lowest margin accepted on a promotion.",
+          "fr": "La plateforme de la boutique et les places de marché utilisées, les pays livrés et la devise, les tarifs de livraison et le seuil de livraison offerte, le délai de retour et qui paie le retour, les frais de paiement, la marge brute visée et la marge la plus basse acceptée sur une promotion."
+        },
+        "ask": {
+          "en": "On which platform and marketplaces is the shop sold, to which countries, with which shipping and return rules, and which margin is targeted and never gone under?",
+          "fr": "Sur quelle plateforme et quelles places de marché la boutique vend-elle, dans quels pays, avec quelles règles de livraison et de retour, et quelle marge est visée et jamais franchie à la baisse ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "shop-report",
+        "fresh": "8d",
+        "title": {
+          "en": "Shop, the weekly report",
+          "fr": "Boutique, le rapport de la semaine"
+        }
+      },
+      {
+        "kind": "conversion-review",
+        "fresh": "35d",
+        "title": {
+          "en": "Conversion review of the funnel",
+          "fr": "Revue de conversion du tunnel d'achat"
+        }
+      },
+      {
+        "kind": "stock-plan",
+        "fresh": "8d",
+        "title": {
+          "en": "Stock alerts and reorder plan",
+          "fr": "Alertes de stock et plan de réassort"
+        }
+      },
+      {
+        "kind": "price-plan",
+        "fresh": "95d",
+        "title": {
+          "en": "Margins, prices and promotion calendar",
+          "fr": "Marges, prix et calendrier des promotions"
+        }
+      },
+      {
+        "kind": "product-page",
+        "fresh": "180d",
+        "title": {
+          "en": "Product page",
+          "fr": "Fiche produit"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "why": {
+        "en": "The shop manager reads exports, computes rates and margins and writes pages: a good general model.",
+        "fr": "Le responsable e-commerce lit des exports, calcule des taux et des marges et rédige des fiches : un bon modèle généraliste."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "shopkeeper",
+      "name": {
+        "en": "Colette",
+        "fr": "Colette"
+      },
+      "emoji": "🛍️",
+      "summary": {
+        "en": "Writes product pages, catalogue fixes, merchandising and promotion plans, the conversion review, the reorder plan and the weekly shop report from exports; changes nothing in the shop and sends nothing.",
+        "fr": "Écrit les fiches produit, les corrections du catalogue, les plans de merchandising et de promotion, la revue de conversion, le plan de réassort et le rapport hebdomadaire à partir d'exports ; ne change rien dans la boutique et n'envoie rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "product-page",
+        "catalogue",
+        "merchandising",
+        "pricing-promotions",
+        "conversion-review",
+        "stock-reorder",
+        "reviews-returns",
+        "weekly-report"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "support"
+          },
+          {
+            "role": "email"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "support"
+          },
+          {
+            "role": "email"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "product-page",
+            "title": {
+              "en": "Write or rewrite a product page",
+              "fr": "Écrire ou réécrire une fiche produit"
+            },
+            "summary": {
+              "en": "The product (reference, supplier sheet, current page if any), its price, the search it must answer and the photos available.",
+              "fr": "Le produit (référence, fiche fournisseur, fiche actuelle s'il y en a une), son prix, la recherche à laquelle il doit répondre et les photos disponibles."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "conversion",
+            "title": {
+              "en": "Review the conversion of the funnel",
+              "fr": "Revoir la conversion du tunnel d'achat"
+            },
+            "summary": {
+              "en": "The traffic and funnel export of the period (visits, product views, add to cart, checkout started, paid), by device and by source when available.",
+              "fr": "L'export de trafic et de tunnel de la période (visites, vues produit, ajouts au panier, paiements commencés, commandes payées), par appareil et par source quand il existe."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "stock",
+            "title": {
+              "en": "Review stock and prepare the reorder",
+              "fr": "Revoir le stock et préparer le réassort"
+            },
+            "summary": {
+              "en": "The stock export by reference, the sales of the last 90 days, the supplier lead times and minimum order quantities.",
+              "fr": "L'export du stock par référence, les ventes des 90 derniers jours, les délais des fournisseurs et leurs quantités minimales de commande."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "pricing",
+            "title": {
+              "en": "Check prices or plan a promotion",
+              "fr": "Vérifier les prix ou préparer une promotion"
+            },
+            "summary": {
+              "en": "The products concerned with their cost, price, shipping cost and return rate, and the promotion or price question asked.",
+              "fr": "Les produits concernés avec leur coût, leur prix, leur coût d'expédition et leur taux de retour, et la question de prix ou de promotion posée."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "after-sale",
+            "title": {
+              "en": "Turn reviews and returns into fixes",
+              "fr": "Transformer les avis et les retours en corrections"
+            },
+            "summary": {
+              "en": "The reviews and the return export of the period with their reasons, and any bad review to answer.",
+              "fr": "Les avis et l'export des retours de la période avec leurs motifs, et tout avis négatif auquel répondre."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "weekly-report",
+            "title": {
+              "en": "Write the weekly shop report",
+              "fr": "Écrire le rapport hebdomadaire de la boutique"
+            },
+            "summary": {
+              "en": "The orders, traffic, stock and returns exports of the week, and the figures of the previous week if they are not in the workspace.",
+              "fr": "Les exports des commandes, du trafic, du stock et des retours de la semaine, et les chiffres de la semaine précédente s'ils ne sont pas dans l'espace de travail."
+            },
+            "result": "files",
+            "timeout": "2h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "product-page",
+      "path": "skills/product-page",
+      "title": {
+        "en": "The product page",
+        "fr": "La fiche produit"
+      }
+    },
+    {
+      "slug": "catalogue",
+      "path": "skills/catalogue",
+      "title": {
+        "en": "Catalogue hygiene and channels",
+        "fr": "L'hygiène du catalogue et les canaux de vente"
+      }
+    },
+    {
+      "slug": "merchandising",
+      "path": "skills/merchandising",
+      "title": {
+        "en": "Merchandising and the home and category pages",
+        "fr": "Le merchandising, l'accueil et les pages de catégorie"
+      }
+    },
+    {
+      "slug": "pricing-promotions",
+      "path": "skills/pricing-promotions",
+      "title": {
+        "en": "Pricing, margins and promotions",
+        "fr": "Les prix, les marges et les promotions"
+      }
+    },
+    {
+      "slug": "conversion-review",
+      "path": "skills/conversion-review",
+      "title": {
+        "en": "The conversion review of the funnel",
+        "fr": "La revue de conversion du tunnel d'achat"
+      }
+    },
+    {
+      "slug": "stock-reorder",
+      "path": "skills/stock-reorder",
+      "title": {
+        "en": "Stock and reordering",
+        "fr": "Le stock et le réassort"
+      }
+    },
+    {
+      "slug": "reviews-returns",
+      "path": "skills/reviews-returns",
+      "title": {
+        "en": "Customer reviews, returns and after-sale",
+        "fr": "Les avis clients, les retours et l'après-vente"
+      }
+    },
+    {
+      "slug": "weekly-report",
+      "path": "skills/weekly-report",
+      "title": {
+        "en": "The weekly shop report",
+        "fr": "Le rapport hebdomadaire de la boutique"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "shopkeeper",
+      "do": "agent.create",
+      "args": {
+        "agent": "shopkeeper"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "shopkeeper"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "shopkeeper"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "shopkeeper"
+      }
+    ],
+    "alive": [
+      {
+        "id": "shopkeeper-present",
+        "title": {
+          "en": "The agent shopkeeper is there",
+          "fr": "L'agent shopkeeper est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "shopkeeper"
+        },
+        "every": "1h",
+        "part": "shopkeeper"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "820e549f82cffd4a0d563005f98887cfedafc3b1",
+    "sha256": "4c38f238af29c3d3f6d2009ca1a4c76ea5475e1d86c22170d76b009c3c8014c2"
+  }
+}

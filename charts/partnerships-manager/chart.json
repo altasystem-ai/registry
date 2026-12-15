@@ -1,0 +1,424 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "partnerships-manager",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Partnerships manager",
+    "fr": "Responsable des partenariats"
+  },
+  "summary": {
+    "en": "Partnerships and business development for a small company: the partnership strategy, a scored list of partners, the first messages, the referral or reseller programme, the terms for the lawyer, the partner kit, co-marketing plans and the quarterly review, all prepared as files.",
+    "fr": "Les partenariats et le développement commercial d'une petite entreprise : la stratégie de partenariats, une liste notée de partenaires, les premiers messages, le programme d'apport d'affaires ou de revente, les termes pour l'avocat, le kit du partenaire, les plans de co-marketing et la revue trimestrielle, le tout préparé sous forme de fichiers."
+  },
+  "why": {
+    "en": "A small company signs partners by chance and rarely knows which ones bring revenue; one agent chooses whom to approach and why, writes what to offer and to say, and keeps the score of each partner. It contacts nobody and signs nothing: any term that binds the company is the owner's decision.",
+    "fr": "Une petite entreprise signe des partenaires au hasard et sait rarement lesquels rapportent ; un agent choisit qui approcher et pourquoi, écrit quoi offrir et quoi dire, et tient le bilan de chaque partenaire. Il ne contacte personne et ne signe rien : tout terme qui engage l'entreprise est une décision du propriétaire."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "partnerships",
+    "business-development",
+    "resellers",
+    "referral",
+    "affiliates",
+    "co-marketing",
+    "partner-programme"
+  ],
+  "categories": [
+    "work",
+    "assistant"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "partnerships": "partnerships"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "positioning",
+      "goals",
+      "voice",
+      "material"
+    ],
+    "blocks": [
+      {
+        "id": "partner-limits",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Partnership limits",
+          "fr": "Limites des partenariats"
+        },
+        "hint": {
+          "en": "The share of revenue the company can give a partner at most, whether exclusivity is ever possible, the brands and markets it will not work with, who signs for the company, the lawyer to ask, and the partners already in place.",
+          "fr": "La part du chiffre d'affaires que l'entreprise peut céder au plus à un partenaire, si une exclusivité est envisageable, les marques et marchés exclus, qui signe pour l'entreprise, l'avocat à consulter, et les partenaires déjà en place."
+        },
+        "ask": {
+          "en": "What share of a sale can go to a partner at most, is exclusivity ever on the table, with whom will the company never work, and who signs a partnership?",
+          "fr": "Quelle part d'une vente peut revenir au plus à un partenaire, une exclusivité est-elle envisageable, avec qui l'entreprise ne travaillera jamais, et qui signe un partenariat ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "partner-strategy",
+        "fresh": "95d",
+        "title": {
+          "en": "Partnership strategy",
+          "fr": "Stratégie de partenariats"
+        }
+      },
+      {
+        "kind": "partner-list",
+        "fresh": "35d",
+        "title": {
+          "en": "Scored partner list",
+          "fr": "Liste notée des partenaires"
+        }
+      },
+      {
+        "kind": "partner-programme",
+        "title": {
+          "en": "Partner programme",
+          "fr": "Programme partenaires"
+        }
+      },
+      {
+        "kind": "partner-review",
+        "fresh": "95d",
+        "title": {
+          "en": "Quarterly partner review",
+          "fr": "Revue trimestrielle des partenaires"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "why": {
+        "en": "Partnerships call for judgement on fit, offers and terms, and for clear writing.",
+        "fr": "Les partenariats demandent du jugement sur l'adéquation, les offres et les termes, et une écriture claire."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "partnerships",
+      "name": {
+        "en": "Sami",
+        "fr": "Sami"
+      },
+      "emoji": "🤝",
+      "summary": {
+        "en": "Prepares the partnership strategy, the scored partner list, the messages, the programme, the terms for the lawyer, the partner kit, co-marketing plans and the reviews; contacts nobody, signs nothing.",
+        "fr": "Prépare la stratégie de partenariats, la liste notée des partenaires, les messages, le programme, les termes pour l'avocat, le kit du partenaire, les plans de co-marketing et les revues ; ne contacte personne, ne signe rien."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "partner-strategy",
+        "partner-list",
+        "partner-pitch",
+        "partner-programme",
+        "term-sheet",
+        "partner-kit",
+        "co-marketing",
+        "partner-review"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "sales"
+          },
+          {
+            "role": "legal"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "sales"
+          },
+          {
+            "role": "legal"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "strategy",
+            "title": {
+              "en": "Draft or revise the partnership strategy",
+              "fr": "Rédiger ou revoir la stratégie de partenariats"
+            },
+            "summary": {
+              "en": "The goal of the space it must serve, the partners already in place, and what the company can give a partner.",
+              "fr": "L'objectif de l'espace à servir, les partenaires déjà en place, et ce que l'entreprise peut donner à un partenaire."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "partner-list",
+            "title": {
+              "en": "Build and score a list of partners",
+              "fr": "Construire et noter une liste de partenaires"
+            },
+            "summary": {
+              "en": "The type of partner sought, the names already known, and the facts the lead gathered on each one.",
+              "fr": "Le type de partenaire recherché, les noms déjà connus, et les faits rassemblés par le responsable sur chacun."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "outreach",
+            "title": {
+              "en": "Prepare the first message to a partner",
+              "fr": "Préparer le premier message à un partenaire"
+            },
+            "summary": {
+              "en": "The partner, what is known of them, the first step to propose, and the proof the company can show.",
+              "fr": "Le partenaire, ce qui est connu de lui, la première étape à proposer, et la preuve que l'entreprise peut montrer."
+            },
+            "result": "files",
+            "timeout": "1h"
+          },
+          {
+            "name": "programme",
+            "title": {
+              "en": "Design or adjust the partner programme",
+              "fr": "Concevoir ou ajuster le programme partenaires"
+            },
+            "summary": {
+              "en": "The kind of programme (referral or reseller), the margins of the offer, and the limits set by the owner.",
+              "fr": "Le genre de programme (apport d'affaires ou revente), les marges de l'offre, et les limites fixées par le propriétaire."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "term-sheet",
+            "title": {
+              "en": "Write the terms of a partnership for the lawyer",
+              "fr": "Écrire les termes d'un partenariat pour l'avocat"
+            },
+            "summary": {
+              "en": "The partner, what was discussed with them, and the points the owner holds to.",
+              "fr": "Le partenaire, ce qui a été discuté avec lui, et les points auxquels le propriétaire tient."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "partner-review",
+            "title": {
+              "en": "Review the partners of the quarter",
+              "fr": "Faire la revue des partenaires du trimestre"
+            },
+            "summary": {
+              "en": "The period, the deals and revenue by partner from the sales records, and the notes of the last exchanges.",
+              "fr": "La période, les affaires et le chiffre d'affaires par partenaire tirés des relevés de ventes, et les notes des derniers échanges."
+            },
+            "result": "files",
+            "timeout": "2h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "partner-strategy",
+      "path": "skills/partner-strategy",
+      "title": {
+        "en": "The partnership strategy",
+        "fr": "La stratégie de partenariats"
+      }
+    },
+    {
+      "slug": "partner-list",
+      "path": "skills/partner-list",
+      "title": {
+        "en": "Building and scoring a partner list",
+        "fr": "Construire et noter une liste de partenaires"
+      }
+    },
+    {
+      "slug": "partner-pitch",
+      "path": "skills/partner-pitch",
+      "title": {
+        "en": "The partner pitch and first message",
+        "fr": "L'argumentaire et le premier message à un partenaire"
+      }
+    },
+    {
+      "slug": "partner-programme",
+      "path": "skills/partner-programme",
+      "title": {
+        "en": "The referral or reseller programme",
+        "fr": "Le programme d'apport d'affaires ou de revente"
+      }
+    },
+    {
+      "slug": "term-sheet",
+      "path": "skills/term-sheet",
+      "title": {
+        "en": "A partnership term sheet in plain words",
+        "fr": "Les termes d'un partenariat en mots simples"
+      }
+    },
+    {
+      "slug": "partner-kit",
+      "path": "skills/partner-kit",
+      "title": {
+        "en": "Partner onboarding and kit",
+        "fr": "L'accueil du partenaire et son kit"
+      }
+    },
+    {
+      "slug": "co-marketing",
+      "path": "skills/co-marketing",
+      "title": {
+        "en": "A co-marketing plan",
+        "fr": "Un plan de co-marketing"
+      }
+    },
+    {
+      "slug": "partner-review",
+      "path": "skills/partner-review",
+      "title": {
+        "en": "The partner review and its log",
+        "fr": "La revue des partenaires et leur registre"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "partnerships",
+      "do": "agent.create",
+      "args": {
+        "agent": "partnerships"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "partnerships"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "partnerships"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "partnerships"
+      }
+    ],
+    "alive": [
+      {
+        "id": "partnerships-present",
+        "title": {
+          "en": "The agent partnerships is there",
+          "fr": "L'agent partnerships est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "partnerships"
+        },
+        "every": "1h",
+        "part": "partnerships"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "820e549f82cffd4a0d563005f98887cfedafc3b1",
+    "sha256": "d7d4af07e5d212ca5d30a3124999881a176240374a8ddb7020d5c180ed68567e"
+  }
+}

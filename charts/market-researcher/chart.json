@@ -1,0 +1,432 @@
+{
+  "schema": "alta.chart/0.1",
+  "id": "market-researcher",
+  "version": "0.1.0",
+  "kind": "agent",
+  "title": {
+    "en": "Market researcher",
+    "fr": "Chargé d'études de marché"
+  },
+  "summary": {
+    "en": "Market and competitor research and strategy support for a small company: framing the question, market sizing, the competitor map, customer segments from evidence, pricing research, a SWOT that leads to choices and the monthly watch note, all built from the sources placed in its workspace, each figure with its source and date.",
+    "fr": "Études de marché, veille concurrentielle et appui à la stratégie pour une petite entreprise : cadrer la question, estimer la taille du marché, la carte des concurrents, les segments de clients fondés sur des preuves, l'étude de prix, une matrice SWOT qui mène à des choix et la note de veille mensuelle, construits à partir des sources déposées dans son espace de travail, chaque chiffre avec sa source et sa date."
+  },
+  "why": {
+    "en": "A small company decides on prices, markets and rivals from impressions; one agent turns reports, exports and interview notes into answers that separate fact, estimate and opinion, and says exactly which facts are still missing. It has no web access: it works from what the lead and the owner give it.",
+    "fr": "Une petite entreprise décide de ses prix, de ses marchés et de ses rivaux sur des impressions ; un agent transforme rapports, exports et notes d'entretien en réponses qui séparent fait, estimation et opinion, et dit précisément quels faits manquent encore. Il n'a pas accès au web : il travaille à partir de ce que le responsable et le propriétaire lui donnent."
+  },
+  "author": "altais",
+  "publisher": {
+    "id": "altais",
+    "name": "altais"
+  },
+  "license": "MIT",
+  "price": "free",
+  "origin": "community",
+  "privacy": "shareable",
+  "keywords": [
+    "market-research",
+    "competitor-analysis",
+    "market-sizing",
+    "pricing",
+    "strategy",
+    "personas",
+    "swot"
+  ],
+  "categories": [
+    "work",
+    "research"
+  ],
+  "locality": "local",
+  "support": {
+    "platforms": [
+      {
+        "os": "macos"
+      },
+      {
+        "os": "linux"
+      }
+    ]
+  },
+  "requires": {
+    "charts": [
+      {
+        "id": "alta-os",
+        "version": ">=0.9.0"
+      }
+    ]
+  },
+  "capabilities": [
+    "install"
+  ],
+  "space": {
+    "scope": "space",
+    "roles": {
+      "research": "researcher"
+    },
+    "requires": [
+      "lead"
+    ]
+  },
+  "knowledge": {
+    "reads": [
+      "offer",
+      "audience",
+      "positioning",
+      "goals",
+      "material"
+    ],
+    "blocks": [
+      {
+        "id": "research-scope",
+        "scope": "chart",
+        "max": 1200,
+        "title": {
+          "en": "Research scope",
+          "fr": "Périmètre des études"
+        },
+        "hint": {
+          "en": "The markets and countries in scope, the currency, the competitors to follow (named by the owner), the sources the company already has (customer interviews, sales exports, paid reports, industry association data), and the decisions coming in the next six months.",
+          "fr": "Les marchés et pays concernés, la devise, les concurrents à suivre (nommés par le propriétaire), les sources dont l'entreprise dispose déjà (entretiens clients, exports commerciaux, rapports achetés, données d'une fédération professionnelle), et les décisions à prendre dans les six prochains mois."
+        },
+        "ask": {
+          "en": "Which markets and countries matter, which competitors should be followed, which sources does the company already hold, and which decisions are coming soon?",
+          "fr": "Quels marchés et pays comptent, quels concurrents faut-il suivre, de quelles sources l'entreprise dispose-t-elle déjà, et quelles décisions approchent ?"
+        }
+      }
+    ],
+    "writes": [
+      {
+        "kind": "research-report",
+        "fresh": "90d",
+        "title": {
+          "en": "Research report",
+          "fr": "Rapport d'étude"
+        }
+      },
+      {
+        "kind": "competitor-map",
+        "fresh": "35d",
+        "title": {
+          "en": "Competitor map",
+          "fr": "Carte des concurrents"
+        }
+      },
+      {
+        "kind": "market-size",
+        "fresh": "180d",
+        "title": {
+          "en": "Market size, TAM, SAM and SOM",
+          "fr": "Taille du marché, TAM, SAM et SOM"
+        }
+      },
+      {
+        "kind": "customer-segments",
+        "fresh": "180d",
+        "title": {
+          "en": "Customer segments and personas",
+          "fr": "Segments de clients et personas"
+        }
+      },
+      {
+        "kind": "watch-note",
+        "fresh": "35d",
+        "title": {
+          "en": "Monthly market watch",
+          "fr": "Veille mensuelle du marché"
+        }
+      }
+    ]
+  },
+  "needs": {
+    "mind": {
+      "why": {
+        "en": "Research reads long sources, separates fact from estimate and builds sizing and pricing arguments: a capable general model.",
+        "fr": "L'étude lit de longues sources, sépare le fait de l'estimation et construit des raisonnements de taille de marché et de prix : un modèle général capable."
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "researcher",
+      "name": {
+        "en": "Elio",
+        "fr": "Elio"
+      },
+      "emoji": "🔭",
+      "summary": {
+        "en": "Frames research questions, sizes markets, maps competitors, builds segments and pricing research from evidence, and writes reports and the monthly watch note; works only from the sources placed in its workspace and names the facts it still needs.",
+        "fr": "Cadre les questions d'étude, estime les marchés, cartographie les concurrents, construit segments et études de prix à partir de preuves, et rédige les rapports et la note de veille mensuelle ; travaille seulement à partir des sources déposées dans son espace de travail et nomme les faits qui lui manquent."
+      },
+      "files": [
+        "SOUL.md",
+        "IDENTITY.md",
+        "AGENTS.md"
+      ],
+      "model": "need:mind",
+      "permissions": {
+        "tools": {
+          "allow": [
+            "fs.read",
+            "fs.write",
+            "fs.edit",
+            "knowledge.read",
+            "knowledge.search",
+            "knowledge.write",
+            "knowledge.propose",
+            "thread.open",
+            "thread.read"
+          ],
+          "deny": [
+            "shell.run",
+            "web.browse",
+            "web.fetch",
+            "web.search",
+            "secrets.use",
+            "agent.send",
+            "channel.send",
+            "media.make"
+          ]
+        }
+      },
+      "skills": [
+        "research-brief",
+        "source-log",
+        "market-sizing",
+        "competitor-map",
+        "customer-segments",
+        "pricing-research",
+        "strategy-choices",
+        "watch-note"
+      ],
+      "threads": {
+        "answer": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "product"
+          },
+          {
+            "role": "sales"
+          }
+        ],
+        "open": [
+          {
+            "role": "lead"
+          },
+          {
+            "role": "product"
+          },
+          {
+            "role": "sales"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "question",
+            "title": {
+              "en": "Answer a research question",
+              "fr": "Répondre à une question d'étude"
+            },
+            "summary": {
+              "en": "The decision the answer will serve, the deadline, what is already known, and the sources at hand.",
+              "fr": "La décision que la réponse servira, l'échéance, ce qui est déjà connu, et les sources disponibles."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "market-size",
+            "title": {
+              "en": "Size a market",
+              "fr": "Estimer la taille d'un marché"
+            },
+            "summary": {
+              "en": "The offer, the customers targeted, the country, and any figure already held (customer counts, prices, industry reports).",
+              "fr": "L'offre, les clients visés, le pays, et tout chiffre déjà disponible (nombre de clients, prix, rapports sectoriels)."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "competitors",
+            "title": {
+              "en": "Profile competitors and update the map",
+              "fr": "Décrire les concurrents et mettre à jour la carte"
+            },
+            "summary": {
+              "en": "The competitors to cover, the pages, brochures, price lists or reviews saved as text, and what customers said about them.",
+              "fr": "Les concurrents à couvrir, les pages, brochures, grilles tarifaires ou avis enregistrés en texte, et ce que les clients en ont dit."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "segments",
+            "title": {
+              "en": "Build customer segments from evidence",
+              "fr": "Construire des segments de clients à partir de preuves"
+            },
+            "summary": {
+              "en": "Interview notes, sales or support exports, survey results, and the question the segments must help answer.",
+              "fr": "Notes d'entretiens, exports commerciaux ou du support, résultats d'enquête, et la question à laquelle les segments doivent aider à répondre."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "pricing",
+            "title": {
+              "en": "Prepare pricing research",
+              "fr": "Préparer une étude de prix"
+            },
+            "summary": {
+              "en": "The offer and its current prices, competitor price lists, survey or interview answers about price, and the decision on the table.",
+              "fr": "L'offre et ses prix actuels, les grilles tarifaires des concurrents, les réponses d'enquête ou d'entretien sur le prix, et la décision en jeu."
+            },
+            "result": "files",
+            "timeout": "2h"
+          },
+          {
+            "name": "watch",
+            "title": {
+              "en": "Write the monthly watch note",
+              "fr": "Rédiger la note de veille mensuelle"
+            },
+            "summary": {
+              "en": "The month, and the material collected since the last note: saved pages, newsletters, announcements, sales feedback.",
+              "fr": "Le mois, et la matière réunie depuis la dernière note : pages enregistrées, lettres d'information, annonces, retours commerciaux."
+            },
+            "result": "files",
+            "timeout": "1h"
+          }
+        ],
+        "limits": {
+          "turns": 6,
+          "perDay": 10,
+          "timeout": "1h"
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slug": "research-brief",
+      "path": "skills/research-brief",
+      "title": {
+        "en": "From research question to report",
+        "fr": "De la question d'étude au rapport"
+      }
+    },
+    {
+      "slug": "source-log",
+      "path": "skills/source-log",
+      "title": {
+        "en": "The source log and the quality of a source",
+        "fr": "Le registre des sources et la qualité d'une source"
+      }
+    },
+    {
+      "slug": "market-sizing",
+      "path": "skills/market-sizing",
+      "title": {
+        "en": "Market sizing, top-down and bottom-up",
+        "fr": "Taille du marché, descendante et ascendante"
+      }
+    },
+    {
+      "slug": "competitor-map",
+      "path": "skills/competitor-map",
+      "title": {
+        "en": "Competitor profiles and the competitor map",
+        "fr": "Fiches concurrents et carte des concurrents"
+      }
+    },
+    {
+      "slug": "customer-segments",
+      "path": "skills/customer-segments",
+      "title": {
+        "en": "Customer segments and personas from evidence",
+        "fr": "Segments de clients et personas fondés sur des preuves"
+      }
+    },
+    {
+      "slug": "pricing-research",
+      "path": "skills/pricing-research",
+      "title": {
+        "en": "Pricing research",
+        "fr": "L'étude de prix"
+      }
+    },
+    {
+      "slug": "strategy-choices",
+      "path": "skills/strategy-choices",
+      "title": {
+        "en": "SWOT and five forces that lead to choices",
+        "fr": "SWOT et cinq forces qui mènent à des choix"
+      }
+    },
+    {
+      "slug": "watch-note",
+      "path": "skills/watch-note",
+      "title": {
+        "en": "The monthly watch note",
+        "fr": "La note de veille mensuelle"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "researcher",
+      "do": "agent.create",
+      "args": {
+        "agent": "researcher"
+      },
+      "requires": [
+        "need:mind"
+      ],
+      "undo": "archive",
+      "proof": [
+        {
+          "type": "agent",
+          "id": "researcher"
+        }
+      ]
+    }
+  ],
+  "proofs": {
+    "installed": [
+      {
+        "type": "agent",
+        "id": "researcher"
+      }
+    ],
+    "ready": [
+      {
+        "type": "agent",
+        "id": "researcher"
+      }
+    ],
+    "alive": [
+      {
+        "id": "researcher-present",
+        "title": {
+          "en": "The agent researcher is there",
+          "fr": "L'agent researcher est là"
+        },
+        "check": {
+          "type": "agent",
+          "id": "researcher"
+        },
+        "every": "1h",
+        "part": "researcher"
+      }
+    ]
+  },
+  "source": {
+    "git": "https://github.com/altasystem-ai/registry",
+    "commit": "820e549f82cffd4a0d563005f98887cfedafc3b1",
+    "sha256": "67b7722d3b187e3d093b9812533b62e13638006290524336016b90a4b5c46ead"
+  }
+}
