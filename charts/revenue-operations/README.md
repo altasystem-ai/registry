@@ -39,7 +39,8 @@ decides; quotas and pay are never set by it.
 - Writes the documents `crm-health`, `sales-process`, `revenue-forecast`, `revenue-analysis` and `routing-rules`.
 - Natural partners: the role `sales` (the account executive), which works deal by deal and receives the stage
   definitions; the role `prospector`, which agrees on the qualified lead definition and the routing rules; the role
-  `success`, whose churn reasons feed the win-loss analysis.
+  `success`, whose churn reasons feed the win-loss analysis. Through the lead: questions outside the sales funnel go
+  to the role `data`, and the discount policy belongs to the role `pricing`.
 
 ## En français
 
@@ -85,4 +86,5 @@ rémunérations ne sont jamais fixés par lui.
 - Partenaires naturels : le rôle `sales` (le chargé d'affaires), qui travaille affaire par affaire et reçoit la
   définition des étapes ; le rôle `prospector`, avec qui s'accordent la définition du prospect qualifié et les règles
   de routage ; le rôle `success`, dont les motifs de départ des clients nourrissent l'analyse des affaires gagnées et
-  perdues.
+  perdues. Par le responsable : les questions hors du tunnel de vente vont au rôle `data`, et la politique de remise
+  revient au rôle `pricing`.

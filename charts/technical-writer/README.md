@@ -11,7 +11,7 @@ lead's notes) and writes documentation files in its workspace, for a person or t
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `docs` (Lucie) | answers the space's lead, the CTO and the support role through threads (tasks `docs-plan`, `write-page`, `release-notes`, `docs-review`, `style-guide`, `docs-question`), keeps `products.md`, its pages, its releases and its style guide | the need `mind`, a capable general model | read, write and edit in its workspace, read and write the space's knowledge, read the space's projects; no channel, no shell, no browser, no web, no access to accounts |
+| `docs` (Lucie) | answers the space's lead, the CTO, the support role and the localization role through threads (tasks `docs-plan`, `write-page`, `release-notes`, `docs-review`, `style-guide`, `docs-question`), keeps `products.md`, its pages, its releases and its style guide | the need `mind`, a capable general model | read, write and edit in its workspace, read and write the space's knowledge, read the space's projects; no channel, no shell, no browser, no web, no access to accounts |
 
 ## Skills
 
@@ -28,8 +28,9 @@ lead's notes) and writes documentation files in its workspace, for a person or t
 
 ## In the space
 
-- Installed once per space, role `docs`; needs the space's lead (chart `team-lead`). Works next to the `cto` and the
-  `support` roles when they are present.
+- Installed once per space, role `docs`; needs the space's lead (chart `team-lead`). Works next to the `cto`, `support`
+  and `localization` roles when they are present: short help articles for tickets belong to `support`, the
+  translations to `localization`, the launch plan to `product`; the product documentation is kept here.
 - Reads the blocks `offer`, `audience`, `voice`, `material`, and its own block `docs-setup` (products, readers, where
   and how the documentation is published, languages, who checks a page).
 - Writes the documents `docs-plan`, `docs-style`, `release-notes` and `docs-report`.
@@ -51,7 +52,7 @@ ou par l'équipe du projet.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `docs` (Lucie) | répond au responsable de l'espace, au CTO et au rôle support par des fils (tâches `docs-plan`, `write-page`, `release-notes`, `docs-review`, `style-guide`, `docs-question`), tient `products.md`, ses pages, ses versions et son guide de style | le besoin `mind`, un modèle général capable | lire, écrire et modifier dans son espace de travail, lire et écrire les connaissances de l'espace, lire les projets de l'espace ; pas de canal, pas de terminal, pas de navigateur, pas de web, aucun accès à des comptes |
+| `docs` (Lucie) | répond au responsable de l'espace, au CTO, au rôle support et au rôle localisation par des fils (tâches `docs-plan`, `write-page`, `release-notes`, `docs-review`, `style-guide`, `docs-question`), tient `products.md`, ses pages, ses versions et son guide de style | le besoin `mind`, un modèle général capable | lire, écrire et modifier dans son espace de travail, lire et écrire les connaissances de l'espace, lire les projets de l'espace ; pas de canal, pas de terminal, pas de navigateur, pas de web, aucun accès à des comptes |
 
 ### Compétences
 
@@ -69,7 +70,9 @@ ou par l'équipe du projet.
 ### Dans l'espace
 
 - Installé une fois par espace, rôle `docs` ; a besoin du responsable de l'espace (chart `team-lead`). Travaille à
-  côté des rôles `cto` et `support` quand ils sont là.
+  côté des rôles `cto`, `support` et `localization` quand ils sont là : les articles d'aide courts des tickets
+  reviennent à `support`, les traductions à `localization`, le plan de lancement à `product` ; la documentation du
+  produit est tenue ici.
 - Lit les blocs `offer`, `audience`, `voice`, `material`, et son propre bloc `docs-setup` (produits, lecteurs, lieu
   et format de publication, langues, personne qui relit une page).
 - Écrit les documents `docs-plan`, `docs-style`, `release-notes` et `docs-report`.

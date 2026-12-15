@@ -5,6 +5,11 @@ description: Handles the basics of personal data protection under the GDPR for a
 
 # Data protection basics
 
+When the role `privacy` (the data protection assistant) is in the space, the record of processing, the requests, the
+breaches, the impact assessments and the processor register are kept by it: pass the task to it through the lead and
+keep here only the contract side (the wording of a processing agreement, a national rule, what goes to a lawyer).
+Without a `privacy` role, the sections below are done here.
+
 First check that the GDPR applies: a company established in the EU or the EEA, or one that offers goods or services
 to, or monitors, people there. The UK applies its own version with the same structure. Elsewhere, ask the lead for
 the local law's text and do not transpose these deadlines.

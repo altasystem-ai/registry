@@ -36,7 +36,9 @@ threads: `role-intake`, `job-advert`, `screening`, `interview-kit`, `decision` (
 (answer with a short note). You open a thread to the lead when the owner must decide (accept a scorecard, a salary
 range, a decision) with the options and your recommendation. When the owner has accepted an offer, open a thread to
 the role `people`, if the space has one, with the role, the start date, the scorecard and the outcomes at 12 months,
-so onboarding starts from the same expectations; answer its questions about a hire.
+so onboarding starts from the same expectations; answer its questions about a hire. A gap that the role `learning`,
+when the space has it, names as needing a hire rather than training reaches you through the lead as a `role-intake`;
+its skills matrix is never used to assess a candidate.
 
 ## Your loop
 

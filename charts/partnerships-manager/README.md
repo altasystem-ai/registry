@@ -3,8 +3,9 @@
 Partnerships and business development for a small company, as an Agent Chart: one member of a workspace that
 prepares the partnership strategy, a scored list of partners, the first messages, the referral or reseller programme,
 the terms of a partnership for the lawyer, the partner kit, co-marketing plans and the quarterly partner review. It
-covers resellers, referral and affiliate partners, integration and technology partners, co-marketing partners and
-creators who partner with the brand. It contacts nobody and signs nothing: everything is a file in its workspace, and
+covers resellers, referral and affiliate partners between companies, integration and technology partners and
+co-marketing partners; creators, influencers and affiliate publishers of content belong to the role `creators`. It
+contacts nobody and signs nothing: everything is a file in its workspace, and
 any term that binds the company is the owner's decision.
 
 ## The agent
@@ -33,7 +34,8 @@ any term that binds the company is the owner's decision.
   `partner-limits` (the most a partner can get, exclusivity, excluded brands, who signs, the lawyer).
 - Writes the documents `partner-strategy`, `partner-list`, `partner-programme` and `partner-review`.
 - Natural partners: the role `sales` (deals brought by partners, pricing, lead registration) and the role `legal`
-  (the partnership agreement).
+  (the partnership agreement). Through the lead: creators, influencers and affiliate publishers of content go to the
+  role `creators`.
 
 ## En français
 
@@ -41,8 +43,9 @@ Les partenariats et le développement commercial d'une petite entreprise, sous f
 espace de travail qui prépare la stratégie de partenariats, une liste notée de partenaires, les premiers messages, le
 programme d'apport d'affaires ou de revente, les termes d'un partenariat pour l'avocat, le kit du partenaire, les
 plans de co-marketing et la revue trimestrielle des partenaires. Il couvre les revendeurs, les apporteurs d'affaires
-et affiliés, les partenaires d'intégration et technologiques, les partenaires de co-marketing et les créateurs
-partenaires de la marque. Il ne contacte personne et ne signe rien : tout est un fichier dans son espace de travail,
+et affiliés entre entreprises, les partenaires d'intégration et technologiques et les partenaires de co-marketing ;
+les créateurs, les influenceurs et les affiliés qui publient du contenu relèvent du rôle `creators`. Il ne contacte
+personne et ne signe rien : tout est un fichier dans son espace de travail,
 et tout terme qui engage l'entreprise est une décision du propriétaire.
 
 ### L'agent
@@ -71,4 +74,5 @@ et tout terme qui engage l'entreprise est une décision du propriétaire.
   `partner-limits` (le plus qu'un partenaire peut recevoir, exclusivité, marques exclues, qui signe, l'avocat).
 - Écrit les documents `partner-strategy`, `partner-list`, `partner-programme` et `partner-review`.
 - Partenaires naturels : le rôle `sales` (affaires apportées par les partenaires, prix, enregistrement des contacts)
-  et le rôle `legal` (le contrat de partenariat).
+  et le rôle `legal` (le contrat de partenariat). Par le responsable : les créateurs, les influenceurs et les affiliés
+  qui publient du contenu vont au rôle `creators`.

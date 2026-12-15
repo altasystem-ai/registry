@@ -66,4 +66,6 @@ Verdict: go | go with conditions | no. Tier: 1 | 2 | 3. Re-check: YYYY-MM-DD.
 ## Where it goes
 
 `suppliers/<supplier>.md` in the workspace; the supplier joins the asset register (skill `access-review`) and, when
-tier 1, the risk register. Contract questions go to the role `legal` through a thread, when the space has it.
+tier 1, the risk register. When the supplier processes personal data, the review goes to the role `privacy`, when
+the space has it, for its processor review (processing agreement, sub-processors, transfers). Other contract
+questions go to the role `legal` through the lead.

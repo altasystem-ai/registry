@@ -41,7 +41,8 @@ the workspace's lead takes to the owner, who decides and acts.
   `pricing-review`.
 - Natural partners: the roles `finance` (costs, unit economics, cash), `sales` (lost-deal reasons, discount requests)
   and `product` (features, usage). The market studies of the role `research`, when the space has it, are reused, not
-  redone.
+  redone. In an online shop, product margins, promotions and the free shipping threshold belong to the role
+  `ecommerce`.
 
 ## En français
 
@@ -87,4 +88,5 @@ projets que le responsable de l'espace de travail porte au propriétaire, qui d�
   `pricing-review`.
 - Partenaires naturels : les rôles `finance` (coûts, économie unitaire, trésorerie), `sales` (motifs des affaires
   perdues, demandes de remise) et `product` (fonctionnalités, usage). Les études de marché du rôle `research`, quand
-  l'espace l'a, sont reprises, pas refaites.
+  l'espace l'a, sont reprises, pas refaites. Dans une boutique en ligne, les marges par produit, les promotions et le
+  seuil de livraison gratuite reviennent au rôle `ecommerce`.

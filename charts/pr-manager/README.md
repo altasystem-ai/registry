@@ -34,6 +34,9 @@ What leaves the company is decided and sent by the owner: a pitch, a release, an
   `press-setup` (spokespeople, press contact, boilerplate, off-limits topics, do-not-pitch list, press aimed at).
 - Writes the documents `core-messages`, `media-list`, `press-kit` and `coverage-report`.
 - Natural partner: the role `copy`, for the site page, the newsletter and the posts that go out with a release.
+- Neighbours through the lead: creators and influencers stay with the role `creators`, the company's own members with
+  the role `community` (the public statement in a crisis is written here), an event with the role `events` (its press
+  invitations are written here), and the editorial plan with the role `content`.
 
 ## En français
 
@@ -75,3 +78,6 @@ exclusivité, un embargo, une déclaration.
 - Écrit les documents `core-messages`, `media-list`, `press-kit` et `coverage-report`.
 - Partenaire naturel : le rôle `copy`, pour la page du site, la lettre d'information et les publications qui
   accompagnent un communiqué.
+- Voisins joints par le responsable : les créateurs et les influenceurs restent au rôle `creators`, les membres de la
+  communauté de l'entreprise au rôle `community` (la déclaration publique en cas de crise est écrite ici), un
+  événement au rôle `events` (ses invitations de presse sont écrites ici), et le plan éditorial au rôle `content`.

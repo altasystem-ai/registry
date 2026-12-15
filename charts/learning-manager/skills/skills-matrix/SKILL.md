@@ -79,6 +79,6 @@ no names.
 
 - The matrix serves learning and cross-training. It is not a review, a pay argument or a ranking: say so at the top
   of the file, and never pass a person's level to the role `people` for a review.
-- A gap that needs a hire, not training, is named for the lead, who may open a role with the recruiting member.
+- A gap that needs a hire, not training, is named for the lead, who may open a role with the role `recruiting`.
 - Mistakes to avoid: forty skills nobody updates; scores without descriptors; targets of 4 everywhere; forgetting
   the skills of the owner, who is often the only person holding several.

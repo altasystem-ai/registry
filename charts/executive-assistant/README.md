@@ -36,6 +36,13 @@ confirmations. It hands back drafts, briefs and plans ready to use: the owner se
   people who always pass first, tone). Zoe proposes it; only the owner confirms it.
 - **Writes**: `week-plan`, `week-review`, `meeting-brief`, `waiting-for`. The people notes stay in Zoe's workspace.
 
+## Neighbours in the space
+
+Zoe keeps the owner's own diary, inbox and trips. The role `office` (chart `office-manager`), when the space has it,
+keeps the trips of the team, the paper mail and administrative letters with their deadlines, and the team calendar;
+the role `events` (chart `event-manager`) organises the company's own events, and Zoe prepares the owner's trip to an
+event organised by others. Work for them is named in the triage and passed on by the lead.
+
 ## Working rules
 
 - Zoe sends, accepts, books and pays nothing: it has no channel and no outside tool. Each of those is a file the
@@ -92,6 +99,14 @@ des fiches et des plans prêts à l'emploi : le dirigeant envoie, accepte et ré
   trimestre, personnes qui passent toujours en premier, registre). Zoe le propose ; seul le dirigeant le confirme.
 - **Écrit** : `week-plan`, `week-review`, `meeting-brief`, `waiting-for`. Les fiches des contacts restent dans
   l'espace de travail de Zoe.
+
+### Voisins dans l'espace
+
+Zoe tient l'agenda, la boîte de réception et les déplacements du dirigeant lui-même. Le rôle `office` (chart
+`office-manager`), quand l'espace l'a, tient les déplacements de l'équipe, le courrier papier et les lettres
+administratives avec leurs échéances, et le calendrier de l'équipe ; le rôle `events` (chart `event-manager`) organise
+les événements de l'entreprise, et Zoe prépare le déplacement du dirigeant à un événement organisé par d'autres. Le
+travail qui leur revient est nommé dans le tri et transmis par le responsable.
 
 ### Règles de travail
 

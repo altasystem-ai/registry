@@ -7,7 +7,7 @@ description: Writes the onboarding plan of a new hire, from before day one to da
 
 ## When
 
-As soon as an offer is signed, ideally two weeks before the start date. The lead or the recruiting member hands it
+As soon as an offer is signed, ideally two weeks before the start date. The lead or the role `recruiting` hands it
 over with task `onboarding`.
 
 ## Ask for
@@ -19,9 +19,13 @@ over with task `onboarding`.
 
 ## Steps
 
-1. Read `people-setup`, the handbook pages and the `onboarding-path` of the role if one exists.
+1. Read `people-setup`, the handbook pages and the `onboarding-path` of the role if one exists. When the space has
+   the role `learning`, ask it for the learning path of the role and place it in weeks one to twelve as it is; when
+   it has the role `safety`, ask it for the safety induction of the role, due on day one.
 2. Draft the pre-boarding list: equipment ordered, accounts created, welcome message drafted for the owner to send,
-   first-week calendar, paperwork the country requires (named, not filled: the payroll provider does it).
+   first-week calendar, paperwork the country requires (named, not filled: the role `payroll` or the payroll provider
+   does it). The accesses follow the checklist of the role `it` and the desk and equipment the role `office`
+   prepares, when the space has them: give them the start date and the role through the lead.
 3. Write day one hour by hour: welcome, equipment and accesses working before noon, lunch with the buddy, the handbook
    tour, a first small task that can be finished that day.
 4. Write week one: meet each person they will work with (30 minutes each), read the three documents that matter most,

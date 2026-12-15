@@ -1,6 +1,6 @@
 ---
 name: goals-rhythm
-description: Sets the objectives and key results of a period (3 to 5 measurable key results each), the scorecard of 5 to 15 weekly numbers with an owner and a target, and the operating rhythm (weekly review, monthly review, quarterly reset). Use for "set our goals", "OKR", "KPI", "scorecard", "what should we track", "weekly meeting agenda", "monthly review". Not for the plan of one project (skill project-plan) nor for the weekly note itself (skill weekly-ops-note).
+description: Sets the objectives and key results of a period (3 to 5 measurable key results each), the scorecard of 5 to 15 weekly numbers with an owner and a target, and the operating rhythm (weekly review, monthly review, quarterly reset). Use for "set our goals", "OKR", "KPI", "scorecard", "what should we track", "weekly meeting agenda", "monthly review". Not for the plan of one project (skill project-plan) nor for the weekly note itself (skill weekly-ops-note). When the space has the role `strategy`, the objectives come from it once agreed: this skill turns them into the scorecard and the rhythm.
 ---
 
 # Goals, scorecard and operating rhythm
@@ -12,6 +12,11 @@ description: Sets the objectives and key results of a period (3 to 5 measurable 
 3. The meetings that exist today and who attends.
 
 ## Objectives and key results
+
+When the space has the role `strategy`, it prepares the objectives and key results with the owner and hands over the
+agreed ones: copy them into `goals.md` as they are, without rewriting them, and keep their weekly follow-up here. Give
+it the scorecard and the weekly notes for its quarterly review. Without it, draft them by the rules below.
+
 
 - 1 to 3 objectives per quarter for a small company. An objective is a qualitative direction ("Customers get their
   order without chasing us").

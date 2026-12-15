@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "tender-manager",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Bid and tender manager",
@@ -14,6 +14,10 @@
   "why": {
     "en": "A small company loses tenders on a missing form, a requirement left unanswered or a total that does not match, more often than on the offer itself; one agent reads the whole file, tracks every requirement and date, and builds the answer around what the buyer scores. It sets no price, signs nothing and submits nothing.",
     "fr": "Une petite entreprise perd des appels d'offres sur une pièce manquante, une exigence restée sans réponse ou un total qui ne concorde pas, plus souvent que sur l'offre elle-même ; un agent lit tout le dossier, suit chaque exigence et chaque date, et construit la réponse autour de ce que l'acheteur note. Il ne fixe aucun prix, ne signe rien et ne dépose rien."
+  },
+  "changes": {
+    "en": "States the boundary with the role grants (calls for projects that give a grant) and the help of the role presales on technical requirements.",
+    "fr": "Dit la limite avec le rôle grants (appels à projets qui donnent une subvention) et l'aide du rôle presales sur les exigences techniques."
   },
   "author": "altais",
   "publisher": {

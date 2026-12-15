@@ -1,6 +1,6 @@
 ---
 name: business-plan
-description: Writes the narrative of a business plan for a named reader (bank, partner, public body, the team, the owner alone), section by section, with a numbered list of assumptions that links every claim of the text to the financial tables prepared by the finance member, and checks that story and figures say the same thing. Use for "business plan", "plan for the bank", "three-year plan", "plan for a loan", "write up our plan", "update the business plan". Not for the financial tables themselves (role finance) nor for the investor deck (role fundraising).
+description: Writes the narrative of a business plan for a named reader (bank, partner, public body, the team, the owner alone), section by section, with a numbered list of assumptions that links every claim of the text to the financial tables prepared by the role `finance`, and checks that story and figures say the same thing. Use for "business plan", "plan for the bank", "three-year plan", "plan for a loan", "write up our plan", "update the business plan". Not for the financial tables themselves (role finance) nor for the investor deck (role fundraising).
 ---
 
 # The business plan narrative and its assumptions

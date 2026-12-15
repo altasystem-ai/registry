@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "event-manager",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Event manager",
@@ -23,6 +23,10 @@
   "license": "MIT",
   "price": "free",
   "origin": "community",
+  "changes": {
+    "en": "The boundary with the role office is written on both sides and the role office may open a thread; the role email is described as preparing the invitations, not sending them.",
+    "fr": "La limite avec le rôle office est écrite des deux côtés et le rôle office peut ouvrir un fil ; le rôle email est décrit comme préparant les invitations, pas comme les envoyant."
+  },
   "privacy": "shareable",
   "keywords": [
     "events",
@@ -202,6 +206,9 @@
           },
           {
             "role": "sales"
+          },
+          {
+            "role": "office"
           }
         ],
         "open": [

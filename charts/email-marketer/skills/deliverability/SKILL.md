@@ -27,13 +27,16 @@ Consent and the way out:
 
 - [ ] Every contact has a consent record: date, source, wording. No bought, rented or scraped list, ever.
 - [ ] One-click unsubscribe in the message header and a visible link in every marketing e-mail; honoured at once
-      (large providers expect within 2 days; CAN-SPAM allows at most 10 business days).
-- [ ] Sender identity and, where required (CAN-SPAM), a postal address in the footer.
-- [ ] Europe (GDPR and ePrivacy): opt-in consent, no pre-ticked box; existing customers may be e-mailed about similar
-      products where the country allows it, with an opt-out each time. Canada (CASL): express or implied consent with
-      time limits. United States (CAN-SPAM): opt-out model, no misleading subject or header.
+      (the delay the large mailbox providers and the law of each country allow: to confirm from the source placed in
+      the workspace).
+- [ ] Sender identity and, where the law of the country asks for one, a postal address in the footer.
+- [ ] The consent rule of each country of the list: to confirm from the source placed in the workspace before it is
+      applied. As a reminder of what to check: in Europe (GDPR and ePrivacy), opt-in consent with no pre-ticked box
+      and the conditions under which existing customers may be e-mailed; in Canada (CASL), the kinds of consent and
+      their time limits; in the United States (CAN-SPAM), the opt-out model and honest subjects and headers.
 
-Thresholds:
+Thresholds, as working marks: the limits the large mailbox providers publish change, and the current ones are to
+confirm from the source placed in the workspace.
 
 | Measure | Healthy | Act now |
 |---|---|---|

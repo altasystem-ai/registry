@@ -39,7 +39,8 @@ not its work.
 - Writes the documents `community-strategy`, `community-rules`, `community-calendar`, `community-health` and
   `community-feedback`.
 - Natural partners: the role `support`, which answers each customer's case; the role `product`, which receives the
-  feedback digest. Customer accounts belong to the role `success`, the press to the role `press`.
+  feedback digest. Customer accounts belong to the role `success`, the press to the role `press`, a member paid to
+  create content to the role `creators`.
 
 ## En français
 
@@ -84,4 +85,5 @@ et applique. La publication sur les réseaux sociaux de l'entreprise ne fait pas
 - Écrit les documents `community-strategy`, `community-rules`, `community-calendar`, `community-health` et
   `community-feedback`.
 - Partenaires naturels : le rôle `support`, qui répond à chaque demande client ; le rôle `product`, qui reçoit la
-  synthèse des retours. Les comptes clients relèvent du rôle `success`, la presse du rôle `press`.
+  synthèse des retours. Les comptes clients relèvent du rôle `success`, la presse du rôle `press`, un membre payé pour
+  créer du contenu du rôle `creators`.

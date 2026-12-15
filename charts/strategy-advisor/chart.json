@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "strategy-advisor",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Strategy advisor",
@@ -23,6 +23,10 @@
   "license": "MIT",
   "price": "free",
   "origin": "community",
+  "changes": {
+    "en": "The members that hold finance, market research and the weekly scorecard are named by their role keys (finance, research, operations).",
+    "fr": "Les membres qui tiennent les finances, les études de marché et le tableau de bord hebdomadaire sont nommés par leur clé de rôle (finance, research, operations)."
+  },
   "privacy": "shareable",
   "keywords": [
     "strategy",
@@ -289,8 +293,8 @@
               "fr": "Rédiger ou mettre à jour le récit du plan d'affaires"
             },
             "summary": {
-              "en": "The reader (bank, partner, the team, the owner alone), the horizon, the existing plan or notes, and the financial tables from the finance member if any.",
-              "fr": "Le lecteur (banque, partenaire, l'équipe, le propriétaire seul), l'horizon, le plan ou les notes existants, et les tableaux financiers du membre finance s'il y en a."
+              "en": "The reader (bank, partner, the team, the owner alone), the horizon, the existing plan or notes, and the financial tables from the role finance if any.",
+              "fr": "Le lecteur (banque, partenaire, l'équipe, le propriétaire seul), l'horizon, le plan ou les notes existants, et les tableaux financiers du rôle finance s'il y en a."
             },
             "result": "files",
             "timeout": "3h"
@@ -316,7 +320,7 @@
             },
             "summary": {
               "en": "The meeting date and members, the period covered, the figures from finance, the topics and the decisions or advice sought.",
-              "fr": "La date et les membres de la réunion, la période couverte, les chiffres du membre finance, les sujets et les décisions ou avis recherchés."
+              "fr": "La date et les membres de la réunion, la période couverte, les chiffres du rôle finance, les sujets et les décisions ou avis recherchés."
             },
             "result": "files",
             "timeout": "2h"

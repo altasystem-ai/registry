@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "office-manager",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Office manager",
@@ -23,6 +23,10 @@
   "license": "MIT",
   "price": "free",
   "origin": "community",
+  "changes": {
+    "en": "The roles bookkeeping, it and safety are named where the work goes to them (supplier invoices, accounts and devices, premises checks), in place of a person in charge.",
+    "fr": "Les rôles bookkeeping, it et safety sont nommés là où le travail leur revient (factures fournisseurs, comptes et appareils, vérifications des locaux), à la place d'une personne chargée."
+  },
   "privacy": "shareable",
   "keywords": [
     "office-management",

@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "fundraising-manager",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Fundraising manager",
@@ -23,6 +23,10 @@
   "license": "MIT",
   "price": "free",
   "origin": "community",
+  "changes": {
+    "en": "The handover with the grants and public funding manager (role grants) is stated on both sides: detailed grant work goes to that role, the mix of money and the bank loan file stay here; threads with the role grants; market ranges and aid caps are no longer stated from memory.",
+    "fr": "Le partage du travail avec le responsable des subventions et financements publics (rôle grants) est dit des deux côtés : le travail détaillé sur les subventions va à ce rôle, la combinaison des financements et le dossier de prêt bancaire restent ici ; fils avec le rôle grants ; les fourchettes de marché et les plafonds d'aide ne sont plus donnés de mémoire."
+  },
   "privacy": "shareable",
   "keywords": [
     "fundraising",
@@ -210,6 +214,9 @@
           },
           {
             "role": "legal"
+          },
+          {
+            "role": "grants"
           }
         ],
         "open": [
@@ -221,6 +228,9 @@
           },
           {
             "role": "legal"
+          },
+          {
+            "role": "grants"
           }
         ],
         "tasks": [

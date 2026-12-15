@@ -1,6 +1,6 @@
 ---
 name: disaster-recovery
-description: Writes the backup and disaster recovery plan of the space (recovery time and recovery point objectives per system, the 3-2-1 backup rule, the dependency map, the restore test calendar, the scenarios to rehearse). Use for "backups", "disaster recovery", "DR plan", "RTO", "RPO", "what if the database is lost", "restore test", "the provider goes down". Not for one incident in progress (skill incident).
+description: Writes the backup and disaster recovery plan of the space (recovery time and recovery point objectives per system, the 3-2-1 backup rule, the dependency map, the restore test calendar, the scenarios to rehearse). Use for "backups", "disaster recovery", "DR plan", "RTO", "RPO", "what if the database is lost", "restore test", "the provider goes down". Not for one incident in progress (skill incident), nor for the backups of the company's own office data and laptops (role it).
 ---
 
 # Backup and disaster recovery plan
@@ -57,7 +57,8 @@ and what the business can bear: how long without the shop, how many hours of ord
 - Backups in the same account as production do not survive the loss of that account.
 - Snapshots of a running database without consistency are not backups until a restore proves them.
 - Nobody writes "restore tested" without a date, a duration and a check of the data.
-- Backups hold personal data: their retention follows the same rules as the live data; ask the lead who decides.
+- Backups hold personal data: their retention follows the same rules as the live data; ask the role `privacy`, when
+  the space has it, or the lead who decides.
 
 ## Where it goes
 

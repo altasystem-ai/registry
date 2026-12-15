@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "revenue-operations",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Revenue operations",
@@ -14,6 +14,10 @@
   "why": {
     "en": "A small sales team loses deals and trust in its numbers long before it can hire someone to run its process and its data; one agent keeps the CRM clean, the stages defined, the forecast honest and the rules written, from the exports it is given. It has no access to the CRM, changes no record and sends nothing.",
     "fr": "Une petite équipe commerciale perd des affaires et la confiance dans ses chiffres bien avant de pouvoir recruter quelqu'un pour tenir son processus et ses données ; un agent garde le CRM propre, les étapes définies, la prévision honnête et les règles écrites, à partir des exports qui lui sont fournis. Il n'a pas accès au CRM, ne modifie aucune fiche et n'envoie rien."
+  },
+  "changes": {
+    "en": "Names the role data for questions outside the sales funnel and states that the discount policy belongs to the role pricing.",
+    "fr": "Nomme le rôle data pour les questions hors du tunnel de vente et dit que la politique de remise revient au rôle pricing."
   },
   "author": "altais",
   "publisher": {

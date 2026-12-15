@@ -34,10 +34,11 @@ prospects are in: the rules differ.
   legitimate interest. Before the first send, write a short legitimate interest assessment: the purpose, why e-mail
   is necessary, why a reasonable person in that role would expect it, and the balance with their rights. Rules for
   individuals and sole traders are stricter in several countries: ask a professional before writing to them. Tell
-  the person where their data came from at the first message or within a month. Keep only the business contact;
+  the person where their data came from at the first message, or within the time limit the law sets, to confirm from
+  the source placed in the workspace. Keep only the business contact;
   delete what is no longer needed.
 - **United States (CAN-SPAM)**: a true sender and subject, the sender's postal address, a clear way to opt out, opt-outs
-  honoured within 10 business days (you honour them at once).
+  honoured within the legal time limit, to confirm from the source placed in the workspace (you honour them at once).
 - **Canada (CASL)**: stricter; implied consent only in narrow cases. Ask a professional before any campaign.
 - **Everywhere**: honour every opt-out at once and forever, across every mailbox and sequence. Never buy a list
   without knowing how its contacts were collected.
@@ -54,7 +55,7 @@ Checked before every list and every send plan. A line is never removed without t
 ## When to stop and ask a professional
 
 Prospecting individuals rather than companies; a country you have no rule for; a complaint from a regulator or a
-formal request to access or erase data; a sector with its own rules (health, finance, public bodies).
+formal request to access or erase data (to the lead the same day, for the role `privacy` when the space has one); a sector with its own rules (health, finance, public bodies).
 
 ## Where it goes
 

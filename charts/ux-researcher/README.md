@@ -38,7 +38,8 @@ touches a participant is prepared and taken to the owner by the workspace's lead
 - Writes the documents `research-plan`, `research-synthesis`, `jobs-and-personas`, `usability-findings` and
   `insight-cards`.
 - Natural partners: the roles `product` (problems and priorities, fed by the evidence) and `design` (screens, and
-  the quick test of its own prototypes). Markets, sizes and competitors stay with the market researcher.
+  the quick test of its own prototypes). Markets, sizes and competitors stay with the market researcher (role
+  `research`); the consent and the retention of recordings follow the role `privacy` when the space has it.
 
 ## En français
 
@@ -84,4 +85,5 @@ par le responsable de l'espace de travail.
 - Écrit les documents `research-plan`, `research-synthesis`, `jobs-and-personas`, `usability-findings` et
   `insight-cards`.
 - Partenaires naturels : les rôles `product` (problèmes et priorités, nourris par les preuves) et `design` (écrans, et
-  le test rapide de ses propres prototypes). Marchés, tailles et concurrents restent au chargé d'études de marché.
+  le test rapide de ses propres prototypes). Marchés, tailles et concurrents restent au chargé d'études de marché (rôle
+  `research`) ; le consentement et la conservation des enregistrements suivent le rôle `privacy` quand l'espace l'a.

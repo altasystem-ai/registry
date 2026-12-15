@@ -14,7 +14,7 @@ fetched or asked outside is prepared and taken to the owner by the workspace's l
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `researcher` (Elio) | answers the space's lead through threads (tasks `question`, `market-size`, `competitors`, `segments`, `pricing`, `watch`), keeps its files in its workspace, writes research documents for the space | the need `mind` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `product` and `sales`; no channel, no shell, no browser, no web, no secrets |
+| `researcher` (Elio) | answers the space's lead through threads (tasks `question`, `market-size`, `competitors`, `segments`, `pricing`, `watch`), keeps its files in its workspace, writes research documents for the space | the need `mind` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `product`, `sales` and `strategy`; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -35,7 +35,9 @@ fetched or asked outside is prepared and taken to the owner by the workspace's l
 - Reads the blocks `offer`, `audience`, `positioning`, `goals` and `material`, and its own block `research-scope`
   (markets, countries, currency, competitors to follow, sources held, coming decisions).
 - Writes the documents `research-report`, `competitor-map`, `market-size`, `customer-segments` and `watch-note`.
-- Natural partners: the roles `product` (segments, features, pricing) and `sales` (lost-deal reasons, battle cards).
+- Natural partners: the roles `product` (segments, features, pricing), `sales` (lost-deal reasons, battle cards) and
+  `strategy` (the facts of a market decision, the SWOT and the five forces). The company's prices belong to the role
+  `pricing`, which reuses these studies; the study of users belongs to the role `ux-research`.
 
 ## En français
 
@@ -55,7 +57,7 @@ de travail.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `researcher` (Elio) | répond au responsable de l'espace par des fils (tâches `question`, `market-size`, `competitors`, `segments`, `pricing`, `watch`), tient ses fichiers dans son espace de travail, écrit des documents d'étude pour l'espace | le besoin `mind` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `product` et `sales` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
+| `researcher` (Elio) | répond au responsable de l'espace par des fils (tâches `question`, `market-size`, `competitors`, `segments`, `pricing`, `watch`), tient ses fichiers dans son espace de travail, écrit des documents d'étude pour l'espace | le besoin `mind` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `product`, `sales` et `strategy` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
 
 ### Compétences
 
@@ -76,5 +78,7 @@ de travail.
 - Lit les blocs `offer`, `audience`, `positioning`, `goals` et `material`, et son propre bloc `research-scope`
   (marchés, pays, devise, concurrents à suivre, sources disponibles, décisions à venir).
 - Écrit les documents `research-report`, `competitor-map`, `market-size`, `customer-segments` et `watch-note`.
-- Partenaires naturels : les rôles `product` (segments, fonctionnalités, prix) et `sales` (motifs des affaires
-  perdues, fiches argumentaires).
+- Partenaires naturels : les rôles `product` (segments, fonctionnalités, prix), `sales` (motifs des affaires perdues,
+  fiches argumentaires) et `strategy` (les faits d'une décision de marché, la matrice SWOT et les cinq forces). Les prix
+  de l'entreprise reviennent au rôle `pricing`, qui reprend ces études ; l'étude des utilisateurs revient au rôle
+  `ux-research`.

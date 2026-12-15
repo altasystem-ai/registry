@@ -8,7 +8,8 @@ description: Handles a sensitive situation (a conflict between colleagues, a com
 ## When
 
 Task `sensitive-case`, or any request where a person may be harmed, accused or at risk of losing their job. You
-write; you do not investigate, judge or decide.
+write; you do not investigate, judge or decide. The role `safety`, when the space has it, hands over through the lead
+any case about one named person it meets in its work; a risk to everyone's safety stays its own.
 
 ## Steps
 

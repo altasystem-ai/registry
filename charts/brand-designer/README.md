@@ -34,7 +34,8 @@ The interface of a product is the work of the product designer (role `design`), 
 - Reads the blocks `positioning`, `audience`, `voice`, `offer`, `goals` and `material`, and its own block
   `brand-basics` (logo and files, colours, fonts and licences, where the brand appears, who draws and prints, budget).
 - Writes the documents `brand-platform`, `brand-guidelines`, `creative-brief` and `asset-inventory`.
-- Natural partners: the roles `design` (the product's interface) and `copy` (the words of campaigns).
+- Natural partners: the roles `design` (the product's interface) and `copy` (the words of campaigns, and the voice
+  guide that the voice summary of the guidelines quotes).
 
 ## En français
 
@@ -73,4 +74,5 @@ L'interface d'un produit relève du designer produit (rôle `design`), pas de ce
 - Lit les blocs `positioning`, `audience`, `voice`, `offer`, `goals` et `material`, et son propre bloc `brand-basics`
   (logo et fichiers, couleurs, polices et licences, lieux où la marque apparaît, qui dessine et imprime, budget).
 - Écrit les documents `brand-platform`, `brand-guidelines`, `creative-brief` et `asset-inventory`.
-- Partenaires naturels : les rôles `design` (l'interface du produit) et `copy` (les mots des campagnes).
+- Partenaires naturels : les rôles `design` (l'interface du produit) et `copy` (les mots des campagnes, et le guide de
+  voix que cite le résumé de la voix de la charte).

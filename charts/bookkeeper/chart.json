@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "bookkeeper",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Bookkeeper",
@@ -23,6 +23,10 @@
   "license": "MIT",
   "price": "free",
   "origin": "community",
+  "changes": {
+    "en": "The handover with the payroll assistant (role payroll) is stated, as the payroll chart states it: payroll totals tied to the bank and the ledger; threads with the role payroll.",
+    "fr": "Le partage du travail avec l'assistante paie (rôle payroll) est dit, comme le dit la chart de paie : les totaux de paie rapprochés de la banque et du grand livre ; fils avec le rôle payroll."
+  },
   "privacy": "shareable",
   "keywords": [
     "bookkeeping",
@@ -207,6 +211,9 @@
           },
           {
             "role": "purchasing"
+          },
+          {
+            "role": "payroll"
           }
         ],
         "open": [
@@ -218,6 +225,9 @@
           },
           {
             "role": "purchasing"
+          },
+          {
+            "role": "payroll"
           }
         ],
         "tasks": [

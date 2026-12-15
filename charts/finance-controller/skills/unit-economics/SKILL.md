@@ -18,7 +18,7 @@ description: Computes gross margin, contribution margin, break-even, CAC payback
 
 | Measure | Formula | Read it |
 |---|---|---|
-| Gross margin | (revenue - cost of sales) / revenue | services often 50-70 %, software 70-85 %, retail 25-50 % |
+| Gross margin | (revenue - cost of sales) / revenue | against the company's own past, and a sector benchmark only when one is placed in the workspace, with its source and date |
 | Contribution margin per unit | price - variable cost per unit | must be positive, or each sale loses money |
 | Contribution margin ratio | contribution / price | |
 | Break-even revenue | fixed costs / contribution margin ratio | per month |
@@ -26,8 +26,8 @@ description: Computes gross margin, contribution margin, break-even, CAC payback
 | CAC | sales and marketing spend / new customers, same period | |
 | Monthly churn | customers lost / customers at start of month | |
 | LTV | contribution per customer per month / monthly churn | only with 6 months of history or more |
-| LTV / CAC | | 3 or more is healthy; under 1 loses money on growth |
-| CAC payback | CAC / contribution per customer per month | under 12 months for a small company |
+| LTV / CAC | | under 1 loses money on growth; 3 or more is a common rule of thumb, not a target |
+| CAC payback | CAC / contribution per customer per month | the shorter, the less cash growth needs; compare with the runway |
 | Net burn | cash out - cash in, monthly average of the last 3 months | |
 | Runway | cash / net burn, in months | under 6 months: an alarm to the lead |
 

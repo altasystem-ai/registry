@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "project-manager",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Project manager",
@@ -23,6 +23,10 @@
   "license": "MIT",
   "price": "free",
   "origin": "community",
+  "changes": {
+    "en": "The hand-overs from the roles analysis, presales, strategy and events are written as those charts state them.",
+    "fr": "Les passations venant des rôles analysis, presales, strategy et events sont écrites comme ces charts les énoncent."
+  },
   "privacy": "shareable",
   "keywords": [
     "project-management",

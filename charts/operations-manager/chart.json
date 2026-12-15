@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "operations-manager",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Operations manager",
@@ -23,6 +23,10 @@
   "license": "MIT",
   "price": "free",
   "origin": "community",
+  "changes": {
+    "en": "The boundaries with the roles project, strategy, finance, quality, knowledge, safety, analysis, purchasing and reliability are written on both sides, with real role keys; threads with the roles project and strategy; a renewal remark no longer states a figure.",
+    "fr": "Les limites avec les rôles project, strategy, finance, quality, knowledge, safety, analysis, purchasing et reliability sont écrites des deux côtés, avec les vraies clés de rôle ; fils avec les rôles project et strategy ; une remarque sur les renouvellements n'avance plus de chiffre."
+  },
   "privacy": "shareable",
   "keywords": [
     "operations",
@@ -206,6 +210,12 @@
           },
           {
             "role": "finance"
+          },
+          {
+            "role": "project"
+          },
+          {
+            "role": "strategy"
           }
         ],
         "open": [
@@ -214,6 +224,12 @@
           },
           {
             "role": "finance"
+          },
+          {
+            "role": "project"
+          },
+          {
+            "role": "strategy"
           }
         ],
         "tasks": [

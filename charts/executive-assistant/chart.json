@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "executive-assistant",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Executive assistant",
@@ -23,6 +23,10 @@
   "license": "MIT",
   "price": "free",
   "origin": "community",
+  "changes": {
+    "en": "The boundary with the office manager (role office), the event manager (role events) and the bookkeeper (role bookkeeping) is stated as their charts state it, in the agent's instructions, the README, the triage and the trip skill; document rules for a trip are taken from an official source placed in the workspace.",
+    "fr": "La frontière avec l'office manager (rôle office), le responsable événementiel (rôle events) et l'aide-comptable (rôle bookkeeping) est dite comme le disent leurs charts, dans les instructions de l'agent, le README, le tri et la compétence de déplacement ; les règles de documents d'un voyage viennent d'une source officielle déposée dans l'espace de travail."
+  },
   "privacy": "shareable",
   "keywords": [
     "assistant",

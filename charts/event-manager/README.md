@@ -14,7 +14,7 @@ the owner by the workspace's lead.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `events` (Felix) | answers the space's lead through threads (tasks `brief`, `plan`, `compare`, `run-of-show`, `invitations`, `webinar`, `trade-show`, `report`), keeps one folder per event in its workspace, writes event documents for the space | the need `mind` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `email` and `sales`; no channel, no shell, no browser, no web, no secrets |
+| `events` (Felix) | answers the space's lead through threads (tasks `brief`, `plan`, `compare`, `run-of-show`, `invitations`, `webinar`, `trade-show`, `report`), keeps one folder per event in its workspace, writes event documents for the space | the need `mind` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `email` and `sales`, and the role `office` that hands over its off-sites; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -35,8 +35,10 @@ the owner by the workspace's lead.
 - Reads the blocks `offer`, `audience`, `goals`, `voice` and `material`, and its own block `events-setup` (events of
   the year, budget and currency, who decides and signs, tools, known venues and suppliers, rules, past figures).
 - Writes the documents `event-brief`, `event-timeline`, `run-of-show` and `event-report`.
-- Natural partners: the roles `email` (loads and sends the invitations) and `sales` (follows up the leads). The roles
-  `press`, `copy`, `purchasing`, `finance`, `project` and `assistant` are reached through the lead.
+- Natural partners: the roles `email` (places the invitations in its sending plan) and `sales` (follows up the
+  leads). The role `office` hands over an off-site, a seminar or a large party with the date, the headcount and the
+  budget known. The roles `press`, `copy`, `purchasing`, `finance`, `project` and `assistant` are reached through the
+  lead.
 
 ## En français
 
@@ -55,7 +57,7 @@ préparés sous forme de fichiers et portés au propriétaire par le responsable
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `events` (Felix) | répond au responsable de l'espace par des fils (tâches `brief`, `plan`, `compare`, `run-of-show`, `invitations`, `webinar`, `trade-show`, `report`), tient un dossier par événement dans son espace de travail, écrit des documents d'événement pour l'espace | le besoin `mind` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `email` et `sales` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
+| `events` (Felix) | répond au responsable de l'espace par des fils (tâches `brief`, `plan`, `compare`, `run-of-show`, `invitations`, `webinar`, `trade-show`, `report`), tient un dossier par événement dans son espace de travail, écrit des documents d'événement pour l'espace | le besoin `mind` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `email` et `sales`, et le rôle `office` qui confie ses séminaires ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
 
 ### Compétences
 
@@ -76,5 +78,7 @@ préparés sous forme de fichiers et portés au propriétaire par le responsable
 - Lit les blocs `offer`, `audience`, `goals`, `voice` et `material`, et son propre bloc `events-setup` (événements
   de l'année, budget et devise, qui décide et signe, outils, lieux et prestataires connus, règles, chiffres passés).
 - Écrit les documents `event-brief`, `event-timeline`, `run-of-show` et `event-report`.
-- Partenaires naturels : les rôles `email` (charge et envoie les invitations) et `sales` (relance les contacts). Les
-  rôles `press`, `copy`, `purchasing`, `finance`, `project` et `assistant` sont joints par le responsable.
+- Partenaires naturels : les rôles `email` (place les invitations dans son plan d'envoi) et `sales` (relance les
+  contacts). Le rôle `office` confie un séminaire, une sortie d'équipe ou une grande fête avec la date, l'effectif et
+  le budget connus. Les rôles `press`, `copy`, `purchasing`, `finance`, `project` et `assistant` sont joints par le
+  responsable.

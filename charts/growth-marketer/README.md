@@ -41,7 +41,7 @@ workspace's lead.
 - Writes the documents `growth-model`, `experiment-backlog`, `growth-experiment` and `growth-review`.
 - Natural partners: the roles `product` (what is built, onboarding changes), `data` (exports, metric definitions, a
   second reading of costly tests) and `email` (re-engagement and referral messages, briefed by Malo, written by the
-  e-mail role).
+  role `email`). Paid campaigns and the tests run inside an ad platform stay with the role `ads`.
 
 ## En français
 
@@ -87,4 +87,5 @@ est préparé sous forme de fichier puis porté au propriétaire par le responsa
 - Écrit les documents `growth-model`, `experiment-backlog`, `growth-experiment` et `growth-review`.
 - Partenaires naturels : les rôles `product` (ce qui est construit, changements de la prise en main), `data` (exports,
   définitions des métriques, seconde lecture des tests coûteux) et `email` (messages de réengagement et de parrainage,
-  dont Malo écrit le cahier des charges et que le rôle e-mail rédige).
+  dont Malo écrit le cahier des charges et que le rôle `email` rédige). Les campagnes payantes et les tests menés dans
+  une plateforme publicitaire restent au rôle `ads`.

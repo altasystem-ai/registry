@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "paid-media-manager",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Paid media manager",
@@ -23,6 +23,10 @@
   "license": "MIT",
   "price": "free",
   "origin": "community",
+  "changes": {
+    "en": "The boundary with the role growth is written on both sides.",
+    "fr": "La limite avec le rôle growth est écrite des deux côtés."
+  },
   "privacy": "shareable",
   "keywords": [
     "paid-media",

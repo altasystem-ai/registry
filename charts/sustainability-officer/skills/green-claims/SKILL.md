@@ -9,10 +9,11 @@ A claim is acceptable when it is specific, true, backed by evidence held today, 
 the activity it names, and does not leave out what would change the reader's view. The check follows the principles
 common to the rules on unfair commercial practices and environmental claims: in the European Union the directive on
 empowering consumers for the green transition (Directive (EU) 2024/825, which amends the unfair commercial practices
-rules and applies from 27 September 2026), in the United Kingdom the competition authority's Green Claims Code, and
-the international standard for self-declared environmental claims (ISO 14021). National rules add to these (in France,
-for example, limits on some words on products and packaging and on carbon neutrality claims). The country and the
-market are asked first; every rule quoted is "to confirm with a professional".
+rules; its national text and date of application to confirm from the source placed in the workspace), in the United
+Kingdom the competition authority's Green Claims Code, and the international standard for self-declared
+environmental claims (ISO 14021). National rules add to these (in France, for example, limits on some words on
+products and packaging and on carbon neutrality claims). The country and the market are asked first; every rule
+quoted is "to confirm with a professional".
 
 ## Inputs to ask for
 

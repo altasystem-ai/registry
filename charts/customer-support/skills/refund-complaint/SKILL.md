@@ -22,7 +22,8 @@ owner: you prepare it, the lead brings it to {{owner_display}}.
    - inside the policy: draft the reply that grants it, with the exact steps and delay from the policy;
    - outside the policy, or above what support may offer alone: prepare an owner decision (template below) and a
      holding reply;
-   - a legal threat, a consumer body, a chargeback, a data request: P1 for the lead the same day, holding reply only.
+   - a legal threat, a consumer body, a chargeback, a data request: P1 for the lead the same day, holding reply only
+     (a data request goes on to the role `privacy` when the space has it).
 3. **Draft the reply** with HEARD: Hear (restate the problem in their words), Empathise (one sentence, specific),
    Apologise (once, for what went wrong, without admitting what is not established), Resolve (what is done or
    proposed, with a time), Diagnose (a line in the case on why it happened, for the weekly review).

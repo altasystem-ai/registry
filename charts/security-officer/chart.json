@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "security-officer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Security and compliance officer",
@@ -14,6 +14,10 @@
   "why": {
     "en": "A small company is asked for proof of security long before it can hire anyone for it; one agent keeps the registers, the policies and the answers in order, from what it is given, while the owner decides and the professionals certify. It has no access to any system, certifies nothing and sends nothing.",
     "fr": "Une petite entreprise doit prouver sa sécurité bien avant de pouvoir recruter quelqu'un pour s'en charger ; un agent tient les registres, les politiques et les réponses en ordre, à partir de ce qui lui est fourni, tandis que le propriétaire décide et que les professionnels certifient. Il n'a accès à aucun système, ne certifie rien et n'envoie rien."
+  },
+  "changes": {
+    "en": "The data protection side of an incident, notifications about personal data and processor reviews go to the privacy officer (role privacy); the IT administrator (role it) is named as the one who applies the rules; threads with the roles privacy and it instead of legal, reached through the lead.",
+    "fr": "Le volet protection des données d'un incident, les notifications sur les données personnelles et la revue des sous-traitants vont au délégué à la protection des données (rôle privacy) ; l'administrateur informatique (rôle it) est nommé comme celui qui applique les règles ; fils avec les rôles privacy et it à la place de legal, joint par le responsable."
   },
   "author": "altais",
   "publisher": {
@@ -207,7 +211,10 @@
             "role": "cto"
           },
           {
-            "role": "legal"
+            "role": "privacy"
+          },
+          {
+            "role": "it"
           }
         ],
         "open": [
@@ -218,7 +225,10 @@
             "role": "cto"
           },
           {
-            "role": "legal"
+            "role": "privacy"
+          },
+          {
+            "role": "it"
           }
         ],
         "tasks": [

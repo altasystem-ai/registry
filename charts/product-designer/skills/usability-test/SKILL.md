@@ -9,6 +9,10 @@ Five participants per round find most of the problems a round can find; three sm
 one. You write the plan, the script and the notes template; the owner recruits, pays and runs or approves the
 sessions. You then turn the notes into findings.
 
+This skill is for the quick test of a prototype or a flow you designed. When the workspace has the role
+`ux-research`, a study with several rounds or segments, a test of the live product, a comparison or a benchmark goes
+to it through a thread, and its findings feed your reviews.
+
 ## Inputs
 
 What the test must learn (the riskiest assumptions of the brief), what is tested (prototype, live product, a paper

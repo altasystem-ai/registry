@@ -14,7 +14,8 @@ description: Designs the referral, affiliate or reseller programme, its commissi
 ## Steps
 
 1. **Choose the model**: referral (the partner introduces, the company sells), affiliate (a link or a code, many
-   small partners), reseller (the partner buys and sells, owns the customer). One model per programme.
+   small partners), reseller (the partner buys and sells, owns the customer). One model per programme. An affiliate
+   programme for creators and publishers of content is the work of the role `creators`.
 2. **Price the share against the margin.** Rule of thumb: the partner's share stays under half of the gross margin
    and under the current cost to acquire a customer. Common ranges: referral 10 to 20 % of first-year revenue,
    affiliate 10 to 30 % of the first sale or a fixed fee, reseller margin 20 to 40 %.

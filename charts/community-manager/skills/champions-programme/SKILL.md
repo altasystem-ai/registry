@@ -30,7 +30,8 @@ relationship, not a job.
    previews of the product with a non-disclosure rule if the owner wants one, a yearly event, a spotlight, items) and
    what is asked (a light expectation, such as a few hours a month, never a quota of posts). Keep recognition as the
    main reward; money, gifts of value or paid work change the relationship and are decided by the owner, with the
-   country's rules on employment and on disclosure of sponsored content checked by a professional.
+   country's rules on employment and on disclosure of sponsored content checked by a professional. A champion paid to
+   create content about the company moves to the role `creators` when the space has it.
 4. **Set the rules**: champions follow the code of conduct with no exception; they disclose their role when they
    speak about the company outside the community; they do not speak for the company on prices, dates or incidents;
    moderator champions get the moderation guide and never act alone on rungs 3 and 4.

@@ -1,6 +1,6 @@
 ---
 name: newsletter
-description: Writes one newsletter issue around one main idea, in a recurring structure, plain and scannable, with one primary call to action, then the subject line and preview text written last with 5 subject variants. Also sets up the recurring format the first time. Use for "write the newsletter", "this month's email", "issue", "subject lines for the newsletter". Not for a promotional campaign to a segment (skill campaign-plan) nor for automatic sequences (skill welcome-sequence).
+description: Writes one newsletter issue around one main idea, in a recurring structure, plain and scannable, with one primary call to action, then the subject line and preview text written last with 5 subject variants. Also sets up the recurring format the first time, unless the role content has designed the newsletter's concept and plan of issues: then the issue follows them. Use for "write the newsletter", "this month's email", "issue", "subject lines for the newsletter". Not for a promotional campaign to a segment (skill campaign-plan) nor for automatic sequences (skill welcome-sequence).
 ---
 
 # A newsletter issue
@@ -8,6 +8,8 @@ description: Writes one newsletter issue around one main idea, in a recurring st
 ## Inputs to ask for
 
 - The send date and the segment (the whole engaged list, or a language or country segment).
+- The plan of issues of the role `content`, when the space has it: the concept, the fixed sections and the main idea
+  of this issue come from it.
 - The main idea or news, and the material for it (`material`, a recent article, a customer story, a launch).
 - The one action wanted from the reader.
 - The last three issues and their click figures, to avoid repeating a topic and to see what worked.

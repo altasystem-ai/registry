@@ -28,6 +28,10 @@ Rules: one order per supplier and delivery date; the price is the quoted one or 
 
 ## Part 2: receiving and the three-way match
 
+When the role `bookkeeping` is in the space, it keeps the supplier bill register and holds a bill that does not
+match: this part checks the delivery against the order and hands it the result, with the order and the delivery note,
+through the lead. Without a `bookkeeping` role, the whole match below is done here.
+
 For each delivery, compare line by line:
 
 | Check | Order | Delivery note | Invoice | Tolerance |

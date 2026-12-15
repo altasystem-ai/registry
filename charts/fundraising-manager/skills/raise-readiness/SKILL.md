@@ -19,20 +19,22 @@ description: Says whether the company is ready to raise, for which kind of money
 2. **Kind of money**: walk the decision list in order; the first "yes" is the first source to look at.
    - Can revenue or a customer prepayment fund the next milestone? Then no raise is needed yet.
    - Is the project research, innovation, hiring or export that a public program funds? Grant or public aid first
-     (skill `grant-application`), often matched with a loan.
+     (the role `grants` when the space has it, otherwise skill `grant-application`), often matched with a loan.
    - Is there steady revenue and an asset or contract to lend against? A bank loan or revenue-based financing.
    - Does the business aim at 3x to 10x growth in a large market, and accept giving up equity and control? Equity:
-     angels below roughly 1 million in the currency of the plan, funds above. Confirm amounts for the country.
+     angels for the smaller rounds, funds for the larger ones; where the line falls depends on the country and the
+     market, to confirm from a dated source placed in the workspace.
 3. **Round size**: monthly burn of the plan x 18 to 24 months + one-off spending + a buffer of 20 % to 25 %. The round
    must fund the milestone that makes the next round or profitability possible, plus 6 months to raise again.
-4. **Dilution**: show the table. Typical ranges, to state as ranges only: pre-seed and seed 10 % to 25 % per round,
-   series A 15 % to 25 %. Add the option pool if investors ask for it before the round.
+4. **Dilution**: show the table for the hypotheses the owner gives. A market range of dilution per round is quoted
+   only from a dated source placed in the workspace, as a range. Add the option pool if investors ask for it before
+   the round.
 5. **When not to raise**: say it plainly when any of these holds: no proof that customers want it; the money would
    not change the next 18 months; runway under 3 months (a raise takes 3 to 6 months: look at bridge, cost cuts or
    revenue first); the founders disagree on the goal; the cap table already has more than 50 % outside the team
    before series A.
 
-## Signals investors expect by stage (orders of magnitude, never thresholds to promise)
+## Signals investors expect by stage (orders of magnitude, never thresholds to promise; to compare with a dated source placed in the workspace)
 
 | Stage | What usually convinces |
 |---|---|

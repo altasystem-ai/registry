@@ -68,6 +68,8 @@ Who is told, rollback idea, link to the launch file when it exists.
 - Status stays "proposed" until the owner says yes. Once accepted, open a thread to `cto` with the spec as the owner's
   request, and to `design` when screens are needed; if those roles are absent, give it to the lead.
 - Answers from `cto` or `design` go into the spec, with the date; the open question is then removed.
+- When the space has them, the lead also hands the accepted spec to `qa` (its review for testability) and to
+  `project` (the scope of a project plan); a change after acceptance goes through the project's change request.
 
 ## Mistakes to avoid
 

@@ -38,7 +38,7 @@ regulation).
 ## Changes that matter
 | Change | Where | Seen | Impact | Means | Proposed action, who |
 |---|---|---|---|---|---|
-| Entry price cut from 49 to 39 per month | A | 2026-11-20 [S31] | high | pressure on our entry tier | review the entry tier (pricing-research), product |
+| Entry price cut from 49 to 39 per month | A | 2026-11-20 [S31] | high | pressure on our entry tier | review the entry tier (role `pricing`, else pricing-research), product |
 ## Market
 - <signal> [S..]: <means>
 ## No action, watching

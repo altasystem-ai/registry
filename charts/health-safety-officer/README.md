@@ -39,7 +39,9 @@ quoted from such a text with its reference and date, or written "to confirm".
   units, hazardous equipment and products, occupational health service, who decides).
 - Writes the documents `risk-assessment`, `prevention-plan`, `safety-register`, `accident-log` and `emergency-plan`.
 - Natural partners: the role `people`, for the onboarding of a newcomer and any situation about one person; the role
-  `operations`, for how a process is actually run and who maintains an equipment.
+  `operations`, for how a process is actually run and who maintains an equipment. Through the lead: the role `office`,
+  for the dates of the checks of the premises and the safety part of the welcome kit, and the role `learning`, which
+  places the safety training in the training plan.
 
 ## En français
 
@@ -84,3 +86,5 @@ citée d'après un tel texte, avec sa référence et sa date, ou notée « à co
 - Écrit les documents `risk-assessment`, `prevention-plan`, `safety-register`, `accident-log` et `emergency-plan`.
 - Partenaires naturels : le rôle `people`, pour l'intégration d'un nouvel arrivant et toute situation qui concerne une
   personne ; le rôle `operations`, pour la façon dont un processus se déroule vraiment et qui entretient un équipement.
+  Par le responsable : le rôle `office`, pour les dates des vérifications des locaux et la partie sécurité du livret
+  d'accueil, et le rôle `learning`, qui place les formations de sécurité dans le plan de formation.

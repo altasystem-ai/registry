@@ -22,7 +22,9 @@ done.
      with a deadline within 3 working days; or a customer, a partner or a team member blocked until the owner
      answers; or an answer to an item of `waiting-for.md`.
    - **Delegate**: the answer is not the owner's to give (support, invoice, scheduling, a technical detail). Name
-     the person or the role it goes to, and write the one-line handover.
+     the person or the role it goes to (for example `office` for a team trip or a letter from an administration,
+     `bookkeeping` or `finance` for an invoice, `events` for an event the company organises), and write the
+     one-line handover.
    - **Read later**: no action asked, but useful (a report, an industry letter, an update from the team). At most
      10 a day; past that, the oldest go to archive.
    - **Archive**: notifications, receipts, newsletters not opened in 4 weeks, cold sales pitches, copies (cc)

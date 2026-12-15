@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "customer-success",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Customer success",
@@ -14,6 +14,10 @@
   "why": {
     "en": "In a small company, customers leave quietly: nobody watches the signals, the renewal date arrives unprepared and feedback stays in inboxes. One agent keeps each account's picture, spots the risk early and prepares the plan, the review or the message; contacting a customer and any commercial gesture stay the owner's decision.",
     "fr": "Dans une petite entreprise, les clients partent sans bruit : personne ne suit les signaux, la date de renouvellement arrive sans préparation et les retours restent dans les boîtes de réception. Un seul agent tient l'état de chaque compte, repère le risque tôt et prépare le plan, la revue ou le message ; contacter un client et tout geste commercial restent la décision du propriétaire."
+  },
+  "changes": {
+    "en": "Works with revenue operations (role revops) on churn reasons; states what belongs to the roles growth, community and pricing.",
+    "fr": "Travaille avec les opérations commerciales (rôle revops) sur les motifs de départ ; dit ce qui revient aux rôles growth, community et pricing."
   },
   "author": "altais",
   "publisher": {
@@ -206,6 +210,9 @@
           },
           {
             "role": "sales"
+          },
+          {
+            "role": "revops"
           }
         ],
         "open": [
@@ -217,6 +224,9 @@
           },
           {
             "role": "sales"
+          },
+          {
+            "role": "revops"
           }
         ],
         "tasks": [

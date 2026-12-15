@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "recruiter",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Recruiter",
@@ -23,6 +23,10 @@
   "license": "MIT",
   "price": "free",
   "origin": "community",
+  "changes": {
+    "en": "The hand-over from the role learning (a gap that needs a hire) is written as that chart states it.",
+    "fr": "La passation venant du rôle learning (un écart qui demande une embauche) est écrite comme cette chart l'énonce."
+  },
   "privacy": "shareable",
   "keywords": [
     "recruiting",

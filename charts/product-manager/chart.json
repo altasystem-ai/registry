@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "product-manager",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Product manager",
@@ -14,6 +14,10 @@
   "why": {
     "en": "In a small company the product choices are made between two meetings, from the loudest request. One agent keeps the evidence, the feedback log and the roadmap in one place, and recommends with the numbers; the owner decides.",
     "fr": "Dans une petite entreprise, les choix de produit se font entre deux réunions, d'après la demande la plus bruyante. Un seul agent garde les preuves, le registre des retours et la feuille de route au même endroit, et recommande avec les chiffres ; le propriétaire décide."
+  },
+  "changes": {
+    "en": "States the boundaries with the roles ux-research, data, qa, project and docs (studies with more method, the metric dictionary and experiment readouts, testability, delivery plan, release notes); threads with the role ux-research.",
+    "fr": "Précise les limites avec les rôles ux-research, data, qa, project et docs (études qui demandent plus de méthode, dictionnaire des métriques et lecture des expériences, testabilité, plan de livraison, notes de version) ; fils avec le rôle ux-research."
   },
   "author": "altais",
   "publisher": {
@@ -200,6 +204,9 @@
           },
           {
             "role": "design"
+          },
+          {
+            "role": "ux-research"
           }
         ],
         "open": [
@@ -211,6 +218,9 @@
           },
           {
             "role": "design"
+          },
+          {
+            "role": "ux-research"
           }
         ],
         "tasks": [

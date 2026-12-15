@@ -33,7 +33,7 @@ Reconciliations
 - [ ] 6. Each bank, card and payment platform account reconciled, difference 0 (skill bank-reconciliation)
 - [ ] 7. Customer ageing total = receivables control account
 - [ ] 8. Supplier ageing total = payables control account
-- [ ] 9. Payroll: net pay paid = bank lines; payroll liabilities follow the payroll summary
+- [ ] 9. Payroll: net pay paid = bank lines; payroll liabilities follow the payroll summary (totals from the role payroll when the space has it)
 - [ ] 10. Tax accounts: output and input tax of the month tie to the registers (skill vat-worksheet)
 - [ ] 11. Loan balances = the lender's statement; owner's current account explained line by line
 - [ ] 12. Suspense and internal transfer accounts at 0, or each remaining line explained

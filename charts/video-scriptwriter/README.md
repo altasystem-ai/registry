@@ -30,6 +30,10 @@ Jade has no camera, no editing tool, no channel and no web access. Nothing is pu
 agent: editing and publishing are other people's work, and anything involving a person's image, a customer's words
 or rights to music and images is marked for the owner to settle.
 
+Neighbours in the space: the editorial calendar across formats belongs to the role `content` (the video calendar is
+its video part, and the cut list of a video stays here), the briefs of creators' videos to the role `creators`, the
+pages and ads a video leads to to the role `copy`.
+
 ## Requirements
 
 Alta OS 0.9.0 or later, a model for the agent, and a workspace with a lead. Works on macOS and Linux.
@@ -68,6 +72,10 @@ habillages, calendriers et bilans des résultats.
 Jade n'a ni caméra, ni outil de montage, ni canal, ni accès au web. Rien n'est publié, envoyé ou payé par l'agent : le
 montage et la publication sont le travail d'autres personnes, et tout ce qui touche à l'image d'une personne, aux mots
 d'un client ou aux droits de musiques et d'images est signalé pour que le propriétaire le règle.
+
+Voisins dans l'espace : le calendrier éditorial de tous les formats revient au rôle `content` (le calendrier vidéo en
+est la partie vidéo, et la liste des extraits d'une vidéo reste ici), les briefs des vidéos de créateurs au rôle
+`creators`, les pages et les annonces vers lesquelles mène une vidéo au rôle `copy`.
 
 ## Prérequis
 

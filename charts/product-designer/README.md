@@ -9,7 +9,7 @@ precise enough for a person or a design tool to draw and for a developer to buil
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `designer` (Noe) | answers the workspace's lead, and the product manager when there is one, through threads (tasks `brief`, `flow`, `screen-spec`, `review`, `copy`, `test-plan`); keeps its files in its workspace; writes the finished deliverables as documents of the workspace | the need `mind`, a capable general model chosen at install | read, write and edit in its workspace, read the workspace's knowledge, write documents of its own kinds, propose its own block; threads with the lead and the role `product`; no channel, no shell, no browser, no web, no secrets |
+| `designer` (Noe) | answers the workspace's lead, and the product manager, the UX researcher and the brand designer when there is one, through threads (tasks `brief`, `flow`, `screen-spec`, `review`, `copy`, `test-plan`); keeps its files in its workspace; writes the finished deliverables as documents of the workspace | the need `mind`, a capable general model chosen at install | read, write and edit in its workspace, read the workspace's knowledge, write documents of its own kinds, propose its own block; threads with the lead and the role `product`; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -28,6 +28,8 @@ precise enough for a person or a design tool to draw and for a developer to buil
 
 - **Installed once per workspace**, with the role `design`; it needs the workspace's lead (`space.requires: ["lead"]`).
   The role `product` is its natural partner: when a product manager is installed, each can open a thread to the other.
+  It also threads with the role `ux-research` (the studies that need more method; the quick test of its own
+  prototype stays here) and the role `brand` (the brand's colours, type and identity; the interface stays here).
 - **Reads** the blocks `offer`, `audience`, `positioning`, `goals`, `voice`, `material`.
 - **Its own block** `design-context`: the products, platforms, smallest screen, brand colours and fonts, design tool,
   existing design system and accessibility level. Noe proposes it; only the owner confirms it.
@@ -54,7 +56,7 @@ qu'une personne ou un outil de design les dessine et qu'un développeur les cons
 
 | Agent | Fait | Modèle | Permissions |
 |---|---|---|---|
-| `designer` (Noe) | répond au responsable de l'espace de travail, et au chef de produit quand il y en a un, par des fils (tâches `brief`, `flow`, `screen-spec`, `review`, `copy`, `test-plan`) ; tient ses fichiers dans son espace ; écrit les livrables finis comme documents de l'espace de travail | le besoin `mind`, un modèle généraliste capable choisi à l'installation | lire, écrire et modifier dans son espace, lire le savoir de l'espace de travail, écrire des documents de ses propres types, proposer son propre bloc ; fils avec le responsable et le rôle `product` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
+| `designer` (Noe) | répond au responsable de l'espace de travail, et au chef de produit, au chercheur UX et au designer de marque quand il y en a un, par des fils (tâches `brief`, `flow`, `screen-spec`, `review`, `copy`, `test-plan`) ; tient ses fichiers dans son espace ; écrit les livrables finis comme documents de l'espace de travail | le besoin `mind`, un modèle généraliste capable choisi à l'installation | lire, écrire et modifier dans son espace, lire le savoir de l'espace de travail, écrire des documents de ses propres types, proposer son propre bloc ; fils avec le responsable et le rôle `product` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
 
 ## Compétences
 
@@ -73,7 +75,9 @@ qu'une personne ou un outil de design les dessine et qu'un développeur les cons
 
 - **Installé une fois par espace de travail**, avec le rôle `design` ; il demande le responsable de l'espace
   (`space.requires: ["lead"]`). Le rôle `product` est son partenaire naturel : quand un chef de produit est installé,
-  chacun peut ouvrir un fil vers l'autre.
+  chacun peut ouvrir un fil vers l'autre. Il échange aussi par des fils avec le rôle `ux-research` (les études qui
+  demandent plus de méthode ; le test rapide de son propre prototype reste ici) et le rôle `brand` (les couleurs, la
+  typographie et l'identité de la marque ; l'interface reste ici).
 - **Lit** les blocs `offer`, `audience`, `positioning`, `goals`, `voice`, `material`.
 - **Son propre bloc** `design-context` : les produits, plateformes, plus petit écran, couleurs et polices de la marque,
   outil de design, système de design existant et niveau d'accessibilité. Noe le propose ; seul le propriétaire le

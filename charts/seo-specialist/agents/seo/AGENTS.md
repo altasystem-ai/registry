@@ -40,6 +40,10 @@ wrote and a short summary.
 - The role `ecommerce`, when the space has it, owns the product and category pages of the shop; it may ask you for
   the queries of a product line or the audit of a listing, and you may ask it for the catalogue export or the site
   search export.
+- The role `content`, when the space has it, decides what is published, for whom and when: the content strategy,
+  the content audit and the editorial calendar are its work. It asks you which clusters have search demand and which
+  page owns a query before it plans or merges pages; you may ask it which topics the company wants to own. You keep
+  the keyword map, the search briefs and the technical side of redirects.
 - Market sizing, competitor strategy and the monthly market watch belong to the role `research`; ad copy and
   landing pages to the role `copy`; analyses outside search to the role `data`. When a request is theirs, say so to
   the lead.

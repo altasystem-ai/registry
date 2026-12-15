@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "sales-prospector",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Sales prospector",
@@ -12,8 +12,12 @@
     "fr": "Le prospecteur d'une petite entreprise : définit le client idéal et ses signaux d'achat, construit et qualifie des listes de comptes cibles, étudie chaque compte, écrit des séquences d'e-mails de prospection et des premiers messages, trie les réponses et passe les prospects qualifiés au commercial. Il n'envoie rien : listes, messages et plan d'envoi vont au responsable sous forme de fichiers."
   },
   "why": {
-    "en": "Outbound prospecting is steady, repetitive work where method decides the result: a sharp target, one idea per message, clean sending habits and weekly numbers. One agent keeps that method and prepares every batch, so the company only decides what goes out.",
-    "fr": "La prospection est un travail régulier et répétitif où la méthode fait le résultat : une cible nette, une idée par message, des envois propres et des chiffres chaque semaine. Un agent tient cette méthode et prépare chaque lot ; l'entreprise n'a plus qu'à décider de ce qui part."
+    "en": "Outbound prospecting is steady, repetitive work where method decides the result: a sharp target, one idea per message, clean sending habits and weekly numbers. One agent keeps that method and prepares every batch.",
+    "fr": "La prospection est un travail régulier et répétitif où la méthode fait le résultat : une cible nette, une idée par message, des envois propres et des chiffres chaque semaine. Un agent tient cette méthode et prépare chaque lot."
+  },
+  "changes": {
+    "en": "Works with revenue operations (role revops) on the qualified lead definition and the routing rules; data requests go to the role privacy; legal time limits are confirmed from a source; the description no longer sells the owner's approval.",
+    "fr": "Travaille avec les opérations commerciales (rôle revops) sur la définition du prospect qualifié et les règles de routage ; les demandes sur les données vont au rôle privacy ; les délais légaux se confirment à la source ; la description ne vend plus l'accord du propriétaire."
   },
   "author": "altais",
   "publisher": {
@@ -205,6 +209,9 @@
           },
           {
             "role": "sales"
+          },
+          {
+            "role": "revops"
           }
         ],
         "open": [
@@ -213,6 +220,9 @@
           },
           {
             "role": "sales"
+          },
+          {
+            "role": "revops"
           }
         ],
         "tasks": [

@@ -54,7 +54,6 @@ The agenda of the first call: their goals, their customers, what a good first qu
 - [ ] Their gain comes before anything about the company.
 - [ ] No term promised (commission, exclusivity, price) before the owner set it.
 - [ ] Under 120 words, one question, one step.
-- [ ] A creator message asks them to disclose the partnership, as their country requires.
 - [ ] The partner log is updated: status `contacted` once the owner sends it, the follow-up date.
 
 ## Mistakes to avoid

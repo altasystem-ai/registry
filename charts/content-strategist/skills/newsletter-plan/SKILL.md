@@ -28,7 +28,7 @@ description: Designs the editorial concept of the company's newsletter (the read
    serves; and a health measure: unsubscribes per issue. Opens alone are not a measure of interest.
 6. **The issue plan.** For the next 6 to 12 issues: the main idea (from a pillar and an audience question), the piece
    or unit it draws from, the section contents, the action. Spread pillars; tie issues to dates of the calendar.
-7. **Hand-off.** The concept and the plan go to `email`, which writes, tests and sends; the main pieces they point to
+7. **Hand-off.** The concept and the plan go to `email`, which writes, tests and prepares the sending; the main pieces they point to
    are in the editorial calendar.
 
 ## Template

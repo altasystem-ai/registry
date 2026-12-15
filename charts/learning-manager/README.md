@@ -41,7 +41,10 @@ no one. It is not a lawyer: compulsory training and funding rules are confirmed 
 - Writes the documents `skills-matrix` (counts per skill, no names), `learning-path`, `course-outline`,
   `training-evaluation` and `training-plan`.
 - Natural partners: the role `people` (onboarding plans, reviews, growth goals; it includes the learning path of a
-  role in its onboarding plan) and the role `docs` (product documentation used as source material).
+  role in its onboarding plan) and the role `docs` (product documentation used as source material). Through the lead:
+  the role `safety` (the safety induction and the safety training a post requires, placed in the training plan), the
+  role `knowledge` (the written pages and the handover file of someone who leaves, used as source for a session) and
+  the role `recruiting` (a gap that needs a hire).
 
 ## En français
 
@@ -90,4 +93,7 @@ juriste : les formations obligatoires et les règles de financement se confirmen
   `training-evaluation` et `training-plan`.
 - Partenaires naturels : le rôle `people` (plans d'intégration, entretiens, objectifs de développement ; il intègre le
   parcours d'apprentissage d'un poste dans son plan d'intégration) et le rôle `docs` (documentation produit utilisée
-  comme support source).
+  comme support source). Par le responsable : le rôle `safety` (l'accueil sécurité et les formations de sécurité
+  qu'un poste exige, placés dans le plan de formation), le rôle `knowledge` (les pages écrites et le dossier de
+  passation d'une personne qui part, utilisés comme support d'une session) et le rôle `recruiting` (un écart qui
+  demande une embauche).

@@ -1,6 +1,6 @@
 ---
 name: partner-list
-description: Builds a scored list of potential partners of one type, with criteria and weights written first, scores on fit, reach and effort, tiers, and the first ten to approach. Use for "find partners", "who should we partner with", "list of resellers", "rank these partners", "which creators", "partner shortlist". Not for writing the message (skill partner-pitch) or reviewing active partners (skill partner-review).
+description: Builds a scored list of potential partners of one type, with criteria and weights written first, scores on fit, reach and effort, tiers, and the first ten to approach. Use for "find partners", "who should we partner with", "list of resellers", "rank these partners", "partner shortlist". Not for writing the message (skill partner-pitch) or reviewing active partners (skill partner-review).
 ---
 
 # Building and scoring a partner list
@@ -30,8 +30,7 @@ description: Builds a scored list of potential partners of one type, with criter
 3. **Score** each name; write the fact behind each score. An unknown fact scores 2 and is marked "to check".
 4. **Tiers**: A from 75, B from 55, C below. A partners are approached first, B kept warm, C left out this quarter.
 5. **First ten**: the ten highest A and B with a warm path, each with the first step to propose.
-6. **Creators**: reach is the engaged audience (interactions over followers, 2 % or more is healthy), not the
-   follower count; check that past paid posts were disclosed as such.
+6. **Creators and influencers** are not scored here: a name of that kind goes to the lead for the role `creators`.
 
 ## Template
 

@@ -16,8 +16,9 @@ requires a report from the company are confirmed with the role `legal` or the le
 - The reporting year, the entities and sites covered, the currency, and who will read the report.
 - The material topics (skill `materiality-assessment`), the inventory (skill `ghg-inventory`), the plan (skill
   `reduction-plan`), the dashboard (skill `indicator-dashboard`).
-- Workforce figures (headcount by contract type and gender, accidents, pay and training data, as held by whoever
-  keeps them), energy bills, water bills, waste records, policies adopted, fines or convictions if any.
+- Workforce figures (headcount by contract type and gender from the role `people`, pay totals from the role
+  `payroll`, training hours from the role `learning`, accidents from the role `safety`, when the space has them;
+  otherwise from the lead), energy bills, water bills, waste records, policies adopted, fines or convictions if any.
 - Last year's report, if any.
 
 ## Outline: basic module

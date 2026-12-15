@@ -34,7 +34,19 @@ for the space's lead and writes documents the lead and the other members read.
 
 The agent buys nothing, signs nothing, sends nothing outside and changes no tool or account. It prepares the choice
 or the draft; the lead brings it to the owner, who decides and acts. It can exchange threads with the lead and, when
-the space has one, with the finance member.
+the space has them, with the roles `finance`, `project` and `strategy`.
+
+## Next to other members
+
+- A piece of work with a sponsor, an end date and several people is a project: when the space has the role
+  `project`, it goes there; a small internal task with no sponsor stays here. What a project leaves recurring comes
+  back as a draft procedure.
+- The objectives are prepared by the role `strategy` when the space has it; this chart turns the agreed key results
+  into the weekly scorecard and the rhythm.
+- The roles `quality` (document control, nonconformities), `knowledge` (captured procedures, decision records),
+  `safety` (safety steps in a procedure), `analysis` (choice of a new tool), `purchasing` (quotations, supplier
+  checks, orders) and `reliability` (incidents of a software service) keep their own part. Nothing breaks when they
+  are absent.
 
 ## En français
 
@@ -78,4 +90,17 @@ membres lisent.
 
 L'agent n'achète rien, ne signe rien, n'envoie rien à l'extérieur et ne modifie aucun outil ni aucun compte. Il
 prépare le choix ou le brouillon ; le responsable de l'espace le porte au propriétaire, qui décide et agit. Il peut
-échanger des fils avec le responsable de l'espace et, quand l'espace en a un, avec le membre chargé des finances.
+échanger des fils avec le responsable de l'espace et, quand l'espace les a, avec les rôles `finance`, `project` et
+`strategy`.
+
+## À côté des autres membres
+
+- Un travail qui a un commanditaire, une échéance et plusieurs personnes est un projet : quand l'espace a le rôle
+  `project`, il y va ; une petite tâche interne sans commanditaire reste ici. Ce qu'un projet laisse de récurrent
+  revient sous forme de brouillon de procédure.
+- Les objectifs sont préparés par le rôle `strategy` quand l'espace l'a ; cette chart transforme les résultats clés
+  acceptés en tableau de bord hebdomadaire et en rythme de pilotage.
+- Les rôles `quality` (maîtrise des documents, non-conformités), `knowledge` (procédures recueillies, fiches de
+  décision), `safety` (étapes de sécurité d'une procédure), `analysis` (choix d'un nouvel outil), `purchasing`
+  (demandes de prix, vérification des fournisseurs, commandes) et `reliability` (incidents d'un service logiciel)
+  gardent leur part. Rien ne casse en leur absence.

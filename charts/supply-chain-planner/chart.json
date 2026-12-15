@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "supply-chain-planner",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Supply chain and inventory planner",
@@ -14,6 +14,10 @@
   "why": {
     "en": "A small company that holds stock loses sales when a shelf is empty and ties up cash when it is full; one agent turns the exports into a forecast, a stock policy and a weekly proposal that can be checked line by line, while the owner decides what to buy. It orders nothing, contacts no supplier and changes no stock figure.",
     "fr": "Une petite entreprise qui tient du stock perd des ventes quand un rayon est vide et immobilise sa trésorerie quand il est plein ; un agent transforme les exports en une prévision, une politique de stock et une proposition hebdomadaire vérifiables ligne par ligne, tandis que le propriétaire décide de ce qui est acheté. Il ne commande rien, ne contacte aucun fournisseur et ne modifie aucun chiffre de stock."
+  },
+  "changes": {
+    "en": "The bookkeeper is named by its role key (bookkeeping) for stock adjustments, write-offs and the valuation of stock.",
+    "fr": "Le comptable est nommé par sa clé de rôle (bookkeeping) pour les ajustements de stock, les dépréciations et la valorisation du stock."
   },
   "author": "altais",
   "publisher": {

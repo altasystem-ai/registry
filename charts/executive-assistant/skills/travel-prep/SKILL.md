@@ -7,6 +7,9 @@ description: Prepares a trip or an event as an itinerary file with times in loca
 
 One file per trip: `trips/YYYY-MM-DD-<place>.md`. You prepare and compare; the owner books, through the lead.
 
+This skill covers the owner's own trips, including to an event organised by others. A trip of the team goes to the
+role `office`, and an event the company organises to the role `events`, when the space has them.
+
 ## Inputs
 
 - Where, when, why (the meetings or the event that justify the trip).
@@ -28,8 +31,9 @@ One file per trip: `trips/YYYY-MM-DD-<place>.md`. You prepare and compare; the o
 5. **Options compared** (when asked): at most 3 options, on criteria stated before looking at them, in a table. The
    default criteria: total cost, door-to-door time, arrival margin, flexibility (change or cancel), comfort for
    work. Then one recommendation and why.
-6. **Documents**: ID or passport validity (at least 6 months past return for many countries), visa or travel
-   authorisation to check, insurance, the event badge, the briefs of the meetings on the trip.
+6. **Documents**: ID or passport validity against what the destination requires, visa or travel authorisation, as
+   stated by the official source the lead places in the workspace (to confirm until it is there), insurance, the
+   event badge, the briefs of the meetings on the trip.
 7. **Write** the file and answer the thread with the list "to book or confirm by the owner".
 
 ## Template

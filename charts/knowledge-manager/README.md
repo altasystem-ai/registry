@@ -40,7 +40,9 @@ removed.
 - Writes the documents `knowledge-map`, `naming-rules`, `glossary`, `internal-faq` and `knowledge-review`.
 - Natural partners: the role `operations`, which owns how work is done and improved, tests procedures and keeps the
   meeting decisions and actions; the role `people`, which runs the departure itself (accesses, exit conversation,
-  announcement) while this agent writes the handover of knowledge.
+  announcement) while this agent writes the handover of knowledge. Through the lead: the role `learning`, which
+  teaches what the pages hold in sessions and courses, and the role `quality`, which keeps its controlled documents
+  under its own register.
 
 ## En français
 
@@ -86,4 +88,6 @@ décident de ce qui est gardé, archivé ou supprimé.
 - Écrit les documents `knowledge-map`, `naming-rules`, `glossary`, `internal-faq` et `knowledge-review`.
 - Partenaires naturels : le rôle `operations`, responsable de la façon dont le travail est fait et amélioré, qui teste
   les procédures et tient les décisions et actions des réunions ; le rôle `people`, qui conduit le départ lui-même
-  (accès, entretien de sortie, annonce) pendant que cet agent rédige la passation du savoir.
+  (accès, entretien de sortie, annonce) pendant que cet agent rédige la passation du savoir. Par le responsable : le
+  rôle `learning`, qui enseigne ce que tiennent les pages en sessions et en formations, et le rôle `quality`, qui garde
+  ses documents maîtrisés dans son propre registre.

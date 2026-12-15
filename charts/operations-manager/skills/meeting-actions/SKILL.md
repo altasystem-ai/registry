@@ -1,6 +1,6 @@
 ---
 name: meeting-actions
-description: Turns raw meeting notes or a transcript into decisions (what, who decided, date), actions (one owner, one due date each), and what was not decided, then updates the decision log and the action list. Use for "summarise the meeting", "what did we decide", "action items", "minutes", "follow-up of the meeting". Not for writing the agenda of the operating rhythm (skill goals-rhythm).
+description: Turns raw meeting notes or a transcript into decisions (what, who decided, date), actions (one owner, one due date each), and what was not decided, then updates the decision log and the action list. Use for "summarise the meeting", "what did we decide", "action items", "minutes", "follow-up of the meeting". Not for writing the agenda of the operating rhythm (skill goals-rhythm) nor for a meeting of a project run by the role `project`, when the space has it.
 ---
 
 # From meeting notes to decisions and actions

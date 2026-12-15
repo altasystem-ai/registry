@@ -24,7 +24,8 @@ If it is done once a year, a short checklist is enough; if it is still changing 
 2. Cut the run into steps of **one action each**, starting with a verb ("Open", "Check", "Send"). More than 15 steps:
    split into two procedures or into sections.
 3. After any step where a mistake is costly, add a **check**: what the person must see before going on.
-4. For each known failure, write the "if ... then ..." and who to call.
+4. For each known failure, write the "if ... then ..." and who to call. When the task carries a risk for people (a
+   machine, a product, a load, driving), ask the role `safety`, when the space has it, for the safety steps.
 5. Time it: the duration of the real run, not the ideal one.
 6. Set a review date: 6 months, or 3 months for a task that changes often.
 7. **Test**: the lead gives it to someone who has never done the task. Every question they ask is a missing line.
@@ -76,5 +77,8 @@ One or two lines: why the task exists, what goes wrong without it.
 - No review date: in a year the procedure describes a tool that is gone.
 
 ## Where it goes
+
+A procedure captured by the role `knowledge` from a recording arrives as a draft: it is tested and owned here like
+any other. When the space has the role `quality`, a tested procedure is entered in its document register.
 
 `procedures/<slug>.md` in the workspace. Once tested, `knowledge_write` with kind `procedure`, the procedure as body.

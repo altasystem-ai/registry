@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "account-executive",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Account executive",
@@ -14,6 +14,10 @@
   "why": {
     "en": "A small company loses deals to forgotten follow-ups, vague next steps and discounts given too early; one agent keeps every deal written down, with its next action and its date, and prepares each message and each proposal for the owner to send.",
     "fr": "Une petite entreprise perd des affaires par des relances oubliées, des prochaines étapes floues et des remises accordées trop tôt ; un agent garde chaque affaire par écrit, avec sa prochaine action et sa date, et prépare chaque message et chaque proposition que le propriétaire envoie."
+  },
+  "changes": {
+    "en": "Works with presales (role presales) on the technical side of a deal; states what belongs to revops, tenders, pricing, partnerships and events.",
+    "fr": "Travaille avec l'avant-vente (rôle presales) sur le volet technique d'une affaire ; dit ce qui revient aux rôles revops, tenders, pricing, partnerships et events."
   },
   "author": "altais",
   "publisher": {
@@ -209,6 +213,9 @@
           },
           {
             "role": "success"
+          },
+          {
+            "role": "presales"
           }
         ],
         "open": [
@@ -220,6 +227,9 @@
           },
           {
             "role": "success"
+          },
+          {
+            "role": "presales"
           }
         ],
         "tasks": [

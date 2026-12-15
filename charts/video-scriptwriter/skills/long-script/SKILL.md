@@ -57,8 +57,8 @@ To check: <claims, figures with source, consent, rights>
 
 ## Thresholds and rules
 
-- The first 30 seconds keep about 70 % of viewers on a healthy how-to; a drop to 50 % means the opening does not
-  match the title. Write the opening so this cannot happen: the first line repeats the promise.
+- A retention at 30 seconds well below the median of the activity's own videos of the same format means the opening
+  does not match the title (skill `content-plan`). Write the opening so this cannot happen: the first line repeats the promise.
 - No segment over 3 minutes without a checkpoint.
 - Each segment passes the test: if it were cut, would the viewer miss it? If not, cut it.
 - A sponsor or offer mention goes after the first payoff, never in the first minute.

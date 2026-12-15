@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "copywriter",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Copywriter",
@@ -23,6 +23,10 @@
   "license": "MIT",
   "price": "free",
   "origin": "community",
+  "changes": {
+    "en": "The boundaries with the roles content, seo, ads, brand, localization, press, grants, tenders and sustainability are written in the agent's instructions and the description, with real role keys.",
+    "fr": "Les limites avec les rôles content, seo, ads, brand, localization, press, grants, tenders et sustainability sont écrites dans les consignes de l'agent et la description, avec les vraies clés de rôle."
+  },
   "privacy": "shareable",
   "keywords": [
     "copywriting",

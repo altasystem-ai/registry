@@ -1,6 +1,6 @@
 ---
 name: handover-file
-description: Prepares the handover file of a person who leaves or changes role: responsibilities, recurring tasks with their calendar, open work, where things are, contacts by role, the know-how drawn from a structured handover interview, the risks, and a 30-day plan for the successor. Use for "handover", "someone is leaving", "changing role", "knowledge transfer", "before she goes", "parental leave cover", "backup for". Not for the departure itself (accesses, exit conversation, announcement: the people role) nor for a single procedure (skill procedure-capture).
+description: Prepares the handover file of a person who leaves or changes role: responsibilities, recurring tasks with their calendar, open work, where things are, contacts by role, the know-how drawn from a structured handover interview, the risks, and a 30-day plan for the successor. Use for "handover", "someone is leaving", "changing role", "knowledge transfer", "before she goes", "parental leave cover", "backup for". Not for the departure itself (accesses, exit conversation, announcement: the role `people`) nor for a single procedure (skill procedure-capture). A teaching session before the departure belongs to the role `learning`, when the space has it.
 ---
 
 # The handover file

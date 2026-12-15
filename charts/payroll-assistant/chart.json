@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "payroll-assistant",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Payroll and personnel administration assistant",
@@ -23,6 +23,10 @@
   "license": "MIT",
   "price": "free",
   "origin": "community",
+  "changes": {
+    "en": "The arrival and departure checklists name the roles it and office for accounts, devices, desk and badge.",
+    "fr": "Les listes d'arrivée et de départ nomment les rôles it et office pour les comptes, les appareils, le poste et le badge."
+  },
   "privacy": "shareable",
   "keywords": [
     "payroll",

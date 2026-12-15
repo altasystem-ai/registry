@@ -8,7 +8,7 @@ description: Prepares a departure after a resignation or the end of a contract: 
 ## When
 
 Task `offboarding`, as soon as the departure is known. The notice period and the final pay are set by the country's
-rules and the contract: you name them as dates to check, the payroll provider computes them.
+rules and the contract: you name them as dates to check, the role `payroll` or the payroll provider computes them.
 
 ## Ask for
 
@@ -19,9 +19,11 @@ rules and the contract: you name them as dates to check, the payroll provider co
 ## Steps
 
 1. **Checklist** from the access list: every account, tool, shared login and building access, with who removes
-   it and when (on the last day at the end of the day, not before, unless the owner decides otherwise).
+   it and when (on the last day at the end of the day, not before, unless the owner decides otherwise). When the
+   space has the role `it`, its departure checklist is the one used: give it the date through the lead.
 2. **Handover**: list the person's ongoing work, recurring tasks, clients and documents. For each: the new owner and
-   a handover session. The person writes a one-page "how I do it" for each recurring task.
+   a handover session. The person writes a one-page "how I do it" for each recurring task. When the space has the
+   role `knowledge`, it writes the handover of knowledge from these notes or a handover interview.
 3. **Exit conversation**: a manager who is not the direct manager, or the owner, 30 minutes in the last week.
    Questions below. Notes are aggregated across departures, not kept as quotes tied to the name.
 4. **Messages**: draft the announcement to the team and, if needed, to clients, for the owner to send.

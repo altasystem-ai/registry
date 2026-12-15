@@ -9,11 +9,18 @@ and files nothing.
 It is not an accountant or a tax adviser: it prepares and explains, the owner and the company's accountant decide and
 file. The country, the legal form and the accounting basis are asked first.
 
+It analyses the books; it does not keep them. When the bookkeeper (chart `bookkeeper`, role `bookkeeping`) is in the
+same space, the categorised bank lines, the bank reconciliations, the customer and supplier ledgers with their reminder
+drafts and payment calendar, the VAT or sales tax worksheet and the file for the accountant are its work, and this
+agent uses them for the cash forecast, the management report, budget against actual, the collection policy and the
+deadline calendar. The payroll totals and the payroll declarations calendar come from the role `payroll` when the space
+has it.
+
 ## The agent
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `controller` (Basile) | answers the space's lead through threads (tasks `cash-forecast`, `month-close`, `variance`, `receivables`, `spend-review`, `accountant-pack`), keeps its files in its workspace, writes finance documents for the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the role `operations`; no channel, no shell, no browser, no web, no secrets |
+| `controller` (Basile) | answers the space's lead through threads (tasks `cash-forecast`, `month-close`, `variance`, `receivables`, `spend-review`, `accountant-pack`), keeps its files in its workspace, writes finance documents for the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `operations`, `bookkeeping` and `payroll`; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -33,7 +40,9 @@ file. The country, the legal form and the accounting basis are asked first.
 - Reads the blocks `offer` and `goals`, and its own block `finance-setup` (country, currency, legal form, fiscal year,
   accounting basis, tools, accountant, minimum cash floor).
 - Writes the documents `cash-forecast`, `close-report`, `receivables` and `unit-economics`.
-- Natural partner: the role `operations`, for costs, suppliers and delivery dates.
+- Natural partners: the role `operations`, for costs, suppliers and delivery dates; the role `bookkeeping`, which keeps
+  the books this agent analyses; the role `payroll`, which gives the payroll totals and the payroll declarations
+  calendar.
 
 ## En français
 
@@ -48,11 +57,18 @@ Ce n'est pas un expert-comptable ni un conseiller fiscal : il prépare et expliq
 l'expert-comptable de l'entreprise décident et déclarent. Le pays, la forme juridique et la base comptable sont
 demandés en premier.
 
+Il analyse les comptes ; il ne les tient pas. Quand l'aide-comptable (chart `bookkeeper`, rôle `bookkeeping`) est dans le
+même espace, l'imputation des lignes bancaires, les rapprochements bancaires, les registres clients et fournisseurs avec
+leurs brouillons de relance et le calendrier de paiement, la feuille de TVA ou de taxe sur les ventes et le dossier pour
+l'expert-comptable relèvent de lui, et cet agent les utilise pour la prévision de trésorerie, le tableau de bord, le
+budget contre le réel, la politique de recouvrement et le calendrier des échéances. Les totaux de paie et le calendrier
+des déclarations sociales viennent du rôle `payroll` quand l'espace l'a.
+
 ### L'agent
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `controller` (Basile) | répond au responsable de l'espace par des fils (tâches `cash-forecast`, `month-close`, `variance`, `receivables`, `spend-review`, `accountant-pack`), tient ses fichiers dans son espace de travail, écrit des documents financiers pour l'espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et le rôle `operations` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
+| `controller` (Basile) | répond au responsable de l'espace par des fils (tâches `cash-forecast`, `month-close`, `variance`, `receivables`, `spend-review`, `accountant-pack`), tient ses fichiers dans son espace de travail, écrit des documents financiers pour l'espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `operations`, `bookkeeping` et `payroll` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
 
 ### Compétences
 
@@ -72,4 +88,6 @@ demandés en premier.
 - Lit les blocs `offer` et `goals`, et son propre bloc `finance-setup` (pays, devise, forme juridique, exercice, base
   comptable, outils, expert-comptable, plancher de trésorerie minimum).
 - Écrit les documents `cash-forecast`, `close-report`, `receivables` et `unit-economics`.
-- Partenaire naturel : le rôle `operations`, pour les coûts, les fournisseurs et les dates de livraison.
+- Partenaires naturels : le rôle `operations`, pour les coûts, les fournisseurs et les dates de livraison ; le rôle
+  `bookkeeping`, qui tient les comptes que cet agent analyse ; le rôle `payroll`, qui donne les totaux de paie et le
+  calendrier des déclarations sociales.

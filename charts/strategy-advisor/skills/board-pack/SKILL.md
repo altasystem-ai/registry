@@ -1,6 +1,6 @@
 ---
 name: board-pack
-description: Prepares the pack of a board or advisory meeting: the agenda with a purpose and a time per item (decide, advise, inform), the one-page dashboard from the figures of the finance member, the chief executive's letter, the papers for each decision with the question asked, the pre-read sent ahead, then the note of decisions, advice and actions after the meeting. Use for "board meeting", "advisory board", "board pack", "prepare the meeting with our advisors", "associates meeting", "strategic committee". Not for the investor update (role fundraising), the formal legal minutes (the person or professional who keeps them) nor the weekly team meeting (role operations).
+description: Prepares the pack of a board or advisory meeting: the agenda with a purpose and a time per item (decide, advise, inform), the one-page dashboard from the figures of the role `finance`, the chief executive's letter, the papers for each decision with the question asked, the pre-read sent ahead, then the note of decisions, advice and actions after the meeting. Use for "board meeting", "advisory board", "board pack", "prepare the meeting with our advisors", "associates meeting", "strategic committee". Not for the investor update (role fundraising), the formal legal minutes (the person or professional who keeps them) nor the weekly team meeting (role operations).
 ---
 
 # The board or advisory meeting pack

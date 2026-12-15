@@ -24,7 +24,8 @@ owner and a status the day it arrives.
    (date of the letter, of receipt, of notification). Write the computation: "30 days from receipt on 2026-03-02 =
    2026-04-01, as written in paragraph 3". When the start of the period is unclear, take the earliest reading and
    mark it "to confirm".
-4. **Owner**: a role, not a name: `finance` for payments and tax, `people` for staff matters, the lead for legal or
+4. **Owner**: a role, not a name: `bookkeeping` for supplier invoices to check and pay when the space has it,
+   `finance` for other payments and tax, `people` for staff matters, the lead for legal or
    formal notices, `office` for the premises and providers.
 5. **Priority**: urgent (deadline within 7 days, or any formal notice, court or authority letter), soon (within 30
    days), routine. Urgent lines open the answer to the thread.

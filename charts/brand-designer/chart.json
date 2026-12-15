@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "brand-designer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Brand designer",
@@ -23,6 +23,10 @@
   "license": "MIT",
   "price": "free",
   "origin": "community",
+  "changes": {
+    "en": "The voice summary of the guidelines now quotes the voice guide of the role copy instead of writing a second one; the boundary is written on both sides.",
+    "fr": "Le résumé de la voix de la charte cite désormais le guide de voix du rôle copy au lieu d'en écrire un second ; la limite est écrite des deux côtés."
+  },
   "privacy": "shareable",
   "keywords": [
     "brand",

@@ -50,4 +50,4 @@ the stock.
 ## Where it goes
 
 `merch/<period>.md` in the workspace; the seasonal calendar is kept in `merch/calendar.md` and shared with the role
-`email` on request.
+`email` on request, and with the role `supply`, when the space has it, before its forecast.

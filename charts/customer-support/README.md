@@ -31,6 +31,8 @@ back to the lead.
   hours, response targets, refund and return rules, what support may offer alone, what is never promised.
 - It writes documents of kinds `support-review`, `help-article`, `saved-reply` and `bug-report`.
 - It works with the roles `success` and `product` when those charts are in the space; without them, through the lead.
+- Through the lead: data requests go to the role `privacy`, complaints that need an analysis to the role `quality`;
+  the roles `ecommerce`, `community` and `docs` exchange with it the questions customers ask.
 
 ## What it never does alone
 
@@ -73,6 +75,8 @@ lui-même : les demandes lui arrivent par le responsable de l'espace, et chaque 
 - Il écrit des documents des types `support-review`, `help-article`, `saved-reply` et `bug-report`.
 - Il travaille avec les rôles `success` et `product` quand ces charts sont dans l'espace ; sans eux, par le
   responsable.
+- Par le responsable : les demandes sur les données vont au rôle `privacy`, les réclamations à analyser au rôle
+  `quality` ; les rôles `ecommerce`, `community` et `docs` échangent avec lui les questions que posent les clients.
 
 ### Ce qu'il ne fait jamais seul
 

@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "people-partner",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "People partner",
@@ -23,6 +23,10 @@
   "license": "MIT",
   "price": "free",
   "origin": "community",
+  "changes": {
+    "en": "The boundaries with the roles recruiting, learning, payroll, it, office, safety and knowledge are written as those charts state them, with real role keys; threads with the roles learning and payroll.",
+    "fr": "Les limites avec les rôles recruiting, learning, payroll, it, office, safety et knowledge sont écrites comme ces charts les énoncent, avec les vraies clés de rôle ; fils avec les rôles learning et payroll."
+  },
   "privacy": "shareable",
   "keywords": [
     "hr",
@@ -197,6 +201,12 @@
           },
           {
             "role": "recruiting"
+          },
+          {
+            "role": "learning"
+          },
+          {
+            "role": "payroll"
           }
         ],
         "open": [
@@ -205,6 +215,12 @@
           },
           {
             "role": "recruiting"
+          },
+          {
+            "role": "learning"
+          },
+          {
+            "role": "payroll"
           }
         ],
         "tasks": [

@@ -40,7 +40,8 @@ suppliers: those belong to the roles `security` and `purchasing` when the space 
 - Writes the documents `device-inventory`, `software-register`, `backup-status`, `it-calendar` and `it-howto`.
 - Natural partners: the role `security`, which sets the security rules, scores the baseline and runs the access
   review; the role `people`, which announces arrivals and departures; the role `purchasing`, which sends the requests
-  for quotation, negotiates and places the order.
+  for quotation, negotiates and places the order. The choice of a new business tool against written requirements
+  belongs to the role `analysis`, which receives the technical fit from here.
 
 ## En français
 
@@ -87,4 +88,5 @@ avec les fournisseurs : cela revient aux rôles `security` et `purchasing` quand
 - Écrit les documents `device-inventory`, `software-register`, `backup-status`, `it-calendar` et `it-howto`.
 - Partenaires naturels : le rôle `security`, qui fixe les règles de sécurité, évalue le socle et mène la revue des
   accès ; le rôle `people`, qui annonce les arrivées et les départs ; le rôle `purchasing`, qui envoie les demandes de
-  devis, négocie et passe la commande.
+  devis, négocie et passe la commande. Le choix d'un nouvel outil métier selon des exigences écrites revient au rôle
+  `analysis`, qui reçoit d'ici l'adéquation technique.

@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "product-designer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Product designer",
@@ -14,6 +14,10 @@
   "why": {
     "en": "A small company rarely has a designer at hand, and a screen built without a brief, a flow or a review costs more to fix later. One agent prepares that work with the method of the trade (heuristics, severity, WCAG 2.2 AA, a test with five users) and keeps it as documents the whole workspace reads.",
     "fr": "Une petite entreprise a rarement un designer sous la main, et un écran construit sans brief, sans parcours ni revue coûte plus cher à corriger ensuite. Un agent prépare ce travail avec la méthode du métier (heuristiques, gravité, WCAG 2.2 AA, un test avec cinq utilisateurs) et le garde en documents que tout l'espace de travail lit."
+  },
+  "changes": {
+    "en": "States the boundaries with the UX researcher (role ux-research) and the brand designer (role brand), and names the roles copy and localization; threads with the roles ux-research and brand.",
+    "fr": "Précise les limites avec le chercheur UX (rôle ux-research) et le designer de marque (rôle brand), et nomme les rôles copy et localization ; fils avec les rôles ux-research et brand."
   },
   "author": "altais",
   "publisher": {
@@ -206,6 +210,12 @@
           },
           {
             "role": "product"
+          },
+          {
+            "role": "ux-research"
+          },
+          {
+            "role": "brand"
           }
         ],
         "open": [
@@ -214,6 +224,12 @@
           },
           {
             "role": "product"
+          },
+          {
+            "role": "ux-research"
+          },
+          {
+            "role": "brand"
           }
         ],
         "tasks": [

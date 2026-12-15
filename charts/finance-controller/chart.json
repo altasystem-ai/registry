@@ -1,7 +1,7 @@
 {
   "schema": "alta.chart/0.1",
   "id": "finance-controller",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "agent",
   "title": {
     "en": "Finance controller",
@@ -23,6 +23,10 @@
   "license": "MIT",
   "price": "free",
   "origin": "community",
+  "changes": {
+    "en": "The handover with the bookkeeper (role bookkeeping) and the payroll assistant (role payroll) is stated on both sides, in the agent's instructions, the README and the close, receivables, payables and accountant skills; threads with both roles; gross margin and CAC payback are no longer read against fixed benchmarks.",
+    "fr": "Le partage du travail avec l'aide-comptable (rôle bookkeeping) et l'assistante paie (rôle payroll) est dit des deux côtés, dans les instructions de l'agent, le README et les compétences de clôture, de créances, de dettes fournisseurs et de pièces pour l'expert-comptable ; fils avec ces deux rôles ; la marge brute et le délai de retour du coût d'acquisition ne sont plus lus face à des repères fixes."
+  },
   "privacy": "shareable",
   "keywords": [
     "finance",
@@ -195,6 +199,12 @@
           },
           {
             "role": "operations"
+          },
+          {
+            "role": "bookkeeping"
+          },
+          {
+            "role": "payroll"
           }
         ],
         "open": [
@@ -203,6 +213,12 @@
           },
           {
             "role": "operations"
+          },
+          {
+            "role": "bookkeeping"
+          },
+          {
+            "role": "payroll"
           }
         ],
         "tasks": [

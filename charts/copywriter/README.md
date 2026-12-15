@@ -3,8 +3,9 @@
 The copywriting of a small company, as an Agent Chart: one member of a workspace that writes the words that sell and
 explain. It builds the message brief from the customers' own words, writes landing, home and about pages, headlines
 and taglines, search and social ad copy, product descriptions and names, sales one-pagers and case studies, keeps the
-voice guide, runs the edit pass on every text and carries texts from one language to the other. Blog articles for
-search and social posts are other members' work.
+voice guide, runs the edit pass on every text and carries texts from one language to the other. What gets published
+and when is decided by the role `content`, the queries a page aims at by the role `seo`; running the company's social
+media accounts is not its work.
 
 It works from the space's knowledge and the customer words placed in its workspace (reviews, interview notes, support
 notes). It has no web access and no channel: it publishes nothing and sends nothing. Claims on health, money,
@@ -38,7 +39,9 @@ agreement.
   kept).
 - Writes the documents `message-brief`, `voice-guide`, `copy-deck` and `case-study`.
 - Natural partners: the role `email`, for subject lines and the words of campaigns, and the role `design`, for the
-  room each block of a page has.
+  room each block of a page has. Through the lead: the briefs of the roles `content` and `seo`, the formats and angles
+  of the role `ads`, the brand guidelines of the role `brand` (whose voice summary quotes the voice guide), and the
+  role `localization` for any language beyond the space's two.
 
 ## En français
 
@@ -46,8 +49,9 @@ La rédaction d'une petite entreprise, sous forme d'Agent Chart : un membre d'un
 qui vendent et qui expliquent. Il construit le brief de message avec les mots mêmes des clients, écrit les pages
 d'atterrissage, d'accueil et de présentation, les titres et les signatures, les textes d'annonces pour la recherche et
 les réseaux sociaux, les fiches et les noms de produits, les fiches commerciales et les études de cas, tient le guide
-de voix, fait la passe de relecture sur chaque texte et adapte les textes d'une langue à l'autre. Les articles de
-blog pour le référencement et les publications sur les réseaux sociaux reviennent à d'autres membres.
+de voix, fait la passe de relecture sur chaque texte et adapte les textes d'une langue à l'autre. Ce qui est publié
+et quand est décidé par le rôle `content`, les requêtes visées par une page par le rôle `seo` ; la tenue des comptes
+de l'entreprise dans les réseaux sociaux n'est pas son travail.
 
 Il travaille à partir du savoir de l'espace et des paroles de clients déposées dans son espace de travail (avis,
 notes d'entretiens, notes du support). Il n'a ni accès au web ni canal : il ne publie rien et n'envoie rien. Les
@@ -81,4 +85,6 @@ responsable de l'espace ; un client n'est nommé qu'avec son accord.
   clients).
 - Écrit les documents `message-brief`, `voice-guide`, `copy-deck` et `case-study`.
 - Partenaires naturels : le rôle `email`, pour les objets et les mots des campagnes, et le rôle `design`, pour la
-  place de chaque bloc d'une page.
+  place de chaque bloc d'une page. Par le responsable : les briefs des rôles `content` et `seo`, les formats et les
+  angles du rôle `ads`, la charte de marque du rôle `brand` (dont le résumé de la voix cite le guide de voix), et le
+  rôle `localization` pour toute langue au-delà des deux de l'espace.

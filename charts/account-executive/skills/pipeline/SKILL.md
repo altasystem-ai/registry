@@ -10,7 +10,8 @@ deal moves only when its exit criteria are met.
 
 ## The stages (write them once in `stages.md`)
 
-Propose these to the owner on first use, adapted to the offer; the owner confirms them through the lead.
+Propose these to the owner on first use, adapted to the offer; the owner confirms them through the lead. When the
+space has the role `revops`, its agreed stage definitions and probabilities replace these defaults.
 
 | Stage | Exit criteria (all true to move on) | Probability |
 |---|---|---|

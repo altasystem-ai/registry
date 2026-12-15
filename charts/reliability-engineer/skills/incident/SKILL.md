@@ -69,6 +69,8 @@ Several, never one "root cause": the trigger, what let it reach users, what slow
 - 3 to 7 actions, each with a role, a date and a request handed to the CTO; vague actions ("be more careful") are
   refused.
 - Customer names and personal data from logs become placeholders.
+- A suspected security breach: the lead brings it to the role `security` at once, and to the role `privacy` when
+  personal data may be exposed; the incident review keeps the service side.
 - Track open actions in `services.md`; an action open after its date is raised in the monthly note.
 
 ## Where it goes

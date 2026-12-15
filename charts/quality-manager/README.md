@@ -38,7 +38,9 @@ out by a person, who gives it the notes. Software testing is the work of the cha
   customer requirements, certification aimed at, who decides, where errors are recorded).
 - Writes the documents `process-map`, `nonconformity-status`, `audit-report`, `management-review` and `iso9001-gaps`.
 - Natural partners: the role `operations`, which writes the procedures and streamlines the work; the role
-  `purchasing`, which buys and keeps the supplier scorecard; the role `support`, which answers customers.
+  `purchasing`, which buys and keeps the supplier scorecard; the role `support`, which answers customers. The role
+  `knowledge` links to the controlled documents without reviewing them a second time; an accident at work goes to the
+  role `safety`.
 
 ## En français
 
@@ -83,3 +85,5 @@ chart `qa-lead`.
 - Écrit les documents `process-map`, `nonconformity-status`, `audit-report`, `management-review` et `iso9001-gaps`.
 - Partenaires naturels : le rôle `operations`, qui rédige les procédures et fluidifie le travail ; le rôle
   `purchasing`, qui achète et tient le tableau de bord des fournisseurs ; le rôle `support`, qui répond aux clients.
+  Le rôle `knowledge` renvoie aux documents maîtrisés sans les revoir une seconde fois ; un accident du travail va au
+  rôle `safety`.

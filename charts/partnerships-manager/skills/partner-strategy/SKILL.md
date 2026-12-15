@@ -44,7 +44,9 @@ knowledge document `partner-strategy`.
 | a market or a country out of reach | reseller or distributor | a 20 to 40 % margin, training |
 | retention, product depth | integration or technology | engineering time, a listing, joint documentation |
 | awareness and leads | co-marketing | shared costs, shared leads with consent |
-| a niche audience that trusts a person | creator partnership | a fee, a code, a share, product |
+
+A niche audience that trusts a person calls for creators or influencers: that is the work of the role `creators`,
+through the lead.
 
 ## Template
 

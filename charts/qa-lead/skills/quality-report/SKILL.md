@@ -25,7 +25,9 @@ last month's note.
 | Time to restore | median time from incident start to service restored | under 1 day good, under 1 hour very good |
 | Lead time for changes | median time from change merged to running in production, if the CTO can give it | |
 
-The last four are the DORA measures; ask the CTO for what comes from the projects.
+The last four are the DORA measures; ask the CTO for what comes from the projects. When the space has the role
+`reliability`, they are computed there once (its `reliability-note` document): quote them with their source and keep
+this note to the testing numbers.
 
 ## Steps
 
