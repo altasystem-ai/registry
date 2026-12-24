@@ -21,6 +21,8 @@
 //   pr.version            a chart whose files changed but whose version did not move up
 //   pr.shareable          an agent, team, module, package or skill chart that is not "privacy": "shareable"
 //   pr.origin             a chart whose origin is not community, or that says it is verified
+//   pr.official           a chart of an official publisher (Alta) that is not a pointer to modules/<id> of Alta's own
+//                         repository, does not say "origin": "alta", or is proposed by someone who is not a moderator
 //   pr.bundle-member      a bundle (a pack, "kind": "bundle") whose member is not a chart of this repository, is
 //                         withdrawn, is another bundle, or has no version in the range the bundle gives
 // Moderators (the logins on CODEOWNERS' /publishers/ line, and --moderators) may change the repository's own files
@@ -44,6 +46,8 @@ export const CHART_ID = /^[a-z][a-z0-9-]{1,40}$/;
 export const PUBLISHER_ID = /^[a-z0-9][a-z0-9-]{1,38}$/;
 export const RESERVED_PREFIXES = ["alta-", "core-", "openclaw-", "claude-", "official-"];
 export const RESERVED_NAMES = ["alta", "alta-system", "altasystem", "openclaw", "anthropic", "claude", "official", "moderators", "tests", "docs", "index"];
+/** Alta's own repository: the only source of the charts of an official publisher. */
+export const ALTA_GIT = "https://github.com/altasystem-ai/alta";
 export const GENERATED = [/^index\.json$/, /^index\.json\.sig$/, /^archives(\/|$)/];
 const PRIVACY_KINDS = ["agent", "team", "module", "package", "skill"];
 const SKIP = new Set([".git", "node_modules", "checkouts", "site", ".DS_Store"]);
@@ -200,12 +204,14 @@ export function checkPr({ base, head, author, checkouts, baseCheckouts, moderato
       if (!ownerLogins.size) say(where, "pr.owner-unknown", `nothing ties ${id} to a publisher yet: a moderator adds its CODEOWNERS line first`);
       else if (!ownerLogins.has(who)) say(where, "pr.owner", `${id} belongs to another publisher; only its publisher or a moderator changes it`);
     }
-    if (!existed) {
-      if (reserved(id)) say(where, "pr.reserved-id", `${id} is reserved (${RESERVED_PREFIXES.join(", ")} and a few names)`);
-      if (known.has(id)) say(where, "pr.taken", `${id} was listed before; an id stays reserved after a withdrawal`);
-    }
     const dir = inHead.charts ? join(head, "charts", id) : checkouts ? join(checkouts, id) : undefined;
     const chart = dir ? readJson(join(dir, "chart.json")) : undefined;
+    // Alta's own chart: its publisher is official, which only a moderator can write in publishers/<id>.json.
+    const official = !!chart && headPublisher(publisherOf(chart))?.tier === "official";
+    if (!existed) {
+      if (!official && reserved(id)) say(where, "pr.reserved-id", `${id} is reserved (${RESERVED_PREFIXES.join(", ")} and a few names)`);
+      if (known.has(id)) say(where, "pr.taken", `${id} was listed before; an id stays reserved after a withdrawal`);
+    }
     if (!chart) { say(where, "pr.chart", inHead.charts ? "no readable chart.json" : "no checkout of the pointer at its commit (tools/checkout-sources.mjs)"); continue; }
     if (chart.id !== id) say(where, "pr.id", `chart.json says ${JSON.stringify(chart.id)}, the ${inHead.charts ? "folder" : "file"} says ${id}`);
     const pub = publisherOf(chart);
@@ -219,8 +225,13 @@ export function checkPr({ base, head, author, checkouts, baseCheckouts, moderato
     if (baseModeration[`${id}@${chart.version}`] && (!baseChart || baseChart.version !== chart.version)) {
       say(where, "pr.version", `${id}@${chart.version} was already reviewed: a published version never changes`);
     }
-    if (PRIVACY_KINDS.includes(chart.kind) && chart.privacy !== "shareable") say(where, "pr.shareable", `a ${chart.kind} chart in a public repository says "privacy": "shareable", so that the privacy rules run on it`);
-    if (chart.origin !== "community" || chart.verified === true) say(where, "pr.origin", `a chart here says "origin": "community" and never "verified": true (the badge comes from the review)`);
+    if (official) {
+      const ptr = inHead.sources ? readJson(join(head, "sources", `${id}.json`)) : undefined;
+      if (!moderator) say(where, "pr.official", "only a moderator lists a chart of Alta");
+      if (ptr?.git !== ALTA_GIT || ptr?.path !== `modules/${id}`) say(where, "pr.official", `a chart of Alta is a pointer to modules/${id} of ${ALTA_GIT} (tools/point-alta.mjs writes it)`);
+      if (chart.origin !== "alta") say(where, "pr.official", `a chart of Alta says "origin": "alta"`);
+    } else if (PRIVACY_KINDS.includes(chart.kind) && chart.privacy !== "shareable") say(where, "pr.shareable", `a ${chart.kind} chart in a public repository says "privacy": "shareable", so that the privacy rules run on it`);
+    if (!official && (chart.origin !== "community" || chart.verified === true)) say(where, "pr.origin", `a chart here says "origin": "community" and never "verified": true (the badge comes from the review)`);
     if (chart.kind === "bundle") for (const m of Array.isArray(chart.requires?.charts) ? chart.requires.charts : []) {
       const mid = String(m?.id ?? "");
       const mc = readJson(join(head, "charts", mid, "chart.json")) ?? (checkouts && existsSync(join(head, "sources", `${mid}.json`)) ? readJson(join(checkouts, mid, "chart.json")) : undefined);

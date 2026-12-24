@@ -48,6 +48,9 @@ what moderators wrote.
 
 ## 1. A pull request that lists or updates a chart
 
+For a chart of Alta's own, see [MODERATION.md](MODERATION.md#altas-own-charts): the check to make is that the commit is
+on the main branch of `altasystem-ai/alta`. A commit of a fork can be fetched under the same address.
+
 1. **Look at the checks.** Every step of the job `ownership, lint, digests, audit` must be green. A red one is the
    publisher's to fix: [PUBLISHING.md](PUBLISHING.md#if-a-check-fails) gives the fix for each message. The job
    summary holds the audit table: a status per chart, then each finding as file, line and rule.
