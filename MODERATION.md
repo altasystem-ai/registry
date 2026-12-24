@@ -56,13 +56,29 @@ Few, each backed by data that anyone can check. Never the word "safe".
 
 | Badge | Means | Backed by |
 |---|---|---|
+| Official | written by Alta, and part of Alta OS | publisher tier `official`, a pointer to Alta's own repository, and the signature of the index |
 | Community | passed the automated checks; nobody at Alta read it | pinned commit and digest, audit status |
 | Verified | the publisher's identity was checked, and a moderator read this version | publisher `tier: "verified"`, and a signed review on the version |
 | Withdrawn | taken down by a moderator, with a reason | `withdrawn` in the index |
 | Deprecated | replaced, or no longer kept | `deprecated`, `replacedBy` |
 
-There is no Official badge here: this repository's tier is `community` (`repo.json`), and an index of that tier
-cannot list an official publisher. Alta's own charts are in Alta's own repository.
+### Alta's own charts
+
+The publisher `alta` is the only one of tier `official`. Its charts are written, read and tested in Alta's own
+repository, and listed here by pointers (`sources/<id>.json`) to `modules/<id>` of `altasystem-ai/alta`. They may hold
+programs, and their ids may start with a reserved prefix. Only a moderator lists or moves them (`pr.official`).
+
+To publish the versions merged there since the last time, and open a pull request with the result:
+
+```sh
+node tools/point-alta.mjs --alta "$(command -v alta)"
+```
+
+An id added after the options lists that chart for the first time. A chart whose files changed under the same version
+is refused: its version goes up in Alta's repository first.
+
+Alta OS reads such a chart in place of the one it carries when its version is higher, and only when this index is
+signed with Alta's key. A chart of anyone else is never read for an id of Alta's.
 
 ### Verified publishers
 

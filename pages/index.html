@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="dark light">
 <meta name="referrer" content="no-referrer">
 <title>Agent Charts store (alpha)</title>
-<meta name="description" content="The community store of Agent Charts: agents, skills and content packs, each one a folder of data that Alta OS installs only after its owner agrees.">
+<meta name="description" content="The store of Agent Charts: the agents, modules, skills and content packs of Alta and of its community.">
 <style>
 :root{--bg:#0b0d12;--surface:#131720;--surface2:#191e29;--border:#2a3140;--text:#e8e6e3;--muted:#a5acb9;--accent:#d9b46a;--accent-strong:#e8c98a;--on-accent:#14110a;--code:#c3cad6;--code-bg:#0f1218;
 --b-com-fg:#c9cfda;--b-com-bd:#3e4657;--b-com-bg:transparent;--b-ver-fg:#ebcf94;--b-ver-bd:#8a7240;--b-ver-bg:rgba(217,180,106,.12);
@@ -161,7 +161,7 @@ footer p{margin:0 0 6px;max-width:80ch}
       colon: ": ", title: "Agent Charts store", alpha: "alpha", skip: "Skip to the store",
       langSwitch: "Français", langSwitchLabel: "Afficher en français",
       themeToLight: "Light", themeToDark: "Dark", themeLabelLight: "Switch to the light theme", themeLabelDark: "Switch to the dark theme",
-      intro: "The community store of Agent Charts: agents, skills and content packs that people outside Alta publish. A chart is a folder of data, not a program: Alta OS installs one only after the owner of the machine agrees, and checks it again there before anything happens. A badge is a signal from the checks and the moderators; the boundary stays the consent step on the machine.",
+      intro: "The store of Agent Charts: agents, modules, skills and content packs, from Alta and from its community. Alta OS checks a chart again on the machine before it installs it. A badge is a signal from the checks and the moderators.",
       linkIndex: "Machine-readable index (index.json)", linkDocs: "Documentation", linkPublish: "Publish a chart", linkReport: "Report a chart",
       search: "Search", searchPh: "Title, summary or keyword", kind: "Kind", allKinds: "All kinds", category: "Category", allCats: "All categories",
       sort: "Sort", sortAsc: "Name, A to Z", sortDesc: "Name, Z to A",
@@ -173,7 +173,7 @@ footer p{margin:0 0 6px;max-width:80ch}
       emptyIndex: "The index lists no chart yet.",
       noResult: "No chart matches these words and filters.", clear: "Clear the search and filters",
       notFound: "No chart with this id in the index.",
-      bCommunity: "Community", bVerified: "Verified", bWithdrawn: "Withdrawn", bDeprecated: "Deprecated",
+      bCommunity: "Community", bOfficial: "Official", dOfficial: "Written by Alta, and part of Alta OS.", bVerified: "Verified", bWithdrawn: "Withdrawn", bDeprecated: "Deprecated",
       dCommunity: "Passed the automated checks; nobody at Alta read it.",
       dVerified: "The publisher's identity was checked and a moderator read this version.",
       dWithdrawn: "Taken down by a moderator, with a reason.",
@@ -216,7 +216,7 @@ footer p{margin:0 0 6px;max-width:80ch}
       useKey: "Public key of the index (ed25519, file index-key.pub):",
       use2: "Then search it and pull a chart:",
       use3: "alta repo update checks the signature of the index with that key and refuses an index whose signature is missing or does not hold. Nothing talks to this store until alta repo update or alta pull is typed: no install count, no telemetry.",
-      foot1: "Official charts, written by Alta, are in Alta's own repository, not here. No badge here means a chart is harmless: a check is a signal, and the boundary stays the consent step on the machine.",
+      foot1: "Official charts are written by Alta, in Alta's own repository. No badge here means a chart is harmless: a check is a signal.",
       foot2: "This page reads only /index.json from this site: no cookie, no tracking.",
       generated: function (d) { return "Index generated on " + d + "."; },
       kinds: { agent: "Agent", team: "Team", module: "Module", "package": "Package", skill: "Skill", system: "System", runtime: "Runtime", content: "Content" },
@@ -226,7 +226,7 @@ footer p{margin:0 0 6px;max-width:80ch}
       colon: " : ", title: "Magasin des Agent Charts", alpha: "alpha", skip: "Aller au magasin",
       langSwitch: "English", langSwitchLabel: "Show in English",
       themeToLight: "Clair", themeToDark: "Sombre", themeLabelLight: "Passer au thème clair", themeLabelDark: "Passer au thème sombre",
-      intro: "Le magasin communautaire des Agent Charts : des agents, des compétences et des paquets de contenu publiés par des personnes extérieures à Alta. Un chart est un dossier de données, pas un programme : Alta OS n'en installe un qu'après l'accord du propriétaire de la machine, et le vérifie de nouveau sur place avant toute action. Un badge est un signal des contrôles et des modérateurs ; la limite reste l'étape de consentement sur la machine.",
+      intro: "Le magasin des Agent Charts : des agents, des modules, des compétences et des paquets de contenu, d'Alta et de sa communauté. Alta OS vérifie de nouveau un chart sur la machine avant de l'installer. Un badge est un signal des contrôles et des modérateurs.",
       linkIndex: "Index lisible par machine (index.json)", linkDocs: "Documentation", linkPublish: "Publier un chart", linkReport: "Signaler un chart",
       search: "Rechercher", searchPh: "Titre, résumé ou mot-clé", kind: "Type", allKinds: "Tous les types", category: "Catégorie", allCats: "Toutes les catégories",
       sort: "Trier", sortAsc: "Nom, de A à Z", sortDesc: "Nom, de Z à A",
@@ -238,7 +238,7 @@ footer p{margin:0 0 6px;max-width:80ch}
       emptyIndex: "L'index ne liste encore aucun chart.",
       noResult: "Aucun chart ne correspond à ces mots et à ces filtres.", clear: "Effacer la recherche et les filtres",
       notFound: "Aucun chart de cet identifiant dans l'index.",
-      bCommunity: "Communauté", bVerified: "Vérifié", bWithdrawn: "Retiré", bDeprecated: "Déprécié",
+      bCommunity: "Communauté", bOfficial: "Officiel", dOfficial: "Écrit par Alta, et fait partie d'Alta OS.", bVerified: "Vérifié", bWithdrawn: "Retiré", bDeprecated: "Déprécié",
       dCommunity: "A passé les contrôles automatiques ; personne chez Alta ne l'a lu.",
       dVerified: "L'identité de l'éditeur a été vérifiée et un modérateur a lu cette version.",
       dWithdrawn: "Retiré par un modérateur, avec une raison.",
@@ -281,7 +281,7 @@ footer p{margin:0 0 6px;max-width:80ch}
       useKey: "Clé publique de l'index (ed25519, fichier index-key.pub) :",
       use2: "Ensuite, y chercher et télécharger un chart :",
       use3: "alta repo update vérifie la signature de l'index avec cette clé et refuse un index dont la signature manque ou ne tient pas. Rien ne contacte ce magasin tant que alta repo update ou alta pull n'est pas tapé : aucun compteur d'installations, aucune télémétrie.",
-      foot1: "Les charts officiels, écrits par Alta, sont dans le dépôt d'Alta, pas ici. Aucun badge ici ne signifie qu'un chart est sans danger : un contrôle est un signal, et la limite reste l'étape de consentement sur la machine.",
+      foot1: "Les charts officiels sont écrits par Alta, dans le dépôt d'Alta. Aucun badge ici ne signifie qu'un chart est sans danger : un contrôle est un signal.",
       foot2: "Cette page ne lit que /index.json sur ce site : aucun cookie, aucun pistage.",
       generated: function (d) { return "Index généré le " + d + "."; },
       kinds: { agent: "Agent", team: "Équipe", module: "Module", "package": "Paquet", skill: "Compétence", system: "Système", runtime: "Environnement d'exécution", content: "Contenu" },
@@ -374,7 +374,7 @@ footer p{margin:0 0 6px;max-width:80ch}
   function badges(nf) {
     var T = t(), w = el("div", { "class": "badges" });
     var b = function (cls, label, desc) { add(w, el("span", { "class": "badge " + cls, title: desc, text: label })); };
-    if (nf.verified) b("b-verified", T.bVerified, T.dVerified); else b("b-community", T.bCommunity, T.dCommunity);
+    if (nf.pub.tier === "official") b("b-verified", T.bOfficial, T.dOfficial); else if (nf.verified) b("b-verified", T.bVerified, T.dVerified); else b("b-community", T.bCommunity, T.dCommunity);
     if (nf.newest.withdrawn) b("b-withdrawn", T.bWithdrawn, T.dWithdrawn);
     if (nf.c.deprecated) b("b-deprecated", T.bDeprecated, T.dDeprecated);
     return w;

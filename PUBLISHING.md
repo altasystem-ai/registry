@@ -286,6 +286,7 @@ Open the red step of the job: each line names a rule or a file. The table lists 
 | What may change | `pr.publisher-file` | the file's `id` is its file name, its `github` is your login, its `tier` is `community`; leave `id`, `github` and `tier` as they are in a file already merged |
 | What may change | `pr.version` | raise `version` in `chart.json`: a version that was published never changes |
 | What may change | `pr.shareable` | write `"privacy": "shareable"` |
+| What may change | `pr.official` | only Alta's own charts are official: leave the publisher `alta` alone |
 | What may change | `pr.origin` | write `"origin": "community"` and remove `"verified"` |
 | What may change | `pr.bundle-member` | a pack lists only charts of this repository that are not withdrawn, are not packs themselves, and have a version in the range it gives |
 | Lint | `FAIL <folder> (chart)`, then one problem per line with its rule in brackets | each problem prints a `fix:` line and a `docs:` link: apply the fix and run `alta lint --strict` again |

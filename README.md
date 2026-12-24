@@ -1,7 +1,7 @@
-# Alta community charts
+# Alta charts
 
-This is the community registry of Alta: the GitHub repository that feeds the **store**, the public listing of charts
-at https://registry.altasystem.ai. A chart is a folder with a `chart.json` that says what an agent needs. Installing a
+This is the registry of Alta: the GitHub repository that feeds the **store**, the public listing of charts at
+https://registry.altasystem.ai. It lists Alta's own charts and those of the community. A chart is a folder with a `chart.json` that says what an agent needs. Installing a
 chart runs none of its files: it names actions from closed lists that Alta's own code defines.
 
 > **Alpha.** The store is in alpha: this layout, the index format (`alta.index/0.1`) and the review process can still
@@ -104,14 +104,16 @@ what it needs outside your machine (`locality` and its online services), what it
 
 | Badge | Means | Backed by |
 |---|---|---|
+| Official | written by Alta, and part of Alta OS | publisher tier `official`, a pointer to Alta's own repository, and the signature of the index |
 | Community | passed the automated checks; nobody at Alta read it | pinned commit and digest, audit status |
 | Verified | the publisher's identity was checked and a moderator read this version | publisher tier `verified` and a signed review of the version, both in the index |
 | Withdrawn | taken down by a moderator, with a reason | `withdrawn` in the index |
 | Deprecated | replaced by another chart, or no longer kept | `deprecated`, `replacedBy` |
 
 No badge here says "safe": a check is a signal. The Verified badge is not shown on any version yet: the index does not
-list signed reviews in this version of the tools ([MODERATION.md](MODERATION.md#verified-publishers)). There is no
-Official badge here: Alta's own charts ship with Alta OS, from Alta's repository.
+list signed reviews in this version of the tools ([MODERATION.md](MODERATION.md#verified-publishers)). Alta's
+own charts come with Alta OS and are listed here too, so that a new version of one reaches a machine without a new
+version of Alta OS ([MODERATION.md](MODERATION.md#altas-own-charts)).
 
 ### Audit statuses
 
