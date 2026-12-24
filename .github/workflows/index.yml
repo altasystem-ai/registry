@@ -36,6 +36,8 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 22
+      - name: The store's page may run its own script and style (else it is served blank)
+        run: node tools/check-pages.mjs
       - name: Install the alta command line (pinned, no install scripts)
         run: npm install --no-save --no-audit --no-fund --ignore-scripts --prefix "$RUNNER_TEMP/alta" "@altasystem/cli@$ALTA_CLI_VERSION"
       - name: Fetch every pointer at its commit
