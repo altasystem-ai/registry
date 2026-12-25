@@ -1,29 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "accounting-firm-assistant",
-  "version": "0.1.0",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "accounting-firm-assistant",
+  "version": "0.1.1",
+  "displayName": {
     "en": "Accounting firm practice assistant",
     "fr": "Assistante de cabinet d'expertise comptable"
   },
-  "summary": {
+  "description": {
     "en": "The practice side of a small accounting firm serving many clients: the onboarding file and engagement checklist of each new client, the monthly document chase list per client with reminder drafts, the pre-accounting review of a client's exports, the working paper index and the lead schedules per balance, the deadline calendar per client built from the dates the firm gives, the year-end questions list, a plain-language explanation of a client's accounts for the meeting, and the practice workload board, all prepared from the files placed in its workspace.",
     "fr": "Le fonctionnement d'un petit cabinet d'expertise comptable qui sert de nombreux clients : le dossier d'entrée et la liste de contrôle de la mission de chaque nouveau client, la liste mensuelle des pièces à relancer par client avec les brouillons de relance, la revue avant saisie des exports d'un client, l'index du dossier de travail et les feuilles maîtresses par solde, le calendrier des échéances par client construit à partir des dates données par le cabinet, la liste des questions de fin d'exercice, l'explication en mots simples des comptes d'un client pour l'entretien, et le tableau de charge du cabinet, préparés à partir des fichiers déposés dans son espace de travail."
   },
-  "why": {
-    "en": "In a small firm, the hours go into chasing documents, sorting exports, keeping files in order and tracking dozens of dates across clients; one agent keeps that work current for every client, from what the firm gives it, while the accountants review, decide, sign and file. It has no access to any client system or accounting software, files nothing, sends nothing and gives no tax advice.",
-    "fr": "Dans un petit cabinet, les heures partent dans la relance des pièces, le tri des exports, la tenue des dossiers et le suivi de dizaines de dates pour tous les clients ; un agent tient ce travail à jour pour chaque client, à partir de ce que le cabinet lui donne, tandis que les experts-comptables revoient, décident, signent et déposent. Il n'a accès à aucun système d'un client ni à aucun logiciel comptable, ne dépose rien, n'envoie rien et ne donne aucun conseil fiscal."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "privacy": "shareable",
   "keywords": [
     "accounting-firm",
     "practice-management",
@@ -34,133 +24,131 @@
     "deadlines",
     "year-end"
   ],
-  "categories": [
-    "work"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
-      },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "practice": "practice"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "audience",
-      "goals"
-    ],
-    "blocks": [
-      {
-        "id": "practice-setup",
-        "scope": "chart",
-        "max": 1200,
-        "title": {
-          "en": "Practice setup",
-          "fr": "Cadre du cabinet"
-        },
-        "hint": {
-          "en": "The country and the professional body of the firm, the services offered (bookkeeping, annual accounts, tax returns, payroll, advisory), the number of clients and their usual kinds (sole traders, small companies, associations), the team by role with weekly hours available, the production and document tools in use, how clients send their documents, the firm's own procedures to follow (client identification, engagement letter template, file index), and where the firm keeps its official deadline calendar.",
-          "fr": "Le pays et l'ordre professionnel du cabinet, les missions proposées (tenue, comptes annuels, déclarations fiscales, paie, conseil), le nombre de clients et leurs types habituels (entrepreneurs individuels, petites sociétés, associations), l'équipe par rôle avec ses heures disponibles par semaine, les outils de production et de documents utilisés, la façon dont les clients transmettent leurs pièces, les procédures du cabinet à suivre (identification des clients, modèle de lettre de mission, index des dossiers), et l'endroit où le cabinet tient son calendrier officiel des échéances."
-        },
-        "ask": {
-          "en": "In which country and under which professional body does the firm work, which services does it offer, how many clients does it serve and of which kinds, who is in the team with how many hours a week, which tools are used, and where are the firm's procedures and its official deadline calendar kept?",
-          "fr": "Dans quel pays et sous quel ordre professionnel travaille le cabinet, quelles missions propose-t-il, combien de clients sert-il et de quels types, qui compose l'équipe et avec combien d'heures par semaine, quels outils sont utilisés, et où sont tenus les procédures du cabinet et son calendrier officiel des échéances ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "practice-workload",
-        "fresh": "8d",
-        "title": {
-          "en": "Practice workload board",
-          "fr": "Tableau de charge du cabinet"
-        }
-      },
-      {
-        "kind": "document-chase",
-        "fresh": "35d",
-        "title": {
-          "en": "Client documents to chase",
-          "fr": "Pièces clients à relancer"
-        }
-      },
-      {
-        "kind": "client-deadlines",
-        "fresh": "35d",
-        "title": {
-          "en": "Client deadline calendar",
-          "fr": "Calendrier des échéances clients"
-        }
-      },
-      {
-        "kind": "client-portfolio",
-        "fresh": "95d",
-        "title": {
-          "en": "Client portfolio and engagements",
-          "fr": "Portefeuille clients et missions"
-        }
-      }
-    ]
-  },
-  "needs": {
-    "mind": {
-      "tier": "strong",
-      "why": {
-        "en": "Reviewing exports, tying lead schedules and keeping dates for many clients is detailed work where a missed document or a wrong date costs a client a penalty: a strong model.",
-        "fr": "Revoir des exports, rapprocher des feuilles maîtresses et tenir les dates de nombreux clients est un travail minutieux où une pièce oubliée ou une date erronée coûte une pénalité à un client : un modèle fort."
-      }
-    }
-  },
-  "agents": [
-    {
-      "id": "practice",
-      "name": {
+  "agents": {
+    "practice": {
+      "instructions": [
+        "agents/practice/SOUL.md",
+        "agents/practice/IDENTITY.md",
+        "agents/practice/AGENTS.md"
+      ],
+      "displayName": {
         "en": "Fanny",
         "fr": "Fanny"
       },
-      "emoji": "📁",
-      "summary": {
+      "description": {
         "en": "Keeps each client's onboarding file, document chase list, export review, working paper index, deadline calendar and year-end questions, explains a client's accounts in plain words and keeps the practice workload board, from the files given; touches no client system, files nothing, sends nothing, gives no tax advice.",
         "fr": "Tient pour chaque client le dossier d'entrée, la liste des pièces à relancer, la revue des exports, l'index du dossier de travail, le calendrier des échéances et les questions de fin d'exercice, explique en mots simples les comptes d'un client et tient le tableau de charge du cabinet, à partir des fichiers fournis ; ne touche aucun système d'un client, ne dépose rien, n'envoie rien, ne donne aucun conseil fiscal."
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
+  },
+  "needs": {
+    "model": {
+      "why": {
+        "en": "Reviewing exports, tying lead schedules and keeping dates for many clients is detailed work where a missed document or a wrong date costs a client a penalty: a strong model.",
+        "fr": "Revoir des exports, rapprocher des feuilles maîtresses et tenir les dates de nombreux clients est un travail minutieux où une pièce oubliée ou une date erronée coûte une pénalité à un client : un modèle fort."
+      },
+      "strength": "strong"
+    }
+  },
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
+      },
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
+      },
+      "space": {
+        "scope": "space",
+        "roles": {
+          "practice": "practice"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "offer",
+          "audience",
+          "goals"
+        ],
+        "blocks": [
+          {
+            "id": "practice-setup",
+            "scope": "chart",
+            "max": 1200,
+            "title": {
+              "en": "Practice setup",
+              "fr": "Cadre du cabinet"
+            },
+            "hint": {
+              "en": "The country and the professional body of the firm, the services offered (bookkeeping, annual accounts, tax returns, payroll, advisory), the number of clients and their usual kinds (sole traders, small companies, associations), the team by role with weekly hours available, the production and document tools in use, how clients send their documents, the firm's own procedures to follow (client identification, engagement letter template, file index), and where the firm keeps its official deadline calendar.",
+              "fr": "Le pays et l'ordre professionnel du cabinet, les missions proposées (tenue, comptes annuels, déclarations fiscales, paie, conseil), le nombre de clients et leurs types habituels (entrepreneurs individuels, petites sociétés, associations), l'équipe par rôle avec ses heures disponibles par semaine, les outils de production et de documents utilisés, la façon dont les clients transmettent leurs pièces, les procédures du cabinet à suivre (identification des clients, modèle de lettre de mission, index des dossiers), et l'endroit où le cabinet tient son calendrier officiel des échéances."
+            },
+            "ask": {
+              "en": "In which country and under which professional body does the firm work, which services does it offer, how many clients does it serve and of which kinds, who is in the team with how many hours a week, which tools are used, and where are the firm's procedures and its official deadline calendar kept?",
+              "fr": "Dans quel pays et sous quel ordre professionnel travaille le cabinet, quelles missions propose-t-il, combien de clients sert-il et de quels types, qui compose l'équipe et avec combien d'heures par semaine, quels outils sont utilisés, et où sont tenus les procédures du cabinet et son calendrier officiel des échéances ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "practice-workload",
+            "fresh": "8d",
+            "title": {
+              "en": "Practice workload board",
+              "fr": "Tableau de charge du cabinet"
+            }
+          },
+          {
+            "kind": "document-chase",
+            "fresh": "35d",
+            "title": {
+              "en": "Client documents to chase",
+              "fr": "Pièces clients à relancer"
+            }
+          },
+          {
+            "kind": "client-deadlines",
+            "fresh": "35d",
+            "title": {
+              "en": "Client deadline calendar",
+              "fr": "Calendrier des échéances clients"
+            }
+          },
+          {
+            "kind": "client-portfolio",
+            "fresh": "95d",
+            "title": {
+              "en": "Client portfolio and engagements",
+              "fr": "Portefeuille clients et missions"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "practice": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -168,288 +156,164 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "📁",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "assistant"
+              },
+              {
+                "role": "legal"
+              },
+              {
+                "role": "privacy"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "assistant"
+              },
+              {
+                "role": "legal"
+              },
+              {
+                "role": "privacy"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "onboarding",
+                "title": {
+                  "en": "Open a new client's file",
+                  "fr": "Ouvrir le dossier d'un nouveau client"
+                },
+                "summary": {
+                  "en": "The client, its legal form and activity, the services agreed, the documents already received, the previous accountant if any, and the firm's own onboarding procedure.",
+                  "fr": "Le client, sa forme juridique et son activité, les missions convenues, les pièces déjà reçues, le précédent expert-comptable s'il y en a un, et la procédure d'entrée du cabinet."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "document-chase",
+                "title": {
+                  "en": "Build the monthly chase list and reminder drafts",
+                  "fr": "Établir la liste mensuelle des relances et leurs brouillons"
+                },
+                "summary": {
+                  "en": "The month, the clients concerned, the documents received so far for each, and the date of the last reminder sent.",
+                  "fr": "Le mois, les clients concernés, les pièces déjà reçues pour chacun, et la date de la dernière relance envoyée."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "review-export",
+                "title": {
+                  "en": "Review a client's export before entry",
+                  "fr": "Revoir l'export d'un client avant saisie"
+                },
+                "summary": {
+                  "en": "The client, the period, the bank, sales and purchase exports of that period, and the documents received.",
+                  "fr": "Le client, la période, les exports bancaires, des ventes et des achats de cette période, et les pièces reçues."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "working-papers",
+                "title": {
+                  "en": "Index the working papers and prepare the lead schedules",
+                  "fr": "Indexer le dossier de travail et préparer les feuilles maîtresses"
+                },
+                "summary": {
+                  "en": "The client, the period end, the trial balance, the prior year's file if any, and the supporting documents received.",
+                  "fr": "Le client, la date de clôture, la balance, le dossier de l'exercice précédent s'il existe, et les justificatifs reçus."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "deadlines",
+                "title": {
+                  "en": "Build or update a client's deadline calendar",
+                  "fr": "Construire ou mettre à jour le calendrier des échéances d'un client"
+                },
+                "summary": {
+                  "en": "The client, the services the firm provides to it, and the official dates the firm gives for its filings and payments.",
+                  "fr": "Le client, les missions que le cabinet assure pour lui, et les dates officielles que le cabinet donne pour ses dépôts et ses paiements."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "year-end-questions",
+                "title": {
+                  "en": "Write the year-end questions for a client",
+                  "fr": "Rédiger les questions de fin d'exercice d'un client"
+                },
+                "summary": {
+                  "en": "The client, the period end, the trial balance or the last export, and the open points of the year.",
+                  "fr": "Le client, la date de clôture, la balance ou le dernier export, et les points ouverts de l'exercice."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "meeting-brief",
+                "title": {
+                  "en": "Explain a client's accounts for the meeting",
+                  "fr": "Expliquer les comptes d'un client pour l'entretien"
+                },
+                "summary": {
+                  "en": "The client, the accounts or the trial balance of this year and the previous one, the date of the meeting and what the client wants to know.",
+                  "fr": "Le client, les comptes ou la balance de cet exercice et du précédent, la date de l'entretien et ce que le client veut savoir."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "workload",
+                "title": {
+                  "en": "Update the practice workload board",
+                  "fr": "Mettre à jour le tableau de charge du cabinet"
+                },
+                "summary": {
+                  "en": "The jobs in progress by client and stage, the hours budgeted and spent when known, the team's hours available, and the dates of the coming weeks.",
+                  "fr": "Les travaux en cours par client et par étape, les heures prévues et passées quand elles sont connues, les heures disponibles de l'équipe, et les dates des semaines à venir."
+                },
+                "result": "note",
+                "timeout": "1h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 12,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "client-onboarding",
-        "document-chase",
-        "pre-accounting-review",
-        "working-papers",
-        "client-deadlines",
-        "year-end-questions",
-        "accounts-explained",
-        "workload-board"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "assistant"
-          },
-          {
-            "role": "legal"
-          },
-          {
-            "role": "privacy"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "assistant"
-          },
-          {
-            "role": "legal"
-          },
-          {
-            "role": "privacy"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "onboarding",
-            "title": {
-              "en": "Open a new client's file",
-              "fr": "Ouvrir le dossier d'un nouveau client"
-            },
-            "summary": {
-              "en": "The client, its legal form and activity, the services agreed, the documents already received, the previous accountant if any, and the firm's own onboarding procedure.",
-              "fr": "Le client, sa forme juridique et son activité, les missions convenues, les pièces déjà reçues, le précédent expert-comptable s'il y en a un, et la procédure d'entrée du cabinet."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "document-chase",
-            "title": {
-              "en": "Build the monthly chase list and reminder drafts",
-              "fr": "Établir la liste mensuelle des relances et leurs brouillons"
-            },
-            "summary": {
-              "en": "The month, the clients concerned, the documents received so far for each, and the date of the last reminder sent.",
-              "fr": "Le mois, les clients concernés, les pièces déjà reçues pour chacun, et la date de la dernière relance envoyée."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "review-export",
-            "title": {
-              "en": "Review a client's export before entry",
-              "fr": "Revoir l'export d'un client avant saisie"
-            },
-            "summary": {
-              "en": "The client, the period, the bank, sales and purchase exports of that period, and the documents received.",
-              "fr": "Le client, la période, les exports bancaires, des ventes et des achats de cette période, et les pièces reçues."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "working-papers",
-            "title": {
-              "en": "Index the working papers and prepare the lead schedules",
-              "fr": "Indexer le dossier de travail et préparer les feuilles maîtresses"
-            },
-            "summary": {
-              "en": "The client, the period end, the trial balance, the prior year's file if any, and the supporting documents received.",
-              "fr": "Le client, la date de clôture, la balance, le dossier de l'exercice précédent s'il existe, et les justificatifs reçus."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "deadlines",
-            "title": {
-              "en": "Build or update a client's deadline calendar",
-              "fr": "Construire ou mettre à jour le calendrier des échéances d'un client"
-            },
-            "summary": {
-              "en": "The client, the services the firm provides to it, and the official dates the firm gives for its filings and payments.",
-              "fr": "Le client, les missions que le cabinet assure pour lui, et les dates officielles que le cabinet donne pour ses dépôts et ses paiements."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "year-end-questions",
-            "title": {
-              "en": "Write the year-end questions for a client",
-              "fr": "Rédiger les questions de fin d'exercice d'un client"
-            },
-            "summary": {
-              "en": "The client, the period end, the trial balance or the last export, and the open points of the year.",
-              "fr": "Le client, la date de clôture, la balance ou le dernier export, et les points ouverts de l'exercice."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "meeting-brief",
-            "title": {
-              "en": "Explain a client's accounts for the meeting",
-              "fr": "Expliquer les comptes d'un client pour l'entretien"
-            },
-            "summary": {
-              "en": "The client, the accounts or the trial balance of this year and the previous one, the date of the meeting and what the client wants to know.",
-              "fr": "Le client, les comptes ou la balance de cet exercice et du précédent, la date de l'entretien et ce que le client veut savoir."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "workload",
-            "title": {
-              "en": "Update the practice workload board",
-              "fr": "Mettre à jour le tableau de charge du cabinet"
-            },
-            "summary": {
-              "en": "The jobs in progress by client and stage, the hours budgeted and spent when known, the team's hours available, and the dates of the coming weeks.",
-              "fr": "Les travaux en cours par client et par étape, les heures prévues et passées quand elles sont connues, les heures disponibles de l'équipe, et les dates des semaines à venir."
-            },
-            "result": "note",
-            "timeout": "1h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 12,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "client-onboarding",
-      "path": "skills/client-onboarding",
-      "title": {
-        "en": "A new client's onboarding file and engagement checklist",
-        "fr": "Le dossier d'entrée d'un nouveau client et la liste de contrôle de la mission"
-      }
-    },
-    {
-      "slug": "document-chase",
-      "path": "skills/document-chase",
-      "title": {
-        "en": "The monthly document chase list and reminder drafts",
-        "fr": "La liste mensuelle des pièces à relancer et les brouillons de relance"
-      }
-    },
-    {
-      "slug": "pre-accounting-review",
-      "path": "skills/pre-accounting-review",
-      "title": {
-        "en": "Reviewing a client's export before entry",
-        "fr": "Revoir l'export d'un client avant saisie"
-      }
-    },
-    {
-      "slug": "working-papers",
-      "path": "skills/working-papers",
-      "title": {
-        "en": "Working paper index and lead schedules",
-        "fr": "Index du dossier de travail et feuilles maîtresses"
-      }
-    },
-    {
-      "slug": "client-deadlines",
-      "path": "skills/client-deadlines",
-      "title": {
-        "en": "A client's deadline calendar from the firm's dates",
-        "fr": "Le calendrier des échéances d'un client à partir des dates du cabinet"
-      }
-    },
-    {
-      "slug": "year-end-questions",
-      "path": "skills/year-end-questions",
-      "title": {
-        "en": "The year-end questions list for a client",
-        "fr": "La liste des questions de fin d'exercice pour un client"
-      }
-    },
-    {
-      "slug": "accounts-explained",
-      "path": "skills/accounts-explained",
-      "title": {
-        "en": "A client's accounts in plain words, for the meeting",
-        "fr": "Les comptes d'un client en mots simples, pour l'entretien"
-      }
-    },
-    {
-      "slug": "workload-board",
-      "path": "skills/workload-board",
-      "title": {
-        "en": "The practice workload board",
-        "fr": "Le tableau de charge du cabinet"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "practice",
-      "do": "agent.create",
-      "args": {
-        "agent": "practice"
+      "why": {
+        "en": "In a small firm, the hours go into chasing documents, sorting exports, keeping files in order and tracking dozens of dates across clients; one agent keeps that work current for every client, from what the firm gives it, while the accountants review, decide, sign and file. It has no access to any client system or accounting software, files nothing, sends nothing and gives no tax advice.",
+        "fr": "Dans un petit cabinet, les heures partent dans la relance des pièces, le tri des exports, la tenue des dossiers et le suivi de dizaines de dates pour tous les clients ; un agent tient ce travail à jour pour chaque client, à partir de ce que le cabinet lui donne, tandis que les experts-comptables revoient, décident, signent et déposent. Il n'a accès à aucun système d'un client ni à aucun logiciel comptable, ne dépose rien, n'envoie rien et ne donne aucun conseil fiscal."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "practice"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "practice"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "practice"
-      }
-    ],
-    "alive": [
-      {
-        "id": "practice-present",
-        "title": {
-          "en": "The agent practice is there",
-          "fr": "L'agent practice est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "practice"
-        },
-        "every": "1h",
-        "part": "practice"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
-    "sha256": "7f59089b049d7290c2ac0c608f701937e69510465e44b73c568452f43331f247"
   }
 }

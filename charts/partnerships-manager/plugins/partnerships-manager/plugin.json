@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "partnerships-manager",
+  "version": "1.0.0",
+  "description": "The skills of Partnerships manager.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "partner-strategy": {
+          "title": {
+            "en": "The partnership strategy",
+            "fr": "La stratégie de partenariats"
+          }
+        },
+        "partner-list": {
+          "title": {
+            "en": "Building and scoring a partner list",
+            "fr": "Construire et noter une liste de partenaires"
+          }
+        },
+        "partner-pitch": {
+          "title": {
+            "en": "The partner pitch and first message",
+            "fr": "L'argumentaire et le premier message à un partenaire"
+          }
+        },
+        "partner-programme": {
+          "title": {
+            "en": "The referral or reseller programme",
+            "fr": "Le programme d'apport d'affaires ou de revente"
+          }
+        },
+        "term-sheet": {
+          "title": {
+            "en": "A partnership term sheet in plain words",
+            "fr": "Les termes d'un partenariat en mots simples"
+          }
+        },
+        "partner-kit": {
+          "title": {
+            "en": "Partner onboarding and kit",
+            "fr": "L'accueil du partenaire et son kit"
+          }
+        },
+        "co-marketing": {
+          "title": {
+            "en": "A co-marketing plan",
+            "fr": "Un plan de co-marketing"
+          }
+        },
+        "partner-review": {
+          "title": {
+            "en": "The partner review and its log",
+            "fr": "La revue des partenaires et leur registre"
+          }
+        }
+      }
+    }
+  }
+}

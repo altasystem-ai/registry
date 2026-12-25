@@ -1,33 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "revenue-operations",
-  "version": "0.1.2",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "revenue-operations",
+  "version": "0.1.3",
+  "displayName": {
     "en": "Revenue operations",
     "fr": "Opérations commerciales (RevOps)"
   },
-  "summary": {
+  "description": {
     "en": "Revenue operations for a small company: the CRM hygiene audit from an export, the pipeline stages with their exit criteria and the sales playbook, the weekly pipeline review pack, the forecast weighted and by category with its assumptions, funnel conversion and velocity, win and loss patterns, lead scoring and routing rules, and territory or account assignment, all prepared from the CRM exports placed in its workspace.",
     "fr": "Les opérations commerciales d'une petite entreprise : l'audit de l'hygiène du CRM à partir d'un export, les étapes du pipeline avec leurs critères de sortie et le playbook commercial, le dossier de revue hebdomadaire du pipeline, la prévision pondérée et par catégorie avec ses hypothèses, la conversion du tunnel et la vélocité, les tendances des affaires gagnées et perdues, les règles de notation et de routage des prospects, et l'attribution des territoires ou des comptes, préparés à partir des exports du CRM déposés dans son espace de travail."
   },
-  "why": {
-    "en": "A small sales team loses deals and trust in its numbers long before it can hire someone to run its process and its data; one agent keeps the CRM clean, the stages defined, the forecast honest and the rules written, from the exports it is given. It has no access to the CRM, changes no record and sends nothing.",
-    "fr": "Une petite équipe commerciale perd des affaires et la confiance dans ses chiffres bien avant de pouvoir recruter quelqu'un pour tenir son processus et ses données ; un agent garde le CRM propre, les étapes définies, la prévision honnête et les règles écrites, à partir des exports qui lui sont fournis. Il n'a pas accès au CRM, ne modifie aucune fiche et n'envoie rien."
-  },
-  "changes": {
-    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
-    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "privacy": "shareable",
   "keywords": [
     "revenue-operations",
     "sales-operations",
@@ -38,141 +24,139 @@
     "win-loss",
     "territories"
   ],
-  "categories": [
-    "work"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
-      },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "revops": "revops"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "audience",
-      "goals"
-    ],
-    "blocks": [
-      {
-        "id": "revops-setup",
-        "scope": "chart",
-        "max": 1200,
-        "title": {
-          "en": "Sales operations setup",
-          "fr": "Cadre des opérations commerciales"
-        },
-        "hint": {
-          "en": "The CRM used and how its exports are produced, the currency and the start of the fiscal year, the sales team (number of sellers and their roles), the sales motion (inbound or outbound, typical deal size and cycle), the stages in use, the target of the current period, and who decides on the sales process.",
-          "fr": "Le CRM utilisé et la façon d'en produire les exports, la devise et le début de l'exercice, l'équipe commerciale (nombre de commerciaux et leurs rôles), le mode de vente (entrant ou sortant, taille et durée habituelles d'une affaire), les étapes utilisées, l'objectif de la période en cours, et qui décide du processus commercial."
-        },
-        "ask": {
-          "en": "Which CRM does the company use, what is the currency and when does the fiscal year start, how many sellers are there, how do deals usually come in and how long do they take, which stages are used, what is the target of this period, and who decides on the sales process?",
-          "fr": "Quel CRM l'entreprise utilise-t-elle, quelle est la devise et quand commence l'exercice, combien de commerciaux compte-t-elle, comment arrivent les affaires et combien de temps durent-elles, quelles étapes sont utilisées, quel est l'objectif de cette période, et qui décide du processus commercial ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "crm-health",
-        "fresh": "35d",
-        "title": {
-          "en": "CRM health",
-          "fr": "Santé du CRM"
-        }
-      },
-      {
-        "kind": "sales-process",
-        "fresh": "190d",
-        "title": {
-          "en": "Sales process and stage definitions",
-          "fr": "Processus commercial et définition des étapes"
-        }
-      },
-      {
-        "kind": "revenue-forecast",
-        "fresh": "8d",
-        "title": {
-          "en": "Pipeline review and revenue forecast",
-          "fr": "Revue du pipeline et prévision de chiffre d'affaires"
-        }
-      },
-      {
-        "kind": "revenue-analysis",
-        "fresh": "95d",
-        "title": {
-          "en": "Funnel and win-loss analysis",
-          "fr": "Analyse du tunnel et des affaires gagnées et perdues"
-        }
-      },
-      {
-        "kind": "routing-rules",
-        "fresh": "190d",
-        "title": {
-          "en": "Lead scoring, routing and territories",
-          "fr": "Notation, routage des prospects et territoires"
-        }
-      }
-    ]
-  },
-  "needs": {
-    "mind": {
-      "tier": "strong",
-      "why": {
-        "en": "Revenue operations reasons on large tables, computes rates and forecasts the owner plans with, and must not invent a figure: a strong model.",
-        "fr": "Les opérations commerciales raisonnent sur de grands tableaux, calculent des taux et des prévisions sur lesquels le propriétaire s'appuie, et ne doivent inventer aucun chiffre : un modèle fort."
-      }
-    }
-  },
-  "agents": [
-    {
-      "id": "revops",
-      "name": {
+  "agents": {
+    "revops": {
+      "instructions": [
+        "agents/revops/SOUL.md",
+        "agents/revops/IDENTITY.md",
+        "agents/revops/AGENTS.md"
+      ],
+      "displayName": {
         "en": "Remy",
         "fr": "Remy"
       },
-      "emoji": "🧭",
-      "summary": {
+      "description": {
         "en": "Audits the CRM export, writes the stage definitions and the playbook, prepares the weekly pipeline review and the forecast, analyses the funnel and the wins and losses, and drafts scoring, routing and territory rules; touches no CRM record, sends nothing.",
         "fr": "Audite l'export du CRM, écrit la définition des étapes et le playbook, prépare la revue hebdomadaire du pipeline et la prévision, analyse le tunnel et les affaires gagnées et perdues, et rédige les règles de notation, de routage et de territoires ; ne touche aucune fiche du CRM, n'envoie rien."
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
+  },
+  "needs": {
+    "model": {
+      "why": {
+        "en": "Revenue operations reasons on large tables, computes rates and forecasts the owner plans with, and must not invent a figure: a strong model.",
+        "fr": "Les opérations commerciales raisonnent sur de grands tableaux, calculent des taux et des prévisions sur lesquels le propriétaire s'appuie, et ne doivent inventer aucun chiffre : un modèle fort."
+      },
+      "strength": "strong"
+    }
+  },
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
+      },
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
+      },
+      "space": {
+        "scope": "space",
+        "roles": {
+          "revops": "revops"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "offer",
+          "audience",
+          "goals"
+        ],
+        "blocks": [
+          {
+            "id": "revops-setup",
+            "scope": "chart",
+            "max": 1200,
+            "title": {
+              "en": "Sales operations setup",
+              "fr": "Cadre des opérations commerciales"
+            },
+            "hint": {
+              "en": "The CRM used and how its exports are produced, the currency and the start of the fiscal year, the sales team (number of sellers and their roles), the sales motion (inbound or outbound, typical deal size and cycle), the stages in use, the target of the current period, and who decides on the sales process.",
+              "fr": "Le CRM utilisé et la façon d'en produire les exports, la devise et le début de l'exercice, l'équipe commerciale (nombre de commerciaux et leurs rôles), le mode de vente (entrant ou sortant, taille et durée habituelles d'une affaire), les étapes utilisées, l'objectif de la période en cours, et qui décide du processus commercial."
+            },
+            "ask": {
+              "en": "Which CRM does the company use, what is the currency and when does the fiscal year start, how many sellers are there, how do deals usually come in and how long do they take, which stages are used, what is the target of this period, and who decides on the sales process?",
+              "fr": "Quel CRM l'entreprise utilise-t-elle, quelle est la devise et quand commence l'exercice, combien de commerciaux compte-t-elle, comment arrivent les affaires et combien de temps durent-elles, quelles étapes sont utilisées, quel est l'objectif de cette période, et qui décide du processus commercial ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "crm-health",
+            "fresh": "35d",
+            "title": {
+              "en": "CRM health",
+              "fr": "Santé du CRM"
+            }
+          },
+          {
+            "kind": "sales-process",
+            "fresh": "190d",
+            "title": {
+              "en": "Sales process and stage definitions",
+              "fr": "Processus commercial et définition des étapes"
+            }
+          },
+          {
+            "kind": "revenue-forecast",
+            "fresh": "8d",
+            "title": {
+              "en": "Pipeline review and revenue forecast",
+              "fr": "Revue du pipeline et prévision de chiffre d'affaires"
+            }
+          },
+          {
+            "kind": "revenue-analysis",
+            "fresh": "95d",
+            "title": {
+              "en": "Funnel and win-loss analysis",
+              "fr": "Analyse du tunnel et des affaires gagnées et perdues"
+            }
+          },
+          {
+            "kind": "routing-rules",
+            "fresh": "190d",
+            "title": {
+              "en": "Lead scoring, routing and territories",
+              "fr": "Notation, routage des prospects et territoires"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "revops": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -180,262 +164,138 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "🧭",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "sales"
+              },
+              {
+                "role": "prospector"
+              },
+              {
+                "role": "success"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "sales"
+              },
+              {
+                "role": "prospector"
+              },
+              {
+                "role": "success"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "crm-audit",
+                "title": {
+                  "en": "Audit the CRM export",
+                  "fr": "Auditer l'export du CRM"
+                },
+                "summary": {
+                  "en": "The CRM exports of deals, accounts and contacts, the date of export, the fields the company considers required, and the last audit if any.",
+                  "fr": "Les exports du CRM (affaires, comptes et contacts), leur date, les champs que l'entreprise juge obligatoires, et le dernier audit s'il existe."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "sales-process",
+                "title": {
+                  "en": "Define the stages or update the playbook",
+                  "fr": "Définir les étapes ou mettre à jour le playbook"
+                },
+                "summary": {
+                  "en": "The stages in use today, how a deal really moves forward, the closed deals of the last year if available, and what must change.",
+                  "fr": "Les étapes utilisées aujourd'hui, la façon dont une affaire avance réellement, les affaires closes de l'année écoulée si elles sont disponibles, et ce qui doit changer."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "weekly-review",
+                "title": {
+                  "en": "Prepare the weekly pipeline review",
+                  "fr": "Préparer la revue hebdomadaire du pipeline"
+                },
+                "summary": {
+                  "en": "The export of open and recently closed deals, last week's export or pack, and the period and target.",
+                  "fr": "L'export des affaires ouvertes et récemment closes, l'export ou le dossier de la semaine précédente, et la période et l'objectif."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "forecast",
+                "title": {
+                  "en": "Build the revenue forecast",
+                  "fr": "Construire la prévision de chiffre d'affaires"
+                },
+                "summary": {
+                  "en": "The period, the target, the deals export with stages, amounts and close dates, the sellers' own calls if any, and the past periods' results.",
+                  "fr": "La période, l'objectif, l'export des affaires avec étapes, montants et dates de clôture, les annonces des commerciaux s'il y en a, et les résultats des périodes passées."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "analysis",
+                "title": {
+                  "en": "Analyse the funnel or the wins and losses",
+                  "fr": "Analyser le tunnel ou les affaires gagnées et perdues"
+                },
+                "summary": {
+                  "en": "The question asked, the period, the export of deals with their stage history and close reasons, and any buyer interview notes.",
+                  "fr": "La question posée, la période, l'export des affaires avec l'historique des étapes et les motifs de clôture, et les notes d'entretiens avec des acheteurs s'il y en a."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "routing",
+                "title": {
+                  "en": "Set lead scoring, routing or territories",
+                  "fr": "Définir la notation des prospects, le routage ou les territoires"
+                },
+                "summary": {
+                  "en": "The leads and accounts exports, the sellers and their capacity, the ideal customer profile, and what goes wrong today.",
+                  "fr": "Les exports des prospects et des comptes, les commerciaux et leur capacité, le profil de client idéal, et ce qui ne va pas aujourd'hui."
+                },
+                "result": "files",
+                "timeout": "2h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 10,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "crm-hygiene",
-        "sales-playbook",
-        "pipeline-review",
-        "sales-forecast",
-        "funnel-conversion",
-        "win-loss-analysis",
-        "lead-scoring",
-        "territory-routing"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "sales"
-          },
-          {
-            "role": "prospector"
-          },
-          {
-            "role": "success"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "sales"
-          },
-          {
-            "role": "prospector"
-          },
-          {
-            "role": "success"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "crm-audit",
-            "title": {
-              "en": "Audit the CRM export",
-              "fr": "Auditer l'export du CRM"
-            },
-            "summary": {
-              "en": "The CRM exports of deals, accounts and contacts, the date of export, the fields the company considers required, and the last audit if any.",
-              "fr": "Les exports du CRM (affaires, comptes et contacts), leur date, les champs que l'entreprise juge obligatoires, et le dernier audit s'il existe."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "sales-process",
-            "title": {
-              "en": "Define the stages or update the playbook",
-              "fr": "Définir les étapes ou mettre à jour le playbook"
-            },
-            "summary": {
-              "en": "The stages in use today, how a deal really moves forward, the closed deals of the last year if available, and what must change.",
-              "fr": "Les étapes utilisées aujourd'hui, la façon dont une affaire avance réellement, les affaires closes de l'année écoulée si elles sont disponibles, et ce qui doit changer."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "weekly-review",
-            "title": {
-              "en": "Prepare the weekly pipeline review",
-              "fr": "Préparer la revue hebdomadaire du pipeline"
-            },
-            "summary": {
-              "en": "The export of open and recently closed deals, last week's export or pack, and the period and target.",
-              "fr": "L'export des affaires ouvertes et récemment closes, l'export ou le dossier de la semaine précédente, et la période et l'objectif."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "forecast",
-            "title": {
-              "en": "Build the revenue forecast",
-              "fr": "Construire la prévision de chiffre d'affaires"
-            },
-            "summary": {
-              "en": "The period, the target, the deals export with stages, amounts and close dates, the sellers' own calls if any, and the past periods' results.",
-              "fr": "La période, l'objectif, l'export des affaires avec étapes, montants et dates de clôture, les annonces des commerciaux s'il y en a, et les résultats des périodes passées."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "analysis",
-            "title": {
-              "en": "Analyse the funnel or the wins and losses",
-              "fr": "Analyser le tunnel ou les affaires gagnées et perdues"
-            },
-            "summary": {
-              "en": "The question asked, the period, the export of deals with their stage history and close reasons, and any buyer interview notes.",
-              "fr": "La question posée, la période, l'export des affaires avec l'historique des étapes et les motifs de clôture, et les notes d'entretiens avec des acheteurs s'il y en a."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "routing",
-            "title": {
-              "en": "Set lead scoring, routing or territories",
-              "fr": "Définir la notation des prospects, le routage ou les territoires"
-            },
-            "summary": {
-              "en": "The leads and accounts exports, the sellers and their capacity, the ideal customer profile, and what goes wrong today.",
-              "fr": "Les exports des prospects et des comptes, les commerciaux et leur capacité, le profil de client idéal, et ce qui ne va pas aujourd'hui."
-            },
-            "result": "files",
-            "timeout": "2h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 10,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "crm-hygiene",
-      "path": "skills/crm-hygiene",
-      "title": {
-        "en": "CRM hygiene audit from an export",
-        "fr": "Audit de l'hygiène du CRM à partir d'un export"
-      }
-    },
-    {
-      "slug": "sales-playbook",
-      "path": "skills/sales-playbook",
-      "title": {
-        "en": "Pipeline stages, exit criteria and the sales playbook",
-        "fr": "Étapes du pipeline, critères de sortie et playbook commercial"
-      }
-    },
-    {
-      "slug": "pipeline-review",
-      "path": "skills/pipeline-review",
-      "title": {
-        "en": "The weekly pipeline review pack",
-        "fr": "Le dossier de revue hebdomadaire du pipeline"
-      }
-    },
-    {
-      "slug": "sales-forecast",
-      "path": "skills/sales-forecast",
-      "title": {
-        "en": "The revenue forecast, weighted and by category",
-        "fr": "La prévision de chiffre d'affaires, pondérée et par catégorie"
-      }
-    },
-    {
-      "slug": "funnel-conversion",
-      "path": "skills/funnel-conversion",
-      "title": {
-        "en": "Funnel conversion and sales velocity",
-        "fr": "Conversion du tunnel et vélocité commerciale"
-      }
-    },
-    {
-      "slug": "win-loss-analysis",
-      "path": "skills/win-loss-analysis",
-      "title": {
-        "en": "Win and loss patterns across closed deals",
-        "fr": "Les tendances des affaires gagnées et perdues"
-      }
-    },
-    {
-      "slug": "lead-scoring",
-      "path": "skills/lead-scoring",
-      "title": {
-        "en": "Lead scoring, qualification stages and follow-up times",
-        "fr": "Notation des prospects, étapes de qualification et délais de suivi"
-      }
-    },
-    {
-      "slug": "territory-routing",
-      "path": "skills/territory-routing",
-      "title": {
-        "en": "Territories, account assignment and lead routing",
-        "fr": "Territoires, attribution des comptes et routage des prospects"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "revops",
-      "do": "agent.create",
-      "args": {
-        "agent": "revops"
+      "why": {
+        "en": "A small sales team loses deals and trust in its numbers long before it can hire someone to run its process and its data; one agent keeps the CRM clean, the stages defined, the forecast honest and the rules written, from the exports it is given. It has no access to the CRM, changes no record and sends nothing.",
+        "fr": "Une petite équipe commerciale perd des affaires et la confiance dans ses chiffres bien avant de pouvoir recruter quelqu'un pour tenir son processus et ses données ; un agent garde le CRM propre, les étapes définies, la prévision honnête et les règles écrites, à partir des exports qui lui sont fournis. Il n'a pas accès au CRM, ne modifie aucune fiche et n'envoie rien."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "revops"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "revops"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "revops"
-      }
-    ],
-    "alive": [
-      {
-        "id": "revops-present",
-        "title": {
-          "en": "The agent revops is there",
-          "fr": "L'agent revops est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "revops"
-        },
-        "every": "1h",
-        "part": "revops"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "820e549f82cffd4a0d563005f98887cfedafc3b1",
-    "sha256": "bc89a226b38993e42cd29e7eab6bef4d2e00f123ebf8136f791894b44efe6574"
   }
 }

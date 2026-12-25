@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sales-engineer",
+  "version": "1.0.0",
+  "description": "The skills of Sales engineer.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "technical-discovery": {
+          "title": {
+            "en": "Technical discovery and requirements capture",
+            "fr": "Découverte technique et recueil des exigences"
+          }
+        },
+        "demo-script": {
+          "title": {
+            "en": "A demo script built on the buyer's situation",
+            "fr": "Un scénario de démonstration bâti sur la situation de l'acheteur"
+          }
+        },
+        "proof-of-concept": {
+          "title": {
+            "en": "Proof-of-concept plan and success criteria",
+            "fr": "Plan de preuve de concept et critères de succès"
+          }
+        },
+        "technical-answers": {
+          "title": {
+            "en": "Technical answers to RFP and buyer questions",
+            "fr": "Réponses techniques aux appels d'offres et aux questions des acheteurs"
+          }
+        },
+        "solution-design": {
+          "title": {
+            "en": "Solution design note and architecture in words",
+            "fr": "Note de conception de la solution et architecture décrite en mots"
+          }
+        },
+        "technical-objections": {
+          "title": {
+            "en": "Technical objection handling",
+            "fr": "Traitement des objections techniques"
+          }
+        },
+        "competitive-battlecard": {
+          "title": {
+            "en": "Competitive technical battlecard",
+            "fr": "Fiche de combat technique face aux concurrents"
+          }
+        },
+        "delivery-handover": {
+          "title": {
+            "en": "Handover to delivery after the sale",
+            "fr": "Passation à l'équipe de mise en œuvre après la vente"
+          }
+        }
+      }
+    }
+  }
+}

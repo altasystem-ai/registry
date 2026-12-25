@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ecommerce-manager",
+  "version": "1.0.0",
+  "description": "The skills of E-commerce manager.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "product-page": {
+          "title": {
+            "en": "The product page",
+            "fr": "La fiche produit"
+          }
+        },
+        "catalogue": {
+          "title": {
+            "en": "Catalogue hygiene and channels",
+            "fr": "L'hygiène du catalogue et les canaux de vente"
+          }
+        },
+        "merchandising": {
+          "title": {
+            "en": "Merchandising and the home and category pages",
+            "fr": "Le merchandising, l'accueil et les pages de catégorie"
+          }
+        },
+        "pricing-promotions": {
+          "title": {
+            "en": "Pricing, margins and promotions",
+            "fr": "Les prix, les marges et les promotions"
+          }
+        },
+        "conversion-review": {
+          "title": {
+            "en": "The conversion review of the funnel",
+            "fr": "La revue de conversion du tunnel d'achat"
+          }
+        },
+        "stock-reorder": {
+          "title": {
+            "en": "Stock and reordering",
+            "fr": "Le stock et le réassort"
+          }
+        },
+        "reviews-returns": {
+          "title": {
+            "en": "Customer reviews, returns and after-sale",
+            "fr": "Les avis clients, les retours et l'après-vente"
+          }
+        },
+        "weekly-report": {
+          "title": {
+            "en": "The weekly shop report",
+            "fr": "Le rapport hebdomadaire de la boutique"
+          }
+        }
+      }
+    }
+  }
+}

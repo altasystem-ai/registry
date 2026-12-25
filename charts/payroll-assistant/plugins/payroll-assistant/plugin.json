@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "payroll-assistant",
+  "version": "1.0.0",
+  "description": "The skills of Payroll and personnel administration assistant.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "payroll-variables": {
+          "title": {
+            "en": "The monthly payroll variables sheet",
+            "fr": "Le relevé mensuel des variables de paie"
+          }
+        },
+        "payslip-check": {
+          "title": {
+            "en": "Checking payslips against the variables sent",
+            "fr": "Vérifier les bulletins face aux variables transmises"
+          }
+        },
+        "leave-register": {
+          "title": {
+            "en": "The leave and absence register",
+            "fr": "Le registre des congés et des absences"
+          }
+        },
+        "personnel-file": {
+          "title": {
+            "en": "Personnel files and expiry dates",
+            "fr": "Dossiers du personnel et échéances"
+          }
+        },
+        "arrival-departure": {
+          "title": {
+            "en": "Administrative checklists for arrivals and departures",
+            "fr": "Listes administratives des arrivées et des départs"
+          }
+        },
+        "payroll-calendar": {
+          "title": {
+            "en": "The calendar of payroll and social declarations",
+            "fr": "Le calendrier de la paie et des déclarations sociales"
+          }
+        },
+        "employee-questions": {
+          "title": {
+            "en": "Answers to employees' recurring questions",
+            "fr": "Réponses aux questions récurrentes des salariés"
+          }
+        },
+        "payroll-cost-summary": {
+          "title": {
+            "en": "The yearly payroll cost summary",
+            "fr": "La synthèse annuelle du coût de la paie"
+          }
+        }
+      }
+    }
+  }
+}

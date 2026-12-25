@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "operations-manager",
+  "version": "1.0.0",
+  "description": "The skills of Operations manager.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "sop-writing": {
+          "title": {
+            "en": "A standard operating procedure",
+            "fr": "Une procédure opérationnelle"
+          }
+        },
+        "process-improvement": {
+          "title": {
+            "en": "Mapping and improving a process",
+            "fr": "Cartographier et améliorer un processus"
+          }
+        },
+        "goals-rhythm": {
+          "title": {
+            "en": "Goals, scorecard and operating rhythm",
+            "fr": "Objectifs, tableau de bord et rythme de pilotage"
+          }
+        },
+        "project-plan": {
+          "title": {
+            "en": "A project plan and its weekly status",
+            "fr": "Un plan de projet et son point hebdomadaire"
+          }
+        },
+        "meeting-actions": {
+          "title": {
+            "en": "Meeting notes into decisions and actions",
+            "fr": "Des notes de réunion aux décisions et actions"
+          }
+        },
+        "vendor-review": {
+          "title": {
+            "en": "Tools, subscriptions and vendor choice",
+            "fr": "Outils, abonnements et choix d'un fournisseur"
+          }
+        },
+        "post-mortem": {
+          "title": {
+            "en": "An incident and its blameless review",
+            "fr": "Un incident et sa revue sans reproche"
+          }
+        },
+        "weekly-ops-note": {
+          "title": {
+            "en": "The weekly operations note",
+            "fr": "La note hebdomadaire des opérations"
+          }
+        }
+      }
+    }
+  }
+}

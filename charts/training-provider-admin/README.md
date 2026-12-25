@@ -20,7 +20,7 @@ which trains a company's own staff.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `training-admin` (Julia) | answers the space's lead through threads (tasks `course-sheet`, `session`, `learner-file`, `session-records`, `satisfaction`, `quality-file`, `trainer`, `yearly-review`), keeps its files in its workspace, writes training administration documents for the space | the need `mind`, tier `mid` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `quality` and `events`; no channel, no shell, no browser, no web, no secrets |
+| `training-admin` (Julia) | answers the space's lead through threads (tasks `course-sheet`, `session`, `learner-file`, `session-records`, `satisfaction`, `quality-file`, `trainer`, `yearly-review`), keeps its files in its workspace, writes training administration documents for the space | the need `model`, tier `mid` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `quality` and `events`; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -73,7 +73,7 @@ Il se distingue du responsable formation (rôle `learning`), qui forme le person
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `training-admin` (Julia) | répond au responsable de l'espace par des fils (tâches `course-sheet`, `session`, `learner-file`, `session-records`, `satisfaction`, `quality-file`, `trainer`, `yearly-review`), tient ses fichiers dans son espace de travail, écrit des documents d'administration de la formation pour l'espace | le besoin `mind`, niveau `mid` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `quality` et `events` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
+| `training-admin` (Julia) | répond au responsable de l'espace par des fils (tâches `course-sheet`, `session`, `learner-file`, `session-records`, `satisfaction`, `quality-file`, `trainer`, `yearly-review`), tient ses fichiers dans son espace de travail, écrit des documents d'administration de la formation pour l'espace | le besoin `model`, niveau `mid` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `quality` et `events` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
 
 ### Compétences
 

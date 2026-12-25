@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "strategy-advisor",
+  "version": "1.0.0",
+  "description": "The skills of Strategy advisor.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "strategy-kernel": {
+          "title": {
+            "en": "The strategic diagnosis: diagnosis, guiding policy, coherent actions",
+            "fr": "Le diagnostic stratégique : diagnostic, politique directrice, actions cohérentes"
+          }
+        },
+        "business-model": {
+          "title": {
+            "en": "The business model canvas and its weak points",
+            "fr": "Le canevas du modèle d'affaires et ses points faibles"
+          }
+        },
+        "objectives-okr": {
+          "title": {
+            "en": "Yearly objectives and quarterly OKRs",
+            "fr": "Objectifs annuels et OKR trimestriels"
+          }
+        },
+        "decision-memo": {
+          "title": {
+            "en": "The decision memo and its pre-mortem",
+            "fr": "La note de décision et son pré-mortem"
+          }
+        },
+        "business-plan": {
+          "title": {
+            "en": "The business plan narrative and its assumptions",
+            "fr": "Le récit du plan d'affaires et ses hypothèses"
+          }
+        },
+        "scenario-planning": {
+          "title": {
+            "en": "Scenario planning, signposts and robust moves",
+            "fr": "Planification par scénarios, signaux et actions robustes"
+          }
+        },
+        "board-pack": {
+          "title": {
+            "en": "The board or advisory meeting pack",
+            "fr": "Le dossier du conseil d'administration ou du comité consultatif"
+          }
+        },
+        "quarterly-review": {
+          "title": {
+            "en": "The quarterly business review",
+            "fr": "La revue trimestrielle de l'activité"
+          }
+        }
+      }
+    }
+  }
+}

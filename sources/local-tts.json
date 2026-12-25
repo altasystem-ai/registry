@@ -1,6 +1,6 @@
 {
   "git": "https://github.com/altasystem-ai/alta",
-  "commit": "1a45919d711e77290a9836413972e00a4c25f38d",
+  "commit": "eede61d14cd7a44ccc0530acd08bf098d7740833",
   "path": "modules/local-tts",
-  "sha256": "bc60730824787dc058151741c2f2b157b6279bdc4f8baa42df391a69f280c19d"
+  "sha256": "18469fa4e1a1ec2e4dc6c742897643ec32564d96525d6e51aa2090b08b85a1cc"
 }

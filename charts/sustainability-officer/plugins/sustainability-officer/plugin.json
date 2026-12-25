@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sustainability-officer",
+  "version": "1.0.0",
+  "description": "The skills of Sustainability (CSR / ESG) manager.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "materiality-assessment": {
+          "title": {
+            "en": "Double materiality, in simple form",
+            "fr": "La double matérialité, sous une forme simple"
+          }
+        },
+        "ghg-inventory": {
+          "title": {
+            "en": "Greenhouse gas inventory worksheet (GHG Protocol)",
+            "fr": "Feuille d'inventaire des gaz à effet de serre (GHG Protocol)"
+          }
+        },
+        "reduction-plan": {
+          "title": {
+            "en": "Reduction action plan with costs and savings",
+            "fr": "Plan d'actions de réduction avec coûts et économies"
+          }
+        },
+        "esg-questionnaire": {
+          "title": {
+            "en": "Customers' and funders' sustainability questionnaires",
+            "fr": "Les questionnaires RSE des clients et des financeurs"
+          }
+        },
+        "responsible-purchasing": {
+          "title": {
+            "en": "Supplier code of conduct and responsible purchasing grid",
+            "fr": "Code de conduite fournisseurs et grille d'achats responsables"
+          }
+        },
+        "sustainability-report": {
+          "title": {
+            "en": "The yearly sustainability report of a small company",
+            "fr": "Le rapport de durabilité annuel d'une petite entreprise"
+          }
+        },
+        "green-claims": {
+          "title": {
+            "en": "Green claims check against greenwashing rules",
+            "fr": "Vérification des allégations environnementales face aux règles anti-écoblanchiment"
+          }
+        },
+        "indicator-dashboard": {
+          "title": {
+            "en": "The sustainability indicator dashboard",
+            "fr": "Le tableau de bord des indicateurs RSE"
+          }
+        }
+      }
+    }
+  }
+}

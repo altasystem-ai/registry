@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "project-manager",
+  "version": "1.0.0",
+  "description": "The skills of Project manager.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "project-charter": {
+          "title": {
+            "en": "The project charter and its scope",
+            "fr": "La charte du projet et son périmètre"
+          }
+        },
+        "work-plan": {
+          "title": {
+            "en": "Work breakdown, estimates and the baseline plan",
+            "fr": "Découpage du travail, estimations et planning de référence"
+          }
+        },
+        "raid-log": {
+          "title": {
+            "en": "The RAID log: risks, assumptions, issues, dependencies",
+            "fr": "Le registre RAID : risques, hypothèses, problèmes, dépendances"
+          }
+        },
+        "status-report": {
+          "title": {
+            "en": "The weekly status report",
+            "fr": "Le rapport d'avancement hebdomadaire"
+          }
+        },
+        "project-meetings": {
+          "title": {
+            "en": "Project meetings: kickoff, weekly review, steering",
+            "fr": "Les réunions de projet : lancement, point hebdomadaire, comité de pilotage"
+          }
+        },
+        "change-control": {
+          "title": {
+            "en": "Change requests and the change log",
+            "fr": "Les demandes de changement et leur registre"
+          }
+        },
+        "stakeholder-plan": {
+          "title": {
+            "en": "Stakeholder map and communication plan",
+            "fr": "Cartographie des parties prenantes et plan de communication"
+          }
+        },
+        "retrospective": {
+          "title": {
+            "en": "Retrospective and lessons learned",
+            "fr": "Rétrospective et retour d'expérience"
+          }
+        }
+      }
+    }
+  }
+}

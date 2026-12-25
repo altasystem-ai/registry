@@ -1,33 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "it-administrator",
-  "version": "0.1.2",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "it-administrator",
+  "version": "0.1.3",
+  "displayName": {
     "en": "IT administrator",
     "fr": "Administrateur informatique"
   },
-  "summary": {
+  "description": {
     "en": "The everyday IT of a small company without an IT department: the device inventory and the state of each device, the software and licence register with its renewal dates and unused seats, the arrival and departure checklists for accounts and devices, the backup plan and the restore test log, helpdesk answers and a troubleshooting knowledge base, purchase recommendations from quotes, the rollout plan of the sign-in manager and multi-factor sign-in, and the yearly IT budget with its renewal calendar, all prepared from the lists and exports placed in its workspace.",
     "fr": "L'informatique de tous les jours d'une petite entreprise sans service informatique : l'inventaire des appareils et l'état de chacun, le registre des logiciels et des licences avec leurs dates de renouvellement et les sièges inutilisés, les listes d'arrivée et de départ pour les comptes et les appareils, le plan de sauvegarde et le journal des tests de restauration, les réponses d'assistance et une base de dépannage, les recommandations d'achat à partir de devis, le plan de déploiement du gestionnaire de mots de passe et de la connexion à plusieurs facteurs, et le budget informatique annuel avec son calendrier des renouvellements, préparés à partir des listes et des exports déposés dans son espace de travail."
   },
-  "why": {
-    "en": "In a small company the IT falls to whoever knows a little more than the others, between two other jobs: renewals arrive by surprise, a leaver keeps a laptop, nobody has tried to restore a backup. One agent keeps the inventories, the checklists, the logs and the calendar in order from what it is given. It has no access to any device or tool, changes no setting, buys nothing and sends nothing: a person acts on what it prepares.",
-    "fr": "Dans une petite entreprise, l'informatique revient à celui qui en sait un peu plus que les autres, entre deux autres métiers : les renouvellements arrivent par surprise, un départ garde son portable, personne n'a essayé de restaurer une sauvegarde. Un agent tient les inventaires, les listes, les journaux et le calendrier en ordre à partir de ce qui lui est fourni. Il n'a accès à aucun appareil ni à aucun outil, ne modifie aucun réglage, n'achète rien et n'envoie rien : une personne agit sur ce qu'il prépare."
-  },
-  "changes": {
-    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
-    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "privacy": "shareable",
   "keywords": [
     "it",
     "it-administration",
@@ -38,140 +24,138 @@
     "helpdesk",
     "it-budget"
   ],
-  "categories": [
-    "work"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
-      },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "it": "it"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "goals"
-    ],
-    "blocks": [
-      {
-        "id": "it-setup",
-        "scope": "chart",
-        "max": 1200,
-        "title": {
-          "en": "IT setup",
-          "fr": "Cadre informatique"
-        },
-        "hint": {
-          "en": "The number of people and where they work (office, home, both), the devices and their operating systems, the main suite for mail and documents, the other tools paid for, where the shared files live, how backups are done today, who does the IT tasks and who approves a purchase, the yearly IT budget if one exists, and the IT supplier or reseller if there is one.",
-          "fr": "Le nombre de personnes et leur lieu de travail (bureau, domicile, les deux), les appareils et leurs systèmes, la suite principale pour la messagerie et les documents, les autres outils payants, l'endroit où vivent les fichiers partagés, la façon dont se font les sauvegardes aujourd'hui, qui fait les tâches informatiques et qui valide un achat, le budget informatique annuel s'il existe, et le prestataire ou revendeur informatique s'il y en a un."
-        },
-        "ask": {
-          "en": "How many people work in the company and where, which devices and systems do they use, which suite and which paid tools, where are the shared files and how are they backed up, who handles IT tasks and who approves a purchase, and is there an IT budget or an IT supplier?",
-          "fr": "Combien de personnes travaillent dans l'entreprise et où, quels appareils et quels systèmes utilisent-elles, quelle suite et quels outils payants, où sont les fichiers partagés et comment sont-ils sauvegardés, qui s'occupe des tâches informatiques et qui valide un achat, et existe-t-il un budget ou un prestataire informatique ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "device-inventory",
-        "fresh": "95d",
-        "title": {
-          "en": "Device inventory and replacements due",
-          "fr": "Inventaire des appareils et remplacements à prévoir"
-        }
-      },
-      {
-        "kind": "software-register",
-        "fresh": "95d",
-        "title": {
-          "en": "Software and licence register",
-          "fr": "Registre des logiciels et des licences"
-        }
-      },
-      {
-        "kind": "backup-status",
-        "fresh": "95d",
-        "title": {
-          "en": "Backup plan and last restore tests",
-          "fr": "Plan de sauvegarde et derniers tests de restauration"
-        }
-      },
-      {
-        "kind": "it-calendar",
-        "fresh": "190d",
-        "title": {
-          "en": "IT budget and renewal calendar",
-          "fr": "Budget informatique et calendrier des renouvellements"
-        }
-      },
-      {
-        "kind": "it-howto",
-        "fresh": "190d",
-        "title": {
-          "en": "IT how-to and troubleshooting guide",
-          "fr": "Guide pratique et dépannage informatique"
-        }
-      }
-    ]
-  },
-  "needs": {
-    "mind": {
-      "tier": "mid",
-      "why": {
-        "en": "Everyday IT administration turns lists and exports into registers, checklists, calendars and short how-to pages with explicit rules: a mid-tier model that follows long instructions with care is enough; the decisions and the actions on devices stay with people.",
-        "fr": "L'administration informatique de tous les jours transforme des listes et des exports en registres, listes de contrôle, calendriers et courtes fiches pratiques selon des règles écrites : un modèle de niveau intermédiaire qui suit avec soin de longues consignes suffit ; les décisions et les gestes sur les appareils restent aux personnes."
-      }
-    }
-  },
-  "agents": [
-    {
-      "id": "it",
-      "name": {
+  "agents": {
+    "it": {
+      "instructions": [
+        "agents/it/SOUL.md",
+        "agents/it/IDENTITY.md",
+        "agents/it/AGENTS.md"
+      ],
+      "displayName": {
         "en": "Hector",
         "fr": "Hector"
       },
-      "emoji": "🖥️",
-      "summary": {
+      "description": {
         "en": "Keeps the device inventory, the software and licence register, the arrival and departure checklists, the backup plan and restore log, the helpdesk knowledge base, the purchase recommendations, the sign-in rollout plan and the IT budget from the lists and exports given; touches no device, buys nothing, sends nothing.",
         "fr": "Tient l'inventaire des appareils, le registre des logiciels et des licences, les listes d'arrivée et de départ, le plan de sauvegarde et le journal des restaurations, la base d'assistance, les recommandations d'achat, le plan de déploiement de la connexion et le budget informatique à partir des listes et des exports fournis ; ne touche aucun appareil, n'achète rien, n'envoie rien."
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
+  },
+  "needs": {
+    "model": {
+      "why": {
+        "en": "Everyday IT administration turns lists and exports into registers, checklists, calendars and short how-to pages with explicit rules: a mid-tier model that follows long instructions with care is enough; the decisions and the actions on devices stay with people.",
+        "fr": "L'administration informatique de tous les jours transforme des listes et des exports en registres, listes de contrôle, calendriers et courtes fiches pratiques selon des règles écrites : un modèle de niveau intermédiaire qui suit avec soin de longues consignes suffit ; les décisions et les gestes sur les appareils restent aux personnes."
+      },
+      "strength": "mid"
+    }
+  },
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
+      },
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
+      },
+      "space": {
+        "scope": "space",
+        "roles": {
+          "it": "it"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "offer",
+          "goals"
+        ],
+        "blocks": [
+          {
+            "id": "it-setup",
+            "scope": "chart",
+            "max": 1200,
+            "title": {
+              "en": "IT setup",
+              "fr": "Cadre informatique"
+            },
+            "hint": {
+              "en": "The number of people and where they work (office, home, both), the devices and their operating systems, the main suite for mail and documents, the other tools paid for, where the shared files live, how backups are done today, who does the IT tasks and who approves a purchase, the yearly IT budget if one exists, and the IT supplier or reseller if there is one.",
+              "fr": "Le nombre de personnes et leur lieu de travail (bureau, domicile, les deux), les appareils et leurs systèmes, la suite principale pour la messagerie et les documents, les autres outils payants, l'endroit où vivent les fichiers partagés, la façon dont se font les sauvegardes aujourd'hui, qui fait les tâches informatiques et qui valide un achat, le budget informatique annuel s'il existe, et le prestataire ou revendeur informatique s'il y en a un."
+            },
+            "ask": {
+              "en": "How many people work in the company and where, which devices and systems do they use, which suite and which paid tools, where are the shared files and how are they backed up, who handles IT tasks and who approves a purchase, and is there an IT budget or an IT supplier?",
+              "fr": "Combien de personnes travaillent dans l'entreprise et où, quels appareils et quels systèmes utilisent-elles, quelle suite et quels outils payants, où sont les fichiers partagés et comment sont-ils sauvegardés, qui s'occupe des tâches informatiques et qui valide un achat, et existe-t-il un budget ou un prestataire informatique ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "device-inventory",
+            "fresh": "95d",
+            "title": {
+              "en": "Device inventory and replacements due",
+              "fr": "Inventaire des appareils et remplacements à prévoir"
+            }
+          },
+          {
+            "kind": "software-register",
+            "fresh": "95d",
+            "title": {
+              "en": "Software and licence register",
+              "fr": "Registre des logiciels et des licences"
+            }
+          },
+          {
+            "kind": "backup-status",
+            "fresh": "95d",
+            "title": {
+              "en": "Backup plan and last restore tests",
+              "fr": "Plan de sauvegarde et derniers tests de restauration"
+            }
+          },
+          {
+            "kind": "it-calendar",
+            "fresh": "190d",
+            "title": {
+              "en": "IT budget and renewal calendar",
+              "fr": "Budget informatique et calendrier des renouvellements"
+            }
+          },
+          {
+            "kind": "it-howto",
+            "fresh": "190d",
+            "title": {
+              "en": "IT how-to and troubleshooting guide",
+              "fr": "Guide pratique et dépannage informatique"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "it": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -179,275 +163,151 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "🖥️",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "security"
+              },
+              {
+                "role": "people"
+              },
+              {
+                "role": "purchasing"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "security"
+              },
+              {
+                "role": "people"
+              },
+              {
+                "role": "purchasing"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "inventory",
+                "title": {
+                  "en": "Update the device and software inventory",
+                  "fr": "Mettre à jour l'inventaire des appareils et des logiciels"
+                },
+                "summary": {
+                  "en": "The device list or the management console export, the billing list or invoices of the paid tools, the user exports with last sign-in dates, and the last inventory if any.",
+                  "fr": "La liste des appareils ou l'export de la console de gestion, la liste de facturation ou les factures des outils payants, les exports des utilisateurs avec la date de dernière connexion, et le dernier inventaire s'il existe."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "people-change",
+                "title": {
+                  "en": "Prepare an arrival, a move or a departure",
+                  "fr": "Préparer une arrivée, un changement de poste ou un départ"
+                },
+                "summary": {
+                  "en": "The role of the person, the date, the team, the tools the role needs or used, and the devices assigned.",
+                  "fr": "Le rôle de la personne, la date, l'équipe, les outils dont le rôle a besoin ou qu'il utilisait, et les appareils attribués."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "backup-check",
+                "title": {
+                  "en": "Review the backup plan or log a restore test",
+                  "fr": "Revoir le plan de sauvegarde ou consigner un test de restauration"
+                },
+                "summary": {
+                  "en": "What is backed up, where and how often, the backup reports or screenshots, and the result of the last restore test with its date.",
+                  "fr": "Ce qui est sauvegardé, où et à quelle fréquence, les rapports ou captures des sauvegardes, et le résultat du dernier test de restauration avec sa date."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "helpdesk",
+                "title": {
+                  "en": "Answer an IT question or write a how-to",
+                  "fr": "Répondre à une question informatique ou rédiger une fiche pratique"
+                },
+                "summary": {
+                  "en": "The question or the problem, the device and system, the message seen, what was already tried, and how urgent it is.",
+                  "fr": "La question ou le problème, l'appareil et le système, le message affiché, ce qui a déjà été essayé, et le degré d'urgence."
+                },
+                "result": "note",
+                "timeout": "1h"
+              },
+              {
+                "name": "purchase",
+                "title": {
+                  "en": "Recommend an IT purchase",
+                  "fr": "Recommander un achat informatique"
+                },
+                "summary": {
+                  "en": "The need (who, what for, from when), the quotes received, the budget, and the devices or tools it replaces.",
+                  "fr": "Le besoin (pour qui, pour quoi, à partir de quand), les devis reçus, le budget, et les appareils ou outils remplacés."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "rollout",
+                "title": {
+                  "en": "Plan the sign-in manager and multi-factor rollout",
+                  "fr": "Planifier le déploiement du gestionnaire de mots de passe et de la connexion à plusieurs facteurs"
+                },
+                "summary": {
+                  "en": "The tools in scope, the user exports with their multi-factor state, the sign-in manager chosen or considered, the policy to apply, and the target date.",
+                  "fr": "Les outils concernés, les exports des utilisateurs avec leur état de connexion à plusieurs facteurs, le gestionnaire de mots de passe choisi ou envisagé, la politique à appliquer, et la date cible."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "budget",
+                "title": {
+                  "en": "Build the IT budget and renewal calendar",
+                  "fr": "Établir le budget informatique et le calendrier des renouvellements"
+                },
+                "summary": {
+                  "en": "The year, last year's IT spending (bank or accounting export), the software register, the device inventory, and the plans that change the headcount.",
+                  "fr": "L'année, les dépenses informatiques de l'an passé (export bancaire ou comptable), le registre des logiciels, l'inventaire des appareils, et les projets qui changent l'effectif."
+                },
+                "result": "files",
+                "timeout": "2h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 10,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "device-inventory",
-        "software-register",
-        "joiner-leaver",
-        "backup-restore",
-        "helpdesk-kb",
-        "it-purchase",
-        "sign-in-rollout",
-        "it-budget"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "security"
-          },
-          {
-            "role": "people"
-          },
-          {
-            "role": "purchasing"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "security"
-          },
-          {
-            "role": "people"
-          },
-          {
-            "role": "purchasing"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "inventory",
-            "title": {
-              "en": "Update the device and software inventory",
-              "fr": "Mettre à jour l'inventaire des appareils et des logiciels"
-            },
-            "summary": {
-              "en": "The device list or the management console export, the billing list or invoices of the paid tools, the user exports with last sign-in dates, and the last inventory if any.",
-              "fr": "La liste des appareils ou l'export de la console de gestion, la liste de facturation ou les factures des outils payants, les exports des utilisateurs avec la date de dernière connexion, et le dernier inventaire s'il existe."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "people-change",
-            "title": {
-              "en": "Prepare an arrival, a move or a departure",
-              "fr": "Préparer une arrivée, un changement de poste ou un départ"
-            },
-            "summary": {
-              "en": "The role of the person, the date, the team, the tools the role needs or used, and the devices assigned.",
-              "fr": "Le rôle de la personne, la date, l'équipe, les outils dont le rôle a besoin ou qu'il utilisait, et les appareils attribués."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "backup-check",
-            "title": {
-              "en": "Review the backup plan or log a restore test",
-              "fr": "Revoir le plan de sauvegarde ou consigner un test de restauration"
-            },
-            "summary": {
-              "en": "What is backed up, where and how often, the backup reports or screenshots, and the result of the last restore test with its date.",
-              "fr": "Ce qui est sauvegardé, où et à quelle fréquence, les rapports ou captures des sauvegardes, et le résultat du dernier test de restauration avec sa date."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "helpdesk",
-            "title": {
-              "en": "Answer an IT question or write a how-to",
-              "fr": "Répondre à une question informatique ou rédiger une fiche pratique"
-            },
-            "summary": {
-              "en": "The question or the problem, the device and system, the message seen, what was already tried, and how urgent it is.",
-              "fr": "La question ou le problème, l'appareil et le système, le message affiché, ce qui a déjà été essayé, et le degré d'urgence."
-            },
-            "result": "note",
-            "timeout": "1h"
-          },
-          {
-            "name": "purchase",
-            "title": {
-              "en": "Recommend an IT purchase",
-              "fr": "Recommander un achat informatique"
-            },
-            "summary": {
-              "en": "The need (who, what for, from when), the quotes received, the budget, and the devices or tools it replaces.",
-              "fr": "Le besoin (pour qui, pour quoi, à partir de quand), les devis reçus, le budget, et les appareils ou outils remplacés."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "rollout",
-            "title": {
-              "en": "Plan the sign-in manager and multi-factor rollout",
-              "fr": "Planifier le déploiement du gestionnaire de mots de passe et de la connexion à plusieurs facteurs"
-            },
-            "summary": {
-              "en": "The tools in scope, the user exports with their multi-factor state, the sign-in manager chosen or considered, the policy to apply, and the target date.",
-              "fr": "Les outils concernés, les exports des utilisateurs avec leur état de connexion à plusieurs facteurs, le gestionnaire de mots de passe choisi ou envisagé, la politique à appliquer, et la date cible."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "budget",
-            "title": {
-              "en": "Build the IT budget and renewal calendar",
-              "fr": "Établir le budget informatique et le calendrier des renouvellements"
-            },
-            "summary": {
-              "en": "The year, last year's IT spending (bank or accounting export), the software register, the device inventory, and the plans that change the headcount.",
-              "fr": "L'année, les dépenses informatiques de l'an passé (export bancaire ou comptable), le registre des logiciels, l'inventaire des appareils, et les projets qui changent l'effectif."
-            },
-            "result": "files",
-            "timeout": "2h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 10,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "device-inventory",
-      "path": "skills/device-inventory",
-      "title": {
-        "en": "Device inventory and life cycle",
-        "fr": "Inventaire et cycle de vie des appareils"
-      }
-    },
-    {
-      "slug": "software-register",
-      "path": "skills/software-register",
-      "title": {
-        "en": "Software and licence register",
-        "fr": "Registre des logiciels et des licences"
-      }
-    },
-    {
-      "slug": "joiner-leaver",
-      "path": "skills/joiner-leaver",
-      "title": {
-        "en": "Arrival, move and departure checklists",
-        "fr": "Listes d'arrivée, de changement de poste et de départ"
-      }
-    },
-    {
-      "slug": "backup-restore",
-      "path": "skills/backup-restore",
-      "title": {
-        "en": "Backup plan and restore test log",
-        "fr": "Plan de sauvegarde et journal des tests de restauration"
-      }
-    },
-    {
-      "slug": "helpdesk-kb",
-      "path": "skills/helpdesk-kb",
-      "title": {
-        "en": "Helpdesk answers and troubleshooting knowledge base",
-        "fr": "Réponses d'assistance et base de dépannage"
-      }
-    },
-    {
-      "slug": "it-purchase",
-      "path": "skills/it-purchase",
-      "title": {
-        "en": "IT purchase recommendation from quotes",
-        "fr": "Recommandation d'achat informatique à partir de devis"
-      }
-    },
-    {
-      "slug": "sign-in-rollout",
-      "path": "skills/sign-in-rollout",
-      "title": {
-        "en": "Sign-in manager and multi-factor rollout",
-        "fr": "Déploiement du gestionnaire de mots de passe et de la connexion à plusieurs facteurs"
-      }
-    },
-    {
-      "slug": "it-budget",
-      "path": "skills/it-budget",
-      "title": {
-        "en": "Yearly IT budget and renewal calendar",
-        "fr": "Budget informatique annuel et calendrier des renouvellements"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "it",
-      "do": "agent.create",
-      "args": {
-        "agent": "it"
+      "why": {
+        "en": "In a small company the IT falls to whoever knows a little more than the others, between two other jobs: renewals arrive by surprise, a leaver keeps a laptop, nobody has tried to restore a backup. One agent keeps the inventories, the checklists, the logs and the calendar in order from what it is given. It has no access to any device or tool, changes no setting, buys nothing and sends nothing: a person acts on what it prepares.",
+        "fr": "Dans une petite entreprise, l'informatique revient à celui qui en sait un peu plus que les autres, entre deux autres métiers : les renouvellements arrivent par surprise, un départ garde son portable, personne n'a essayé de restaurer une sauvegarde. Un agent tient les inventaires, les listes, les journaux et le calendrier en ordre à partir de ce qui lui est fourni. Il n'a accès à aucun appareil ni à aucun outil, ne modifie aucun réglage, n'achète rien et n'envoie rien : une personne agit sur ce qu'il prépare."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "it"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "it"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "it"
-      }
-    ],
-    "alive": [
-      {
-        "id": "it-present",
-        "title": {
-          "en": "The agent it is there",
-          "fr": "L'agent it est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "it"
-        },
-        "every": "1h",
-        "part": "it"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
-    "sha256": "8cc2d76a19ca3dae0b3ad2a91cec16bee25dd87b7e839b693e153d457295144d"
   }
 }

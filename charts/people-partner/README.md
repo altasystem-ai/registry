@@ -10,7 +10,7 @@ the owner and a professional.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `people` (Alma) | answers the space's lead and the role `recruiting` through threads (tasks `onboarding`, `policy`, `review-cycle`, `pulse`, `offboarding`, `sensitive-case`), keeps its files in its workspace, writes team-level documents to the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read and write the space's knowledge, propose the block `people-setup`, threads; no channel, no shell, no browser, no web, no secrets |
+| `people` (Alma) | answers the space's lead and the role `recruiting` through threads (tasks `onboarding`, `policy`, `review-cycle`, `pulse`, `offboarding`, `sensitive-case`), keeps its files in its workspace, writes team-level documents to the space | the need `model`, tier `strong` | read, write and edit in its workspace, read and write the space's knowledge, propose the block `people-setup`, threads; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -61,7 +61,7 @@ va au propriétaire et à un professionnel.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `people` (Alma) | répond au responsable de l'espace et au rôle `recruiting` par fils (tâches `onboarding`, `policy`, `review-cycle`, `pulse`, `offboarding`, `sensitive-case`), garde ses fichiers dans son espace de travail, écrit pour l'espace des documents sur l'équipe | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire et écrire la connaissance de l'espace, proposer le bloc `people-setup`, fils ; pas de canal, pas de terminal, pas de navigateur, pas de web, pas de secrets |
+| `people` (Alma) | répond au responsable de l'espace et au rôle `recruiting` par fils (tâches `onboarding`, `policy`, `review-cycle`, `pulse`, `offboarding`, `sensitive-case`), garde ses fichiers dans son espace de travail, écrit pour l'espace des documents sur l'équipe | le besoin `model`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire et écrire la connaissance de l'espace, proposer le bloc `people-setup`, fils ; pas de canal, pas de terminal, pas de navigateur, pas de web, pas de secrets |
 
 ### Compétences
 

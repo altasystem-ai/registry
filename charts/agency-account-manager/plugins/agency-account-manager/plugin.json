@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "agency-account-manager",
+  "version": "1.0.0",
+  "description": "The skills of Agency account and delivery manager.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "brief-intake": {
+          "title": {
+            "en": "From client brief to brief-back",
+            "fr": "Du brief client à la reformulation"
+          }
+        },
+        "scope-estimate": {
+          "title": {
+            "en": "Scope of work and estimate from the rate card",
+            "fr": "Cahier des charges et devis à partir de la grille tarifaire"
+          }
+        },
+        "capacity-plan": {
+          "title": {
+            "en": "Resourcing and capacity across clients",
+            "fr": "Ressources et capacité entre les clients"
+          }
+        },
+        "client-report": {
+          "title": {
+            "en": "Monthly client report and meeting agenda",
+            "fr": "Rapport client mensuel et ordre du jour"
+          }
+        },
+        "scope-change": {
+          "title": {
+            "en": "Scope creep log and change orders",
+            "fr": "Registre des dérives de périmètre et avenants"
+          }
+        },
+        "retainer-profitability": {
+          "title": {
+            "en": "Retainer burn and profitability per client",
+            "fr": "Consommation des forfaits et rentabilité par client"
+          }
+        },
+        "client-health": {
+          "title": {
+            "en": "Client health review and renewal plan",
+            "fr": "Revue de santé client et plan de renouvellement"
+          }
+        },
+        "delivery-review": {
+          "title": {
+            "en": "Review checklist before delivery to the client",
+            "fr": "Liste de contrôle avant livraison au client"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,33 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "payroll-assistant",
-  "version": "0.1.2",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "payroll-assistant",
+  "version": "0.1.3",
+  "displayName": {
     "en": "Payroll and personnel administration assistant",
     "fr": "Assistante paie et administration du personnel"
   },
-  "summary": {
+  "description": {
     "en": "The payroll and personnel administration of a small company: the monthly variables sheet for the payroll provider with its completeness check, the payslips checked against the variables sent, the leave and absence register and its balances, personnel files and their expiry dates, administrative checklists for arrivals and departures, the calendar of social declarations as given by the provider, answers to employees' recurring questions from the company's own documents, and the yearly payroll cost summary, all prepared from the files placed in its workspace.",
     "fr": "La paie et l'administration du personnel d'une petite entreprise : le relevé mensuel des variables pour le prestataire de paie et son contrôle d'exhaustivité, les bulletins vérifiés face aux variables transmises, le registre des congés et des absences et ses soldes, les dossiers du personnel et leurs échéances, les listes administratives des arrivées et des départs, le calendrier des déclarations sociales tel que le donne le prestataire, les réponses aux questions récurrentes des salariés à partir des documents de l'entreprise, et la synthèse annuelle du coût de la paie, préparés à partir des fichiers déposés dans son espace de travail."
   },
-  "why": {
-    "en": "A small company sends its payroll provider the same variables every month, checks the same payslips and chases the same expiry dates, often from scattered mails and spreadsheets. One agent keeps these files complete and dated from what it is given. It computes no payslip, states no rate or legal deadline from memory, has no access to any payroll or bank system and sends nothing.",
-    "fr": "Une petite entreprise transmet chaque mois les mêmes variables à son prestataire de paie, vérifie les mêmes bulletins et suit les mêmes échéances, souvent à partir de courriels et de tableurs épars. Un agent tient ces fichiers complets et datés à partir de ce qui lui est fourni. Il ne calcule aucun bulletin, n'affirme de mémoire aucun taux ni aucun délai légal, n'a accès à aucun logiciel de paie ni à aucune banque et n'envoie rien."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "changes": {
-    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
-    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
-  },
-  "privacy": "shareable",
   "keywords": [
     "payroll",
     "payroll-variables",
@@ -38,132 +24,130 @@
     "onboarding-admin",
     "payroll-cost"
   ],
-  "categories": [
-    "work"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
-      },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "payroll": "payroll"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "goals",
-      "voice"
-    ],
-    "blocks": [
-      {
-        "id": "payroll-setup",
-        "scope": "chart",
-        "max": 1200,
-        "title": {
-          "en": "Payroll setup",
-          "fr": "Cadre de la paie"
-        },
-        "hint": {
-          "en": "The country and the collective agreement if any, the number of employees and their contract types, the payroll provider or the accountant who runs the payroll, the monthly cut-off date for variables, the pay date, how leave is counted (working or calendar days, the reference period), the time tracking used, and the company documents that answer employees (handbook, agreement, internal rules).",
-          "fr": "Le pays et la convention collective s'il y en a une, le nombre de salariés et leurs types de contrat, le prestataire de paie ou l'expert-comptable qui établit la paie, la date limite mensuelle des variables, la date de paie, la façon de compter les congés (jours ouvrés ou ouvrables, période de référence), le suivi du temps utilisé, et les documents de l'entreprise qui répondent aux salariés (règlement, accord, livret d'accueil)."
-        },
-        "ask": {
-          "en": "In which country does the company employ people, under which collective agreement if any, how many employees and on which contracts, who runs the payroll, by which date each month must the variables reach them, and how is leave counted?",
-          "fr": "Dans quel pays l'entreprise emploie-t-elle des salariés, sous quelle convention collective le cas échéant, combien de salariés et avec quels contrats, qui établit la paie, à quelle date chaque mois les variables doivent-elles lui parvenir, et comment les congés sont-ils comptés ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "payroll-status",
-        "fresh": "35d",
-        "title": {
-          "en": "Payroll status of the month",
-          "fr": "État de la paie du mois"
-        }
-      },
-      {
-        "kind": "payroll-calendar",
-        "fresh": "95d",
-        "title": {
-          "en": "Payroll and declarations calendar",
-          "fr": "Calendrier de la paie et des déclarations"
-        }
-      },
-      {
-        "kind": "leave-summary",
-        "fresh": "35d",
-        "title": {
-          "en": "Leave and absence summary",
-          "fr": "Synthèse des congés et des absences"
-        }
-      },
-      {
-        "kind": "payroll-cost",
-        "fresh": "365d",
-        "title": {
-          "en": "Yearly payroll cost summary",
-          "fr": "Synthèse annuelle du coût de la paie"
-        }
-      }
-    ]
-  },
-  "needs": {
-    "mind": {
-      "tier": "strong",
-      "why": {
-        "en": "Payroll work compares figures line by line, handles personal data and must tell a fact given from a rule assumed: a strong model.",
-        "fr": "La paie compare des montants ligne à ligne, manie des données personnelles et doit distinguer un fait fourni d'une règle supposée : un modèle fort."
-      }
-    }
-  },
-  "agents": [
-    {
-      "id": "payroll",
-      "name": {
+  "agents": {
+    "payroll": {
+      "instructions": [
+        "agents/payroll/SOUL.md",
+        "agents/payroll/IDENTITY.md",
+        "agents/payroll/AGENTS.md"
+      ],
+      "displayName": {
         "en": "Suzanne",
         "fr": "Suzanne"
       },
-      "emoji": "🗃️",
-      "summary": {
+      "description": {
         "en": "Prepares the monthly payroll variables, checks payslips against them, keeps the leave register, the personnel files, the arrival and departure checklists and the declarations calendar, drafts answers to employees' recurring questions and the yearly payroll cost summary; computes no payslip, contacts no one, sends nothing.",
         "fr": "Prépare les variables mensuelles de paie, vérifie les bulletins face à elles, tient le registre des congés, les dossiers du personnel, les listes des arrivées et des départs et le calendrier des déclarations, rédige les réponses aux questions récurrentes des salariés et la synthèse annuelle du coût de la paie ; ne calcule aucun bulletin, ne contacte personne, n'envoie rien."
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
+  },
+  "needs": {
+    "model": {
+      "why": {
+        "en": "Payroll work compares figures line by line, handles personal data and must tell a fact given from a rule assumed: a strong model.",
+        "fr": "La paie compare des montants ligne à ligne, manie des données personnelles et doit distinguer un fait fourni d'une règle supposée : un modèle fort."
+      },
+      "strength": "strong"
+    }
+  },
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
+      },
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
+      },
+      "space": {
+        "scope": "space",
+        "roles": {
+          "payroll": "payroll"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "goals",
+          "voice"
+        ],
+        "blocks": [
+          {
+            "id": "payroll-setup",
+            "scope": "chart",
+            "max": 1200,
+            "title": {
+              "en": "Payroll setup",
+              "fr": "Cadre de la paie"
+            },
+            "hint": {
+              "en": "The country and the collective agreement if any, the number of employees and their contract types, the payroll provider or the accountant who runs the payroll, the monthly cut-off date for variables, the pay date, how leave is counted (working or calendar days, the reference period), the time tracking used, and the company documents that answer employees (handbook, agreement, internal rules).",
+              "fr": "Le pays et la convention collective s'il y en a une, le nombre de salariés et leurs types de contrat, le prestataire de paie ou l'expert-comptable qui établit la paie, la date limite mensuelle des variables, la date de paie, la façon de compter les congés (jours ouvrés ou ouvrables, période de référence), le suivi du temps utilisé, et les documents de l'entreprise qui répondent aux salariés (règlement, accord, livret d'accueil)."
+            },
+            "ask": {
+              "en": "In which country does the company employ people, under which collective agreement if any, how many employees and on which contracts, who runs the payroll, by which date each month must the variables reach them, and how is leave counted?",
+              "fr": "Dans quel pays l'entreprise emploie-t-elle des salariés, sous quelle convention collective le cas échéant, combien de salariés et avec quels contrats, qui établit la paie, à quelle date chaque mois les variables doivent-elles lui parvenir, et comment les congés sont-ils comptés ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "payroll-status",
+            "fresh": "35d",
+            "title": {
+              "en": "Payroll status of the month",
+              "fr": "État de la paie du mois"
+            }
+          },
+          {
+            "kind": "payroll-calendar",
+            "fresh": "95d",
+            "title": {
+              "en": "Payroll and declarations calendar",
+              "fr": "Calendrier de la paie et des déclarations"
+            }
+          },
+          {
+            "kind": "leave-summary",
+            "fresh": "35d",
+            "title": {
+              "en": "Leave and absence summary",
+              "fr": "Synthèse des congés et des absences"
+            }
+          },
+          {
+            "kind": "payroll-cost",
+            "fresh": "365d",
+            "title": {
+              "en": "Yearly payroll cost summary",
+              "fr": "Synthèse annuelle du coût de la paie"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "payroll": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -171,288 +155,164 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "🗃️",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "people"
+              },
+              {
+                "role": "finance"
+              },
+              {
+                "role": "bookkeeping"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "people"
+              },
+              {
+                "role": "finance"
+              },
+              {
+                "role": "bookkeeping"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "variables",
+                "title": {
+                  "en": "Prepare the month's payroll variables",
+                  "fr": "Préparer les variables de paie du mois"
+                },
+                "summary": {
+                  "en": "The month, the time and absence records, the bonuses and changes decided, the arrivals and departures, and the previous sheet.",
+                  "fr": "Le mois, les relevés de temps et d'absences, les primes et changements décidés, les arrivées et les départs, et le relevé précédent."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "payslip-check",
+                "title": {
+                  "en": "Check the payslips of the month",
+                  "fr": "Vérifier les bulletins du mois"
+                },
+                "summary": {
+                  "en": "The payslips or the payroll journal received, the variables sheet sent for the same month, and the previous month's journal.",
+                  "fr": "Les bulletins ou le journal de paie reçus, le relevé des variables transmis pour le même mois, et le journal du mois précédent."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "leave",
+                "title": {
+                  "en": "Update the leave and absence register",
+                  "fr": "Mettre à jour le registre des congés et des absences"
+                },
+                "summary": {
+                  "en": "The leave requests approved, the absences reported, the balances shown on the last payslips, and the period.",
+                  "fr": "Les demandes de congés acceptées, les absences signalées, les soldes indiqués sur les derniers bulletins, et la période."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "personnel-files",
+                "title": {
+                  "en": "Review the personnel files and expiry dates",
+                  "fr": "Revoir les dossiers du personnel et les échéances"
+                },
+                "summary": {
+                  "en": "The list of employees, the documents held for each one, the end dates of contracts, trial periods, permits and medical visits.",
+                  "fr": "La liste des salariés, les documents détenus pour chacun, les dates de fin des contrats, des périodes d'essai, des titres de séjour et des visites médicales."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "arrival-departure",
+                "title": {
+                  "en": "Prepare the paperwork of an arrival or a departure",
+                  "fr": "Préparer l'administratif d'une arrivée ou d'un départ"
+                },
+                "summary": {
+                  "en": "The person's role, contract type, start or end date, the reason for a departure, and what the payroll provider asks for.",
+                  "fr": "Le poste, le type de contrat, la date d'arrivée ou de départ, le motif d'un départ, et ce que demande le prestataire de paie."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "calendar",
+                "title": {
+                  "en": "Update the payroll and declarations calendar",
+                  "fr": "Mettre à jour le calendrier de la paie et des déclarations"
+                },
+                "summary": {
+                  "en": "The calendar or the list of due dates sent by the payroll provider or the accountant, and the year.",
+                  "fr": "Le calendrier ou la liste des échéances transmis par le prestataire de paie ou l'expert-comptable, et l'année."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "employee-question",
+                "title": {
+                  "en": "Draft an answer to an employee's question",
+                  "fr": "Rédiger la réponse à la question d'un salarié"
+                },
+                "summary": {
+                  "en": "The question as asked, without the person's details unless needed, and the company documents that cover the subject.",
+                  "fr": "La question telle que posée, sans les coordonnées de la personne sauf si elles sont nécessaires, et les documents de l'entreprise qui traitent le sujet."
+                },
+                "result": "note",
+                "timeout": "1h"
+              },
+              {
+                "name": "cost-summary",
+                "title": {
+                  "en": "Prepare the yearly payroll cost summary",
+                  "fr": "Préparer la synthèse annuelle du coût de la paie"
+                },
+                "summary": {
+                  "en": "The year, the monthly payroll journals or the provider's yearly totals, the headcount movements, and the budget if any.",
+                  "fr": "L'année, les journaux de paie mensuels ou les cumuls annuels du prestataire, les mouvements d'effectif, et le budget s'il existe."
+                },
+                "result": "files",
+                "timeout": "2h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 10,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "payroll-variables",
-        "payslip-check",
-        "leave-register",
-        "personnel-file",
-        "arrival-departure",
-        "payroll-calendar",
-        "employee-questions",
-        "payroll-cost-summary"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "people"
-          },
-          {
-            "role": "finance"
-          },
-          {
-            "role": "bookkeeping"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "people"
-          },
-          {
-            "role": "finance"
-          },
-          {
-            "role": "bookkeeping"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "variables",
-            "title": {
-              "en": "Prepare the month's payroll variables",
-              "fr": "Préparer les variables de paie du mois"
-            },
-            "summary": {
-              "en": "The month, the time and absence records, the bonuses and changes decided, the arrivals and departures, and the previous sheet.",
-              "fr": "Le mois, les relevés de temps et d'absences, les primes et changements décidés, les arrivées et les départs, et le relevé précédent."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "payslip-check",
-            "title": {
-              "en": "Check the payslips of the month",
-              "fr": "Vérifier les bulletins du mois"
-            },
-            "summary": {
-              "en": "The payslips or the payroll journal received, the variables sheet sent for the same month, and the previous month's journal.",
-              "fr": "Les bulletins ou le journal de paie reçus, le relevé des variables transmis pour le même mois, et le journal du mois précédent."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "leave",
-            "title": {
-              "en": "Update the leave and absence register",
-              "fr": "Mettre à jour le registre des congés et des absences"
-            },
-            "summary": {
-              "en": "The leave requests approved, the absences reported, the balances shown on the last payslips, and the period.",
-              "fr": "Les demandes de congés acceptées, les absences signalées, les soldes indiqués sur les derniers bulletins, et la période."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "personnel-files",
-            "title": {
-              "en": "Review the personnel files and expiry dates",
-              "fr": "Revoir les dossiers du personnel et les échéances"
-            },
-            "summary": {
-              "en": "The list of employees, the documents held for each one, the end dates of contracts, trial periods, permits and medical visits.",
-              "fr": "La liste des salariés, les documents détenus pour chacun, les dates de fin des contrats, des périodes d'essai, des titres de séjour et des visites médicales."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "arrival-departure",
-            "title": {
-              "en": "Prepare the paperwork of an arrival or a departure",
-              "fr": "Préparer l'administratif d'une arrivée ou d'un départ"
-            },
-            "summary": {
-              "en": "The person's role, contract type, start or end date, the reason for a departure, and what the payroll provider asks for.",
-              "fr": "Le poste, le type de contrat, la date d'arrivée ou de départ, le motif d'un départ, et ce que demande le prestataire de paie."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "calendar",
-            "title": {
-              "en": "Update the payroll and declarations calendar",
-              "fr": "Mettre à jour le calendrier de la paie et des déclarations"
-            },
-            "summary": {
-              "en": "The calendar or the list of due dates sent by the payroll provider or the accountant, and the year.",
-              "fr": "Le calendrier ou la liste des échéances transmis par le prestataire de paie ou l'expert-comptable, et l'année."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "employee-question",
-            "title": {
-              "en": "Draft an answer to an employee's question",
-              "fr": "Rédiger la réponse à la question d'un salarié"
-            },
-            "summary": {
-              "en": "The question as asked, without the person's details unless needed, and the company documents that cover the subject.",
-              "fr": "La question telle que posée, sans les coordonnées de la personne sauf si elles sont nécessaires, et les documents de l'entreprise qui traitent le sujet."
-            },
-            "result": "note",
-            "timeout": "1h"
-          },
-          {
-            "name": "cost-summary",
-            "title": {
-              "en": "Prepare the yearly payroll cost summary",
-              "fr": "Préparer la synthèse annuelle du coût de la paie"
-            },
-            "summary": {
-              "en": "The year, the monthly payroll journals or the provider's yearly totals, the headcount movements, and the budget if any.",
-              "fr": "L'année, les journaux de paie mensuels ou les cumuls annuels du prestataire, les mouvements d'effectif, et le budget s'il existe."
-            },
-            "result": "files",
-            "timeout": "2h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 10,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "payroll-variables",
-      "path": "skills/payroll-variables",
-      "title": {
-        "en": "The monthly payroll variables sheet",
-        "fr": "Le relevé mensuel des variables de paie"
-      }
-    },
-    {
-      "slug": "payslip-check",
-      "path": "skills/payslip-check",
-      "title": {
-        "en": "Checking payslips against the variables sent",
-        "fr": "Vérifier les bulletins face aux variables transmises"
-      }
-    },
-    {
-      "slug": "leave-register",
-      "path": "skills/leave-register",
-      "title": {
-        "en": "The leave and absence register",
-        "fr": "Le registre des congés et des absences"
-      }
-    },
-    {
-      "slug": "personnel-file",
-      "path": "skills/personnel-file",
-      "title": {
-        "en": "Personnel files and expiry dates",
-        "fr": "Dossiers du personnel et échéances"
-      }
-    },
-    {
-      "slug": "arrival-departure",
-      "path": "skills/arrival-departure",
-      "title": {
-        "en": "Administrative checklists for arrivals and departures",
-        "fr": "Listes administratives des arrivées et des départs"
-      }
-    },
-    {
-      "slug": "payroll-calendar",
-      "path": "skills/payroll-calendar",
-      "title": {
-        "en": "The calendar of payroll and social declarations",
-        "fr": "Le calendrier de la paie et des déclarations sociales"
-      }
-    },
-    {
-      "slug": "employee-questions",
-      "path": "skills/employee-questions",
-      "title": {
-        "en": "Answers to employees' recurring questions",
-        "fr": "Réponses aux questions récurrentes des salariés"
-      }
-    },
-    {
-      "slug": "payroll-cost-summary",
-      "path": "skills/payroll-cost-summary",
-      "title": {
-        "en": "The yearly payroll cost summary",
-        "fr": "La synthèse annuelle du coût de la paie"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "payroll",
-      "do": "agent.create",
-      "args": {
-        "agent": "payroll"
+      "why": {
+        "en": "A small company sends its payroll provider the same variables every month, checks the same payslips and chases the same expiry dates, often from scattered mails and spreadsheets. One agent keeps these files complete and dated from what it is given. It computes no payslip, states no rate or legal deadline from memory, has no access to any payroll or bank system and sends nothing.",
+        "fr": "Une petite entreprise transmet chaque mois les mêmes variables à son prestataire de paie, vérifie les mêmes bulletins et suit les mêmes échéances, souvent à partir de courriels et de tableurs épars. Un agent tient ces fichiers complets et datés à partir de ce qui lui est fourni. Il ne calcule aucun bulletin, n'affirme de mémoire aucun taux ni aucun délai légal, n'a accès à aucun logiciel de paie ni à aucune banque et n'envoie rien."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "payroll"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "payroll"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "payroll"
-      }
-    ],
-    "alive": [
-      {
-        "id": "payroll-present",
-        "title": {
-          "en": "The agent payroll is there",
-          "fr": "L'agent payroll est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "payroll"
-        },
-        "every": "1h",
-        "part": "payroll"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
-    "sha256": "e942dee78db03a5d78b5fe91aa0ac225de8455dbc443dc4278f1f253abeb9a7c"
   }
 }

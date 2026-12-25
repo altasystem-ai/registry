@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "data-analyst",
+  "version": "1.0.0",
+  "description": "The skills of Data analyst.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "analysis-brief": {
+          "title": {
+            "en": "Framing an analysis question",
+            "fr": "Cadrer une question d'analyse"
+          }
+        },
+        "metric-dictionary": {
+          "title": {
+            "en": "The metric dictionary and the metric tree",
+            "fr": "Le dictionnaire et l'arbre des indicateurs"
+          }
+        },
+        "data-quality": {
+          "title": {
+            "en": "Checking the quality of an export",
+            "fr": "Vérifier la qualité d'un export"
+          }
+        },
+        "exploratory-analysis": {
+          "title": {
+            "en": "Exploring an export",
+            "fr": "Explorer un export"
+          }
+        },
+        "cohort-funnel": {
+          "title": {
+            "en": "Cohorts, funnels and retention",
+            "fr": "Cohortes, entonnoirs et rétention"
+          }
+        },
+        "experiment-readout": {
+          "title": {
+            "en": "Planning and reading an experiment",
+            "fr": "Préparer et lire une expérience"
+          }
+        },
+        "sql-query": {
+          "title": {
+            "en": "A query for a person to run",
+            "fr": "Une requête à faire lancer"
+          }
+        },
+        "analysis-report": {
+          "title": {
+            "en": "The report and the weekly numbers note",
+            "fr": "Le rapport et la note hebdomadaire des chiffres"
+          }
+        }
+      }
+    }
+  }
+}

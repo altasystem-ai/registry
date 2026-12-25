@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "training-provider-admin",
+  "version": "1.0.0",
+  "description": "The skills of Training provider administrator.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "course-sheet": {
+          "title": {
+            "en": "The course catalogue sheet",
+            "fr": "La fiche programme d'une formation"
+          }
+        },
+        "session-logistics": {
+          "title": {
+            "en": "Session planning and the logistics checklist",
+            "fr": "Planifier une session et la liste de contrôle logistique"
+          }
+        },
+        "learner-file": {
+          "title": {
+            "en": "The learner file and the convocation draft",
+            "fr": "Le dossier du stagiaire et le projet de convocation"
+          }
+        },
+        "attendance-certificates": {
+          "title": {
+            "en": "Attendance sheets and completion certificate templates",
+            "fr": "Feuilles d'émargement et modèles d'attestation de fin de formation"
+          }
+        },
+        "satisfaction-surveys": {
+          "title": {
+            "en": "Satisfaction surveys, end of session and later, and their analysis",
+            "fr": "Questionnaires de satisfaction, à chaud et à froid, et leur analyse"
+          }
+        },
+        "quality-file": {
+          "title": {
+            "en": "The quality file against the named framework",
+            "fr": "Le dossier qualité face au référentiel nommé"
+          }
+        },
+        "trainer-brief": {
+          "title": {
+            "en": "The trainer brief and the trainer's feedback",
+            "fr": "La fiche de mission du formateur et son bilan"
+          }
+        },
+        "yearly-review": {
+          "title": {
+            "en": "The yearly pedagogical and commercial review",
+            "fr": "Le bilan annuel pédagogique et commercial"
+          }
+        }
+      }
+    }
+  }
+}

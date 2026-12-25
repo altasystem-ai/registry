@@ -18,7 +18,7 @@ statutes name sign and send.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `association` (Igor) | answers the space's lead through threads (tasks `members`, `volunteers`, `donors`, `meeting`, `report`, `appeal`, `dashboard`), keeps its registers, calendar, meeting files and drafts in its workspace, writes association documents for the space | the need `mind`, tier `mid` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `grants`, `finance`, `events` and `privacy`; no channel, no shell, no browser, no web, no stored sign-in details |
+| `association` (Igor) | answers the space's lead through threads (tasks `members`, `volunteers`, `donors`, `meeting`, `report`, `appeal`, `dashboard`), keeps its registers, calendar, meeting files and drafts in its workspace, writes association documents for the space | the need `model`, tier `mid` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `grants`, `finance`, `events` and `privacy`; no channel, no shell, no browser, no web, no stored sign-in details |
 
 ## Skills
 
@@ -68,7 +68,7 @@ d'administration et l'assemblée générale décident, les personnes désignées
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `association` (Igor) | répond au responsable de l'espace par des fils (tâches `members`, `volunteers`, `donors`, `meeting`, `report`, `appeal`, `dashboard`), tient ses registres, son calendrier, ses dossiers de réunion et ses brouillons dans son espace de travail, écrit des documents associatifs pour l'espace | le besoin `mind`, niveau `mid` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `grants`, `finance`, `events` et `privacy` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
+| `association` (Igor) | répond au responsable de l'espace par des fils (tâches `members`, `volunteers`, `donors`, `meeting`, `report`, `appeal`, `dashboard`), tient ses registres, son calendrier, ses dossiers de réunion et ses brouillons dans son espace de travail, écrit des documents associatifs pour l'espace | le besoin `model`, niveau `mid` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `grants`, `finance`, `events` et `privacy` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
 
 ### Compétences
 

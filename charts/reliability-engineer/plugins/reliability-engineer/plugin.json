@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "reliability-engineer",
+  "version": "1.0.0",
+  "description": "The skills of Reliability engineer.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "service-objectives": {
+          "title": {
+            "en": "Service level objectives and error budgets",
+            "fr": "Objectifs de niveau de service et budgets d'erreur"
+          }
+        },
+        "alerting": {
+          "title": {
+            "en": "Monitoring and alerting design",
+            "fr": "Conception de la supervision et des alertes"
+          }
+        },
+        "runbook": {
+          "title": {
+            "en": "Writing a runbook",
+            "fr": "Écrire une procédure d'intervention"
+          }
+        },
+        "incident": {
+          "title": {
+            "en": "Incident handling and the blameless review",
+            "fr": "Gestion d'incident et revue sans recherche de coupable"
+          }
+        },
+        "launch-readiness": {
+          "title": {
+            "en": "Production readiness and safe releases",
+            "fr": "Préparation à la production et mises en production sûres"
+          }
+        },
+        "disaster-recovery": {
+          "title": {
+            "en": "Backup and disaster recovery plan",
+            "fr": "Plan de sauvegarde et de reprise après sinistre"
+          }
+        },
+        "cost-review": {
+          "title": {
+            "en": "The cloud cost review",
+            "fr": "La revue des coûts du cloud"
+          }
+        },
+        "reliability-note": {
+          "title": {
+            "en": "Delivery measures and the monthly note",
+            "fr": "Indicateurs de livraison et note du mois"
+          }
+        }
+      }
+    }
+  }
+}

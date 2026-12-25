@@ -16,7 +16,7 @@ nothing: reminders, notices, statements and listings are drafts for the owner.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `property` (Celeste) | answers the space's lead through threads (tasks `lease-dates`, `rent-follow-up`, `applications`, `inspection-deposit`, `maintenance`, `charges-statement`, `listing`, `owner-report`), keeps its registers, ledgers and files in its workspace, writes rental documents for the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `bookkeeping`, `legal` and `privacy`; no channel, no shell, no browser, no web, no stored sign-in details |
+| `property` (Celeste) | answers the space's lead through threads (tasks `lease-dates`, `rent-follow-up`, `applications`, `inspection-deposit`, `maintenance`, `charges-statement`, `listing`, `owner-report`), keeps its registers, ledgers and files in its workspace, writes rental documents for the space | the need `model`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `bookkeeping`, `legal` and `privacy`; no channel, no shell, no browser, no web, no stored sign-in details |
 
 ## Skills
 
@@ -61,7 +61,7 @@ propriétaire.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `property` (Celeste) | répond au responsable de l'espace par des fils (tâches `lease-dates`, `rent-follow-up`, `applications`, `inspection-deposit`, `maintenance`, `charges-statement`, `listing`, `owner-report`), tient ses registres, ses suivis et ses dossiers dans son espace de travail, écrit des documents de gestion locative pour l'espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `bookkeeping`, `legal` et `privacy` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
+| `property` (Celeste) | répond au responsable de l'espace par des fils (tâches `lease-dates`, `rent-follow-up`, `applications`, `inspection-deposit`, `maintenance`, `charges-statement`, `listing`, `owner-report`), tient ses registres, ses suivis et ses dossiers dans son espace de travail, écrit des documents de gestion locative pour l'espace | le besoin `model`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `bookkeeping`, `legal` et `privacy` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
 
 ### Compétences
 

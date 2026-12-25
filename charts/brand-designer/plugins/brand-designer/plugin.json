@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "brand-designer",
+  "version": "1.0.0",
+  "description": "The skills of Brand designer.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "brand-platform": {
+          "title": {
+            "en": "The brand platform in one page",
+            "fr": "La plateforme de marque en une page"
+          }
+        },
+        "identity-brief": {
+          "title": {
+            "en": "The visual identity brief",
+            "fr": "Le cahier des charges d'identité visuelle"
+          }
+        },
+        "colour-type": {
+          "title": {
+            "en": "The colour and type systems",
+            "fr": "Les systèmes de couleurs et de typographie"
+          }
+        },
+        "brand-guidelines": {
+          "title": {
+            "en": "The brand guidelines document",
+            "fr": "La charte graphique"
+          }
+        },
+        "creative-brief": {
+          "title": {
+            "en": "The creative brief",
+            "fr": "Le brief créatif"
+          }
+        },
+        "art-direction": {
+          "title": {
+            "en": "Art direction and image descriptions",
+            "fr": "La direction artistique et la description d'images"
+          }
+        },
+        "design-critique": {
+          "title": {
+            "en": "The critique of an asset",
+            "fr": "La critique d'un support"
+          }
+        },
+        "asset-inventory": {
+          "title": {
+            "en": "The asset inventory and templates plan",
+            "fr": "L'inventaire des supports et le plan des modèles"
+          }
+        }
+      }
+    }
+  }
+}

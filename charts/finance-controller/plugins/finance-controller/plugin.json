@@ -1,0 +1,58 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "finance-controller",
+  "version": "1.0.0",
+  "description": "The skills of Finance controller.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "cash-forecast": {
+          "title": {
+            "en": "The 13-week cash forecast",
+            "fr": "La prévision de trésorerie à 13 semaines"
+          }
+        },
+        "month-close": {
+          "title": {
+            "en": "The monthly close checklist",
+            "fr": "La liste de clôture mensuelle"
+          }
+        },
+        "budget-variance": {
+          "title": {
+            "en": "Budget against actual",
+            "fr": "Budget contre réel"
+          }
+        },
+        "receivables": {
+          "title": {
+            "en": "Receivables follow-up",
+            "fr": "Le suivi des créances clients"
+          }
+        },
+        "payables-review": {
+          "title": {
+            "en": "Payables and expense review",
+            "fr": "La revue des fournisseurs et des dépenses"
+          }
+        },
+        "unit-economics": {
+          "title": {
+            "en": "Unit economics and pricing checks",
+            "fr": "Économie unitaire et contrôle des prix"
+          }
+        },
+        "accountant-pack": {
+          "title": {
+            "en": "Documents for the accountant",
+            "fr": "Les pièces pour l'expert-comptable"
+          }
+        }
+      }
+    }
+  }
+}

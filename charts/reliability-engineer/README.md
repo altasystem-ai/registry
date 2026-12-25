@@ -12,7 +12,7 @@ the CTO.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `reliability` (Oscar) | answers the space's lead, the CTO and the QA role through threads (tasks `objectives`, `runbook`, `incident-review`, `readiness`, `cost-review`, `monthly-note`), keeps `services.md` and its files of objectives, alerts, runbooks, incidents and plans | the need `mind`, a capable general model | read, write and edit in its workspace, read and write the space's knowledge, read the space's projects; no channel, no shell, no browser, no web |
+| `reliability` (Oscar) | answers the space's lead, the CTO and the QA role through threads (tasks `objectives`, `runbook`, `incident-review`, `readiness`, `cost-review`, `monthly-note`), keeps `services.md` and its files of objectives, alerts, runbooks, incidents and plans | the need `model`, a capable general model | read, write and edit in its workspace, read and write the space's knowledge, read the space's projects; no channel, no shell, no browser, no web |
 
 ## Skills
 
@@ -55,7 +55,7 @@ l'équipe du projet, par le CTO.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `reliability` (Oscar) | répond au responsable de l'espace, au CTO et au rôle qualité par des fils (tâches `objectives`, `runbook`, `incident-review`, `readiness`, `cost-review`, `monthly-note`), tient `services.md` et ses fichiers d'objectifs, d'alertes, de procédures, d'incidents et de plans | le besoin `mind`, un modèle général capable | lire, écrire et modifier dans son espace de travail, lire et écrire les connaissances de l'espace, lire les projets de l'espace ; pas de canal, pas de terminal, pas de navigateur, pas de web |
+| `reliability` (Oscar) | répond au responsable de l'espace, au CTO et au rôle qualité par des fils (tâches `objectives`, `runbook`, `incident-review`, `readiness`, `cost-review`, `monthly-note`), tient `services.md` et ses fichiers d'objectifs, d'alertes, de procédures, d'incidents et de plans | le besoin `model`, un modèle général capable | lire, écrire et modifier dans son espace de travail, lire et écrire les connaissances de l'espace, lire les projets de l'espace ; pas de canal, pas de terminal, pas de navigateur, pas de web |
 
 ### Compétences
 

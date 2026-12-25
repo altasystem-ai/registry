@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "paid-media-manager",
+  "version": "1.0.0",
+  "description": "The skills of Paid media manager.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "ad-account-plan": {
+          "title": {
+            "en": "Account structure and naming plan",
+            "fr": "Structure des comptes et plan de nommage"
+          }
+        },
+        "ad-campaign-brief": {
+          "title": {
+            "en": "The campaign brief",
+            "fr": "La fiche de campagne"
+          }
+        },
+        "ad-variants": {
+          "title": {
+            "en": "Ad and creative variants per platform format",
+            "fr": "Variantes d'annonces et de créations par format de plateforme"
+          }
+        },
+        "search-keywords": {
+          "title": {
+            "en": "Search keywords and negative lists",
+            "fr": "Mots-clés de recherche et listes de mots-clés négatifs"
+          }
+        },
+        "ad-pacing-review": {
+          "title": {
+            "en": "Budget pacing and the weekly performance review",
+            "fr": "Rythme de dépense et revue hebdomadaire des performances"
+          }
+        },
+        "ad-test-plan": {
+          "title": {
+            "en": "The creative testing plan",
+            "fr": "Le plan de test des créations"
+          }
+        },
+        "landing-match": {
+          "title": {
+            "en": "Landing page review against the ad's promise",
+            "fr": "Revue de la page d'arrivée face à la promesse de l'annonce"
+          }
+        },
+        "ads-monthly-report": {
+          "title": {
+            "en": "The monthly report with unit economics",
+            "fr": "Le rapport mensuel avec l'économie unitaire"
+          }
+        }
+      }
+    }
+  }
+}

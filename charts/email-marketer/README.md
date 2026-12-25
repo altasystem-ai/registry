@@ -13,7 +13,7 @@ tool and sends. It never adds a contact who did not opt in and never writes a pe
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `mailer` (Emile) | answers the space's lead through threads (tasks `lifecycle`, `sequence`, `newsletter`, `campaign`, `list-health`, `report`), keeps its files in its workspace, writes e-mail documents for the space | the need `mind` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `copy`, `content` and `events`; no channel, no shell, no browser, no web |
+| `mailer` (Emile) | answers the space's lead through threads (tasks `lifecycle`, `sequence`, `newsletter`, `campaign`, `list-health`, `report`), keeps its files in its workspace, writes e-mail documents for the space | the need `model` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `copy`, `content` and `events`; no channel, no shell, no browser, no web |
 
 ## Skills
 
@@ -56,7 +56,7 @@ son accord et n'écrit jamais les coordonnées d'une personne dans ses documents
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `mailer` (Emile) | répond au responsable de l'espace par des fils (tâches `lifecycle`, `sequence`, `newsletter`, `campaign`, `list-health`, `report`), tient ses fichiers dans son espace de travail, écrit des documents d'e-mailing pour l'espace | le besoin `mind` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `copy`, `content` et `events` ; ni canal, ni shell, ni navigateur, ni web |
+| `mailer` (Emile) | répond au responsable de l'espace par des fils (tâches `lifecycle`, `sequence`, `newsletter`, `campaign`, `list-health`, `report`), tient ses fichiers dans son espace de travail, écrit des documents d'e-mailing pour l'espace | le besoin `model` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `copy`, `content` et `events` ; ni canal, ni shell, ni navigateur, ni web |
 
 ### Compétences
 

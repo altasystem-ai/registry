@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pr-manager",
+  "version": "1.0.0",
+  "description": "The skills of Press relations.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "news-angle": {
+          "title": {
+            "en": "Finding the news angle",
+            "fr": "Trouver l'angle d'actualité"
+          }
+        },
+        "press-release": {
+          "title": {
+            "en": "The press release and the press kit",
+            "fr": "Le communiqué et le dossier de presse"
+          }
+        },
+        "media-outreach": {
+          "title": {
+            "en": "The media list and the pitch to one journalist",
+            "fr": "La liste de médias et la proposition à un journaliste"
+          }
+        },
+        "interview-prep": {
+          "title": {
+            "en": "Preparing an interview",
+            "fr": "Préparer une interview"
+          }
+        },
+        "launch-plan": {
+          "title": {
+            "en": "The launch communication plan",
+            "fr": "Le plan de communication d'un lancement"
+          }
+        },
+        "crisis-statement": {
+          "title": {
+            "en": "Crisis communication",
+            "fr": "La communication de crise"
+          }
+        },
+        "thought-leadership": {
+          "title": {
+            "en": "Opinion pieces, talks and awards",
+            "fr": "Tribunes, conférences et prix"
+          }
+        },
+        "coverage-report": {
+          "title": {
+            "en": "The coverage log and the monthly press note",
+            "fr": "Le registre des retombées et la note presse mensuelle"
+          }
+        }
+      }
+    }
+  }
+}

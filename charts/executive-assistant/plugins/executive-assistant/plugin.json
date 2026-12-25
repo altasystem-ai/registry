@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "executive-assistant",
+  "version": "1.0.0",
+  "description": "The skills of Executive assistant.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "inbox-triage": {
+          "title": {
+            "en": "Inbox triage in four piles",
+            "fr": "Tri de la boîte en quatre piles"
+          }
+        },
+        "email-draft": {
+          "title": {
+            "en": "An e-mail in the owner's voice",
+            "fr": "Un courriel dans la voix du dirigeant"
+          }
+        },
+        "meeting-brief": {
+          "title": {
+            "en": "Meeting brief and follow-up",
+            "fr": "Fiche et suite de réunion"
+          }
+        },
+        "week-plan": {
+          "title": {
+            "en": "Plan of the week and the day",
+            "fr": "Plan de la semaine et du jour"
+          }
+        },
+        "travel-prep": {
+          "title": {
+            "en": "Trip and event preparation",
+            "fr": "Préparation d'un déplacement ou d'un événement"
+          }
+        },
+        "waiting-for": {
+          "title": {
+            "en": "The waiting-for list",
+            "fr": "La liste des relances"
+          }
+        },
+        "people-notes": {
+          "title": {
+            "en": "Notes on people",
+            "fr": "Fiches des contacts"
+          }
+        },
+        "week-review": {
+          "title": {
+            "en": "End-of-week review",
+            "fr": "Bilan de fin de semaine"
+          }
+        }
+      }
+    }
+  }
+}

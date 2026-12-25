@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "account-executive",
+  "version": "1.0.0",
+  "description": "The skills of Account executive.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "discovery-prep": {
+          "title": {
+            "en": "Preparing a discovery meeting",
+            "fr": "Préparer un entretien de découverte"
+          }
+        },
+        "deal-qualify": {
+          "title": {
+            "en": "Qualifying a deal",
+            "fr": "Qualifier une affaire"
+          }
+        },
+        "meeting-follow-up": {
+          "title": {
+            "en": "From meeting notes to a follow-up",
+            "fr": "Des notes d'entretien à la relance"
+          }
+        },
+        "proposal": {
+          "title": {
+            "en": "A proposal or a quote",
+            "fr": "Une proposition ou un devis"
+          }
+        },
+        "negotiation": {
+          "title": {
+            "en": "Objections and negotiation",
+            "fr": "Objections et négociation"
+          }
+        },
+        "pipeline": {
+          "title": {
+            "en": "Keeping the pipeline",
+            "fr": "Tenir le pipeline"
+          }
+        },
+        "forecast": {
+          "title": {
+            "en": "The weekly forecast and pipeline review",
+            "fr": "La prévision et la revue du pipeline de la semaine"
+          }
+        },
+        "win-loss": {
+          "title": {
+            "en": "Win or loss review and handover",
+            "fr": "Bilan d'affaire et passation"
+          }
+        }
+      }
+    }
+  }
+}

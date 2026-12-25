@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "health-safety-officer",
+  "version": "1.0.0",
+  "description": "The skills of Health and safety officer.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "risk-assessment": {
+          "title": {
+            "en": "Risk assessment by work unit",
+            "fr": "L'évaluation des risques par unité de travail"
+          }
+        },
+        "prevention-plan": {
+          "title": {
+            "en": "The prevention action plan",
+            "fr": "Le plan d'action de prévention"
+          }
+        },
+        "safety-induction": {
+          "title": {
+            "en": "The safety induction of a newcomer",
+            "fr": "L'accueil sécurité d'un nouvel arrivant"
+          }
+        },
+        "accident-analysis": {
+          "title": {
+            "en": "Accident and near-miss log, cause tree",
+            "fr": "Registre des accidents et presque-accidents, arbre des causes"
+          }
+        },
+        "checks-register": {
+          "title": {
+            "en": "Register of mandatory checks and training",
+            "fr": "Registre des vérifications et formations obligatoires"
+          }
+        },
+        "workstation-ergonomics": {
+          "title": {
+            "en": "Screen and remote work ergonomics",
+            "fr": "L'ergonomie du travail sur écran et du télétravail"
+          }
+        },
+        "psychosocial-risks": {
+          "title": {
+            "en": "Psychosocial risks survey",
+            "fr": "L'enquête sur les risques psychosociaux"
+          }
+        },
+        "emergency-instructions": {
+          "title": {
+            "en": "Emergency and evacuation instructions",
+            "fr": "Les consignes d'urgence et d'évacuation"
+          }
+        }
+      }
+    }
+  }
+}

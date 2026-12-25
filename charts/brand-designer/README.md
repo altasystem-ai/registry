@@ -13,7 +13,7 @@ The interface of a product is the work of the product designer (role `design`), 
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `brand` (Margot) | answers the space's lead through threads (tasks `brand-platform`, `identity-brief`, `guidelines`, `creative-brief`, `art-direction`, `critique`), keeps its files in its workspace, writes brand documents for the space | the need `mind` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `design` and `copy`; no channel, no shell, no browser, no web, no image making |
+| `brand` (Margot) | answers the space's lead through threads (tasks `brand-platform`, `identity-brief`, `guidelines`, `creative-brief`, `art-direction`, `critique`), keeps its files in its workspace, writes brand documents for the space | the need `model` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `design` and `copy`; no channel, no shell, no browser, no web, no image making |
 
 ## Skills
 
@@ -53,7 +53,7 @@ L'interface d'un produit relève du designer produit (rôle `design`), pas de ce
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `brand` (Margot) | répond au responsable de l'espace par des fils (tâches `brand-platform`, `identity-brief`, `guidelines`, `creative-brief`, `art-direction`, `critique`), tient ses fichiers dans son espace de travail, écrit des documents de marque pour l'espace | le besoin `mind` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `design` et `copy` ; ni canal, ni shell, ni navigateur, ni web, ni création d'images |
+| `brand` (Margot) | répond au responsable de l'espace par des fils (tâches `brand-platform`, `identity-brief`, `guidelines`, `creative-brief`, `art-direction`, `critique`), tient ses fichiers dans son espace de travail, écrit des documents de marque pour l'espace | le besoin `model` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `design` et `copy` ; ni canal, ni shell, ni navigateur, ni web, ni création d'images |
 
 ### Compétences
 

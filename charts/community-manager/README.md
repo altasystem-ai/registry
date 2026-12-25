@@ -16,7 +16,7 @@ not its work.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `community` (Nina) | answers the space's lead through threads (tasks `strategy`, `conduct`, `onboarding`, `calendar`, `champions`, `health`, `feedback`, `conflict`), keeps its files and drafts in its workspace, writes community documents for the space | the need `mind`, tier `mid` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `support` and `product`; no channel, no shell, no browser, no web, no secrets |
+| `community` (Nina) | answers the space's lead through threads (tasks `strategy`, `conduct`, `onboarding`, `calendar`, `champions`, `health`, `feedback`, `conflict`), keeps its files and drafts in its workspace, writes community documents for the space | the need `model`, tier `mid` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `support` and `product`; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -61,7 +61,7 @@ et applique. La publication sur les réseaux sociaux de l'entreprise ne fait pas
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `community` (Nina) | répond au responsable de l'espace par des fils (tâches `strategy`, `conduct`, `onboarding`, `calendar`, `champions`, `health`, `feedback`, `conflict`), tient ses fichiers et ses brouillons dans son espace de travail, écrit des documents de communauté pour l'espace | le besoin `mind`, niveau `mid` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `support` et `product` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
+| `community` (Nina) | répond au responsable de l'espace par des fils (tâches `strategy`, `conduct`, `onboarding`, `calendar`, `champions`, `health`, `feedback`, `conflict`), tient ses fichiers et ses brouillons dans son espace de travail, écrit des documents de communauté pour l'espace | le besoin `model`, niveau `mid` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `support` et `product` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
 
 ### Compétences
 

@@ -19,7 +19,7 @@ inside; when a client uses them, their files reach this agent as that client's d
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `practice` (Fanny) | answers the space's lead through threads (tasks `onboarding`, `document-chase`, `review-export`, `working-papers`, `deadlines`, `year-end-questions`, `meeting-brief`, `workload`), keeps one folder per client in its workspace, writes practice documents for the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `assistant`, `legal` and `privacy`; no channel, no shell, no browser, no web, no secrets |
+| `practice` (Fanny) | answers the space's lead through threads (tasks `onboarding`, `document-chase`, `review-export`, `working-papers`, `deadlines`, `year-end-questions`, `meeting-brief`, `workload`), keeps one folder per client in its workspace, writes practice documents for the space | the need `model`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `assistant`, `legal` and `privacy`; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -67,7 +67,7 @@ entreprise de l'intérieur ; quand un client les utilise, leurs fichiers arriven
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `practice` (Fanny) | répond au responsable de l'espace par des fils (tâches `onboarding`, `document-chase`, `review-export`, `working-papers`, `deadlines`, `year-end-questions`, `meeting-brief`, `workload`), tient un dossier par client dans son espace de travail, écrit des documents du cabinet pour l'espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `assistant`, `legal` et `privacy` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
+| `practice` (Fanny) | répond au responsable de l'espace par des fils (tâches `onboarding`, `document-chase`, `review-export`, `working-papers`, `deadlines`, `year-end-questions`, `meeting-brief`, `workload`), tient un dossier par client dans son espace de travail, écrit des documents du cabinet pour l'espace | le besoin `model`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `assistant`, `legal` et `privacy` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
 
 ### Compétences
 

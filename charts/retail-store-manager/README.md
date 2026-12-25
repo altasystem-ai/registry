@@ -15,7 +15,7 @@ The online shop is the chart `ecommerce-manager`; stock forecasting, replenishme
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `store` (Gilles) | answers the space's lead through threads (tasks `sales-review`, `merch-plan`, `open-to-buy`, `markdown`, `rota`, `shrinkage`, `local-marketing`, `routines`), keeps its files in its workspace, writes store documents for the space | the need `mind` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `ecommerce`, `supply`, `purchasing` and `people`; no channel, no shell, no browser, no web, no stored sign-in details |
+| `store` (Gilles) | answers the space's lead through threads (tasks `sales-review`, `merch-plan`, `open-to-buy`, `markdown`, `rota`, `shrinkage`, `local-marketing`, `routines`), keeps its files in its workspace, writes store documents for the space | the need `model` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `ecommerce`, `supply`, `purchasing` and `people`; no channel, no shell, no browser, no web, no stored sign-in details |
 
 ## Skills
 
@@ -61,7 +61,7 @@ de comptage relèvent de la chart `supply-chain-planner`.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `store` (Gilles) | répond au responsable de l'espace par des fils (tâches `sales-review`, `merch-plan`, `open-to-buy`, `markdown`, `rota`, `shrinkage`, `local-marketing`, `routines`), tient ses fichiers dans son espace de travail, écrit des documents sur le magasin pour l'espace | le besoin `mind` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `ecommerce`, `supply`, `purchasing` et `people` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
+| `store` (Gilles) | répond au responsable de l'espace par des fils (tâches `sales-review`, `merch-plan`, `open-to-buy`, `markdown`, `rota`, `shrinkage`, `local-marketing`, `routines`), tient ses fichiers dans son espace de travail, écrit des documents sur le magasin pour l'espace | le besoin `model` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `ecommerce`, `supply`, `purchasing` et `people` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
 
 ### Compétences
 

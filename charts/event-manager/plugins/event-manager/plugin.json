@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "event-manager",
+  "version": "1.0.0",
+  "description": "The skills of Event manager.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "event-brief": {
+          "title": {
+            "en": "Event brief, goals and budget table",
+            "fr": "Cadrage, objectifs et tableau budgétaire"
+          }
+        },
+        "retro-planning": {
+          "title": {
+            "en": "Backward plan, milestones and critical path",
+            "fr": "Rétroplanning, jalons et chemin critique"
+          }
+        },
+        "venue-suppliers": {
+          "title": {
+            "en": "Comparing venues and suppliers from quotes",
+            "fr": "Comparer lieux et prestataires à partir des devis"
+          }
+        },
+        "run-of-show": {
+          "title": {
+            "en": "The minute-by-minute run of show",
+            "fr": "Le déroulé minute par minute"
+          }
+        },
+        "invitations": {
+          "title": {
+            "en": "Invitation and reminder sequence",
+            "fr": "Séquence d'invitations et de relances"
+          }
+        },
+        "webinar-kit": {
+          "title": {
+            "en": "Webinar kit: outline, rehearsal, follow-up",
+            "fr": "Kit webinaire : trame, répétition, suivi"
+          }
+        },
+        "trade-show": {
+          "title": {
+            "en": "Trade show plan, stand and lead capture",
+            "fr": "Plan de salon, stand et capture de contacts"
+          }
+        },
+        "event-report": {
+          "title": {
+            "en": "Post-event report and lessons",
+            "fr": "Bilan de l'événement et enseignements"
+          }
+        }
+      }
+    }
+  }
+}

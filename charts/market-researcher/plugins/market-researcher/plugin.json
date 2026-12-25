@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "market-researcher",
+  "version": "1.0.0",
+  "description": "The skills of Market researcher.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "research-brief": {
+          "title": {
+            "en": "From research question to report",
+            "fr": "De la question d'étude au rapport"
+          }
+        },
+        "source-log": {
+          "title": {
+            "en": "The source log and the quality of a source",
+            "fr": "Le registre des sources et la qualité d'une source"
+          }
+        },
+        "market-sizing": {
+          "title": {
+            "en": "Market sizing, top-down and bottom-up",
+            "fr": "Taille du marché, descendante et ascendante"
+          }
+        },
+        "competitor-map": {
+          "title": {
+            "en": "Competitor profiles and the competitor map",
+            "fr": "Fiches concurrents et carte des concurrents"
+          }
+        },
+        "customer-segments": {
+          "title": {
+            "en": "Customer segments and personas from evidence",
+            "fr": "Segments de clients et personas fondés sur des preuves"
+          }
+        },
+        "pricing-research": {
+          "title": {
+            "en": "Pricing research",
+            "fr": "L'étude de prix"
+          }
+        },
+        "strategy-choices": {
+          "title": {
+            "en": "SWOT and five forces that lead to choices",
+            "fr": "SWOT et cinq forces qui mènent à des choix"
+          }
+        },
+        "watch-note": {
+          "title": {
+            "en": "The monthly watch note",
+            "fr": "La note de veille mensuelle"
+          }
+        }
+      }
+    }
+  }
+}

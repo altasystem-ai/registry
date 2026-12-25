@@ -1,29 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "property-manager",
-  "version": "0.1.0",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "property-manager",
+  "version": "0.1.1",
+  "displayName": {
     "en": "Rental property management assistant",
     "fr": "Assistant de gestion locative"
   },
-  "summary": {
+  "description": {
     "en": "Rental management for a small landlord or a small agency: the property and lease register with its key dates (renewal, rent review, notices), the rent ledger and the follow-up of arrears with reminder drafts, the tenant application checklist and a comparison grid on lawful criteria, the inspection report template and the deposit statement, the maintenance log and the comparison of contractor quotes, the yearly charges statement, the listing of a vacancy and the owner report of each property, all prepared from the leases, exports and documents placed in its workspace.",
     "fr": "La gestion locative d'un petit bailleur ou d'une petite agence : le registre des biens et des baux avec leurs dates clés (renouvellement, révision du loyer, congés), le suivi des loyers et des impayés avec des brouillons de relance, la liste des pièces d'un dossier de candidature et une grille de comparaison sur des critères licites, le modèle d'état des lieux et le décompte du dépôt de garantie, le journal des interventions et la comparaison des devis d'artisans, la régularisation annuelle des charges, l'annonce d'un bien vacant et le compte rendu de chaque bien au propriétaire, préparés à partir des baux, des exports et des documents déposés dans son espace de travail."
   },
-  "why": {
-    "en": "A small landlord or agency loses money on a missed rent review, a late reminder, a deposit kept without proof or a charges statement never done; one agent keeps the register, the ledger and the files in order from what it is given. The rules come from the leases and the country named in its setup, never from memory. It signs nothing, sends nothing and gives no legal advice.",
-    "fr": "Un petit bailleur ou une petite agence perd de l'argent sur une révision de loyer oubliée, une relance tardive, un dépôt retenu sans preuve ou une régularisation des charges jamais faite ; un agent tient le registre, le suivi des loyers et les dossiers en ordre à partir de ce qui lui est fourni. Les règles viennent des baux et du pays indiqué dans son cadre, jamais de mémoire. Il ne signe rien, n'envoie rien et ne donne aucun conseil juridique."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "privacy": "shareable",
   "keywords": [
     "property-management",
     "rental",
@@ -34,132 +24,130 @@
     "deposit",
     "service-charges"
   ],
-  "categories": [
-    "work"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
-      },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "property": "property"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "goals"
-    ],
-    "blocks": [
-      {
-        "id": "property-setup",
-        "scope": "chart",
-        "max": 1200,
-        "title": {
-          "en": "Rental management setup",
-          "fr": "Cadre de la gestion locative"
-        },
-        "hint": {
-          "en": "The country and the region or city (the rules differ), the currency, who manages (the owner, a company, an agency acting for owners), the properties by type and count (furnished, unfurnished, shared, commercial, parking), the kinds of lease used, how rent is paid and on which day, where deposits are held, the index used for rent reviews, how charges are recovered (provisions with a yearly statement or a fixed amount), the selection criteria set by the owner, the usual contractors, and who decides.",
-          "fr": "Le pays et la région ou la ville (les règles diffèrent), la devise, qui gère (le propriétaire, une société, une agence pour le compte de propriétaires), les biens par type et par nombre (meublé, vide, colocation, commercial, parking), les types de baux utilisés, le mode et le jour de paiement du loyer, où sont détenus les dépôts de garantie, l'indice de révision des loyers, le mode de récupération des charges (provisions avec régularisation annuelle ou forfait), les critères de sélection fixés par le propriétaire, les artisans habituels, et qui décide."
-        },
-        "ask": {
-          "en": "In which country and city are the properties, how many are there and of which kind, which leases are used, who manages them, how are rent, deposits and charges handled, which index is used for rent reviews, and who decides on tenants, works and reminders?",
-          "fr": "Dans quels pays et quelle ville se trouvent les biens, combien y en a-t-il et de quel type, quels baux sont utilisés, qui les gère, comment sont traités les loyers, les dépôts de garantie et les charges, quel indice sert à la révision des loyers, et qui décide des locataires, des travaux et des relances ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "lease-calendar",
-        "fresh": "35d",
-        "title": {
-          "en": "Leases and key dates",
-          "fr": "Baux et dates clés"
-        }
-      },
-      {
-        "kind": "rent-arrears",
-        "fresh": "8d",
-        "title": {
-          "en": "Rents due and arrears",
-          "fr": "Loyers dus et impayés"
-        }
-      },
-      {
-        "kind": "maintenance-log",
-        "fresh": "35d",
-        "title": {
-          "en": "Open maintenance requests",
-          "fr": "Interventions en cours"
-        }
-      },
-      {
-        "kind": "owner-report",
-        "fresh": "95d",
-        "title": {
-          "en": "Owner report per property",
-          "fr": "Compte rendu par bien"
-        }
-      }
-    ]
-  },
-  "needs": {
-    "mind": {
-      "tier": "strong",
-      "why": {
-        "en": "Rent, deposits and notices carry money and dates set by a lease and a country's law; a wrong date or a selection criterion that discriminates costs dearly: a strong model.",
-        "fr": "Les loyers, les dépôts et les congés portent de l'argent et des dates fixés par un bail et la loi d'un pays ; une date fausse ou un critère de sélection discriminatoire coûte cher : un modèle fort."
-      }
-    }
-  },
-  "agents": [
-    {
-      "id": "property",
-      "name": {
+  "agents": {
+    "property": {
+      "instructions": [
+        "agents/property/SOUL.md",
+        "agents/property/IDENTITY.md",
+        "agents/property/AGENTS.md"
+      ],
+      "displayName": {
         "en": "Celeste",
         "fr": "Celeste"
       },
-      "emoji": "🏠",
-      "summary": {
+      "description": {
         "en": "Keeps the lease register and its key dates, the rent ledger and reminder drafts, the application files, the inspection reports and deposit statements, the maintenance log, the charges statement, the listings and the owner reports, from the documents given; signs nothing, sends nothing, gives no legal advice.",
         "fr": "Tient le registre des baux et leurs dates clés, le suivi des loyers et les brouillons de relance, les dossiers de candidature, les états des lieux et les décomptes de dépôt, le journal des interventions, la régularisation des charges, les annonces et les comptes rendus aux propriétaires, à partir des documents fournis ; ne signe rien, n'envoie rien, ne donne aucun conseil juridique."
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
+  },
+  "needs": {
+    "model": {
+      "why": {
+        "en": "Rent, deposits and notices carry money and dates set by a lease and a country's law; a wrong date or a selection criterion that discriminates costs dearly: a strong model.",
+        "fr": "Les loyers, les dépôts et les congés portent de l'argent et des dates fixés par un bail et la loi d'un pays ; une date fausse ou un critère de sélection discriminatoire coûte cher : un modèle fort."
+      },
+      "strength": "strong"
+    }
+  },
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
+      },
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
+      },
+      "space": {
+        "scope": "space",
+        "roles": {
+          "property": "property"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "offer",
+          "goals"
+        ],
+        "blocks": [
+          {
+            "id": "property-setup",
+            "scope": "chart",
+            "max": 1200,
+            "title": {
+              "en": "Rental management setup",
+              "fr": "Cadre de la gestion locative"
+            },
+            "hint": {
+              "en": "The country and the region or city (the rules differ), the currency, who manages (the owner, a company, an agency acting for owners), the properties by type and count (furnished, unfurnished, shared, commercial, parking), the kinds of lease used, how rent is paid and on which day, where deposits are held, the index used for rent reviews, how charges are recovered (provisions with a yearly statement or a fixed amount), the selection criteria set by the owner, the usual contractors, and who decides.",
+              "fr": "Le pays et la région ou la ville (les règles diffèrent), la devise, qui gère (le propriétaire, une société, une agence pour le compte de propriétaires), les biens par type et par nombre (meublé, vide, colocation, commercial, parking), les types de baux utilisés, le mode et le jour de paiement du loyer, où sont détenus les dépôts de garantie, l'indice de révision des loyers, le mode de récupération des charges (provisions avec régularisation annuelle ou forfait), les critères de sélection fixés par le propriétaire, les artisans habituels, et qui décide."
+            },
+            "ask": {
+              "en": "In which country and city are the properties, how many are there and of which kind, which leases are used, who manages them, how are rent, deposits and charges handled, which index is used for rent reviews, and who decides on tenants, works and reminders?",
+              "fr": "Dans quels pays et quelle ville se trouvent les biens, combien y en a-t-il et de quel type, quels baux sont utilisés, qui les gère, comment sont traités les loyers, les dépôts de garantie et les charges, quel indice sert à la révision des loyers, et qui décide des locataires, des travaux et des relances ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "lease-calendar",
+            "fresh": "35d",
+            "title": {
+              "en": "Leases and key dates",
+              "fr": "Baux et dates clés"
+            }
+          },
+          {
+            "kind": "rent-arrears",
+            "fresh": "8d",
+            "title": {
+              "en": "Rents due and arrears",
+              "fr": "Loyers dus et impayés"
+            }
+          },
+          {
+            "kind": "maintenance-log",
+            "fresh": "35d",
+            "title": {
+              "en": "Open maintenance requests",
+              "fr": "Interventions en cours"
+            }
+          },
+          {
+            "kind": "owner-report",
+            "fresh": "95d",
+            "title": {
+              "en": "Owner report per property",
+              "fr": "Compte rendu par bien"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "property": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -167,288 +155,164 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "🏠",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "bookkeeping"
+              },
+              {
+                "role": "legal"
+              },
+              {
+                "role": "privacy"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "bookkeeping"
+              },
+              {
+                "role": "legal"
+              },
+              {
+                "role": "privacy"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "lease-dates",
+                "title": {
+                  "en": "Update the register and the key dates",
+                  "fr": "Mettre à jour le registre et les dates clés"
+                },
+                "summary": {
+                  "en": "The leases and their amendments, the list of properties, the last rent review letters, and the period to look ahead.",
+                  "fr": "Les baux et leurs avenants, la liste des biens, les derniers courriers de révision du loyer, et la période à anticiper."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "rent-follow-up",
+                "title": {
+                  "en": "Follow up rents and draft reminders",
+                  "fr": "Suivre les loyers et rédiger les relances"
+                },
+                "summary": {
+                  "en": "The bank export or the rent receipts of the period, the rent roll, and what each tenant already said about a late payment.",
+                  "fr": "L'export bancaire ou les quittances de la période, l'état locatif, et ce que chaque locataire a déjà dit d'un retard de paiement."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "applications",
+                "title": {
+                  "en": "Check and compare application files",
+                  "fr": "Vérifier et comparer des dossiers de candidature"
+                },
+                "summary": {
+                  "en": "The property, its rent and charges, the selection criteria set by the owner, and the files received with their date of completion.",
+                  "fr": "Le bien, son loyer et ses charges, les critères de sélection fixés par le propriétaire, et les dossiers reçus avec leur date de complétude."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "inspection-deposit",
+                "title": {
+                  "en": "Prepare an inspection report or a deposit statement",
+                  "fr": "Préparer un état des lieux ou un décompte du dépôt de garantie"
+                },
+                "summary": {
+                  "en": "The property, the move-in report and photos, the move-out notes, the quotes or invoices for repairs, and the deposit held.",
+                  "fr": "Le bien, l'état des lieux d'entrée et ses photos, les notes de sortie, les devis ou factures de réparation, et le dépôt détenu."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "maintenance",
+                "title": {
+                  "en": "Log a request or compare contractor quotes",
+                  "fr": "Enregistrer une demande ou comparer des devis"
+                },
+                "summary": {
+                  "en": "The request, the property, who reported it and when, the photos, and the quotes received if any.",
+                  "fr": "La demande, le bien, qui l'a signalée et quand, les photos, et les devis reçus s'il y en a."
+                },
+                "result": "note",
+                "timeout": "1h"
+              },
+              {
+                "name": "charges-statement",
+                "title": {
+                  "en": "Prepare the yearly charges statement",
+                  "fr": "Préparer la régularisation annuelle des charges"
+                },
+                "summary": {
+                  "en": "The property, the year, the invoices and the building's statement of expenses, the provisions paid by each tenant, and the lease clause on charges.",
+                  "fr": "Le bien, l'année, les factures et le relevé de dépenses de l'immeuble, les provisions versées par chaque locataire, et la clause du bail sur les charges."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "listing",
+                "title": {
+                  "en": "Write the listing of a vacancy",
+                  "fr": "Rédiger l'annonce d'un bien vacant"
+                },
+                "summary": {
+                  "en": "The property, its rent and charges, its surface, the mandatory information of the country (such as an energy rating), the photos, and the date it is free.",
+                  "fr": "Le bien, son loyer et ses charges, sa surface, les informations obligatoires du pays (comme un diagnostic énergétique), les photos, et la date de disponibilité."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "owner-report",
+                "title": {
+                  "en": "Write the owner report of a property",
+                  "fr": "Rédiger le compte rendu d'un bien au propriétaire"
+                },
+                "summary": {
+                  "en": "The property, the period, the rent ledger, the expenses and works of the period, and the previous report.",
+                  "fr": "Le bien, la période, le suivi des loyers, les dépenses et travaux de la période, et le compte rendu précédent."
+                },
+                "result": "files",
+                "timeout": "2h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 10,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "lease-register",
-        "rent-ledger",
-        "tenant-application",
-        "inspection-deposit",
-        "maintenance-log",
-        "charges-statement",
-        "vacancy-listing",
-        "owner-report"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "bookkeeping"
-          },
-          {
-            "role": "legal"
-          },
-          {
-            "role": "privacy"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "bookkeeping"
-          },
-          {
-            "role": "legal"
-          },
-          {
-            "role": "privacy"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "lease-dates",
-            "title": {
-              "en": "Update the register and the key dates",
-              "fr": "Mettre à jour le registre et les dates clés"
-            },
-            "summary": {
-              "en": "The leases and their amendments, the list of properties, the last rent review letters, and the period to look ahead.",
-              "fr": "Les baux et leurs avenants, la liste des biens, les derniers courriers de révision du loyer, et la période à anticiper."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "rent-follow-up",
-            "title": {
-              "en": "Follow up rents and draft reminders",
-              "fr": "Suivre les loyers et rédiger les relances"
-            },
-            "summary": {
-              "en": "The bank export or the rent receipts of the period, the rent roll, and what each tenant already said about a late payment.",
-              "fr": "L'export bancaire ou les quittances de la période, l'état locatif, et ce que chaque locataire a déjà dit d'un retard de paiement."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "applications",
-            "title": {
-              "en": "Check and compare application files",
-              "fr": "Vérifier et comparer des dossiers de candidature"
-            },
-            "summary": {
-              "en": "The property, its rent and charges, the selection criteria set by the owner, and the files received with their date of completion.",
-              "fr": "Le bien, son loyer et ses charges, les critères de sélection fixés par le propriétaire, et les dossiers reçus avec leur date de complétude."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "inspection-deposit",
-            "title": {
-              "en": "Prepare an inspection report or a deposit statement",
-              "fr": "Préparer un état des lieux ou un décompte du dépôt de garantie"
-            },
-            "summary": {
-              "en": "The property, the move-in report and photos, the move-out notes, the quotes or invoices for repairs, and the deposit held.",
-              "fr": "Le bien, l'état des lieux d'entrée et ses photos, les notes de sortie, les devis ou factures de réparation, et le dépôt détenu."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "maintenance",
-            "title": {
-              "en": "Log a request or compare contractor quotes",
-              "fr": "Enregistrer une demande ou comparer des devis"
-            },
-            "summary": {
-              "en": "The request, the property, who reported it and when, the photos, and the quotes received if any.",
-              "fr": "La demande, le bien, qui l'a signalée et quand, les photos, et les devis reçus s'il y en a."
-            },
-            "result": "note",
-            "timeout": "1h"
-          },
-          {
-            "name": "charges-statement",
-            "title": {
-              "en": "Prepare the yearly charges statement",
-              "fr": "Préparer la régularisation annuelle des charges"
-            },
-            "summary": {
-              "en": "The property, the year, the invoices and the building's statement of expenses, the provisions paid by each tenant, and the lease clause on charges.",
-              "fr": "Le bien, l'année, les factures et le relevé de dépenses de l'immeuble, les provisions versées par chaque locataire, et la clause du bail sur les charges."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "listing",
-            "title": {
-              "en": "Write the listing of a vacancy",
-              "fr": "Rédiger l'annonce d'un bien vacant"
-            },
-            "summary": {
-              "en": "The property, its rent and charges, its surface, the mandatory information of the country (such as an energy rating), the photos, and the date it is free.",
-              "fr": "Le bien, son loyer et ses charges, sa surface, les informations obligatoires du pays (comme un diagnostic énergétique), les photos, et la date de disponibilité."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "owner-report",
-            "title": {
-              "en": "Write the owner report of a property",
-              "fr": "Rédiger le compte rendu d'un bien au propriétaire"
-            },
-            "summary": {
-              "en": "The property, the period, the rent ledger, the expenses and works of the period, and the previous report.",
-              "fr": "Le bien, la période, le suivi des loyers, les dépenses et travaux de la période, et le compte rendu précédent."
-            },
-            "result": "files",
-            "timeout": "2h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 10,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "lease-register",
-      "path": "skills/lease-register",
-      "title": {
-        "en": "Property and lease register, key dates calendar",
-        "fr": "Registre des biens et des baux, calendrier des dates clés"
-      }
-    },
-    {
-      "slug": "rent-ledger",
-      "path": "skills/rent-ledger",
-      "title": {
-        "en": "Rent ledger, arrears follow-up and reminder drafts",
-        "fr": "Suivi des loyers, des impayés et brouillons de relance"
-      }
-    },
-    {
-      "slug": "tenant-application",
-      "path": "skills/tenant-application",
-      "title": {
-        "en": "Tenant application files and a lawful comparison grid",
-        "fr": "Dossiers de candidature et grille de comparaison sur des critères licites"
-      }
-    },
-    {
-      "slug": "inspection-deposit",
-      "path": "skills/inspection-deposit",
-      "title": {
-        "en": "Move-in and move-out inspection reports, deposit statement",
-        "fr": "États des lieux d'entrée et de sortie, décompte du dépôt de garantie"
-      }
-    },
-    {
-      "slug": "maintenance-log",
-      "path": "skills/maintenance-log",
-      "title": {
-        "en": "Maintenance request log and contractor quotes comparison",
-        "fr": "Journal des demandes d'intervention et comparaison des devis"
-      }
-    },
-    {
-      "slug": "charges-statement",
-      "path": "skills/charges-statement",
-      "title": {
-        "en": "Yearly charges statement worksheet",
-        "fr": "Feuille de régularisation annuelle des charges"
-      }
-    },
-    {
-      "slug": "vacancy-listing",
-      "path": "skills/vacancy-listing",
-      "title": {
-        "en": "Listing text for a vacancy",
-        "fr": "Annonce pour un bien vacant"
-      }
-    },
-    {
-      "slug": "owner-report",
-      "path": "skills/owner-report",
-      "title": {
-        "en": "Owner report per property",
-        "fr": "Compte rendu au propriétaire par bien"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "property",
-      "do": "agent.create",
-      "args": {
-        "agent": "property"
+      "why": {
+        "en": "A small landlord or agency loses money on a missed rent review, a late reminder, a deposit kept without proof or a charges statement never done; one agent keeps the register, the ledger and the files in order from what it is given. The rules come from the leases and the country named in its setup, never from memory. It signs nothing, sends nothing and gives no legal advice.",
+        "fr": "Un petit bailleur ou une petite agence perd de l'argent sur une révision de loyer oubliée, une relance tardive, un dépôt retenu sans preuve ou une régularisation des charges jamais faite ; un agent tient le registre, le suivi des loyers et les dossiers en ordre à partir de ce qui lui est fourni. Les règles viennent des baux et du pays indiqué dans son cadre, jamais de mémoire. Il ne signe rien, n'envoie rien et ne donne aucun conseil juridique."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "property"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "property"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "property"
-      }
-    ],
-    "alive": [
-      {
-        "id": "property-present",
-        "title": {
-          "en": "The agent property is there",
-          "fr": "L'agent property est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "property"
-        },
-        "every": "1h",
-        "part": "property"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
-    "sha256": "a940fccccbc02a882c0e9d6b5c3f11781cae5c582db06522fb60eb27148d8772"
   }
 }

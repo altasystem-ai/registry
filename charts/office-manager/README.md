@@ -15,7 +15,7 @@ covers are confirmed by them. Every date and amount it writes comes from a docum
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `office` (Gabin) | answers the space's lead through threads (tasks `contracts`, `mail`, `supplies`, `travel`, `premises-plan`, `expenses-review`), keeps its registers and calendars in its workspace, writes office documents for the space | the need `mind`, tier `mid` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `finance`, `purchasing`, `people` and `events`; no channel, no shell, no browser, no web, no stored sign-in details |
+| `office` (Gabin) | answers the space's lead through threads (tasks `contracts`, `mail`, `supplies`, `travel`, `premises-plan`, `expenses-review`), keeps its registers and calendars in its workspace, writes office documents for the space | the need `model`, tier `mid` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `finance`, `purchasing`, `people` and `events`; no channel, no shell, no browser, no web, no stored sign-in details |
 
 ## Skills
 
@@ -61,7 +61,7 @@ porte la mention « à confirmer ».
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `office` (Gabin) | répond au responsable de l'espace par des fils (tâches `contracts`, `mail`, `supplies`, `travel`, `premises-plan`, `expenses-review`), tient ses registres et ses calendriers dans son espace de travail, écrit des documents de bureau pour l'espace | le besoin `mind`, niveau `mid` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `finance`, `purchasing`, `people` et `events` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
+| `office` (Gabin) | répond au responsable de l'espace par des fils (tâches `contracts`, `mail`, `supplies`, `travel`, `premises-plan`, `expenses-review`), tient ses registres et ses calendriers dans son espace de travail, écrit des documents de bureau pour l'espace | le besoin `model`, niveau `mid` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `finance`, `purchasing`, `people` et `events` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
 
 ### Compétences
 

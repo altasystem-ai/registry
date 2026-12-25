@@ -20,7 +20,7 @@ keeps when both are in the same space.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `bookkeeper` (Adele) | answers the space's lead through threads (tasks `code-transactions`, `bank-reconciliation`, `invoice-follow-up`, `supplier-bills`, `expense-report`, `vat-worksheet`, `month-end`, `accountant-file`), keeps its ledgers and working files in its workspace, writes bookkeeping documents for the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `finance`, `purchasing` and `payroll`; no channel, no shell, no browser, no web, no secrets |
+| `bookkeeper` (Adele) | answers the space's lead through threads (tasks `code-transactions`, `bank-reconciliation`, `invoice-follow-up`, `supplier-bills`, `expense-report`, `vat-worksheet`, `month-end`, `accountant-file`), keeps its ledgers and working files in its workspace, writes bookkeeping documents for the space | the need `model`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `finance`, `purchasing` and `payroll`; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -70,7 +70,7 @@ comptes tenus par cet agent quand les deux sont dans le même espace.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `bookkeeper` (Adele) | répond au responsable de l'espace par des fils (tâches `code-transactions`, `bank-reconciliation`, `invoice-follow-up`, `supplier-bills`, `expense-report`, `vat-worksheet`, `month-end`, `accountant-file`), tient ses registres et ses fichiers de travail dans son espace de travail, écrit des documents comptables pour l'espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `finance`, `purchasing` et `payroll` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
+| `bookkeeper` (Adele) | répond au responsable de l'espace par des fils (tâches `code-transactions`, `bank-reconciliation`, `invoice-follow-up`, `supplier-bills`, `expense-report`, `vat-worksheet`, `month-end`, `accountant-file`), tient ses registres et ses fichiers de travail dans son espace de travail, écrit des documents comptables pour l'espace | le besoin `model`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `finance`, `purchasing` et `payroll` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
 
 ### Compétences
 

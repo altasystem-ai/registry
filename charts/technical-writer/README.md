@@ -11,7 +11,7 @@ lead's notes) and writes documentation files in its workspace, for a person or t
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `docs` (Lucie) | answers the space's lead, the CTO, the support role and the localization role through threads (tasks `docs-plan`, `write-page`, `release-notes`, `docs-review`, `style-guide`, `docs-question`), keeps `products.md`, its pages, its releases and its style guide | the need `mind`, a capable general model | read, write and edit in its workspace, read and write the space's knowledge, read the space's projects; no channel, no shell, no browser, no web, no access to accounts |
+| `docs` (Lucie) | answers the space's lead, the CTO, the support role and the localization role through threads (tasks `docs-plan`, `write-page`, `release-notes`, `docs-review`, `style-guide`, `docs-question`), keeps `products.md`, its pages, its releases and its style guide | the need `model`, a capable general model | read, write and edit in its workspace, read and write the space's knowledge, read the space's projects; no channel, no shell, no browser, no web, no access to accounts |
 
 ## Skills
 
@@ -52,7 +52,7 @@ ou par l'équipe du projet.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `docs` (Lucie) | répond au responsable de l'espace, au CTO, au rôle support et au rôle localisation par des fils (tâches `docs-plan`, `write-page`, `release-notes`, `docs-review`, `style-guide`, `docs-question`), tient `products.md`, ses pages, ses versions et son guide de style | le besoin `mind`, un modèle général capable | lire, écrire et modifier dans son espace de travail, lire et écrire les connaissances de l'espace, lire les projets de l'espace ; pas de canal, pas de terminal, pas de navigateur, pas de web, aucun accès à des comptes |
+| `docs` (Lucie) | répond au responsable de l'espace, au CTO, au rôle support et au rôle localisation par des fils (tâches `docs-plan`, `write-page`, `release-notes`, `docs-review`, `style-guide`, `docs-question`), tient `products.md`, ses pages, ses versions et son guide de style | le besoin `model`, un modèle général capable | lire, écrire et modifier dans son espace de travail, lire et écrire les connaissances de l'espace, lire les projets de l'espace ; pas de canal, pas de terminal, pas de navigateur, pas de web, aucun accès à des comptes |
 
 ### Compétences
 

@@ -1,33 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "community-manager",
-  "version": "0.1.2",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "community-manager",
+  "version": "0.1.3",
+  "displayName": {
     "en": "Community manager",
     "fr": "Responsable de communauté"
   },
-  "summary": {
+  "description": {
     "en": "The community of users or members of a small company (forum, Discord, Slack group, user club): the community strategy and its member journey, the code of conduct and the moderation guide with its escalation ladder, the welcome and onboarding sequence, the programming calendar, the champions programme, the monthly health report from exports, the feedback digest for the product team and the conflict and crisis playbook, all prepared as files from what is placed in its workspace. It posts nothing itself.",
     "fr": "La communauté d'utilisateurs ou de membres d'une petite entreprise (forum, Discord, groupe Slack, club d'utilisateurs) : la stratégie de communauté et le parcours des membres, le code de conduite et le guide de modération avec son échelle de sanctions, la séquence d'accueil et d'intégration, le calendrier d'animation, le programme d'ambassadeurs, le bilan de santé mensuel à partir d'exports, la synthèse des retours pour l'équipe produit et le guide de gestion des conflits et des crises, préparés sous forme de fichiers à partir de ce qui est déposé dans son espace de travail. Il ne publie rien lui-même."
   },
-  "why": {
-    "en": "A community opened with enthusiasm goes quiet or sours when nobody holds its purpose, its rules and its rhythm. One agent keeps the strategy, the rules, the welcome, the calendar and the figures in order, and turns what members say into notes the product team can use. It has no access to the community platform: it works from exports and notes, and every post, warning or ban it prepares is decided and carried out by a person.",
-    "fr": "Une communauté lancée avec enthousiasme s'endort ou se dégrade quand personne ne tient sa raison d'être, ses règles et son rythme. Un agent tient en ordre la stratégie, les règles, l'accueil, le calendrier et les chiffres, et transforme ce que disent les membres en notes utiles à l'équipe produit. Il n'a pas accès à la plateforme de la communauté : il travaille à partir d'exports et de notes, et chaque message, avertissement ou exclusion qu'il prépare est décidé et appliqué par une personne."
-  },
-  "changes": {
-    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
-    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "privacy": "shareable",
   "keywords": [
     "community",
     "community-management",
@@ -38,142 +24,140 @@
     "community-health",
     "forum"
   ],
-  "categories": [
-    "work"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
-      },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "community": "community"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "audience",
-      "goals",
-      "voice"
-    ],
-    "blocks": [
-      {
-        "id": "community-setup",
-        "scope": "chart",
-        "max": 1200,
-        "title": {
-          "en": "Community setup",
-          "fr": "Cadre de la communauté"
-        },
-        "hint": {
-          "en": "The platform or platforms (forum, Discord, Slack group, in-person club), the purpose of the community in one sentence, who the members are and how many, the languages and time zones, who moderates and how many hours a week, the rules already written, what the company can offer members (early access, events, recognition), the country, and the exports that can be obtained from the platform.",
-          "fr": "La ou les plateformes (forum, Discord, groupe Slack, club en présentiel), la raison d'être de la communauté en une phrase, qui sont les membres et combien, les langues et fuseaux horaires, qui modère et combien d'heures par semaine, les règles déjà écrites, ce que l'entreprise peut offrir aux membres (accès anticipé, événements, reconnaissance), le pays, et les exports que la plateforme permet d'obtenir."
-        },
-        "ask": {
-          "en": "On which platform does the community live, what is it for, who are its members and how many, who moderates and for how many hours a week, which rules exist already, and which exports can the platform give?",
-          "fr": "Sur quelle plateforme vit la communauté, à quoi sert-elle, qui sont ses membres et combien sont-ils, qui modère et combien d'heures par semaine, quelles règles existent déjà, et quels exports la plateforme permet-elle d'obtenir ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "community-strategy",
-        "fresh": "190d",
-        "title": {
-          "en": "Community strategy and member journey",
-          "fr": "Stratégie de communauté et parcours des membres"
-        }
-      },
-      {
-        "kind": "community-rules",
-        "fresh": "190d",
-        "title": {
-          "en": "Code of conduct and moderation guide",
-          "fr": "Code de conduite et guide de modération"
-        }
-      },
-      {
-        "kind": "community-calendar",
-        "fresh": "35d",
-        "title": {
-          "en": "Community programming calendar",
-          "fr": "Calendrier d'animation de la communauté"
-        }
-      },
-      {
-        "kind": "community-health",
-        "fresh": "35d",
-        "title": {
-          "en": "Monthly community health report",
-          "fr": "Bilan de santé mensuel de la communauté"
-        }
-      },
-      {
-        "kind": "community-feedback",
-        "fresh": "35d",
-        "title": {
-          "en": "Community feedback digest",
-          "fr": "Synthèse des retours de la communauté"
-        }
-      }
-    ]
-  },
-  "needs": {
-    "mind": {
-      "tier": "mid",
-      "why": {
-        "en": "Community work reads long threads and exports, weighs tone and fairness in moderation and writes rules and messages people accept: a capable general model; the decisions on members stay with people.",
-        "fr": "Le travail de communauté lit de longues discussions et des exports, pèse la tonalité et l'équité de la modération, et rédige des règles et des messages que les gens acceptent : un modèle général capable ; les décisions sur les membres restent aux personnes."
-      }
-    }
-  },
-  "agents": [
-    {
-      "id": "community",
-      "name": {
+  "agents": {
+    "community": {
+      "instructions": [
+        "agents/community/SOUL.md",
+        "agents/community/IDENTITY.md",
+        "agents/community/AGENTS.md"
+      ],
+      "displayName": {
         "en": "Nina",
         "fr": "Nina"
       },
-      "emoji": "🤝",
-      "summary": {
+      "description": {
         "en": "Writes the community strategy, the code of conduct and moderation guide, the welcome sequence, the programming calendar and the champions programme, reads exports into the monthly health report and the feedback digest, and prepares the handling of conflicts; posts nothing, warns or bans no one, and names the exports it still needs.",
         "fr": "Rédige la stratégie de communauté, le code de conduite et le guide de modération, la séquence d'accueil, le calendrier d'animation et le programme d'ambassadeurs, lit les exports pour le bilan de santé mensuel et la synthèse des retours, et prépare la gestion des conflits ; ne publie rien, n'avertit ni n'exclut personne, et nomme les exports qui lui manquent."
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
+  },
+  "needs": {
+    "model": {
+      "why": {
+        "en": "Community work reads long threads and exports, weighs tone and fairness in moderation and writes rules and messages people accept: a capable general model; the decisions on members stay with people.",
+        "fr": "Le travail de communauté lit de longues discussions et des exports, pèse la tonalité et l'équité de la modération, et rédige des règles et des messages que les gens acceptent : un modèle général capable ; les décisions sur les membres restent aux personnes."
+      },
+      "strength": "mid"
+    }
+  },
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
+      },
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
+      },
+      "space": {
+        "scope": "space",
+        "roles": {
+          "community": "community"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "offer",
+          "audience",
+          "goals",
+          "voice"
+        ],
+        "blocks": [
+          {
+            "id": "community-setup",
+            "scope": "chart",
+            "max": 1200,
+            "title": {
+              "en": "Community setup",
+              "fr": "Cadre de la communauté"
+            },
+            "hint": {
+              "en": "The platform or platforms (forum, Discord, Slack group, in-person club), the purpose of the community in one sentence, who the members are and how many, the languages and time zones, who moderates and how many hours a week, the rules already written, what the company can offer members (early access, events, recognition), the country, and the exports that can be obtained from the platform.",
+              "fr": "La ou les plateformes (forum, Discord, groupe Slack, club en présentiel), la raison d'être de la communauté en une phrase, qui sont les membres et combien, les langues et fuseaux horaires, qui modère et combien d'heures par semaine, les règles déjà écrites, ce que l'entreprise peut offrir aux membres (accès anticipé, événements, reconnaissance), le pays, et les exports que la plateforme permet d'obtenir."
+            },
+            "ask": {
+              "en": "On which platform does the community live, what is it for, who are its members and how many, who moderates and for how many hours a week, which rules exist already, and which exports can the platform give?",
+              "fr": "Sur quelle plateforme vit la communauté, à quoi sert-elle, qui sont ses membres et combien sont-ils, qui modère et combien d'heures par semaine, quelles règles existent déjà, et quels exports la plateforme permet-elle d'obtenir ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "community-strategy",
+            "fresh": "190d",
+            "title": {
+              "en": "Community strategy and member journey",
+              "fr": "Stratégie de communauté et parcours des membres"
+            }
+          },
+          {
+            "kind": "community-rules",
+            "fresh": "190d",
+            "title": {
+              "en": "Code of conduct and moderation guide",
+              "fr": "Code de conduite et guide de modération"
+            }
+          },
+          {
+            "kind": "community-calendar",
+            "fresh": "35d",
+            "title": {
+              "en": "Community programming calendar",
+              "fr": "Calendrier d'animation de la communauté"
+            }
+          },
+          {
+            "kind": "community-health",
+            "fresh": "35d",
+            "title": {
+              "en": "Monthly community health report",
+              "fr": "Bilan de santé mensuel de la communauté"
+            }
+          },
+          {
+            "kind": "community-feedback",
+            "fresh": "35d",
+            "title": {
+              "en": "Community feedback digest",
+              "fr": "Synthèse des retours de la communauté"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "community": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -181,282 +165,158 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "🤝",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "support"
+              },
+              {
+                "role": "product"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "support"
+              },
+              {
+                "role": "product"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "strategy",
+                "title": {
+                  "en": "Write or review the community strategy",
+                  "fr": "Rédiger ou revoir la stratégie de communauté"
+                },
+                "summary": {
+                  "en": "The purpose of the community, the members aimed at, the platform, what the company expects from it, the time it can give, and the current figures if the community exists.",
+                  "fr": "La raison d'être de la communauté, les membres visés, la plateforme, ce que l'entreprise en attend, le temps qu'elle peut y consacrer, et les chiffres actuels si la communauté existe."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "conduct",
+                "title": {
+                  "en": "Write the code of conduct and the moderation guide",
+                  "fr": "Rédiger le code de conduite et le guide de modération"
+                },
+                "summary": {
+                  "en": "The platform and its own rules, the rules already in place, the moderators and their hours, the country, and recent cases that went badly.",
+                  "fr": "La plateforme et ses propres règles, les règles déjà en place, les modérateurs et leurs horaires, le pays, et les cas récents qui se sont mal passés."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "onboarding",
+                "title": {
+                  "en": "Design the welcome and onboarding sequence",
+                  "fr": "Concevoir la séquence d'accueil et d'intégration"
+                },
+                "summary": {
+                  "en": "How people join today, the welcome messages in use, the first actions that matter, and the count of new members who never posted.",
+                  "fr": "La façon dont les gens rejoignent aujourd'hui, les messages d'accueil en usage, les premières actions qui comptent, et le nombre de nouveaux membres qui n'ont jamais écrit."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "calendar",
+                "title": {
+                  "en": "Plan the programming calendar",
+                  "fr": "Planifier le calendrier d'animation"
+                },
+                "summary": {
+                  "en": "The period, the company's dates (launches, events), the rituals already running and how they went, and who can host.",
+                  "fr": "La période, les dates de l'entreprise (lancements, événements), les rituels déjà en place et leurs résultats, et qui peut animer."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "champions",
+                "title": {
+                  "en": "Design or review the champions programme",
+                  "fr": "Concevoir ou revoir le programme d'ambassadeurs"
+                },
+                "summary": {
+                  "en": "The most active members as the export shows them, what the company can offer, what it expects from champions, and the time a person can give to the programme.",
+                  "fr": "Les membres les plus actifs tels que l'export les montre, ce que l'entreprise peut offrir, ce qu'elle attend des ambassadeurs, et le temps qu'une personne peut consacrer au programme."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "health",
+                "title": {
+                  "en": "Write the monthly health report",
+                  "fr": "Rédiger le bilan de santé mensuel"
+                },
+                "summary": {
+                  "en": "The month, the platform's exports of members, posts and replies, the moderation log, and the previous report.",
+                  "fr": "Le mois, les exports de la plateforme sur les membres, les messages et les réponses, le journal de modération, et le bilan précédent."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "feedback",
+                "title": {
+                  "en": "Write the feedback digest for the product team",
+                  "fr": "Rédiger la synthèse des retours pour l'équipe produit"
+                },
+                "summary": {
+                  "en": "The period, the threads or channels to read as exports, the tags in use, and the questions the product team asked.",
+                  "fr": "La période, les discussions ou canaux à lire sous forme d'exports, les étiquettes en usage, et les questions posées par l'équipe produit."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "conflict",
+                "title": {
+                  "en": "Handle a conflict or a community crisis",
+                  "fr": "Gérer un conflit ou une crise de la communauté"
+                },
+                "summary": {
+                  "en": "What happened and when, the thread or messages as an export, the people and roles involved, what has been done already, and what the platform shows now.",
+                  "fr": "Ce qui s'est passé et quand, la discussion ou les messages sous forme d'export, les personnes et les rôles concernés, ce qui a déjà été fait, et ce que la plateforme montre maintenant."
+                },
+                "result": "files",
+                "timeout": "1h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 10,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "community-strategy",
-        "code-of-conduct",
-        "member-onboarding",
-        "programming-calendar",
-        "champions-programme",
-        "health-report",
-        "feedback-digest",
-        "conflict-crisis"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "support"
-          },
-          {
-            "role": "product"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "support"
-          },
-          {
-            "role": "product"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "strategy",
-            "title": {
-              "en": "Write or review the community strategy",
-              "fr": "Rédiger ou revoir la stratégie de communauté"
-            },
-            "summary": {
-              "en": "The purpose of the community, the members aimed at, the platform, what the company expects from it, the time it can give, and the current figures if the community exists.",
-              "fr": "La raison d'être de la communauté, les membres visés, la plateforme, ce que l'entreprise en attend, le temps qu'elle peut y consacrer, et les chiffres actuels si la communauté existe."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "conduct",
-            "title": {
-              "en": "Write the code of conduct and the moderation guide",
-              "fr": "Rédiger le code de conduite et le guide de modération"
-            },
-            "summary": {
-              "en": "The platform and its own rules, the rules already in place, the moderators and their hours, the country, and recent cases that went badly.",
-              "fr": "La plateforme et ses propres règles, les règles déjà en place, les modérateurs et leurs horaires, le pays, et les cas récents qui se sont mal passés."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "onboarding",
-            "title": {
-              "en": "Design the welcome and onboarding sequence",
-              "fr": "Concevoir la séquence d'accueil et d'intégration"
-            },
-            "summary": {
-              "en": "How people join today, the welcome messages in use, the first actions that matter, and the count of new members who never posted.",
-              "fr": "La façon dont les gens rejoignent aujourd'hui, les messages d'accueil en usage, les premières actions qui comptent, et le nombre de nouveaux membres qui n'ont jamais écrit."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "calendar",
-            "title": {
-              "en": "Plan the programming calendar",
-              "fr": "Planifier le calendrier d'animation"
-            },
-            "summary": {
-              "en": "The period, the company's dates (launches, events), the rituals already running and how they went, and who can host.",
-              "fr": "La période, les dates de l'entreprise (lancements, événements), les rituels déjà en place et leurs résultats, et qui peut animer."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "champions",
-            "title": {
-              "en": "Design or review the champions programme",
-              "fr": "Concevoir ou revoir le programme d'ambassadeurs"
-            },
-            "summary": {
-              "en": "The most active members as the export shows them, what the company can offer, what it expects from champions, and the time a person can give to the programme.",
-              "fr": "Les membres les plus actifs tels que l'export les montre, ce que l'entreprise peut offrir, ce qu'elle attend des ambassadeurs, et le temps qu'une personne peut consacrer au programme."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "health",
-            "title": {
-              "en": "Write the monthly health report",
-              "fr": "Rédiger le bilan de santé mensuel"
-            },
-            "summary": {
-              "en": "The month, the platform's exports of members, posts and replies, the moderation log, and the previous report.",
-              "fr": "Le mois, les exports de la plateforme sur les membres, les messages et les réponses, le journal de modération, et le bilan précédent."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "feedback",
-            "title": {
-              "en": "Write the feedback digest for the product team",
-              "fr": "Rédiger la synthèse des retours pour l'équipe produit"
-            },
-            "summary": {
-              "en": "The period, the threads or channels to read as exports, the tags in use, and the questions the product team asked.",
-              "fr": "La période, les discussions ou canaux à lire sous forme d'exports, les étiquettes en usage, et les questions posées par l'équipe produit."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "conflict",
-            "title": {
-              "en": "Handle a conflict or a community crisis",
-              "fr": "Gérer un conflit ou une crise de la communauté"
-            },
-            "summary": {
-              "en": "What happened and when, the thread or messages as an export, the people and roles involved, what has been done already, and what the platform shows now.",
-              "fr": "Ce qui s'est passé et quand, la discussion ou les messages sous forme d'export, les personnes et les rôles concernés, ce qui a déjà été fait, et ce que la plateforme montre maintenant."
-            },
-            "result": "files",
-            "timeout": "1h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 10,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "community-strategy",
-      "path": "skills/community-strategy",
-      "title": {
-        "en": "Community strategy, charter and member journey",
-        "fr": "Stratégie, charte et parcours des membres"
-      }
-    },
-    {
-      "slug": "code-of-conduct",
-      "path": "skills/code-of-conduct",
-      "title": {
-        "en": "Code of conduct and moderation guide",
-        "fr": "Code de conduite et guide de modération"
-      }
-    },
-    {
-      "slug": "member-onboarding",
-      "path": "skills/member-onboarding",
-      "title": {
-        "en": "Welcome and onboarding of new members",
-        "fr": "Accueil et intégration des nouveaux membres"
-      }
-    },
-    {
-      "slug": "programming-calendar",
-      "path": "skills/programming-calendar",
-      "title": {
-        "en": "The programming calendar: rituals, AMAs, challenges",
-        "fr": "Le calendrier d'animation : rituels, sessions de questions, défis"
-      }
-    },
-    {
-      "slug": "champions-programme",
-      "path": "skills/champions-programme",
-      "title": {
-        "en": "The champions programme",
-        "fr": "Le programme d'ambassadeurs"
-      }
-    },
-    {
-      "slug": "health-report",
-      "path": "skills/health-report",
-      "title": {
-        "en": "The monthly community health report",
-        "fr": "Le bilan de santé mensuel de la communauté"
-      }
-    },
-    {
-      "slug": "feedback-digest",
-      "path": "skills/feedback-digest",
-      "title": {
-        "en": "The feedback digest for the product team",
-        "fr": "La synthèse des retours pour l'équipe produit"
-      }
-    },
-    {
-      "slug": "conflict-crisis",
-      "path": "skills/conflict-crisis",
-      "title": {
-        "en": "Conflicts and community crises",
-        "fr": "Conflits et crises de la communauté"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "community",
-      "do": "agent.create",
-      "args": {
-        "agent": "community"
+      "why": {
+        "en": "A community opened with enthusiasm goes quiet or sours when nobody holds its purpose, its rules and its rhythm. One agent keeps the strategy, the rules, the welcome, the calendar and the figures in order, and turns what members say into notes the product team can use. It has no access to the community platform: it works from exports and notes, and every post, warning or ban it prepares is decided and carried out by a person.",
+        "fr": "Une communauté lancée avec enthousiasme s'endort ou se dégrade quand personne ne tient sa raison d'être, ses règles et son rythme. Un agent tient en ordre la stratégie, les règles, l'accueil, le calendrier et les chiffres, et transforme ce que disent les membres en notes utiles à l'équipe produit. Il n'a pas accès à la plateforme de la communauté : il travaille à partir d'exports et de notes, et chaque message, avertissement ou exclusion qu'il prépare est décidé et appliqué par une personne."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "community"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "community"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "community"
-      }
-    ],
-    "alive": [
-      {
-        "id": "community-present",
-        "title": {
-          "en": "The agent community is there",
-          "fr": "L'agent community est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "community"
-        },
-        "every": "1h",
-        "part": "community"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
-    "sha256": "347ab1844f1c631010596d7610d6a412ce37923be8b24ba4302d6c9a8c2da73b"
   }
 }

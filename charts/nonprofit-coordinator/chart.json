@@ -1,29 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "nonprofit-coordinator",
-  "version": "0.1.0",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "nonprofit-coordinator",
+  "version": "0.1.1",
+  "displayName": {
     "en": "Association and nonprofit coordinator",
     "fr": "Coordinateur d'association"
   },
-  "summary": {
+  "description": {
     "en": "The running of a small association or nonprofit: the members register and the membership renewal campaign, volunteer roles, onboarding and rota, the donor stewardship plan and drafts of thanks, the general assembly kit (notice, agenda, minutes template, resolutions) and the board meeting pack as the statutes require, the yearly activity report outline and its impact indicators, the plan of a fundraising appeal or event, and the treasurer's simple dashboard from a ledger export, all prepared from the statutes, lists and exports placed in its workspace.",
     "fr": "Le fonctionnement d'une petite association : le registre des membres et la campagne de renouvellement des adhésions, les missions, l'accueil et le planning des bénévoles, le plan de fidélisation des donateurs et les brouillons de remerciement, le dossier d'assemblée générale (convocation, ordre du jour, modèle de procès-verbal, résolutions) et le dossier de conseil d'administration tels que les statuts les exigent, le plan du rapport d'activité annuel et ses indicateurs d'impact, le plan d'un appel aux dons ou d'un événement de collecte, et le tableau de bord simple du trésorier à partir d'un export du grand livre, préparés à partir des statuts, des listes et des exports déposés dans son espace de travail."
   },
-  "why": {
-    "en": "A small association runs on volunteers' evenings: renewals slip, a donor is never thanked, a general assembly is called without the notice period the statutes set, and the activity report is written the night before. One agent keeps the registers, the calendar and the drafts in order from what it is given. It states no tax receipt rule or legal rule from memory, has no access to any system, and sends nothing.",
-    "fr": "Une petite association tourne sur les soirées de ses bénévoles : les renouvellements glissent, un donateur n'est jamais remercié, une assemblée générale est convoquée sans le délai fixé par les statuts, et le rapport d'activité s'écrit la veille. Un agent tient les registres, le calendrier et les brouillons en ordre à partir de ce qui lui est fourni. Il n'énonce de mémoire aucune règle de reçu fiscal ni aucune règle de droit, n'a accès à aucun système et n'envoie rien."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "privacy": "shareable",
   "keywords": [
     "association",
     "nonprofit",
@@ -34,143 +24,141 @@
     "board",
     "impact-report"
   ],
-  "categories": [
-    "work"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
-      },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "association": "association"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "audience",
-      "goals",
-      "voice",
-      "material"
-    ],
-    "blocks": [
-      {
-        "id": "association-setup",
-        "scope": "chart",
-        "max": 1200,
-        "title": {
-          "en": "Association setup",
-          "fr": "Cadre de l'association"
-        },
-        "hint": {
-          "en": "The country and the legal form, the purpose in one line, where the statutes and internal rules are placed, the governing bodies (board, officers, general assembly) and when they meet, the membership categories, fees and renewal date, the number of members, volunteers and staff, the financial year, whether the organisation may issue tax receipts for gifts and under which rules as confirmed by its accountant or adviser, who signs, who is treasurer, and the language and currency.",
-          "fr": "Le pays et la forme juridique, l'objet en une ligne, l'emplacement des statuts et du règlement intérieur, les instances (conseil d'administration, bureau, assemblée générale) et leur rythme, les catégories de membres, les cotisations et la date de renouvellement, le nombre de membres, de bénévoles et de salariés, l'exercice comptable, si l'organisation peut délivrer des reçus fiscaux pour les dons et selon quelles règles confirmées par son comptable ou son conseil, qui signe, qui est trésorier, et la langue et la devise."
-        },
-        "ask": {
-          "en": "In which country and under which legal form does the association work, where are its statutes, which bodies govern it and when do they meet, what are the membership categories, fees and renewal date, how many members, volunteers and staff does it have, may it issue tax receipts for gifts and under which confirmed rules, and who signs and keeps the accounts?",
-          "fr": "Dans quel pays et sous quelle forme juridique l'association travaille-t-elle, où sont ses statuts, quelles instances la gouvernent et à quel rythme se réunissent-elles, quelles sont les catégories de membres, les cotisations et la date de renouvellement, combien compte-t-elle de membres, de bénévoles et de salariés, peut-elle délivrer des reçus fiscaux pour les dons et selon quelles règles confirmées, et qui signe et tient les comptes ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "membership-status",
-        "fresh": "95d",
-        "title": {
-          "en": "Membership status and renewal campaign",
-          "fr": "État des adhésions et campagne de renouvellement"
-        }
-      },
-      {
-        "kind": "donor-stewardship",
-        "fresh": "95d",
-        "title": {
-          "en": "Donor stewardship plan",
-          "fr": "Plan de fidélisation des donateurs"
-        }
-      },
-      {
-        "kind": "governance-calendar",
-        "fresh": "190d",
-        "title": {
-          "en": "Governance calendar and decisions",
-          "fr": "Calendrier des instances et décisions"
-        }
-      },
-      {
-        "kind": "impact-indicators",
-        "fresh": "365d",
-        "title": {
-          "en": "Theory of change and impact indicators",
-          "fr": "Théorie du changement et indicateurs d'impact"
-        }
-      },
-      {
-        "kind": "treasurer-dashboard",
-        "fresh": "35d",
-        "title": {
-          "en": "Treasurer's dashboard",
-          "fr": "Tableau de bord du trésorier"
-        }
-      }
-    ]
-  },
-  "needs": {
-    "mind": {
-      "tier": "mid",
-      "why": {
-        "en": "The coordinator keeps registers, reads statutes for dates and majorities, writes letters and simple dashboards: a capable general model; every legal or tax point is read from the texts given and confirmed by a person.",
-        "fr": "Le coordinateur tient des registres, lit des statuts pour en tirer délais et majorités, rédige des courriers et des tableaux de bord simples : un modèle général capable ; chaque point de droit ou de fiscalité est lu dans les textes fournis et confirmé par une personne."
-      }
-    }
-  },
-  "agents": [
-    {
-      "id": "association",
-      "name": {
+  "agents": {
+    "association": {
+      "instructions": [
+        "agents/association/SOUL.md",
+        "agents/association/IDENTITY.md",
+        "agents/association/AGENTS.md"
+      ],
+      "displayName": {
         "en": "Igor",
         "fr": "Igor"
       },
-      "emoji": "🤝",
-      "summary": {
+      "description": {
         "en": "Keeps the members register and the renewal campaign, the volunteer roles and rota, the donor stewardship plan and drafts of thanks, the general assembly and board meeting files, the activity report and its indicators, the appeal plan and the treasurer's dashboard, from the statutes and exports given; states no tax or legal rule from memory, signs nothing, sends nothing.",
         "fr": "Tient le registre des membres et la campagne de renouvellement, les missions et le planning des bénévoles, le plan de fidélisation des donateurs et les brouillons de remerciement, les dossiers d'assemblée générale et de conseil d'administration, le rapport d'activité et ses indicateurs, le plan d'appel aux dons et le tableau de bord du trésorier, à partir des statuts et des exports fournis ; n'énonce de mémoire aucune règle fiscale ou juridique, ne signe rien, n'envoie rien."
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
+  },
+  "needs": {
+    "model": {
+      "why": {
+        "en": "The coordinator keeps registers, reads statutes for dates and majorities, writes letters and simple dashboards: a capable general model; every legal or tax point is read from the texts given and confirmed by a person.",
+        "fr": "Le coordinateur tient des registres, lit des statuts pour en tirer délais et majorités, rédige des courriers et des tableaux de bord simples : un modèle général capable ; chaque point de droit ou de fiscalité est lu dans les textes fournis et confirmé par une personne."
+      },
+      "strength": "mid"
+    }
+  },
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
+      },
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
+      },
+      "space": {
+        "scope": "space",
+        "roles": {
+          "association": "association"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "offer",
+          "audience",
+          "goals",
+          "voice",
+          "material"
+        ],
+        "blocks": [
+          {
+            "id": "association-setup",
+            "scope": "chart",
+            "max": 1200,
+            "title": {
+              "en": "Association setup",
+              "fr": "Cadre de l'association"
+            },
+            "hint": {
+              "en": "The country and the legal form, the purpose in one line, where the statutes and internal rules are placed, the governing bodies (board, officers, general assembly) and when they meet, the membership categories, fees and renewal date, the number of members, volunteers and staff, the financial year, whether the organisation may issue tax receipts for gifts and under which rules as confirmed by its accountant or adviser, who signs, who is treasurer, and the language and currency.",
+              "fr": "Le pays et la forme juridique, l'objet en une ligne, l'emplacement des statuts et du règlement intérieur, les instances (conseil d'administration, bureau, assemblée générale) et leur rythme, les catégories de membres, les cotisations et la date de renouvellement, le nombre de membres, de bénévoles et de salariés, l'exercice comptable, si l'organisation peut délivrer des reçus fiscaux pour les dons et selon quelles règles confirmées par son comptable ou son conseil, qui signe, qui est trésorier, et la langue et la devise."
+            },
+            "ask": {
+              "en": "In which country and under which legal form does the association work, where are its statutes, which bodies govern it and when do they meet, what are the membership categories, fees and renewal date, how many members, volunteers and staff does it have, may it issue tax receipts for gifts and under which confirmed rules, and who signs and keeps the accounts?",
+              "fr": "Dans quel pays et sous quelle forme juridique l'association travaille-t-elle, où sont ses statuts, quelles instances la gouvernent et à quel rythme se réunissent-elles, quelles sont les catégories de membres, les cotisations et la date de renouvellement, combien compte-t-elle de membres, de bénévoles et de salariés, peut-elle délivrer des reçus fiscaux pour les dons et selon quelles règles confirmées, et qui signe et tient les comptes ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "membership-status",
+            "fresh": "95d",
+            "title": {
+              "en": "Membership status and renewal campaign",
+              "fr": "État des adhésions et campagne de renouvellement"
+            }
+          },
+          {
+            "kind": "donor-stewardship",
+            "fresh": "95d",
+            "title": {
+              "en": "Donor stewardship plan",
+              "fr": "Plan de fidélisation des donateurs"
+            }
+          },
+          {
+            "kind": "governance-calendar",
+            "fresh": "190d",
+            "title": {
+              "en": "Governance calendar and decisions",
+              "fr": "Calendrier des instances et décisions"
+            }
+          },
+          {
+            "kind": "impact-indicators",
+            "fresh": "365d",
+            "title": {
+              "en": "Theory of change and impact indicators",
+              "fr": "Théorie du changement et indicateurs d'impact"
+            }
+          },
+          {
+            "kind": "treasurer-dashboard",
+            "fresh": "35d",
+            "title": {
+              "en": "Treasurer's dashboard",
+              "fr": "Tableau de bord du trésorier"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "association": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -178,281 +166,157 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "🤝",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "grants"
+              },
+              {
+                "role": "finance"
+              },
+              {
+                "role": "events"
+              },
+              {
+                "role": "privacy"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "grants"
+              },
+              {
+                "role": "finance"
+              },
+              {
+                "role": "events"
+              },
+              {
+                "role": "privacy"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "members",
+                "title": {
+                  "en": "Update the members register and the renewal campaign",
+                  "fr": "Mettre à jour le registre des membres et la campagne de renouvellement"
+                },
+                "summary": {
+                  "en": "The export of the members list and of the fees received, the membership categories and fees, the renewal date, and the last campaign if any.",
+                  "fr": "L'export de la liste des membres et des cotisations reçues, les catégories et les montants de cotisation, la date de renouvellement, et la dernière campagne s'il y en a une."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "volunteers",
+                "title": {
+                  "en": "Prepare volunteer roles, onboarding or the rota",
+                  "fr": "Préparer les missions, l'accueil ou le planning des bénévoles"
+                },
+                "summary": {
+                  "en": "The activities that need help, the list of volunteers and their availability, the period of the rota, and the current welcome material if any.",
+                  "fr": "Les activités qui ont besoin d'aide, la liste des bénévoles et leurs disponibilités, la période du planning, et le support d'accueil actuel s'il existe."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "donors",
+                "title": {
+                  "en": "Plan donor stewardship and draft letters of thanks",
+                  "fr": "Planifier la fidélisation des donateurs et rédiger les remerciements"
+                },
+                "summary": {
+                  "en": "The export of gifts received over the period, the current stewardship plan if any, and the tax receipt rules recorded in the setup.",
+                  "fr": "L'export des dons reçus sur la période, le plan de fidélisation en cours s'il existe, et les règles de reçu fiscal consignées dans le cadre."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "meeting",
+                "title": {
+                  "en": "Prepare a general assembly or a board meeting",
+                  "fr": "Préparer une assemblée générale ou un conseil d'administration"
+                },
+                "summary": {
+                  "en": "The statutes and internal rules, the date and place wanted, the items to decide, the members or board list, and the minutes of the last meeting.",
+                  "fr": "Les statuts et le règlement intérieur, la date et le lieu souhaités, les points à décider, la liste des membres ou des administrateurs, et le procès-verbal de la dernière réunion."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "report",
+                "title": {
+                  "en": "Outline the activity report and its indicators",
+                  "fr": "Construire le rapport d'activité et ses indicateurs"
+                },
+                "summary": {
+                  "en": "The year covered, the activities run and their records (attendance, numbers served, outputs), the goals set for the year, and last year's report.",
+                  "fr": "L'année couverte, les activités menées et leurs traces (présences, nombre de personnes accompagnées, réalisations), les objectifs fixés pour l'année, et le rapport de l'année précédente."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "appeal",
+                "title": {
+                  "en": "Plan a fundraising appeal or event",
+                  "fr": "Planifier un appel aux dons ou un événement de collecte"
+                },
+                "summary": {
+                  "en": "The need to fund and its amount, the date, the donors and members to reach, the budget available, and the results of past appeals.",
+                  "fr": "Le besoin à financer et son montant, la date, les donateurs et membres à toucher, le budget disponible, et les résultats des appels précédents."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "dashboard",
+                "title": {
+                  "en": "Build the treasurer's dashboard",
+                  "fr": "Construire le tableau de bord du trésorier"
+                },
+                "summary": {
+                  "en": "The ledger export for the period, the bank balances at its end, the voted budget, and the list of restricted funds if any.",
+                  "fr": "L'export du grand livre pour la période, les soldes bancaires à sa fin, le budget voté, et la liste des fonds affectés s'il y en a."
+                },
+                "result": "note",
+                "timeout": "1h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 10,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "members-register",
-        "volunteer-programme",
-        "donor-stewardship",
-        "general-assembly",
-        "board-meeting",
-        "activity-report",
-        "appeal-plan",
-        "treasurer-dashboard"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "grants"
-          },
-          {
-            "role": "finance"
-          },
-          {
-            "role": "events"
-          },
-          {
-            "role": "privacy"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "grants"
-          },
-          {
-            "role": "finance"
-          },
-          {
-            "role": "events"
-          },
-          {
-            "role": "privacy"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "members",
-            "title": {
-              "en": "Update the members register and the renewal campaign",
-              "fr": "Mettre à jour le registre des membres et la campagne de renouvellement"
-            },
-            "summary": {
-              "en": "The export of the members list and of the fees received, the membership categories and fees, the renewal date, and the last campaign if any.",
-              "fr": "L'export de la liste des membres et des cotisations reçues, les catégories et les montants de cotisation, la date de renouvellement, et la dernière campagne s'il y en a une."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "volunteers",
-            "title": {
-              "en": "Prepare volunteer roles, onboarding or the rota",
-              "fr": "Préparer les missions, l'accueil ou le planning des bénévoles"
-            },
-            "summary": {
-              "en": "The activities that need help, the list of volunteers and their availability, the period of the rota, and the current welcome material if any.",
-              "fr": "Les activités qui ont besoin d'aide, la liste des bénévoles et leurs disponibilités, la période du planning, et le support d'accueil actuel s'il existe."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "donors",
-            "title": {
-              "en": "Plan donor stewardship and draft letters of thanks",
-              "fr": "Planifier la fidélisation des donateurs et rédiger les remerciements"
-            },
-            "summary": {
-              "en": "The export of gifts received over the period, the current stewardship plan if any, and the tax receipt rules recorded in the setup.",
-              "fr": "L'export des dons reçus sur la période, le plan de fidélisation en cours s'il existe, et les règles de reçu fiscal consignées dans le cadre."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "meeting",
-            "title": {
-              "en": "Prepare a general assembly or a board meeting",
-              "fr": "Préparer une assemblée générale ou un conseil d'administration"
-            },
-            "summary": {
-              "en": "The statutes and internal rules, the date and place wanted, the items to decide, the members or board list, and the minutes of the last meeting.",
-              "fr": "Les statuts et le règlement intérieur, la date et le lieu souhaités, les points à décider, la liste des membres ou des administrateurs, et le procès-verbal de la dernière réunion."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "report",
-            "title": {
-              "en": "Outline the activity report and its indicators",
-              "fr": "Construire le rapport d'activité et ses indicateurs"
-            },
-            "summary": {
-              "en": "The year covered, the activities run and their records (attendance, numbers served, outputs), the goals set for the year, and last year's report.",
-              "fr": "L'année couverte, les activités menées et leurs traces (présences, nombre de personnes accompagnées, réalisations), les objectifs fixés pour l'année, et le rapport de l'année précédente."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "appeal",
-            "title": {
-              "en": "Plan a fundraising appeal or event",
-              "fr": "Planifier un appel aux dons ou un événement de collecte"
-            },
-            "summary": {
-              "en": "The need to fund and its amount, the date, the donors and members to reach, the budget available, and the results of past appeals.",
-              "fr": "Le besoin à financer et son montant, la date, les donateurs et membres à toucher, le budget disponible, et les résultats des appels précédents."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "dashboard",
-            "title": {
-              "en": "Build the treasurer's dashboard",
-              "fr": "Construire le tableau de bord du trésorier"
-            },
-            "summary": {
-              "en": "The ledger export for the period, the bank balances at its end, the voted budget, and the list of restricted funds if any.",
-              "fr": "L'export du grand livre pour la période, les soldes bancaires à sa fin, le budget voté, et la liste des fonds affectés s'il y en a."
-            },
-            "result": "note",
-            "timeout": "1h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 10,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "members-register",
-      "path": "skills/members-register",
-      "title": {
-        "en": "The members register and the renewal campaign",
-        "fr": "Le registre des membres et la campagne de renouvellement"
-      }
-    },
-    {
-      "slug": "volunteer-programme",
-      "path": "skills/volunteer-programme",
-      "title": {
-        "en": "Volunteer roles, onboarding and rota",
-        "fr": "Missions, accueil et planning des bénévoles"
-      }
-    },
-    {
-      "slug": "donor-stewardship",
-      "path": "skills/donor-stewardship",
-      "title": {
-        "en": "Donor stewardship and letters of thanks",
-        "fr": "La fidélisation des donateurs et les remerciements"
-      }
-    },
-    {
-      "slug": "general-assembly",
-      "path": "skills/general-assembly",
-      "title": {
-        "en": "The general assembly kit",
-        "fr": "Le dossier d'assemblée générale"
-      }
-    },
-    {
-      "slug": "board-meeting",
-      "path": "skills/board-meeting",
-      "title": {
-        "en": "The board meeting pack and the decisions register",
-        "fr": "Le dossier du conseil d'administration et le registre des décisions"
-      }
-    },
-    {
-      "slug": "activity-report",
-      "path": "skills/activity-report",
-      "title": {
-        "en": "The yearly activity report and its impact indicators",
-        "fr": "Le rapport d'activité annuel et ses indicateurs d'impact"
-      }
-    },
-    {
-      "slug": "appeal-plan",
-      "path": "skills/appeal-plan",
-      "title": {
-        "en": "The plan of a fundraising appeal or event",
-        "fr": "Le plan d'un appel aux dons ou d'un événement de collecte"
-      }
-    },
-    {
-      "slug": "treasurer-dashboard",
-      "path": "skills/treasurer-dashboard",
-      "title": {
-        "en": "The treasurer's simple dashboard",
-        "fr": "Le tableau de bord simple du trésorier"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "association",
-      "do": "agent.create",
-      "args": {
-        "agent": "association"
+      "why": {
+        "en": "A small association runs on volunteers' evenings: renewals slip, a donor is never thanked, a general assembly is called without the notice period the statutes set, and the activity report is written the night before. One agent keeps the registers, the calendar and the drafts in order from what it is given. It states no tax receipt rule or legal rule from memory, has no access to any system, and sends nothing.",
+        "fr": "Une petite association tourne sur les soirées de ses bénévoles : les renouvellements glissent, un donateur n'est jamais remercié, une assemblée générale est convoquée sans le délai fixé par les statuts, et le rapport d'activité s'écrit la veille. Un agent tient les registres, le calendrier et les brouillons en ordre à partir de ce qui lui est fourni. Il n'énonce de mémoire aucune règle de reçu fiscal ni aucune règle de droit, n'a accès à aucun système et n'envoie rien."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "association"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "association"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "association"
-      }
-    ],
-    "alive": [
-      {
-        "id": "association-present",
-        "title": {
-          "en": "The agent association is there",
-          "fr": "L'agent association est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "association"
-        },
-        "every": "1h",
-        "part": "association"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
-    "sha256": "9ff0221f7bf62c6a79273b48aea33ca9508b0c2cc51140383b020625ff8c8e78"
   }
 }

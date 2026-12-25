@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "trades-office-assistant",
+  "version": "1.0.0",
+  "description": "The skills of Office assistant for a trades business.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "site-visit-quote": {
+          "title": {
+            "en": "A quote from site-visit notes and the firm's price list",
+            "fr": "Un devis à partir des notes de visite et de la grille de prix"
+          }
+        },
+        "job-file-schedule": {
+          "title": {
+            "en": "The job file and the schedule",
+            "fr": "La fiche chantier et le planning"
+          }
+        },
+        "materials-list": {
+          "title": {
+            "en": "The materials list of a job",
+            "fr": "La liste de matériaux d'un chantier"
+          }
+        },
+        "payment-follow-up": {
+          "title": {
+            "en": "Deposits, invoices and reminders",
+            "fr": "Acomptes, factures et relances"
+          }
+        },
+        "customer-messages": {
+          "title": {
+            "en": "Customer messages from first visit to review request",
+            "fr": "Les messages au client, de la visite à la demande d'avis"
+          }
+        },
+        "mandatory-mentions": {
+          "title": {
+            "en": "The mandatory mentions checklist of quotes and invoices",
+            "fr": "La liste des mentions obligatoires des devis et des factures"
+          }
+        },
+        "local-visibility": {
+          "title": {
+            "en": "Local visibility: business profile and job write-ups",
+            "fr": "Visibilité locale : fiche d'établissement et récits de chantier"
+          }
+        },
+        "job-profitability": {
+          "title": {
+            "en": "Job profitability: planned against real",
+            "fr": "Rentabilité d'un chantier : prévu contre réel"
+          }
+        }
+      }
+    }
+  }
+}

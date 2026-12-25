@@ -14,7 +14,7 @@ confirmations. It hands back drafts, briefs and plans ready to use: the owner se
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `assistant` (Zoe) | answers the lead through threads (tasks `triage`, `draft`, `meeting`, `week-plan`, `trip`, `follow-up`), keeps its files in its workspace, writes documents for the workspace | the need `mind` | read, write and edit in its workspace, read the workspace's knowledge, write its documents, propose its block, threads with the lead; no channel, no shell, no web, no secrets |
+| `assistant` (Zoe) | answers the lead through threads (tasks `triage`, `draft`, `meeting`, `week-plan`, `trip`, `follow-up`), keeps its files in its workspace, writes documents for the workspace | the need `model` | read, write and edit in its workspace, read the workspace's knowledge, write its documents, propose its block, threads with the lead; no channel, no shell, no web, no secrets |
 
 ## Skills
 
@@ -77,7 +77,7 @@ des fiches et des plans prêts à l'emploi : le dirigeant envoie, accepte et ré
 
 | Agent | Fait | Modèle | Permissions |
 |---|---|---|---|
-| `assistant` (Zoe) | répond au responsable par des fils (tâches `triage`, `draft`, `meeting`, `week-plan`, `trip`, `follow-up`), tient ses fichiers dans son espace de travail, écrit des documents pour l'espace | le besoin `mind` | lire, écrire et modifier dans son espace de travail, lire la connaissance de l'espace, écrire ses documents, proposer son bloc, fils avec le responsable ; pas de canal, pas de terminal, pas de web, pas de secrets |
+| `assistant` (Zoe) | répond au responsable par des fils (tâches `triage`, `draft`, `meeting`, `week-plan`, `trip`, `follow-up`), tient ses fichiers dans son espace de travail, écrit des documents pour l'espace | le besoin `model` | lire, écrire et modifier dans son espace de travail, lire la connaissance de l'espace, écrire ses documents, proposer son bloc, fils avec le responsable ; pas de canal, pas de terminal, pas de web, pas de secrets |
 
 ### Compétences
 

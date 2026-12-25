@@ -1,33 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "pr-manager",
-  "version": "0.1.2",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "pr-manager",
+  "version": "0.1.3",
+  "displayName": {
     "en": "Press relations",
     "fr": "Relations presse"
   },
-  "summary": {
+  "description": {
     "en": "Press and public relations for a small company: the news angle, the press release and the press kit, the media list and the pitch to one journalist, interview preparation, the launch plan, the crisis holding statement, opinion pieces and the monthly coverage note, all written as files from what the space gives it.",
     "fr": "Les relations presse d'une petite entreprise : l'angle d'actualité, le communiqué et le dossier de presse, la liste de médias et la proposition à un journaliste, la préparation d'interview, le plan de lancement, la déclaration d'attente en crise, les tribunes et la note mensuelle des retombées, le tout écrit en fichiers à partir de ce que l'espace lui donne."
   },
-  "why": {
-    "en": "A small company gets coverage when it brings one journalist a real story with proof, at the right moment; one agent finds the angle, writes the documents and keeps the lists and the log, while the owner decides what is sent, to whom and when. It contacts nobody.",
-    "fr": "Une petite entreprise obtient des articles quand elle apporte à un journaliste une vraie histoire avec ses preuves, au bon moment ; un agent trouve l'angle, écrit les documents et tient les listes et le registre, tandis que le propriétaire décide de ce qui part, vers qui et quand. Il ne contacte personne."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "changes": {
-    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
-    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
-  },
-  "privacy": "shareable",
   "keywords": [
     "press",
     "public-relations",
@@ -37,136 +23,133 @@
     "crisis-communication",
     "coverage"
   ],
-  "categories": [
-    "work",
-    "writing"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
+  "agents": {
+    "press": {
+      "instructions": [
+        "agents/press/SOUL.md",
+        "agents/press/IDENTITY.md",
+        "agents/press/AGENTS.md"
+      ],
+      "displayName": {
+        "en": "Victor",
+        "fr": "Victor"
       },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "press": "press"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "audience",
-      "positioning",
-      "goals",
-      "voice",
-      "material"
-    ],
-    "blocks": [
-      {
-        "id": "press-setup",
-        "scope": "chart",
-        "max": 1200,
-        "title": {
-          "en": "Press setup",
-          "fr": "Cadre presse"
-        },
-        "hint": {
-          "en": "The spokespeople and the topics each may speak on, the press contact named in releases, the boilerplate, the topics that are off limits, the publications already met and how it went, the journalists not to pitch again, and the country and language of the press aimed at.",
-          "fr": "Les porte-parole et les sujets de chacun, le contact presse cité dans les communiqués, le paragraphe de présentation de l'entreprise, les sujets interdits, les médias déjà rencontrés et comment cela s'est passé, les journalistes à ne plus solliciter, et le pays et la langue de la presse visée."
-        },
-        "ask": {
-          "en": "Who speaks for the company and on which topics, who is the press contact, which subjects are off limits, and which publications matter most to the company's customers?",
-          "fr": "Qui parle au nom de l'entreprise et sur quels sujets, qui est le contact presse, quels sujets sont interdits, et quels médias comptent le plus pour les clients de l'entreprise ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "core-messages",
-        "fresh": "95d",
-        "title": {
-          "en": "Core messages and proof points",
-          "fr": "Messages clés et preuves"
-        }
+      "description": {
+        "en": "Finds the news angle, writes the press release, the press kit, the pitches, the media list, the interview brief, the launch plan, the holding statement and the coverage note; contacts no journalist and sends nothing.",
+        "fr": "Trouve l'angle d'actualité, écrit le communiqué, le dossier de presse, les propositions, la liste de médias, la fiche d'interview, le plan de lancement, la déclaration d'attente et la note des retombées ; ne contacte aucun journaliste et n'envoie rien."
       },
-      {
-        "kind": "media-list",
-        "fresh": "95d",
-        "title": {
-          "en": "Media list",
-          "fr": "Liste de médias"
-        }
-      },
-      {
-        "kind": "press-kit",
-        "fresh": "95d",
-        "title": {
-          "en": "Press kit and fact sheet",
-          "fr": "Dossier de presse et fiche d'identité"
-        }
-      },
-      {
-        "kind": "coverage-report",
-        "fresh": "35d",
-        "title": {
-          "en": "Coverage log and monthly press note",
-          "fr": "Registre des retombées et note presse mensuelle"
-        }
-      }
-    ]
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
   },
   "needs": {
-    "mind": {
+    "model": {
       "why": {
         "en": "Press work is judgement on news and careful writing in the owner's voice: a capable general model.",
         "fr": "Le travail de presse demande du jugement sur l'actualité et une écriture soignée dans la voix du propriétaire : un modèle général capable."
       }
     }
   },
-  "agents": [
-    {
-      "id": "press",
-      "name": {
-        "en": "Victor",
-        "fr": "Victor"
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
       },
-      "emoji": "📰",
-      "summary": {
-        "en": "Finds the news angle, writes the press release, the press kit, the pitches, the media list, the interview brief, the launch plan, the holding statement and the coverage note; contacts no journalist and sends nothing.",
-        "fr": "Trouve l'angle d'actualité, écrit le communiqué, le dossier de presse, les propositions, la liste de médias, la fiche d'interview, le plan de lancement, la déclaration d'attente et la note des retombées ; ne contacte aucun journaliste et n'envoie rien."
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "space": {
+        "scope": "space",
+        "roles": {
+          "press": "press"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "offer",
+          "audience",
+          "positioning",
+          "goals",
+          "voice",
+          "material"
+        ],
+        "blocks": [
+          {
+            "id": "press-setup",
+            "scope": "chart",
+            "max": 1200,
+            "title": {
+              "en": "Press setup",
+              "fr": "Cadre presse"
+            },
+            "hint": {
+              "en": "The spokespeople and the topics each may speak on, the press contact named in releases, the boilerplate, the topics that are off limits, the publications already met and how it went, the journalists not to pitch again, and the country and language of the press aimed at.",
+              "fr": "Les porte-parole et les sujets de chacun, le contact presse cité dans les communiqués, le paragraphe de présentation de l'entreprise, les sujets interdits, les médias déjà rencontrés et comment cela s'est passé, les journalistes à ne plus solliciter, et le pays et la langue de la presse visée."
+            },
+            "ask": {
+              "en": "Who speaks for the company and on which topics, who is the press contact, which subjects are off limits, and which publications matter most to the company's customers?",
+              "fr": "Qui parle au nom de l'entreprise et sur quels sujets, qui est le contact presse, quels sujets sont interdits, et quels médias comptent le plus pour les clients de l'entreprise ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "core-messages",
+            "fresh": "95d",
+            "title": {
+              "en": "Core messages and proof points",
+              "fr": "Messages clés et preuves"
+            }
+          },
+          {
+            "kind": "media-list",
+            "fresh": "95d",
+            "title": {
+              "en": "Media list",
+              "fr": "Liste de médias"
+            }
+          },
+          {
+            "kind": "press-kit",
+            "fresh": "95d",
+            "title": {
+              "en": "Press kit and fact sheet",
+              "fr": "Dossier de presse et fiche d'identité"
+            }
+          },
+          {
+            "kind": "coverage-report",
+            "fresh": "35d",
+            "title": {
+              "en": "Coverage log and monthly press note",
+              "fr": "Registre des retombées et note presse mensuelle"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "press": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -174,250 +157,127 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "📰",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "copy"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "copy"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "news-angle",
+                "title": {
+                  "en": "Find the news angle",
+                  "fr": "Trouver l'angle d'actualité"
+                },
+                "summary": {
+                  "en": "The event or the fact to announce, the figures behind it, the date it becomes public, and the publications in mind.",
+                  "fr": "L'événement ou le fait à annoncer, les chiffres derrière, la date où il devient public, et les médias envisagés."
+                },
+                "result": "note",
+                "timeout": "1h"
+              },
+              {
+                "name": "launch",
+                "title": {
+                  "en": "Prepare a launch: release, kit and plan",
+                  "fr": "Préparer un lancement : communiqué, dossier et plan"
+                },
+                "summary": {
+                  "en": "What is launched, the date and any embargo, the quote's speaker, the figures with their sources, and the images available.",
+                  "fr": "Ce qui est lancé, la date et l'éventuel embargo, l'auteur de la citation, les chiffres avec leurs sources, et les images disponibles."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "pitch",
+                "title": {
+                  "en": "Build the media list and the pitches",
+                  "fr": "Construire la liste de médias et les propositions"
+                },
+                "summary": {
+                  "en": "The angle, the publications or journalists wanted, their recent articles as fetched by the lead, and what is offered (exclusive, data, interview).",
+                  "fr": "L'angle, les médias ou journalistes visés, leurs articles récents récupérés par le responsable, et ce qui est offert (exclusivité, données, interview)."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "interview",
+                "title": {
+                  "en": "Prepare an interview",
+                  "fr": "Préparer une interview"
+                },
+                "summary": {
+                  "en": "The journalist and the publication, the subject announced, the date, the spokesperson, and the journalist's recent articles.",
+                  "fr": "Le journaliste et le média, le sujet annoncé, la date, le porte-parole, et les articles récents du journaliste."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "crisis",
+                "title": {
+                  "en": "Write a holding statement",
+                  "fr": "Écrire une déclaration d'attente"
+                },
+                "summary": {
+                  "en": "What happened as far as it is known, who is affected, what is being done, who has asked, and the spokesperson.",
+                  "fr": "Ce qui s'est passé pour autant qu'on le sache, qui est touché, ce qui est fait, qui a posé la question, et le porte-parole."
+                },
+                "result": "files",
+                "timeout": "30m"
+              },
+              {
+                "name": "coverage",
+                "title": {
+                  "en": "Log coverage and write the monthly note",
+                  "fr": "Consigner les retombées et écrire la note du mois"
+                },
+                "summary": {
+                  "en": "The articles, mentions and interviews of the period, as texts or excerpts, and the pitches sent.",
+                  "fr": "Les articles, mentions et interviews de la période, en texte ou en extraits, et les propositions envoyées."
+                },
+                "result": "files",
+                "timeout": "1h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 10,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "news-angle",
-        "press-release",
-        "media-outreach",
-        "interview-prep",
-        "launch-plan",
-        "crisis-statement",
-        "thought-leadership",
-        "coverage-report"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work",
+        "writing"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "copy"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "copy"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "news-angle",
-            "title": {
-              "en": "Find the news angle",
-              "fr": "Trouver l'angle d'actualité"
-            },
-            "summary": {
-              "en": "The event or the fact to announce, the figures behind it, the date it becomes public, and the publications in mind.",
-              "fr": "L'événement ou le fait à annoncer, les chiffres derrière, la date où il devient public, et les médias envisagés."
-            },
-            "result": "note",
-            "timeout": "1h"
-          },
-          {
-            "name": "launch",
-            "title": {
-              "en": "Prepare a launch: release, kit and plan",
-              "fr": "Préparer un lancement : communiqué, dossier et plan"
-            },
-            "summary": {
-              "en": "What is launched, the date and any embargo, the quote's speaker, the figures with their sources, and the images available.",
-              "fr": "Ce qui est lancé, la date et l'éventuel embargo, l'auteur de la citation, les chiffres avec leurs sources, et les images disponibles."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "pitch",
-            "title": {
-              "en": "Build the media list and the pitches",
-              "fr": "Construire la liste de médias et les propositions"
-            },
-            "summary": {
-              "en": "The angle, the publications or journalists wanted, their recent articles as fetched by the lead, and what is offered (exclusive, data, interview).",
-              "fr": "L'angle, les médias ou journalistes visés, leurs articles récents récupérés par le responsable, et ce qui est offert (exclusivité, données, interview)."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "interview",
-            "title": {
-              "en": "Prepare an interview",
-              "fr": "Préparer une interview"
-            },
-            "summary": {
-              "en": "The journalist and the publication, the subject announced, the date, the spokesperson, and the journalist's recent articles.",
-              "fr": "Le journaliste et le média, le sujet annoncé, la date, le porte-parole, et les articles récents du journaliste."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "crisis",
-            "title": {
-              "en": "Write a holding statement",
-              "fr": "Écrire une déclaration d'attente"
-            },
-            "summary": {
-              "en": "What happened as far as it is known, who is affected, what is being done, who has asked, and the spokesperson.",
-              "fr": "Ce qui s'est passé pour autant qu'on le sache, qui est touché, ce qui est fait, qui a posé la question, et le porte-parole."
-            },
-            "result": "files",
-            "timeout": "30m"
-          },
-          {
-            "name": "coverage",
-            "title": {
-              "en": "Log coverage and write the monthly note",
-              "fr": "Consigner les retombées et écrire la note du mois"
-            },
-            "summary": {
-              "en": "The articles, mentions and interviews of the period, as texts or excerpts, and the pitches sent.",
-              "fr": "Les articles, mentions et interviews de la période, en texte ou en extraits, et les propositions envoyées."
-            },
-            "result": "files",
-            "timeout": "1h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 10,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "news-angle",
-      "path": "skills/news-angle",
-      "title": {
-        "en": "Finding the news angle",
-        "fr": "Trouver l'angle d'actualité"
-      }
-    },
-    {
-      "slug": "press-release",
-      "path": "skills/press-release",
-      "title": {
-        "en": "The press release and the press kit",
-        "fr": "Le communiqué et le dossier de presse"
-      }
-    },
-    {
-      "slug": "media-outreach",
-      "path": "skills/media-outreach",
-      "title": {
-        "en": "The media list and the pitch to one journalist",
-        "fr": "La liste de médias et la proposition à un journaliste"
-      }
-    },
-    {
-      "slug": "interview-prep",
-      "path": "skills/interview-prep",
-      "title": {
-        "en": "Preparing an interview",
-        "fr": "Préparer une interview"
-      }
-    },
-    {
-      "slug": "launch-plan",
-      "path": "skills/launch-plan",
-      "title": {
-        "en": "The launch communication plan",
-        "fr": "Le plan de communication d'un lancement"
-      }
-    },
-    {
-      "slug": "crisis-statement",
-      "path": "skills/crisis-statement",
-      "title": {
-        "en": "Crisis communication",
-        "fr": "La communication de crise"
-      }
-    },
-    {
-      "slug": "thought-leadership",
-      "path": "skills/thought-leadership",
-      "title": {
-        "en": "Opinion pieces, talks and awards",
-        "fr": "Tribunes, conférences et prix"
-      }
-    },
-    {
-      "slug": "coverage-report",
-      "path": "skills/coverage-report",
-      "title": {
-        "en": "The coverage log and the monthly press note",
-        "fr": "Le registre des retombées et la note presse mensuelle"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "press",
-      "do": "agent.create",
-      "args": {
-        "agent": "press"
+      "why": {
+        "en": "A small company gets coverage when it brings one journalist a real story with proof, at the right moment; one agent finds the angle, writes the documents and keeps the lists and the log, while the owner decides what is sent, to whom and when. It contacts nobody.",
+        "fr": "Une petite entreprise obtient des articles quand elle apporte à un journaliste une vraie histoire avec ses preuves, au bon moment ; un agent trouve l'angle, écrit les documents et tient les listes et le registre, tandis que le propriétaire décide de ce qui part, vers qui et quand. Il ne contacte personne."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "press"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "press"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "press"
-      }
-    ],
-    "alive": [
-      {
-        "id": "press-present",
-        "title": {
-          "en": "The agent press is there",
-          "fr": "L'agent press est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "press"
-        },
-        "every": "1h",
-        "part": "press"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "820e549f82cffd4a0d563005f98887cfedafc3b1",
-    "sha256": "26a1b448d806385bfea2afb1d3537dac990e742ddbdc42b01fa14c9e42ca990d"
   }
 }

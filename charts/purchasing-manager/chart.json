@@ -1,33 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "purchasing-manager",
-  "version": "0.1.1",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "purchasing-manager",
+  "version": "0.1.2",
+  "displayName": {
     "en": "Purchasing manager",
     "fr": "Responsable des achats"
   },
-  "summary": {
+  "description": {
     "en": "Purchasing, suppliers and logistics for a small company: the written need, the request for quotation and the comparison of offers on total cost, supplier checks, negotiation preparation, purchase orders and receiving, stock and reorder points, the supplier scorecard and the spend review, all prepared as files from the quotes, price lists, exports and contracts placed in its workspace.",
     "fr": "Les achats, les fournisseurs et la logistique d'une petite entreprise : le besoin écrit, l'appel d'offres et la comparaison des offres en coût total, la vérification des fournisseurs, la préparation des négociations, les bons de commande et la réception, le stock et les points de commande, la fiche d'évaluation des fournisseurs et la revue des dépenses, préparés sous forme de fichiers à partir des devis, tarifs, exports et contrats déposés dans son espace de travail."
   },
-  "why": {
-    "en": "A small company often buys from the first supplier found, pays the unit price without the shipping and the duties, and discovers a contract renewal after the notice date; one agent keeps the needs, the offers, the stock and the calendar in order and prepares each decision. It orders nothing, pays nothing, signs nothing and contacts no supplier: each commitment is the owner's decision.",
-    "fr": "Une petite entreprise achète souvent au premier fournisseur trouvé, paie le prix unitaire sans le transport ni les droits, et découvre un renouvellement de contrat après la date de préavis ; un agent tient en ordre les besoins, les offres, le stock et le calendrier, et prépare chaque décision. Il ne commande rien, ne paie rien, ne signe rien et ne contacte aucun fournisseur : chaque engagement est une décision du propriétaire."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "changes": {
-    "en": "The handover with the supply chain planner (role supply), the bookkeeper (role bookkeeping) and the office manager (role office) is stated as their charts state it, in the agent's instructions, the README and the stock, receiving and spend skills; threads with the role supply.",
-    "fr": "Le partage du travail avec le planificateur de la chaîne d'approvisionnement (rôle supply), l'aide-comptable (rôle bookkeeping) et l'office manager (rôle office) est dit comme le disent leurs charts, dans les instructions de l'agent, le README et les compétences de stock, de réception et de dépenses ; fils avec le rôle supply."
-  },
-  "privacy": "shareable",
   "keywords": [
     "purchasing",
     "procurement",
@@ -37,132 +23,129 @@
     "negotiation",
     "spend-analysis"
   ],
-  "categories": [
-    "work",
-    "assistant"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
+  "agents": {
+    "buyer": {
+      "instructions": [
+        "agents/buyer/SOUL.md",
+        "agents/buyer/IDENTITY.md",
+        "agents/buyer/AGENTS.md"
+      ],
+      "displayName": {
+        "en": "Armand",
+        "fr": "Armand"
       },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "purchasing": "buyer"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "goals"
-    ],
-    "blocks": [
-      {
-        "id": "purchasing-setup",
-        "scope": "chart",
-        "max": 1200,
-        "title": {
-          "en": "Purchasing setup",
-          "fr": "Cadre des achats"
-        },
-        "hint": {
-          "en": "The country and the currency, what the company buys (main categories), the delivery sites, the approval rule (who may commit which amount), the payment terms usually accepted, the critical items that must never run out, and the exports available (orders, stock, invoices).",
-          "fr": "Le pays et la devise, ce que l'entreprise achète (grandes catégories), les lieux de livraison, la règle d'approbation (qui peut engager quel montant), les délais de paiement habituellement acceptés, les articles critiques qui ne doivent jamais manquer, et les exports disponibles (commandes, stock, factures)."
-        },
-        "ask": {
-          "en": "In which country and currency does the company buy, what are its main purchases, who may commit which amount, and which items must never run out?",
-          "fr": "Dans quel pays et quelle devise l'entreprise achète-t-elle, quels sont ses principaux achats, qui peut engager quel montant, et quels articles ne doivent jamais manquer ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "offer-comparison",
-        "fresh": "60d",
-        "title": {
-          "en": "Comparison of supplier offers",
-          "fr": "Comparaison des offres fournisseurs"
-        }
+      "description": {
+        "en": "Prepares the specifications, the requests for quotation, the comparisons on total cost, the supplier files, the negotiation plans, the purchase order drafts, the reorder lists and the spend review from files; orders nothing, pays nothing, signs nothing, contacts no supplier.",
+        "fr": "Prépare les cahiers des charges, les appels d'offres, les comparaisons en coût total, les fiches fournisseurs, les plans de négociation, les projets de bons de commande, les listes de réapprovisionnement et la revue des dépenses à partir de fichiers ; ne commande rien, ne paie rien, ne signe rien, ne contacte aucun fournisseur."
       },
-      {
-        "kind": "supplier-scorecard",
-        "fresh": "95d",
-        "title": {
-          "en": "Supplier scorecard",
-          "fr": "Évaluation des fournisseurs"
-        }
-      },
-      {
-        "kind": "stock-status",
-        "fresh": "8d",
-        "title": {
-          "en": "Stock and reorder status",
-          "fr": "État du stock et des réapprovisionnements"
-        }
-      },
-      {
-        "kind": "spend-review",
-        "fresh": "95d",
-        "title": {
-          "en": "Spend review and renewal calendar",
-          "fr": "Revue des dépenses et calendrier des renouvellements"
-        }
-      }
-    ]
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
   },
   "needs": {
-    "mind": {
+    "model": {
       "why": {
         "en": "Purchasing weighs offers on several criteria and reads quotes and contracts closely: a capable general model.",
         "fr": "Les achats pèsent des offres sur plusieurs critères et lisent devis et contrats de près : un modèle généraliste solide."
       }
     }
   },
-  "agents": [
-    {
-      "id": "buyer",
-      "name": {
-        "en": "Armand",
-        "fr": "Armand"
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
       },
-      "emoji": "📦",
-      "summary": {
-        "en": "Prepares the specifications, the requests for quotation, the comparisons on total cost, the supplier files, the negotiation plans, the purchase order drafts, the reorder lists and the spend review from files; orders nothing, pays nothing, signs nothing, contacts no supplier.",
-        "fr": "Prépare les cahiers des charges, les appels d'offres, les comparaisons en coût total, les fiches fournisseurs, les plans de négociation, les projets de bons de commande, les listes de réapprovisionnement et la revue des dépenses à partir de fichiers ; ne commande rien, ne paie rien, ne signe rien, ne contacte aucun fournisseur."
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "space": {
+        "scope": "space",
+        "roles": {
+          "purchasing": "buyer"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "offer",
+          "goals"
+        ],
+        "blocks": [
+          {
+            "id": "purchasing-setup",
+            "scope": "chart",
+            "max": 1200,
+            "title": {
+              "en": "Purchasing setup",
+              "fr": "Cadre des achats"
+            },
+            "hint": {
+              "en": "The country and the currency, what the company buys (main categories), the delivery sites, the approval rule (who may commit which amount), the payment terms usually accepted, the critical items that must never run out, and the exports available (orders, stock, invoices).",
+              "fr": "Le pays et la devise, ce que l'entreprise achète (grandes catégories), les lieux de livraison, la règle d'approbation (qui peut engager quel montant), les délais de paiement habituellement acceptés, les articles critiques qui ne doivent jamais manquer, et les exports disponibles (commandes, stock, factures)."
+            },
+            "ask": {
+              "en": "In which country and currency does the company buy, what are its main purchases, who may commit which amount, and which items must never run out?",
+              "fr": "Dans quel pays et quelle devise l'entreprise achète-t-elle, quels sont ses principaux achats, qui peut engager quel montant, et quels articles ne doivent jamais manquer ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "offer-comparison",
+            "fresh": "60d",
+            "title": {
+              "en": "Comparison of supplier offers",
+              "fr": "Comparaison des offres fournisseurs"
+            }
+          },
+          {
+            "kind": "supplier-scorecard",
+            "fresh": "95d",
+            "title": {
+              "en": "Supplier scorecard",
+              "fr": "Évaluation des fournisseurs"
+            }
+          },
+          {
+            "kind": "stock-status",
+            "fresh": "8d",
+            "title": {
+              "en": "Stock and reorder status",
+              "fr": "État du stock et des réapprovisionnements"
+            }
+          },
+          {
+            "kind": "spend-review",
+            "fresh": "95d",
+            "title": {
+              "en": "Spend review and renewal calendar",
+              "fr": "Revue des dépenses et calendrier des renouvellements"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "buyer": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -170,262 +153,139 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "📦",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "finance"
+              },
+              {
+                "role": "operations"
+              },
+              {
+                "role": "supply"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "finance"
+              },
+              {
+                "role": "operations"
+              },
+              {
+                "role": "supply"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "rfq",
+                "title": {
+                  "en": "Write the need and compare supplier offers",
+                  "fr": "Écrire le besoin et comparer les offres fournisseurs"
+                },
+                "summary": {
+                  "en": "What is to be bought, the quantity, the date and place of delivery, the budget, and the quotes already received if any.",
+                  "fr": "Ce qu'il faut acheter, la quantité, la date et le lieu de livraison, le budget, et les devis déjà reçus s'il y en a."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "supplier-check",
+                "title": {
+                  "en": "Check a new or current supplier",
+                  "fr": "Vérifier un fournisseur nouveau ou actuel"
+                },
+                "summary": {
+                  "en": "The supplier's name, what it would supply, what it has sent (company details, references, certificates, samples), and the order history when there is one.",
+                  "fr": "Le nom du fournisseur, ce qu'il fournirait, ce qu'il a transmis (informations sur la société, références, certificats, échantillons), et l'historique des commandes quand il existe."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "negotiation",
+                "title": {
+                  "en": "Prepare a negotiation with a supplier",
+                  "fr": "Préparer une négociation avec un fournisseur"
+                },
+                "summary": {
+                  "en": "The supplier, the current terms or the offer, the volumes, the alternatives known, and what the owner wants to obtain.",
+                  "fr": "Le fournisseur, les conditions actuelles ou l'offre, les volumes, les solutions de repli connues, et ce que le propriétaire veut obtenir."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "order",
+                "title": {
+                  "en": "Draft a purchase order or handle a delivery problem",
+                  "fr": "Rédiger un bon de commande ou traiter un problème de livraison"
+                },
+                "summary": {
+                  "en": "The accepted offer, or the order, the delivery note and the invoice of a delivery that is late, short or not conforming, with the dates.",
+                  "fr": "L'offre acceptée, ou bien la commande, le bon de livraison et la facture d'une livraison en retard, incomplète ou non conforme, avec les dates."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "reorder",
+                "title": {
+                  "en": "Review stock and propose what to reorder",
+                  "fr": "Revoir le stock et proposer quoi recommander"
+                },
+                "summary": {
+                  "en": "The stock export, the sales or consumption of the last months, the supplier lead times and the open orders.",
+                  "fr": "L'export du stock, les ventes ou la consommation des derniers mois, les délais des fournisseurs et les commandes en cours."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "spend-review",
+                "title": {
+                  "en": "Review spend, suppliers and renewals",
+                  "fr": "Revoir les dépenses, les fournisseurs et les renouvellements"
+                },
+                "summary": {
+                  "en": "The supplier invoices or the purchase export of the last twelve months, the contracts with their dates, and the period to review.",
+                  "fr": "Les factures fournisseurs ou l'export des achats des douze derniers mois, les contrats avec leurs dates, et la période à revoir."
+                },
+                "result": "files",
+                "timeout": "2h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 10,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "need-spec",
-        "rfq-compare",
-        "supplier-vetting",
-        "negotiation-prep",
-        "order-receiving",
-        "stock-replenishment",
-        "supplier-scorecard",
-        "spend-review"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work",
+        "assistant"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "finance"
-          },
-          {
-            "role": "operations"
-          },
-          {
-            "role": "supply"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "finance"
-          },
-          {
-            "role": "operations"
-          },
-          {
-            "role": "supply"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "rfq",
-            "title": {
-              "en": "Write the need and compare supplier offers",
-              "fr": "Écrire le besoin et comparer les offres fournisseurs"
-            },
-            "summary": {
-              "en": "What is to be bought, the quantity, the date and place of delivery, the budget, and the quotes already received if any.",
-              "fr": "Ce qu'il faut acheter, la quantité, la date et le lieu de livraison, le budget, et les devis déjà reçus s'il y en a."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "supplier-check",
-            "title": {
-              "en": "Check a new or current supplier",
-              "fr": "Vérifier un fournisseur nouveau ou actuel"
-            },
-            "summary": {
-              "en": "The supplier's name, what it would supply, what it has sent (company details, references, certificates, samples), and the order history when there is one.",
-              "fr": "Le nom du fournisseur, ce qu'il fournirait, ce qu'il a transmis (informations sur la société, références, certificats, échantillons), et l'historique des commandes quand il existe."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "negotiation",
-            "title": {
-              "en": "Prepare a negotiation with a supplier",
-              "fr": "Préparer une négociation avec un fournisseur"
-            },
-            "summary": {
-              "en": "The supplier, the current terms or the offer, the volumes, the alternatives known, and what the owner wants to obtain.",
-              "fr": "Le fournisseur, les conditions actuelles ou l'offre, les volumes, les solutions de repli connues, et ce que le propriétaire veut obtenir."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "order",
-            "title": {
-              "en": "Draft a purchase order or handle a delivery problem",
-              "fr": "Rédiger un bon de commande ou traiter un problème de livraison"
-            },
-            "summary": {
-              "en": "The accepted offer, or the order, the delivery note and the invoice of a delivery that is late, short or not conforming, with the dates.",
-              "fr": "L'offre acceptée, ou bien la commande, le bon de livraison et la facture d'une livraison en retard, incomplète ou non conforme, avec les dates."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "reorder",
-            "title": {
-              "en": "Review stock and propose what to reorder",
-              "fr": "Revoir le stock et proposer quoi recommander"
-            },
-            "summary": {
-              "en": "The stock export, the sales or consumption of the last months, the supplier lead times and the open orders.",
-              "fr": "L'export du stock, les ventes ou la consommation des derniers mois, les délais des fournisseurs et les commandes en cours."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "spend-review",
-            "title": {
-              "en": "Review spend, suppliers and renewals",
-              "fr": "Revoir les dépenses, les fournisseurs et les renouvellements"
-            },
-            "summary": {
-              "en": "The supplier invoices or the purchase export of the last twelve months, the contracts with their dates, and the period to review.",
-              "fr": "Les factures fournisseurs ou l'export des achats des douze derniers mois, les contrats avec leurs dates, et la période à revoir."
-            },
-            "result": "files",
-            "timeout": "2h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 10,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "need-spec",
-      "path": "skills/need-spec",
-      "title": {
-        "en": "The written need before any supplier",
-        "fr": "Le besoin écrit avant tout fournisseur"
-      }
-    },
-    {
-      "slug": "rfq-compare",
-      "path": "skills/rfq-compare",
-      "title": {
-        "en": "Request for quotation and comparison on total cost",
-        "fr": "Appel d'offres et comparaison en coût total"
-      }
-    },
-    {
-      "slug": "supplier-vetting",
-      "path": "skills/supplier-vetting",
-      "title": {
-        "en": "Supplier checks and onboarding",
-        "fr": "Vérification et référencement d'un fournisseur"
-      }
-    },
-    {
-      "slug": "negotiation-prep",
-      "path": "skills/negotiation-prep",
-      "title": {
-        "en": "Negotiation preparation",
-        "fr": "La préparation d'une négociation"
-      }
-    },
-    {
-      "slug": "order-receiving",
-      "path": "skills/order-receiving",
-      "title": {
-        "en": "Purchase orders and receiving",
-        "fr": "Bons de commande et réception"
-      }
-    },
-    {
-      "slug": "stock-replenishment",
-      "path": "skills/stock-replenishment",
-      "title": {
-        "en": "Stock and replenishment",
-        "fr": "Le stock et le réapprovisionnement"
-      }
-    },
-    {
-      "slug": "supplier-scorecard",
-      "path": "skills/supplier-scorecard",
-      "title": {
-        "en": "The supplier scorecard and review",
-        "fr": "L'évaluation et la revue des fournisseurs"
-      }
-    },
-    {
-      "slug": "spend-review",
-      "path": "skills/spend-review",
-      "title": {
-        "en": "Spend review and renewal calendar",
-        "fr": "Revue des dépenses et calendrier des renouvellements"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "buyer",
-      "do": "agent.create",
-      "args": {
-        "agent": "buyer"
+      "why": {
+        "en": "A small company often buys from the first supplier found, pays the unit price without the shipping and the duties, and discovers a contract renewal after the notice date; one agent keeps the needs, the offers, the stock and the calendar in order and prepares each decision. It orders nothing, pays nothing, signs nothing and contacts no supplier: each commitment is the owner's decision.",
+        "fr": "Une petite entreprise achète souvent au premier fournisseur trouvé, paie le prix unitaire sans le transport ni les droits, et découvre un renouvellement de contrat après la date de préavis ; un agent tient en ordre les besoins, les offres, le stock et le calendrier, et prépare chaque décision. Il ne commande rien, ne paie rien, ne signe rien et ne contacte aucun fournisseur : chaque engagement est une décision du propriétaire."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "buyer"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "buyer"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "buyer"
-      }
-    ],
-    "alive": [
-      {
-        "id": "buyer-present",
-        "title": {
-          "en": "The agent buyer is there",
-          "fr": "L'agent buyer est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "buyer"
-        },
-        "every": "1h",
-        "part": "buyer"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "820e549f82cffd4a0d563005f98887cfedafc3b1",
-    "sha256": "d5fb99690462ee6b39b3db3e8e42e33e7a893144fc1da65ad646db28e7ffac21"
   }
 }

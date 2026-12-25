@@ -1,33 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "legal-counsel",
-  "version": "0.1.2",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "legal-counsel",
+  "version": "0.1.3",
+  "displayName": {
     "en": "Legal assistant",
     "fr": "Assistant juridique"
   },
-  "summary": {
+  "description": {
     "en": "The legal assistant of a small company: reads and compares contracts, flags the risks, drafts first versions from the company's own templates, keeps the contract register and its deadlines, and prepares the questions for a lawyer. Not a lawyer, and gives no legal advice.",
     "fr": "L'assistant juridique d'une petite entreprise : lit et compare les contrats, signale les risques, rédige des premières versions à partir des modèles de l'entreprise, tient le registre des contrats et ses échéances, et prépare les questions pour un avocat. Pas un avocat, et ne donne aucun conseil juridique."
   },
-  "why": {
-    "en": "A small company signs contracts, collects personal data and publishes terms without a legal department. One agent reads every document the same careful way, asks for the governing law first, says what it is unsure of, and knows when a matter must go to a lawyer.",
-    "fr": "Une petite entreprise signe des contrats, collecte des données personnelles et publie des conditions sans service juridique. Un agent lit chaque document avec le même soin, demande d'abord le droit applicable, dit ce dont il n'est pas sûr, et sait quand un sujet doit aller chez un avocat."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "changes": {
-    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
-    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
-  },
-  "privacy": "shareable",
   "keywords": [
     "legal",
     "contracts",
@@ -37,135 +23,132 @@
     "privacy",
     "compliance"
   ],
-  "categories": [
-    "work",
-    "assistant"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
-      },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "legal": "counsel"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "audience",
-      "goals",
-      "material"
-    ],
-    "blocks": [
-      {
-        "id": "legal-setup",
-        "scope": "chart",
-        "max": 1200,
-        "title": {
-          "en": "Legal setup",
-          "fr": "Cadre juridique"
-        },
-        "hint": {
-          "en": "The country of the company and the governing law used by default, its legal form, the countries where it sells, where its own contract templates and clause library are kept, and the lawyer or firm matters are sent to.",
-          "fr": "Le pays de l'entreprise et le droit applicable par défaut, sa forme juridique, les pays où elle vend, l'endroit où sont gardés ses modèles de contrats et sa bibliothèque de clauses, et l'avocat ou le cabinet à qui envoyer les dossiers."
-        },
-        "ask": {
-          "en": "In which country is the company registered, under which law are its contracts usually written, where are its templates kept, and which lawyer handles what must go to a professional?",
-          "fr": "Dans quel pays l'entreprise est-elle immatriculée, sous quel droit ses contrats sont-ils habituellement écrits, où sont gardés ses modèles, et quel avocat traite ce qui doit aller chez un professionnel ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "contract-review",
-        "fresh": "90d",
-        "title": {
-          "en": "Contract review",
-          "fr": "Analyse de contrat"
-        }
-      },
-      {
-        "kind": "contract-register",
-        "fresh": "35d",
-        "title": {
-          "en": "Contract register and deadlines",
-          "fr": "Registre des contrats et échéances"
-        }
-      },
-      {
-        "kind": "privacy-register",
-        "fresh": "180d",
-        "title": {
-          "en": "Data protection register",
-          "fr": "Registre de protection des données"
-        }
-      },
-      {
-        "kind": "legal-memo",
-        "fresh": "90d",
-        "title": {
-          "en": "Legal question memo",
-          "fr": "Note sur une question juridique"
-        }
-      }
-    ]
-  },
-  "needs": {
-    "mind": {
-      "tier": "strong",
-      "why": {
-        "en": "Reading contracts and weighing legal risk asks for care and precision: a strong model.",
-        "fr": "Lire des contrats et peser un risque juridique demandent soin et précision : un modèle fort."
-      }
-    }
-  },
-  "agents": [
-    {
-      "id": "counsel",
-      "name": {
+  "agents": {
+    "counsel": {
+      "instructions": [
+        "agents/counsel/SOUL.md",
+        "agents/counsel/IDENTITY.md",
+        "agents/counsel/AGENTS.md"
+      ],
+      "displayName": {
         "en": "Marius",
         "fr": "Marius"
       },
-      "emoji": "⚖️",
-      "summary": {
+      "description": {
         "en": "Reviews contracts and confidentiality agreements, compares versions, drafts from the company's templates, keeps the contract register and the data protection register, and writes memos with the questions for a lawyer. Signs nothing and sends nothing.",
         "fr": "Analyse les contrats et les accords de confidentialité, compare les versions, rédige à partir des modèles de l'entreprise, tient le registre des contrats et celui de la protection des données, et écrit des notes avec les questions pour un avocat. Ne signe rien et n'envoie rien."
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
+  },
+  "needs": {
+    "model": {
+      "why": {
+        "en": "Reading contracts and weighing legal risk asks for care and precision: a strong model.",
+        "fr": "Lire des contrats et peser un risque juridique demandent soin et précision : un modèle fort."
+      },
+      "strength": "strong"
+    }
+  },
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
+      },
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
+      },
+      "space": {
+        "scope": "space",
+        "roles": {
+          "legal": "counsel"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "offer",
+          "audience",
+          "goals",
+          "material"
+        ],
+        "blocks": [
+          {
+            "id": "legal-setup",
+            "scope": "chart",
+            "max": 1200,
+            "title": {
+              "en": "Legal setup",
+              "fr": "Cadre juridique"
+            },
+            "hint": {
+              "en": "The country of the company and the governing law used by default, its legal form, the countries where it sells, where its own contract templates and clause library are kept, and the lawyer or firm matters are sent to.",
+              "fr": "Le pays de l'entreprise et le droit applicable par défaut, sa forme juridique, les pays où elle vend, l'endroit où sont gardés ses modèles de contrats et sa bibliothèque de clauses, et l'avocat ou le cabinet à qui envoyer les dossiers."
+            },
+            "ask": {
+              "en": "In which country is the company registered, under which law are its contracts usually written, where are its templates kept, and which lawyer handles what must go to a professional?",
+              "fr": "Dans quel pays l'entreprise est-elle immatriculée, sous quel droit ses contrats sont-ils habituellement écrits, où sont gardés ses modèles, et quel avocat traite ce qui doit aller chez un professionnel ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "contract-review",
+            "fresh": "90d",
+            "title": {
+              "en": "Contract review",
+              "fr": "Analyse de contrat"
+            }
+          },
+          {
+            "kind": "contract-register",
+            "fresh": "35d",
+            "title": {
+              "en": "Contract register and deadlines",
+              "fr": "Registre des contrats et échéances"
+            }
+          },
+          {
+            "kind": "privacy-register",
+            "fresh": "180d",
+            "title": {
+              "en": "Data protection register",
+              "fr": "Registre de protection des données"
+            }
+          },
+          {
+            "kind": "legal-memo",
+            "fresh": "90d",
+            "title": {
+              "en": "Legal question memo",
+              "fr": "Note sur une question juridique"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "counsel": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -173,256 +156,133 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "⚖️",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "privacy"
+              },
+              {
+                "role": "fundraising"
+              },
+              {
+                "role": "grants"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "privacy"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "contract-review",
+                "title": {
+                  "en": "Review a contract",
+                  "fr": "Analyser un contrat"
+                },
+                "summary": {
+                  "en": "The contract as a file, which side the company is on, the governing law if known, what matters most in the deal, and the date of signature wanted.",
+                  "fr": "Le contrat en fichier, le côté de l'entreprise, le droit applicable s'il est connu, ce qui compte le plus dans l'affaire, et la date de signature voulue."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "nda-check",
+                "title": {
+                  "en": "Check a confidentiality agreement",
+                  "fr": "Vérifier un accord de confidentialité"
+                },
+                "summary": {
+                  "en": "The agreement as a file, who discloses what to whom, and why it is signed.",
+                  "fr": "L'accord en fichier, qui révèle quoi à qui, et pourquoi il est signé."
+                },
+                "result": "note",
+                "timeout": "1h"
+              },
+              {
+                "name": "draft",
+                "title": {
+                  "en": "Draft a first version",
+                  "fr": "Rédiger une première version"
+                },
+                "summary": {
+                  "en": "The kind of document, the template to start from, the parties, the commercial terms agreed, and the date it is wanted.",
+                  "fr": "Le type de document, le modèle de départ, les parties, les conditions commerciales convenues, et la date voulue."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "redline",
+                "title": {
+                  "en": "Compare two versions",
+                  "fr": "Comparer deux versions"
+                },
+                "summary": {
+                  "en": "The two versions as files, which one is the company's, and who sent the other.",
+                  "fr": "Les deux versions en fichiers, laquelle est celle de l'entreprise, et qui a envoyé l'autre."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "privacy",
+                "title": {
+                  "en": "A data protection question",
+                  "fr": "Une question de protection des données"
+                },
+                "summary": {
+                  "en": "What happened or what is planned, which personal data, whose, and any date that starts a deadline (a request received, a breach discovered).",
+                  "fr": "Ce qui s'est passé ou ce qui est prévu, quelles données personnelles, de qui, et toute date qui fait courir un délai (une demande reçue, une violation découverte)."
+                },
+                "result": "note",
+                "timeout": "1h"
+              },
+              {
+                "name": "legal-memo",
+                "title": {
+                  "en": "Prepare a legal question memo",
+                  "fr": "Préparer une note sur une question juridique"
+                },
+                "summary": {
+                  "en": "The facts, the question in one sentence, the documents that bear on it, and what the answer will decide.",
+                  "fr": "Les faits, la question en une phrase, les documents qui la concernent, et ce que la réponse décidera."
+                },
+                "result": "files",
+                "timeout": "2h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 10,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "contract-review",
-        "nda-check",
-        "contract-drafting",
-        "redline-compare",
-        "data-protection",
-        "commercial-terms",
-        "contract-register",
-        "legal-memo"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work",
+        "assistant"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "privacy"
-          },
-          {
-            "role": "fundraising"
-          },
-          {
-            "role": "grants"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "privacy"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "contract-review",
-            "title": {
-              "en": "Review a contract",
-              "fr": "Analyser un contrat"
-            },
-            "summary": {
-              "en": "The contract as a file, which side the company is on, the governing law if known, what matters most in the deal, and the date of signature wanted.",
-              "fr": "Le contrat en fichier, le côté de l'entreprise, le droit applicable s'il est connu, ce qui compte le plus dans l'affaire, et la date de signature voulue."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "nda-check",
-            "title": {
-              "en": "Check a confidentiality agreement",
-              "fr": "Vérifier un accord de confidentialité"
-            },
-            "summary": {
-              "en": "The agreement as a file, who discloses what to whom, and why it is signed.",
-              "fr": "L'accord en fichier, qui révèle quoi à qui, et pourquoi il est signé."
-            },
-            "result": "note",
-            "timeout": "1h"
-          },
-          {
-            "name": "draft",
-            "title": {
-              "en": "Draft a first version",
-              "fr": "Rédiger une première version"
-            },
-            "summary": {
-              "en": "The kind of document, the template to start from, the parties, the commercial terms agreed, and the date it is wanted.",
-              "fr": "Le type de document, le modèle de départ, les parties, les conditions commerciales convenues, et la date voulue."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "redline",
-            "title": {
-              "en": "Compare two versions",
-              "fr": "Comparer deux versions"
-            },
-            "summary": {
-              "en": "The two versions as files, which one is the company's, and who sent the other.",
-              "fr": "Les deux versions en fichiers, laquelle est celle de l'entreprise, et qui a envoyé l'autre."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "privacy",
-            "title": {
-              "en": "A data protection question",
-              "fr": "Une question de protection des données"
-            },
-            "summary": {
-              "en": "What happened or what is planned, which personal data, whose, and any date that starts a deadline (a request received, a breach discovered).",
-              "fr": "Ce qui s'est passé ou ce qui est prévu, quelles données personnelles, de qui, et toute date qui fait courir un délai (une demande reçue, une violation découverte)."
-            },
-            "result": "note",
-            "timeout": "1h"
-          },
-          {
-            "name": "legal-memo",
-            "title": {
-              "en": "Prepare a legal question memo",
-              "fr": "Préparer une note sur une question juridique"
-            },
-            "summary": {
-              "en": "The facts, the question in one sentence, the documents that bear on it, and what the answer will decide.",
-              "fr": "Les faits, la question en une phrase, les documents qui la concernent, et ce que la réponse décidera."
-            },
-            "result": "files",
-            "timeout": "2h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 10,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "contract-review",
-      "path": "skills/contract-review",
-      "title": {
-        "en": "Contract review",
-        "fr": "Analyse de contrat"
-      }
-    },
-    {
-      "slug": "nda-check",
-      "path": "skills/nda-check",
-      "title": {
-        "en": "Confidentiality agreement check",
-        "fr": "Vérification d'un accord de confidentialité"
-      }
-    },
-    {
-      "slug": "contract-drafting",
-      "path": "skills/contract-drafting",
-      "title": {
-        "en": "Drafting from the company's templates",
-        "fr": "Rédaction à partir des modèles de l'entreprise"
-      }
-    },
-    {
-      "slug": "redline-compare",
-      "path": "skills/redline-compare",
-      "title": {
-        "en": "Comparison of two versions",
-        "fr": "Comparaison de deux versions"
-      }
-    },
-    {
-      "slug": "data-protection",
-      "path": "skills/data-protection",
-      "title": {
-        "en": "Data protection basics",
-        "fr": "Bases de la protection des données"
-      }
-    },
-    {
-      "slug": "commercial-terms",
-      "path": "skills/commercial-terms",
-      "title": {
-        "en": "Website and commercial terms",
-        "fr": "Conditions commerciales et mentions du site"
-      }
-    },
-    {
-      "slug": "contract-register",
-      "path": "skills/contract-register",
-      "title": {
-        "en": "Contract register and deadlines",
-        "fr": "Registre des contrats et échéances"
-      }
-    },
-    {
-      "slug": "legal-memo",
-      "path": "skills/legal-memo",
-      "title": {
-        "en": "Legal question memo",
-        "fr": "Note sur une question juridique"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "counsel",
-      "do": "agent.create",
-      "args": {
-        "agent": "counsel"
+      "why": {
+        "en": "A small company signs contracts, collects personal data and publishes terms without a legal department. One agent reads every document the same careful way, asks for the governing law first, says what it is unsure of, and knows when a matter must go to a lawyer.",
+        "fr": "Une petite entreprise signe des contrats, collecte des données personnelles et publie des conditions sans service juridique. Un agent lit chaque document avec le même soin, demande d'abord le droit applicable, dit ce dont il n'est pas sûr, et sait quand un sujet doit aller chez un avocat."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "counsel"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "counsel"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "counsel"
-      }
-    ],
-    "alive": [
-      {
-        "id": "counsel-present",
-        "title": {
-          "en": "The agent counsel is there",
-          "fr": "L'agent counsel est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "counsel"
-        },
-        "every": "1h",
-        "part": "counsel"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "378c2f4feea5b5c3e77eabcdd318fa00b082b61a",
-    "sha256": "656ea751600c97f64936b923822f35c97df233b1685f6c4dee516951a90892e5"
   }
 }

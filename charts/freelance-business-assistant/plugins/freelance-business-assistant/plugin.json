@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "freelance-business-assistant",
+  "version": "1.0.0",
+  "description": "The skills of Freelance business assistant.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "rate-and-offer": {
+          "title": {
+            "en": "Positioning, offer sheet and day rate",
+            "fr": "Positionnement, fiche d'offre et taux journalier"
+          }
+        },
+        "proposal-from-call": {
+          "title": {
+            "en": "Proposal and statement of work from call notes",
+            "fr": "Proposition et cahier des prestations à partir des notes d'appel"
+          }
+        },
+        "lead-follow-up": {
+          "title": {
+            "en": "Pipeline of leads and the weekly follow-up list",
+            "fr": "Suivi des pistes et liste de relances hebdomadaire"
+          }
+        },
+        "time-to-invoice": {
+          "title": {
+            "en": "From time log to invoice draft, and payment reminders",
+            "fr": "Du relevé de temps au brouillon de facture, et relances de paiement"
+          }
+        },
+        "client-checklists": {
+          "title": {
+            "en": "Client onboarding and offboarding checklists",
+            "fr": "Listes d'arrivée et de départ d'un client"
+          }
+        },
+        "week-capacity": {
+          "title": {
+            "en": "Week plan and capacity check",
+            "fr": "Plan de la semaine et contrôle de capacité"
+          }
+        },
+        "case-study": {
+          "title": {
+            "en": "Case study from a finished mission",
+            "fr": "Étude de cas à partir d'une mission terminée"
+          }
+        },
+        "quarter-review": {
+          "title": {
+            "en": "Quarterly review: income, client concentration, targets",
+            "fr": "Revue trimestrielle : revenus, concentration des clients, objectifs"
+          }
+        }
+      }
+    }
+  }
+}

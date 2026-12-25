@@ -1,130 +1,58 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "note-keeper",
-  "version": "1.0.1",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "note-keeper",
+  "version": "1.0.2",
+  "displayName": {
     "en": "Note keeper",
     "fr": "Gardien de notes"
   },
-  "summary": {
+  "description": {
     "en": "An agent that keeps short notes of what its owner asks it to remember.",
     "fr": "Un agent qui garde de courtes notes de ce que son propriétaire lui demande de retenir."
   },
-  "author": "Example publisher",
-  "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "changes": {
-    "en": "The summary addresses nobody (lint rule chart.texts-address).",
-    "fr": "Le résumé ne s'adresse plus à personne (règle de lint chart.texts-address)."
-  },
-  "privacy": "shareable",
-  "locality": "local-first",
-  "source": {
-    "git": "https://git.example.org/example-publisher/note-keeper",
-    "commit": "3333333333333333333333333333333333333333",
-    "sha256": "4444444444444444444444444444444444444444444444444444444444444444"
-  },
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
-      },
-      {
-        "os": "linux"
-      }
-    ],
-    "hosted": "ok"
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.1.0 <1.0.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "needs": {
-    "mind": {}
-  },
-  "agents": [
-    {
-      "id": "keeper",
-      "name": {
-        "en": "Keeper",
-        "fr": "Keeper"
-      },
-      "files": [
-        "SOUL.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "channel.send"
-          ],
-          "deny": [
-            "fs.write",
-            "fs.edit",
-            "shell.run",
-            "web.browse"
-          ]
-        }
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "agent",
-      "do": "agent.create",
-      "args": {
-        "agent": "keeper"
-      },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "keeper"
-        }
-      ]
-    }
-  ],
-  "proofs": {
-    "ready": [
-      {
-        "type": "agent",
-        "id": "keeper"
-      }
-    ],
-    "alive": [
-      {
-        "id": "agent-there",
-        "check": {
-          "type": "agent",
-          "id": "keeper"
-        },
-        "every": "1h"
-      }
-    ]
-  },
-  "publisher": {
-    "id": "example-publisher",
+  "author": {
     "name": "Example publisher"
   },
+  "license": "MIT",
   "keywords": [
     "notes",
     "memory"
   ],
-  "categories": [
-    "assistant"
-  ]
+  "agents": {
+    "keeper": {
+      "instructions": [
+        "agents/keeper/SOUL.md",
+        "agents/keeper/AGENTS.md"
+      ],
+      "displayName": {
+        "en": "Keeper",
+        "fr": "Keeper"
+      }
+    }
+  },
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.1.0 <1.0.0"
+          }
+        ]
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "assistant"
+      ],
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
+    }
+  }
 }

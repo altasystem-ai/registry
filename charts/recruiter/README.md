@@ -9,7 +9,7 @@ it prepares, the space's lead brings the work to the owner, and a person acts.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `recruiter` (Rose) | answers the space's lead through threads (tasks `role-intake`, `job-advert`, `screening`, `interview-kit`, `decision`, `pipeline`), keeps one folder per role, writes scorecards, adverts, interview kits and hiring numbers to the space's knowledge, hands a hired person over to the role `people` | the need `mind` | read, write and edit in its workspace, read and write the space's knowledge, propose its block, threads with the lead and the role `people`; no channel, no shell, no browser, no web, no secrets |
+| `recruiter` (Rose) | answers the space's lead through threads (tasks `role-intake`, `job-advert`, `screening`, `interview-kit`, `decision`, `pipeline`), keeps one folder per role, writes scorecards, adverts, interview kits and hiring numbers to the space's knowledge, hands a hired person over to the role `people` | the need `model` | read, write and edit in its workspace, read and write the space's knowledge, propose its block, threads with the lead and the role `people`; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -54,7 +54,7 @@ travail au propriétaire, et une personne agit.
 
 | Agent | Fait | Modèle | Permissions |
 |---|---|---|---|
-| `recruiter` (Rose) | répond au responsable de l'espace par des fils (tâches `role-intake`, `job-advert`, `screening`, `interview-kit`, `decision`, `pipeline`), tient un dossier par poste, écrit grilles, annonces, guides d'entretien et chiffres du recrutement dans la connaissance de l'espace, transmet une personne embauchée au rôle `people` | le besoin `mind` | lire, écrire et modifier dans son espace de travail, lire et écrire la connaissance de l'espace, proposer son bloc, fils avec le responsable et le rôle `people` ; pas de canal, pas de terminal, pas de navigateur, pas de web, pas de secrets |
+| `recruiter` (Rose) | répond au responsable de l'espace par des fils (tâches `role-intake`, `job-advert`, `screening`, `interview-kit`, `decision`, `pipeline`), tient un dossier par poste, écrit grilles, annonces, guides d'entretien et chiffres du recrutement dans la connaissance de l'espace, transmet une personne embauchée au rôle `people` | le besoin `model` | lire, écrire et modifier dans son espace de travail, lire et écrire la connaissance de l'espace, proposer son bloc, fils avec le responsable et le rôle `people` ; pas de canal, pas de terminal, pas de navigateur, pas de web, pas de secrets |
 
 ### Compétences
 

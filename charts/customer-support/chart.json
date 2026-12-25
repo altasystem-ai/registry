@@ -1,33 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "customer-support",
-  "version": "0.1.2",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "customer-support",
+  "version": "0.1.3",
+  "displayName": {
     "en": "Customer support",
     "fr": "Support client"
   },
-  "summary": {
+  "description": {
     "en": "The support agent of a small company: sorts incoming requests, drafts the replies, keeps the help centre and the saved replies, writes bug reports and the weekly support review. Sends nothing itself.",
     "fr": "L'agent de support d'une petite entreprise : trie les demandes entrantes, rédige les réponses, tient le centre d'aide et les réponses types, écrit les rapports de bogue et la revue hebdomadaire du support. N'envoie rien lui-même."
   },
-  "why": {
-    "en": "Every request gets a category, an urgency and a reply drafted in the company's voice from its written policy; every solved case can become an answer of the help centre; every week shows what customers ask most and what change would remove it.",
-    "fr": "Chaque demande reçoit une catégorie, une urgence et une réponse rédigée dans la voix de l'entreprise à partir de sa politique écrite ; chaque cas résolu peut devenir une réponse du centre d'aide ; chaque semaine montre ce que les clients demandent le plus et quel changement le ferait disparaître."
-  },
-  "changes": {
-    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
-    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "privacy": "shareable",
   "keywords": [
     "support",
     "helpdesk",
@@ -37,135 +23,132 @@
     "escalation",
     "refunds"
   ],
-  "categories": [
-    "work",
-    "writing"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
+  "agents": {
+    "support": {
+      "instructions": [
+        "agents/support/SOUL.md",
+        "agents/support/IDENTITY.md",
+        "agents/support/AGENTS.md"
+      ],
+      "displayName": {
+        "en": "Lina",
+        "fr": "Lina"
       },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "support": "support"
-    },
-    "requires": [
-      "lead"
-    ]
+      "description": {
+        "en": "Sorts the requests the lead brings, drafts replies from the support policy, keeps the help centre, writes bug reports and the weekly review. Sends nothing: every reply goes back to the lead.",
+        "fr": "Trie les demandes que le responsable apporte, rédige les réponses à partir de la politique de support, tient le centre d'aide, écrit les rapports de bogue et la revue de la semaine. N'envoie rien : chaque réponse revient au responsable."
+      },
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
   },
   "needs": {
-    "mind": {
+    "model": {
       "why": {
         "en": "Support reads a customer's message, sorts it and drafts a reply in the company's voice: a model that writes well in the owner's language.",
         "fr": "Le support lit le message d'un client, le trie et rédige une réponse dans la voix de l'entreprise : un modèle qui écrit bien dans la langue du propriétaire."
       }
     }
   },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "audience",
-      "voice",
-      "material",
-      "goals"
-    ],
-    "blocks": [
-      {
-        "id": "policy",
-        "scope": "chart",
-        "max": 1500,
-        "title": {
-          "en": "Support policy",
-          "fr": "Politique de support"
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
+      },
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
+      },
+      "space": {
+        "scope": "space",
+        "roles": {
+          "support": "support"
         },
-        "hint": {
-          "en": "Support hours and time zone, the response targets by urgency, the refund, return and cancellation rules with their deadlines, the gestures support may offer on its own (and up to what amount), and what is never promised (dates, features, compensation).",
-          "fr": "Les heures du support et le fuseau horaire, les délais de réponse visés par urgence, les règles de remboursement, de retour et de résiliation avec leurs délais, les gestes que le support peut proposer seul (et jusqu'à quel montant), et ce qui n'est jamais promis (dates, fonctions, dédommagements)."
-        },
-        "ask": {
-          "en": "When is support open, how fast should a customer get a first answer, what are the refund and return rules, and what must never be promised?",
-          "fr": "Quand le support est-il ouvert, en combien de temps un client doit-il recevoir une première réponse, quelles sont les règles de remboursement et de retour, et que ne faut-il jamais promettre ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "support-review",
-        "fresh": "8d",
-        "title": {
-          "en": "Support, the weekly review",
-          "fr": "Support, la revue de la semaine"
-        }
+        "requires": [
+          "lead"
+        ]
       },
-      {
-        "kind": "help-article",
-        "fresh": "180d",
-        "title": {
-          "en": "Help centre article",
-          "fr": "Article du centre d'aide"
-        }
+      "knowledge": {
+        "reads": [
+          "offer",
+          "audience",
+          "voice",
+          "material",
+          "goals"
+        ],
+        "blocks": [
+          {
+            "id": "policy",
+            "scope": "chart",
+            "max": 1500,
+            "title": {
+              "en": "Support policy",
+              "fr": "Politique de support"
+            },
+            "hint": {
+              "en": "Support hours and time zone, the response targets by urgency, the refund, return and cancellation rules with their deadlines, the gestures support may offer on its own (and up to what amount), and what is never promised (dates, features, compensation).",
+              "fr": "Les heures du support et le fuseau horaire, les délais de réponse visés par urgence, les règles de remboursement, de retour et de résiliation avec leurs délais, les gestes que le support peut proposer seul (et jusqu'à quel montant), et ce qui n'est jamais promis (dates, fonctions, dédommagements)."
+            },
+            "ask": {
+              "en": "When is support open, how fast should a customer get a first answer, what are the refund and return rules, and what must never be promised?",
+              "fr": "Quand le support est-il ouvert, en combien de temps un client doit-il recevoir une première réponse, quelles sont les règles de remboursement et de retour, et que ne faut-il jamais promettre ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "support-review",
+            "fresh": "8d",
+            "title": {
+              "en": "Support, the weekly review",
+              "fr": "Support, la revue de la semaine"
+            }
+          },
+          {
+            "kind": "help-article",
+            "fresh": "180d",
+            "title": {
+              "en": "Help centre article",
+              "fr": "Article du centre d'aide"
+            }
+          },
+          {
+            "kind": "saved-reply",
+            "fresh": "180d",
+            "title": {
+              "en": "Saved reply",
+              "fr": "Réponse type"
+            }
+          },
+          {
+            "kind": "bug-report",
+            "fresh": "30d",
+            "title": {
+              "en": "Bug or incident report",
+              "fr": "Rapport de bogue ou d'incident"
+            }
+          }
+        ]
       },
-      {
-        "kind": "saved-reply",
-        "fresh": "180d",
-        "title": {
-          "en": "Saved reply",
-          "fr": "Réponse type"
-        }
-      },
-      {
-        "kind": "bug-report",
-        "fresh": "30d",
-        "title": {
-          "en": "Bug or incident report",
-          "fr": "Rapport de bogue ou d'incident"
-        }
-      }
-    ]
-  },
-  "agents": [
-    {
-      "id": "support",
-      "name": {
-        "en": "Lina",
-        "fr": "Lina"
-      },
-      "emoji": "🎧",
-      "summary": {
-        "en": "Sorts the requests the lead brings, drafts replies from the support policy, keeps the help centre, writes bug reports and the weekly review. Sends nothing: every reply goes back to the lead.",
-        "fr": "Trie les demandes que le responsable apporte, rédige les réponses à partir de la politique de support, tient le centre d'aide, écrit les rapports de bogue et la revue de la semaine. N'envoie rien : chaque réponse revient au responsable."
-      },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "agents": {
+        "support": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -173,234 +156,120 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "🎧",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "success"
+              },
+              {
+                "role": "product"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "success"
+              },
+              {
+                "role": "product"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "triage",
+                "title": {
+                  "en": "Sort incoming requests",
+                  "fr": "Trier des demandes entrantes"
+                },
+                "summary": {
+                  "en": "The requests as received (text, channel, time received), the customer's plan or order when known.",
+                  "fr": "Les demandes telles que reçues (texte, canal, heure de réception), l'offre ou la commande du client quand elle est connue."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "reply",
+                "title": {
+                  "en": "Draft a reply to a customer",
+                  "fr": "Rédiger une réponse à un client"
+                },
+                "summary": {
+                  "en": "The customer's message and the earlier exchanges, what is known of the case, and any answer already decided by the owner.",
+                  "fr": "Le message du client et les échanges précédents, ce qui est connu du cas, et toute réponse déjà décidée par le propriétaire."
+                },
+                "result": "note",
+                "timeout": "1h"
+              },
+              {
+                "name": "help-article",
+                "title": {
+                  "en": "Write or update a help centre answer",
+                  "fr": "Écrire ou mettre à jour une réponse du centre d'aide"
+                },
+                "summary": {
+                  "en": "The question, the solved cases it comes from, and the article it replaces if any.",
+                  "fr": "La question, les cas résolus dont elle vient, et l'article qu'elle remplace s'il y en a un."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "escalation",
+                "title": {
+                  "en": "Write a bug or incident report",
+                  "fr": "Écrire un rapport de bogue ou d'incident"
+                },
+                "summary": {
+                  "en": "The customers' messages, what they did and saw, their device or version, and how many are affected.",
+                  "fr": "Les messages des clients, ce qu'ils ont fait et vu, leur appareil ou leur version, et combien sont touchés."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "review",
+                "title": {
+                  "en": "Write the weekly support review",
+                  "fr": "Écrire la revue hebdomadaire du support"
+                },
+                "summary": {
+                  "en": "The week's requests or their export (date received, first answer, closed, category), and the satisfaction answers.",
+                  "fr": "Les demandes de la semaine ou leur export (date de réception, première réponse, clôture, catégorie), et les réponses de satisfaction."
+                },
+                "result": "files",
+                "timeout": "2h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 20,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "request-triage",
-        "reply-draft",
-        "help-article",
-        "saved-reply",
-        "bug-escalation",
-        "refund-complaint",
-        "support-review"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work",
+        "writing"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "success"
-          },
-          {
-            "role": "product"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "success"
-          },
-          {
-            "role": "product"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "triage",
-            "title": {
-              "en": "Sort incoming requests",
-              "fr": "Trier des demandes entrantes"
-            },
-            "summary": {
-              "en": "The requests as received (text, channel, time received), the customer's plan or order when known.",
-              "fr": "Les demandes telles que reçues (texte, canal, heure de réception), l'offre ou la commande du client quand elle est connue."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "reply",
-            "title": {
-              "en": "Draft a reply to a customer",
-              "fr": "Rédiger une réponse à un client"
-            },
-            "summary": {
-              "en": "The customer's message and the earlier exchanges, what is known of the case, and any answer already decided by the owner.",
-              "fr": "Le message du client et les échanges précédents, ce qui est connu du cas, et toute réponse déjà décidée par le propriétaire."
-            },
-            "result": "note",
-            "timeout": "1h"
-          },
-          {
-            "name": "help-article",
-            "title": {
-              "en": "Write or update a help centre answer",
-              "fr": "Écrire ou mettre à jour une réponse du centre d'aide"
-            },
-            "summary": {
-              "en": "The question, the solved cases it comes from, and the article it replaces if any.",
-              "fr": "La question, les cas résolus dont elle vient, et l'article qu'elle remplace s'il y en a un."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "escalation",
-            "title": {
-              "en": "Write a bug or incident report",
-              "fr": "Écrire un rapport de bogue ou d'incident"
-            },
-            "summary": {
-              "en": "The customers' messages, what they did and saw, their device or version, and how many are affected.",
-              "fr": "Les messages des clients, ce qu'ils ont fait et vu, leur appareil ou leur version, et combien sont touchés."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "review",
-            "title": {
-              "en": "Write the weekly support review",
-              "fr": "Écrire la revue hebdomadaire du support"
-            },
-            "summary": {
-              "en": "The week's requests or their export (date received, first answer, closed, category), and the satisfaction answers.",
-              "fr": "Les demandes de la semaine ou leur export (date de réception, première réponse, clôture, catégorie), et les réponses de satisfaction."
-            },
-            "result": "files",
-            "timeout": "2h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 20,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "request-triage",
-      "path": "skills/request-triage",
-      "title": {
-        "en": "Sorting an incoming request",
-        "fr": "Trier une demande entrante"
-      }
-    },
-    {
-      "slug": "reply-draft",
-      "path": "skills/reply-draft",
-      "title": {
-        "en": "Drafting a reply",
-        "fr": "Rédiger une réponse"
-      }
-    },
-    {
-      "slug": "help-article",
-      "path": "skills/help-article",
-      "title": {
-        "en": "A help centre answer",
-        "fr": "Une réponse du centre d'aide"
-      }
-    },
-    {
-      "slug": "saved-reply",
-      "path": "skills/saved-reply",
-      "title": {
-        "en": "A saved reply",
-        "fr": "Une réponse type"
-      }
-    },
-    {
-      "slug": "bug-escalation",
-      "path": "skills/bug-escalation",
-      "title": {
-        "en": "Escalating a bug or an incident",
-        "fr": "Faire remonter un bogue ou un incident"
-      }
-    },
-    {
-      "slug": "refund-complaint",
-      "path": "skills/refund-complaint",
-      "title": {
-        "en": "Refunds, complaints and upset customers",
-        "fr": "Remboursements, réclamations et clients mécontents"
-      }
-    },
-    {
-      "slug": "support-review",
-      "path": "skills/support-review",
-      "title": {
-        "en": "The weekly support review",
-        "fr": "La revue hebdomadaire du support"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "support",
-      "do": "agent.create",
-      "args": {
-        "agent": "support"
+      "why": {
+        "en": "Every request gets a category, an urgency and a reply drafted in the company's voice from its written policy; every solved case can become an answer of the help centre; every week shows what customers ask most and what change would remove it.",
+        "fr": "Chaque demande reçoit une catégorie, une urgence et une réponse rédigée dans la voix de l'entreprise à partir de sa politique écrite ; chaque cas résolu peut devenir une réponse du centre d'aide ; chaque semaine montre ce que les clients demandent le plus et quel changement le ferait disparaître."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "support"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "support"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "support"
-      }
-    ],
-    "alive": [
-      {
-        "id": "support-present",
-        "title": {
-          "en": "The agent support is there",
-          "fr": "L'agent support est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "support"
-        },
-        "every": "1h",
-        "part": "support"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "378c2f4feea5b5c3e77eabcdd318fa00b082b61a",
-    "sha256": "5c8b8c1645d94e71020d415bcee4bb7bc33801afe6678f70d4a7c5af3f0936d2"
   }
 }

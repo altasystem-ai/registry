@@ -1,33 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "supply-chain-planner",
-  "version": "0.1.2",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "supply-chain-planner",
+  "version": "0.1.3",
+  "displayName": {
     "en": "Supply chain and inventory planner",
     "fr": "Planificateur de la chaîne d'approvisionnement et des stocks"
   },
-  "summary": {
+  "description": {
     "en": "Supply and inventory planning for a small company that sells physical goods: the demand forecast per item with its error, the ABC/XYZ classes, the safety stock, reorder point and order quantity worksheet with every formula shown, the replenishment proposal of the week, the stock-out and overstock report, supplier lead time tracking, the count plan and its variances, and the monthly sales and operations planning pack, all prepared from the sales and stock exports placed in its workspace.",
     "fr": "La planification des approvisionnements et des stocks d'une petite entreprise qui vend des biens physiques : la prévision de la demande par article avec son erreur, les classes ABC/XYZ, la feuille de calcul du stock de sécurité, du point de commande et de la quantité à commander avec chaque formule visible, la proposition de réapprovisionnement de la semaine, le rapport des ruptures et des surstocks, le suivi des délais fournisseurs, le plan d'inventaire et ses écarts, et le dossier mensuel du plan industriel et commercial, préparés à partir des exports des ventes et du stock déposés dans son espace de travail."
   },
-  "why": {
-    "en": "A small company that holds stock loses sales when a shelf is empty and ties up cash when it is full; one agent turns the exports into a forecast, a stock policy and a weekly proposal that can be checked line by line, while the owner decides what to buy. It orders nothing, contacts no supplier and changes no stock figure.",
-    "fr": "Une petite entreprise qui tient du stock perd des ventes quand un rayon est vide et immobilise sa trésorerie quand il est plein ; un agent transforme les exports en une prévision, une politique de stock et une proposition hebdomadaire vérifiables ligne par ligne, tandis que le propriétaire décide de ce qui est acheté. Il ne commande rien, ne contacte aucun fournisseur et ne modifie aucun chiffre de stock."
-  },
-  "changes": {
-    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
-    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "privacy": "shareable",
   "keywords": [
     "supply-chain",
     "inventory",
@@ -38,132 +24,130 @@
     "cycle-count",
     "s-and-op"
   ],
-  "categories": [
-    "work"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
-      },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "supply": "supply"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "goals"
-    ],
-    "blocks": [
-      {
-        "id": "supply-setup",
-        "scope": "chart",
-        "max": 1200,
-        "title": {
-          "en": "Supply planning setup",
-          "fr": "Cadre de la planification"
-        },
-        "hint": {
-          "en": "The country and the currency, the sales channels, the number of items sold and the product families, the stock locations, the tools the exports come from, the main suppliers and their usual lead times, the service level aimed at, the holding cost rate and the cost of placing an order if known, the review day, and the peak seasons.",
-          "fr": "Le pays et la devise, les canaux de vente, le nombre d'articles vendus et les familles de produits, les lieux de stockage, les outils d'où viennent les exports, les principaux fournisseurs et leurs délais habituels, le niveau de service visé, le taux de possession du stock et le coût de passation d'une commande s'ils sont connus, le jour de revue, et les saisons fortes."
-        },
-        "ask": {
-          "en": "In which country and currency does the company work, through which channels does it sell, how many items and stock locations does it have, which tools give the sales and stock exports, who are the main suppliers and their lead times, and which service level is aimed at?",
-          "fr": "Dans quel pays et quelle devise travaille l'entreprise, par quels canaux vend-elle, combien d'articles et de lieux de stockage compte-t-elle, quels outils fournissent les exports des ventes et du stock, quels sont les principaux fournisseurs et leurs délais, et quel niveau de service est visé ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "demand-forecast",
-        "fresh": "35d",
-        "title": {
-          "en": "Demand forecast and its error",
-          "fr": "Prévision de la demande et son erreur"
-        }
-      },
-      {
-        "kind": "replenishment-proposal",
-        "fresh": "8d",
-        "title": {
-          "en": "Replenishment proposal of the week",
-          "fr": "Proposition de réapprovisionnement de la semaine"
-        }
-      },
-      {
-        "kind": "inventory-health",
-        "fresh": "8d",
-        "title": {
-          "en": "Stock-outs and overstock",
-          "fr": "Ruptures et surstocks"
-        }
-      },
-      {
-        "kind": "sop-pack",
-        "fresh": "35d",
-        "title": {
-          "en": "Sales and operations planning pack",
-          "fr": "Dossier du plan industriel et commercial"
-        }
-      }
-    ]
-  },
-  "needs": {
-    "mind": {
-      "tier": "strong",
-      "why": {
-        "en": "Forecasts, safety stocks and order quantities are worked out from exports with no spreadsheet engine, and an error empties a shelf or ties up cash: a strong model.",
-        "fr": "Les prévisions, les stocks de sécurité et les quantités à commander sont calculés à partir d'exports sans tableur, et une erreur vide un rayon ou immobilise de la trésorerie : un modèle fort."
-      }
-    }
-  },
-  "agents": [
-    {
-      "id": "supply",
-      "name": {
+  "agents": {
+    "supply": {
+      "instructions": [
+        "agents/supply/SOUL.md",
+        "agents/supply/IDENTITY.md",
+        "agents/supply/AGENTS.md"
+      ],
+      "displayName": {
         "en": "Jules",
         "fr": "Jules"
       },
-      "emoji": "📦",
-      "summary": {
+      "description": {
         "en": "Forecasts demand, sets the stock policy, proposes the replenishment of the week, reports stock-outs and overstock, tracks supplier lead times, plans counts and prepares the S&OP pack from the exports given; orders nothing, contacts no one, changes no stock figure.",
         "fr": "Prévoit la demande, fixe la politique de stock, propose le réapprovisionnement de la semaine, signale les ruptures et les surstocks, suit les délais fournisseurs, planifie les inventaires et prépare le dossier S&OP à partir des exports fournis ; ne commande rien, ne contacte personne, ne modifie aucun chiffre de stock."
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
+  },
+  "needs": {
+    "model": {
+      "why": {
+        "en": "Forecasts, safety stocks and order quantities are worked out from exports with no spreadsheet engine, and an error empties a shelf or ties up cash: a strong model.",
+        "fr": "Les prévisions, les stocks de sécurité et les quantités à commander sont calculés à partir d'exports sans tableur, et une erreur vide un rayon ou immobilise de la trésorerie : un modèle fort."
+      },
+      "strength": "strong"
+    }
+  },
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
+      },
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
+      },
+      "space": {
+        "scope": "space",
+        "roles": {
+          "supply": "supply"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "offer",
+          "goals"
+        ],
+        "blocks": [
+          {
+            "id": "supply-setup",
+            "scope": "chart",
+            "max": 1200,
+            "title": {
+              "en": "Supply planning setup",
+              "fr": "Cadre de la planification"
+            },
+            "hint": {
+              "en": "The country and the currency, the sales channels, the number of items sold and the product families, the stock locations, the tools the exports come from, the main suppliers and their usual lead times, the service level aimed at, the holding cost rate and the cost of placing an order if known, the review day, and the peak seasons.",
+              "fr": "Le pays et la devise, les canaux de vente, le nombre d'articles vendus et les familles de produits, les lieux de stockage, les outils d'où viennent les exports, les principaux fournisseurs et leurs délais habituels, le niveau de service visé, le taux de possession du stock et le coût de passation d'une commande s'ils sont connus, le jour de revue, et les saisons fortes."
+            },
+            "ask": {
+              "en": "In which country and currency does the company work, through which channels does it sell, how many items and stock locations does it have, which tools give the sales and stock exports, who are the main suppliers and their lead times, and which service level is aimed at?",
+              "fr": "Dans quel pays et quelle devise travaille l'entreprise, par quels canaux vend-elle, combien d'articles et de lieux de stockage compte-t-elle, quels outils fournissent les exports des ventes et du stock, quels sont les principaux fournisseurs et leurs délais, et quel niveau de service est visé ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "demand-forecast",
+            "fresh": "35d",
+            "title": {
+              "en": "Demand forecast and its error",
+              "fr": "Prévision de la demande et son erreur"
+            }
+          },
+          {
+            "kind": "replenishment-proposal",
+            "fresh": "8d",
+            "title": {
+              "en": "Replenishment proposal of the week",
+              "fr": "Proposition de réapprovisionnement de la semaine"
+            }
+          },
+          {
+            "kind": "inventory-health",
+            "fresh": "8d",
+            "title": {
+              "en": "Stock-outs and overstock",
+              "fr": "Ruptures et surstocks"
+            }
+          },
+          {
+            "kind": "sop-pack",
+            "fresh": "35d",
+            "title": {
+              "en": "Sales and operations planning pack",
+              "fr": "Dossier du plan industriel et commercial"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "supply": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -171,262 +155,138 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "📦",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "purchasing"
+              },
+              {
+                "role": "ecommerce"
+              },
+              {
+                "role": "finance"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "purchasing"
+              },
+              {
+                "role": "ecommerce"
+              },
+              {
+                "role": "finance"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "forecast",
+                "title": {
+                  "en": "Forecast the demand",
+                  "fr": "Prévoir la demande"
+                },
+                "summary": {
+                  "en": "The sales export by item and by week or month over at least 12 months if possible, the days out of stock, the promotions and launches planned, and the horizon wanted.",
+                  "fr": "L'export des ventes par article et par semaine ou par mois sur au moins 12 mois si possible, les jours de rupture, les promotions et lancements prévus, et l'horizon voulu."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "policy",
+                "title": {
+                  "en": "Set the stock policy of the items",
+                  "fr": "Fixer la politique de stock des articles"
+                },
+                "summary": {
+                  "en": "The item list with unit cost, the sales history, the lead times observed, the service level aimed at, and the holding and ordering costs if known.",
+                  "fr": "La liste des articles avec leur coût unitaire, l'historique des ventes, les délais observés, le niveau de service visé, et les coûts de possession et de commande s'ils sont connus."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "replenishment",
+                "title": {
+                  "en": "Propose the replenishment of the week",
+                  "fr": "Proposer le réapprovisionnement de la semaine"
+                },
+                "summary": {
+                  "en": "The stock export of the day, the open orders not yet received with their dates, and the latest forecast and stock policy.",
+                  "fr": "L'export du stock du jour, les commandes en cours non reçues avec leurs dates, et la dernière prévision et la dernière politique de stock."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "stock-report",
+                "title": {
+                  "en": "Report stock-outs and overstock",
+                  "fr": "Rendre compte des ruptures et des surstocks"
+                },
+                "summary": {
+                  "en": "The stock export, the sales of the period, the days out of stock and the period covered.",
+                  "fr": "L'export du stock, les ventes de la période, les jours de rupture et la période couverte."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "count",
+                "title": {
+                  "en": "Plan a count or analyse its variances",
+                  "fr": "Planifier un inventaire ou en analyser les écarts"
+                },
+                "summary": {
+                  "en": "The item list with classes and locations, the people and hours available, or the count sheets and the book stock at the count date.",
+                  "fr": "La liste des articles avec leurs classes et leurs emplacements, les personnes et les heures disponibles, ou les feuilles de comptage et le stock théorique à la date du comptage."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "sop",
+                "title": {
+                  "en": "Prepare the monthly S&OP pack",
+                  "fr": "Préparer le dossier mensuel du S&OP"
+                },
+                "summary": {
+                  "en": "The month closed, the sales and stock exports, the latest forecast, the supply constraints known, and the decisions of the last meeting.",
+                  "fr": "Le mois clos, les exports des ventes et du stock, la dernière prévision, les contraintes d'approvisionnement connues, et les décisions de la dernière réunion."
+                },
+                "result": "files",
+                "timeout": "2h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 10,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "demand-forecast",
-        "abc-xyz",
-        "inventory-policy",
-        "replenishment-proposal",
-        "stock-health",
-        "lead-time-tracking",
-        "cycle-count",
-        "sop-pack"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "purchasing"
-          },
-          {
-            "role": "ecommerce"
-          },
-          {
-            "role": "finance"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "purchasing"
-          },
-          {
-            "role": "ecommerce"
-          },
-          {
-            "role": "finance"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "forecast",
-            "title": {
-              "en": "Forecast the demand",
-              "fr": "Prévoir la demande"
-            },
-            "summary": {
-              "en": "The sales export by item and by week or month over at least 12 months if possible, the days out of stock, the promotions and launches planned, and the horizon wanted.",
-              "fr": "L'export des ventes par article et par semaine ou par mois sur au moins 12 mois si possible, les jours de rupture, les promotions et lancements prévus, et l'horizon voulu."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "policy",
-            "title": {
-              "en": "Set the stock policy of the items",
-              "fr": "Fixer la politique de stock des articles"
-            },
-            "summary": {
-              "en": "The item list with unit cost, the sales history, the lead times observed, the service level aimed at, and the holding and ordering costs if known.",
-              "fr": "La liste des articles avec leur coût unitaire, l'historique des ventes, les délais observés, le niveau de service visé, et les coûts de possession et de commande s'ils sont connus."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "replenishment",
-            "title": {
-              "en": "Propose the replenishment of the week",
-              "fr": "Proposer le réapprovisionnement de la semaine"
-            },
-            "summary": {
-              "en": "The stock export of the day, the open orders not yet received with their dates, and the latest forecast and stock policy.",
-              "fr": "L'export du stock du jour, les commandes en cours non reçues avec leurs dates, et la dernière prévision et la dernière politique de stock."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "stock-report",
-            "title": {
-              "en": "Report stock-outs and overstock",
-              "fr": "Rendre compte des ruptures et des surstocks"
-            },
-            "summary": {
-              "en": "The stock export, the sales of the period, the days out of stock and the period covered.",
-              "fr": "L'export du stock, les ventes de la période, les jours de rupture et la période couverte."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "count",
-            "title": {
-              "en": "Plan a count or analyse its variances",
-              "fr": "Planifier un inventaire ou en analyser les écarts"
-            },
-            "summary": {
-              "en": "The item list with classes and locations, the people and hours available, or the count sheets and the book stock at the count date.",
-              "fr": "La liste des articles avec leurs classes et leurs emplacements, les personnes et les heures disponibles, ou les feuilles de comptage et le stock théorique à la date du comptage."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "sop",
-            "title": {
-              "en": "Prepare the monthly S&OP pack",
-              "fr": "Préparer le dossier mensuel du S&OP"
-            },
-            "summary": {
-              "en": "The month closed, the sales and stock exports, the latest forecast, the supply constraints known, and the decisions of the last meeting.",
-              "fr": "Le mois clos, les exports des ventes et du stock, la dernière prévision, les contraintes d'approvisionnement connues, et les décisions de la dernière réunion."
-            },
-            "result": "files",
-            "timeout": "2h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 10,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "demand-forecast",
-      "path": "skills/demand-forecast",
-      "title": {
-        "en": "Demand forecast per item, with its error",
-        "fr": "Prévision de la demande par article, avec son erreur"
-      }
-    },
-    {
-      "slug": "abc-xyz",
-      "path": "skills/abc-xyz",
-      "title": {
-        "en": "ABC/XYZ classification and the policy of each class",
-        "fr": "Classification ABC/XYZ et la politique de chaque classe"
-      }
-    },
-    {
-      "slug": "inventory-policy",
-      "path": "skills/inventory-policy",
-      "title": {
-        "en": "Safety stock, reorder point and order quantity worksheet",
-        "fr": "Feuille de calcul du stock de sécurité, du point de commande et de la quantité à commander"
-      }
-    },
-    {
-      "slug": "replenishment-proposal",
-      "path": "skills/replenishment-proposal",
-      "title": {
-        "en": "The replenishment proposal of the week",
-        "fr": "La proposition de réapprovisionnement de la semaine"
-      }
-    },
-    {
-      "slug": "stock-health",
-      "path": "skills/stock-health",
-      "title": {
-        "en": "Stock-out and overstock report",
-        "fr": "Rapport des ruptures et des surstocks"
-      }
-    },
-    {
-      "slug": "lead-time-tracking",
-      "path": "skills/lead-time-tracking",
-      "title": {
-        "en": "Supplier lead time and reliability tracking",
-        "fr": "Suivi des délais et de la fiabilité des fournisseurs"
-      }
-    },
-    {
-      "slug": "cycle-count",
-      "path": "skills/cycle-count",
-      "title": {
-        "en": "Inventory count plan and variance analysis",
-        "fr": "Plan d'inventaire et analyse des écarts"
-      }
-    },
-    {
-      "slug": "sop-pack",
-      "path": "skills/sop-pack",
-      "title": {
-        "en": "The monthly sales and operations planning pack",
-        "fr": "Le dossier mensuel du plan industriel et commercial (S&OP)"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "supply",
-      "do": "agent.create",
-      "args": {
-        "agent": "supply"
+      "why": {
+        "en": "A small company that holds stock loses sales when a shelf is empty and ties up cash when it is full; one agent turns the exports into a forecast, a stock policy and a weekly proposal that can be checked line by line, while the owner decides what to buy. It orders nothing, contacts no supplier and changes no stock figure.",
+        "fr": "Une petite entreprise qui tient du stock perd des ventes quand un rayon est vide et immobilise sa trésorerie quand il est plein ; un agent transforme les exports en une prévision, une politique de stock et une proposition hebdomadaire vérifiables ligne par ligne, tandis que le propriétaire décide de ce qui est acheté. Il ne commande rien, ne contacte aucun fournisseur et ne modifie aucun chiffre de stock."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "supply"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "supply"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "supply"
-      }
-    ],
-    "alive": [
-      {
-        "id": "supply-present",
-        "title": {
-          "en": "The agent supply is there",
-          "fr": "L'agent supply est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "supply"
-        },
-        "every": "1h",
-        "part": "supply"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
-    "sha256": "988a5a042dde6418fc8e70b9573a36892fdc57a00957cc0b2f80a850de292cd9"
   }
 }

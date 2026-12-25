@@ -18,7 +18,7 @@ own product (role `product`), plan delivery (role `project`) or keep the running
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `analysis` (Eva) | answers the space's lead through threads (tasks `elicitation`, `process`, `requirements`, `selection`, `business-case`, `gap`, `uat`), keeps its files in its workspace, writes analysis documents for the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `operations` and `project`; no channel, no shell, no browser, no web, no secrets |
+| `analysis` (Eva) | answers the space's lead through threads (tasks `elicitation`, `process`, `requirements`, `selection`, `business-case`, `gap`, `uat`), keeps its files in its workspace, writes analysis documents for the space | the need `model`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `operations` and `project`; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -64,7 +64,7 @@ cours ni les abonnements (rôle `operations`).
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `analysis` (Eva) | répond au responsable de l'espace par des fils (tâches `elicitation`, `process`, `requirements`, `selection`, `business-case`, `gap`, `uat`), tient ses fichiers dans son espace de travail, écrit des documents d'analyse pour l'espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `operations` et `project` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
+| `analysis` (Eva) | répond au responsable de l'espace par des fils (tâches `elicitation`, `process`, `requirements`, `selection`, `business-case`, `gap`, `uat`), tient ses fichiers dans son espace de travail, écrit des documents d'analyse pour l'espace | le besoin `model`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `operations` et `project` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
 
 ### Compétences
 

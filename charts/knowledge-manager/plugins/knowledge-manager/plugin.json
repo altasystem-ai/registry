@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "knowledge-manager",
+  "version": "1.0.0",
+  "description": "The skills of Knowledge manager.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "knowledge-audit": {
+          "title": {
+            "en": "Knowledge audit and knowledge map",
+            "fr": "Audit et carte des connaissances"
+          }
+        },
+        "information-architecture": {
+          "title": {
+            "en": "Structure and naming rules of the shared space",
+            "fr": "Structure et règles de nommage de l'espace partagé"
+          }
+        },
+        "procedure-capture": {
+          "title": {
+            "en": "A procedure from a recording transcript or notes",
+            "fr": "Une procédure à partir d'une transcription ou de notes"
+          }
+        },
+        "decision-records": {
+          "title": {
+            "en": "Decision records",
+            "fr": "Les fiches de décision"
+          }
+        },
+        "glossary": {
+          "title": {
+            "en": "The glossary of the company's terms",
+            "fr": "Le glossaire des termes de l'entreprise"
+          }
+        },
+        "faq-builder": {
+          "title": {
+            "en": "An internal FAQ from repeated questions",
+            "fr": "Une FAQ interne à partir des questions répétées"
+          }
+        },
+        "review-cycle": {
+          "title": {
+            "en": "Review cycle: stale pages, owners, archive rules",
+            "fr": "Cycle de revue : pages périmées, responsables, règles d'archivage"
+          }
+        },
+        "handover-file": {
+          "title": {
+            "en": "The handover file",
+            "fr": "Le dossier de passation"
+          }
+        }
+      }
+    }
+  }
+}

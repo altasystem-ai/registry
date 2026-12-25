@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "grant-writer",
+  "version": "1.0.0",
+  "description": "The skills of Grants and public funding manager.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "funding-watch": {
+          "title": {
+            "en": "Funding watch and the calendar of calls",
+            "fr": "La veille des financements et le calendrier des appels"
+          }
+        },
+        "eligibility-check": {
+          "title": {
+            "en": "Eligibility check against a call's text",
+            "fr": "La vérification d'éligibilité au regard du texte d'un appel"
+          }
+        },
+        "application-outline": {
+          "title": {
+            "en": "Application outline mapped to the evaluation criteria",
+            "fr": "Le plan du dossier calé sur les critères d'évaluation"
+          }
+        },
+        "project-narrative": {
+          "title": {
+            "en": "The project narrative: need, objectives, work plan, impact",
+            "fr": "Le récit du projet : besoin, objectifs, plan de travail, impact"
+          }
+        },
+        "grant-budget": {
+          "title": {
+            "en": "Budget table and co-funding plan consistency",
+            "fr": "Cohérence du tableau de budget et du plan de cofinancement"
+          }
+        },
+        "supporting-documents": {
+          "title": {
+            "en": "Supporting documents checklist",
+            "fr": "La liste des pièces justificatives"
+          }
+        },
+        "grant-reporting": {
+          "title": {
+            "en": "Reporting to the funder after the award",
+            "fr": "Le compte rendu au financeur après l'attribution"
+          }
+        },
+        "section-library": {
+          "title": {
+            "en": "The library of reusable sections",
+            "fr": "La bibliothèque de sections réutilisables"
+          }
+        }
+      }
+    }
+  }
+}

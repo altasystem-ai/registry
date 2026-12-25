@@ -18,7 +18,7 @@ one file that needs them; knowledge documents hold counts, roles and dates.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `payroll` (Suzanne) | answers the space's lead through threads (tasks `variables`, `payslip-check`, `leave`, `personnel-files`, `arrival-departure`, `calendar`, `employee-question`, `cost-summary`), keeps its registers and checklists in its workspace, writes payroll documents for the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `people`, `finance` and `bookkeeping`; no channel, no shell, no browser, no web, no stored sign-in details |
+| `payroll` (Suzanne) | answers the space's lead through threads (tasks `variables`, `payslip-check`, `leave`, `personnel-files`, `arrival-departure`, `calendar`, `employee-question`, `cost-summary`), keeps its registers and checklists in its workspace, writes payroll documents for the space | the need `model`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `people`, `finance` and `bookkeeping`; no channel, no shell, no browser, no web, no stored sign-in details |
 
 ## Skills
 
@@ -64,7 +64,7 @@ de savoir contiennent des effectifs, des rôles et des dates.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `payroll` (Suzanne) | répond au responsable de l'espace par des fils (tâches `variables`, `payslip-check`, `leave`, `personnel-files`, `arrival-departure`, `calendar`, `employee-question`, `cost-summary`), tient ses registres et ses listes dans son espace de travail, écrit des documents de paie pour l'espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `people`, `finance` et `bookkeeping` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
+| `payroll` (Suzanne) | répond au responsable de l'espace par des fils (tâches `variables`, `payslip-check`, `leave`, `personnel-files`, `arrival-departure`, `calendar`, `employee-question`, `cost-summary`), tient ses registres et ses listes dans son espace de travail, écrit des documents de paie pour l'espace | le besoin `model`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `people`, `finance` et `bookkeeping` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
 
 ### Compétences
 

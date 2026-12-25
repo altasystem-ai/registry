@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "technical-writer",
+  "version": "1.0.0",
+  "description": "The skills of Technical writer.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "docs-plan": {
+          "title": {
+            "en": "The documentation plan and content inventory",
+            "fr": "Le plan de documentation et l'inventaire des contenus"
+          }
+        },
+        "tutorial": {
+          "title": {
+            "en": "The getting-started tutorial",
+            "fr": "Le tutoriel de prise en main"
+          }
+        },
+        "how-to-guide": {
+          "title": {
+            "en": "The how-to guide",
+            "fr": "Le guide pratique"
+          }
+        },
+        "reference-page": {
+          "title": {
+            "en": "Reference pages for an API, a command or a setting",
+            "fr": "Les pages de référence d'une API, d'une commande ou d'un réglage"
+          }
+        },
+        "readme": {
+          "title": {
+            "en": "The README of a project",
+            "fr": "Le README d'un projet"
+          }
+        },
+        "release-notes": {
+          "title": {
+            "en": "Release notes, changelog and migration guide",
+            "fr": "Notes de version, journal des modifications et guide de migration"
+          }
+        },
+        "style-guide": {
+          "title": {
+            "en": "The documentation style guide",
+            "fr": "Le guide de style de la documentation"
+          }
+        },
+        "docs-review": {
+          "title": {
+            "en": "Documentation review and numbers",
+            "fr": "Revue et indicateurs de la documentation"
+          }
+        }
+      }
+    }
+  }
+}

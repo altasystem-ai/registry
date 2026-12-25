@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "business-analyst",
+  "version": "1.0.0",
+  "description": "The skills of Business analyst.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "problem-elicitation": {
+          "title": {
+            "en": "Problem statement, stakeholders and the elicitation plan",
+            "fr": "Énoncé du problème, parties prenantes et plan de recueil"
+          }
+        },
+        "process-model": {
+          "title": {
+            "en": "The as-is and to-be process in structured text",
+            "fr": "Le processus actuel et cible en texte structuré"
+          }
+        },
+        "requirements-spec": {
+          "title": {
+            "en": "The requirements specification and business rules",
+            "fr": "La spécification des exigences et les règles de gestion"
+          }
+        },
+        "user-stories": {
+          "title": {
+            "en": "User stories, the INVEST check and splitting",
+            "fr": "Récits utilisateur, contrôle INVEST et découpage"
+          }
+        },
+        "software-selection": {
+          "title": {
+            "en": "The software selection grid",
+            "fr": "La grille de choix d'un logiciel"
+          }
+        },
+        "business-case": {
+          "title": {
+            "en": "The business case: options, costs, benefits, assumptions",
+            "fr": "L'étude d'opportunité : options, coûts, bénéfices, hypothèses"
+          }
+        },
+        "gap-impact": {
+          "title": {
+            "en": "Gap analysis and impact analysis",
+            "fr": "Analyse des écarts et analyse d'impact"
+          }
+        },
+        "uat-plan": {
+          "title": {
+            "en": "The user acceptance test plan and scenarios",
+            "fr": "Le plan de recette utilisateur et ses scénarios"
+          }
+        }
+      }
+    }
+  }
+}

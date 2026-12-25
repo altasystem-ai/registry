@@ -13,7 +13,7 @@ owner, who decides what goes out.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `prospector` (Nora) | answers the lead, the account executive and revenue operations through threads (tasks `icp`, `account-list`, `sequence`, `replies`, `week-numbers`), keeps its lists, research, sequences, replies, do-not-contact file and numbers in its workspace | the need `mind` | read, write and edit in its workspace, read the space's knowledge, write its documents and propose its block, threads with the lead, the account executive and revenue operations; no channel, no shell, no browser, no net, no secrets |
+| `prospector` (Nora) | answers the lead, the account executive and revenue operations through threads (tasks `icp`, `account-list`, `sequence`, `replies`, `week-numbers`), keeps its lists, research, sequences, replies, do-not-contact file and numbers in its workspace | the need `model` | read, write and edit in its workspace, read the space's knowledge, write its documents and propose its block, threads with the lead, the account executive and revenue operations; no channel, no shell, no browser, no net, no secrets |
 
 ## Skills
 
@@ -55,7 +55,7 @@ porte au propriétaire, qui décide de ce qui part.
 
 | Agent | Fait | Modèle | Permissions |
 |---|---|---|---|
-| `prospector` (Nora) | répond au responsable, au commercial et aux opérations commerciales par des fils (tâches `icp`, `account-list`, `sequence`, `replies`, `week-numbers`), tient ses listes, études, séquences, réponses, liste d'exclusion et chiffres dans son espace de travail | le besoin `mind` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses documents et proposer son bloc, fils avec le responsable, le commercial et les opérations commerciales ; pas de canal, pas de terminal, pas de navigateur, pas de réseau, pas de secrets |
+| `prospector` (Nora) | répond au responsable, au commercial et aux opérations commerciales par des fils (tâches `icp`, `account-list`, `sequence`, `replies`, `week-numbers`), tient ses listes, études, séquences, réponses, liste d'exclusion et chiffres dans son espace de travail | le besoin `model` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses documents et proposer son bloc, fils avec le responsable, le commercial et les opérations commerciales ; pas de canal, pas de terminal, pas de navigateur, pas de réseau, pas de secrets |
 
 ### Compétences
 

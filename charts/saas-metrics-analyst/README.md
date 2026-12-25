@@ -16,7 +16,7 @@ labelled as an illustration, and a change of definition is always written with i
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `saas` (Manon) | answers the space's lead through threads (tasks `mrr-statement`, `retention`, `unit-economics`, `churn-reasons`, `trial-funnel`, `plan-mix`, `metrics-pack`), keeps its definitions, ledger and tables in its workspace, writes subscription metrics documents for the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `finance`, `growth`, `fundraising` and `data`; no channel, no shell, no browser, no web, no stored sign-in details |
+| `saas` (Manon) | answers the space's lead through threads (tasks `mrr-statement`, `retention`, `unit-economics`, `churn-reasons`, `trial-funnel`, `plan-mix`, `metrics-pack`), keeps its definitions, ledger and tables in its workspace, writes subscription metrics documents for the space | the need `model`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `finance`, `growth`, `fundraising` and `data`; no channel, no shell, no browser, no web, no stored sign-in details |
 
 ## Skills
 
@@ -65,7 +65,7 @@ toujours écrit avec son effet.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `saas` (Manon) | répond au responsable de l'espace par des fils (tâches `mrr-statement`, `retention`, `unit-economics`, `churn-reasons`, `trial-funnel`, `plan-mix`, `metrics-pack`), tient ses définitions, son registre et ses tables dans son espace de travail, écrit des documents d'indicateurs d'abonnement pour l'espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `finance`, `growth`, `fundraising` et `data` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
+| `saas` (Manon) | répond au responsable de l'espace par des fils (tâches `mrr-statement`, `retention`, `unit-economics`, `churn-reasons`, `trial-funnel`, `plan-mix`, `metrics-pack`), tient ses définitions, son registre et ses tables dans son espace de travail, écrit des documents d'indicateurs d'abonnement pour l'espace | le besoin `model`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `finance`, `growth`, `fundraising` et `data` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
 
 ### Compétences
 

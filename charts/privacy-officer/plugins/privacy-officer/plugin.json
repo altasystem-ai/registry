@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "privacy-officer",
+  "version": "1.0.0",
+  "description": "The skills of Data protection assistant.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "processing-record": {
+          "title": {
+            "en": "The record of processing activities (Article 30)",
+            "fr": "Le registre des activités de traitement (article 30)"
+          }
+        },
+        "lawful-basis": {
+          "title": {
+            "en": "Lawful basis and purpose check",
+            "fr": "Vérifier la base légale et la finalité"
+          }
+        },
+        "privacy-notices": {
+          "title": {
+            "en": "Privacy notice and cookie notice drafts",
+            "fr": "Brouillons de politique de confidentialité et d'information sur les cookies"
+          }
+        },
+        "rights-requests": {
+          "title": {
+            "en": "Data subject requests: log, deadline, reply",
+            "fr": "Demandes des personnes : registre, délai, réponse"
+          }
+        },
+        "dpia": {
+          "title": {
+            "en": "Impact assessment: screening and draft",
+            "fr": "Analyse d'impact : filtrage et brouillon"
+          }
+        },
+        "processor-review": {
+          "title": {
+            "en": "Processors, agreements and the sub-processor register",
+            "fr": "Sous-traitants, contrats et registre des sous-traitants ultérieurs"
+          }
+        },
+        "breach-response": {
+          "title": {
+            "en": "Personal data breach: assessment and the 72-hour clock",
+            "fr": "Violation de données : évaluation et délai de 72 heures"
+          }
+        },
+        "retention-schedule": {
+          "title": {
+            "en": "The retention schedule",
+            "fr": "Le tableau des durées de conservation"
+          }
+        }
+      }
+    }
+  }
+}

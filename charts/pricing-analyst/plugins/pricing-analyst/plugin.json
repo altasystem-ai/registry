@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pricing-analyst",
+  "version": "1.0.0",
+  "description": "The skills of Pricing manager.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "pricing-diagnosis": {
+          "title": {
+            "en": "Pricing diagnosis and the price waterfall",
+            "fr": "Diagnostic des prix et cascade de prix"
+          }
+        },
+        "value-packaging": {
+          "title": {
+            "en": "Value metric and good/better/best packaging",
+            "fr": "Métrique de valeur et offre en trois niveaux"
+          }
+        },
+        "willingness-to-pay": {
+          "title": {
+            "en": "Willingness-to-pay studies, designed and read",
+            "fr": "Études de consentement à payer, conçues et lues"
+          }
+        },
+        "competitor-price-grid": {
+          "title": {
+            "en": "The competitor price grid",
+            "fr": "La grille des prix concurrents"
+          }
+        },
+        "margin-simulation": {
+          "title": {
+            "en": "Margin simulation of a price change",
+            "fr": "Simulation de marge d'un changement de prix"
+          }
+        },
+        "discount-policy": {
+          "title": {
+            "en": "Discount policy and approval grid",
+            "fr": "Politique de remise et grille de validation"
+          }
+        },
+        "price-change-plan": {
+          "title": {
+            "en": "The price change plan and its messages",
+            "fr": "Le plan de changement de prix et ses messages"
+          }
+        },
+        "pricing-review": {
+          "title": {
+            "en": "The quarterly pricing review",
+            "fr": "La revue trimestrielle des prix"
+          }
+        }
+      }
+    }
+  }
+}

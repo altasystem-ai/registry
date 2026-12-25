@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "retail-store-manager",
+  "version": "1.0.0",
+  "description": "The skills of Retail store manager.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "sales-review": {
+          "title": {
+            "en": "The weekly sales review from the till",
+            "fr": "La revue hebdomadaire des ventes à partir de la caisse"
+          }
+        },
+        "visual-merchandising": {
+          "title": {
+            "en": "Merchandising, windows and the seasonal calendar",
+            "fr": "Le merchandising, les vitrines et le calendrier saisonnier"
+          }
+        },
+        "open-to-buy": {
+          "title": {
+            "en": "The open-to-buy budget",
+            "fr": "Le budget d'achats ouvert"
+          }
+        },
+        "markdown-plan": {
+          "title": {
+            "en": "Markdowns and clearance",
+            "fr": "La démarque et la liquidation"
+          }
+        },
+        "staff-rota": {
+          "title": {
+            "en": "The staff rota against expected traffic",
+            "fr": "Le planning du personnel selon la fréquentation attendue"
+          }
+        },
+        "shrinkage-review": {
+          "title": {
+            "en": "Shrinkage and stock count variances",
+            "fr": "La démarque inconnue et les écarts d'inventaire"
+          }
+        },
+        "local-marketing": {
+          "title": {
+            "en": "Local marketing and loyalty",
+            "fr": "Le marketing local et la fidélité"
+          }
+        },
+        "store-routines": {
+          "title": {
+            "en": "Opening, closing and the newcomer training sheet",
+            "fr": "L'ouverture, la fermeture et la fiche de formation d'un nouvel arrivant"
+          }
+        }
+      }
+    }
+  }
+}

@@ -19,7 +19,7 @@ who does. A tax credit claim and the project's accounts stay with the accountant
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `grants` (Flora) | answers the space's lead through threads (tasks `watch`, `eligibility`, `application`, `budget-check`, `documents`, `report`), keeps its watch sheet, calendar, application files, obligations register and section library in its workspace, writes funding documents for the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `finance`, `fundraising` and `legal`; no channel, no shell, no browser, no web, no stored sign-in details |
+| `grants` (Flora) | answers the space's lead through threads (tasks `watch`, `eligibility`, `application`, `budget-check`, `documents`, `report`), keeps its watch sheet, calendar, application files, obligations register and section library in its workspace, writes funding documents for the space | the need `model`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `finance`, `fundraising` and `legal`; no channel, no shell, no browser, no web, no stored sign-in details |
 
 ## Skills
 
@@ -69,7 +69,7 @@ comptabilité du projet restent à l'expert-comptable.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `grants` (Flora) | répond au responsable de l'espace par des fils (tâches `watch`, `eligibility`, `application`, `budget-check`, `documents`, `report`), tient sa fiche de veille, son calendrier, ses dossiers, son registre des obligations et sa bibliothèque de sections dans son espace de travail, écrit des documents de financement pour l'espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `finance`, `fundraising` et `legal` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
+| `grants` (Flora) | répond au responsable de l'espace par des fils (tâches `watch`, `eligibility`, `application`, `budget-check`, `documents`, `report`), tient sa fiche de veille, son calendrier, ses dossiers, son registre des obligations et sa bibliothèque de sections dans son espace de travail, écrit des documents de financement pour l'espace | le besoin `model`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `finance`, `fundraising` et `legal` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
 
 ### Compétences
 

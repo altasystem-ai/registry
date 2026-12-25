@@ -12,7 +12,7 @@ What leaves the company is decided and sent by the owner: a pitch, a release, an
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `press` (Victor) | answers the space's lead through threads (tasks `news-angle`, `launch`, `pitch`, `interview`, `crisis`, `coverage`), keeps its files in its workspace, writes press documents for the space | the need `mind` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the role `copy`; no channel, no shell, no browser, no web |
+| `press` (Victor) | answers the space's lead through threads (tasks `news-angle`, `launch`, `pitch`, `interview`, `crisis`, `coverage`), keeps its files in its workspace, writes press documents for the space | the need `model` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the role `copy`; no channel, no shell, no browser, no web |
 
 ## Skills
 
@@ -54,7 +54,7 @@ exclusivité, un embargo, une déclaration.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `press` (Victor) | répond au responsable de l'espace par des fils (tâches `news-angle`, `launch`, `pitch`, `interview`, `crisis`, `coverage`), tient ses fichiers dans son espace de travail, écrit des documents de presse pour l'espace | le besoin `mind` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et le rôle `copy` ; ni canal, ni shell, ni navigateur, ni web |
+| `press` (Victor) | répond au responsable de l'espace par des fils (tâches `news-angle`, `launch`, `pitch`, `interview`, `crisis`, `coverage`), tient ses fichiers dans son espace de travail, écrit des documents de presse pour l'espace | le besoin `model` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et le rôle `copy` ; ni canal, ni shell, ni navigateur, ni web |
 
 ### Compétences
 

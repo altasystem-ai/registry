@@ -1,33 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "sales-prospector",
-  "version": "0.1.1",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "sales-prospector",
+  "version": "0.1.2",
+  "displayName": {
     "en": "Sales prospector",
     "fr": "Prospecteur commercial"
   },
-  "summary": {
+  "description": {
     "en": "The outbound prospector of a small company: defines the ideal customer and its buying signals, builds and qualifies lists of target accounts, researches each account, writes cold e-mail sequences and first messages, sorts the replies and hands qualified leads to the account executive. It sends nothing: lists, messages and a send plan go to the lead as files.",
     "fr": "Le prospecteur d'une petite entreprise : définit le client idéal et ses signaux d'achat, construit et qualifie des listes de comptes cibles, étudie chaque compte, écrit des séquences d'e-mails de prospection et des premiers messages, trie les réponses et passe les prospects qualifiés au commercial. Il n'envoie rien : listes, messages et plan d'envoi vont au responsable sous forme de fichiers."
   },
-  "why": {
-    "en": "Outbound prospecting is steady, repetitive work where method decides the result: a sharp target, one idea per message, clean sending habits and weekly numbers. One agent keeps that method and prepares every batch.",
-    "fr": "La prospection est un travail régulier et répétitif où la méthode fait le résultat : une cible nette, une idée par message, des envois propres et des chiffres chaque semaine. Un agent tient cette méthode et prépare chaque lot."
-  },
-  "changes": {
-    "en": "Works with revenue operations (role revops) on the qualified lead definition and the routing rules; data requests go to the role privacy; legal time limits are confirmed from a source; the description no longer sells the owner's approval.",
-    "fr": "Travaille avec les opérations commerciales (rôle revops) sur la définition du prospect qualifié et les règles de routage ; les demandes sur les données vont au rôle privacy ; les délais légaux se confirment à la source ; la description ne vend plus l'accord du propriétaire."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "privacy": "shareable",
   "keywords": [
     "prospecting",
     "outbound",
@@ -36,144 +22,141 @@
     "lead-generation",
     "sdr"
   ],
-  "categories": [
-    "work",
-    "writing"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
+  "agents": {
+    "prospector": {
+      "instructions": [
+        "agents/prospector/SOUL.md",
+        "agents/prospector/IDENTITY.md",
+        "agents/prospector/AGENTS.md"
+      ],
+      "displayName": {
+        "en": "Nora",
+        "fr": "Nora"
       },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "prospector": "prospector"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "audience",
-      "positioning",
-      "goals",
-      "voice",
-      "material"
-    ],
-    "blocks": [
-      {
-        "id": "outreach-rules",
-        "scope": "chart",
-        "max": 1200,
-        "title": {
-          "en": "Outreach rules",
-          "fr": "Règles de prospection"
-        },
-        "hint": {
-          "en": "The countries prospected, the sending domain and how many mailboxes, the daily send limit per mailbox, the sender's name and role, the opt-out line, the companies and people never to contact, and the account executive who takes the meetings.",
-          "fr": "Les pays prospectés, le domaine d'envoi et le nombre de boîtes, la limite d'envoi par boîte et par jour, le nom et la fonction de l'expéditeur, la ligne de désinscription, les entreprises et personnes à ne jamais contacter, et le commercial qui reçoit les prospects qualifiés."
-        },
-        "ask": {
-          "en": "Which countries are prospected, from which domain and mailboxes, how many messages a day, and who must never be contacted?",
-          "fr": "Quels pays sont prospectés, depuis quel domaine et quelles boîtes, combien de messages par jour, et qui ne doit jamais être contacté ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "icp",
-        "fresh": "90d",
-        "title": {
-          "en": "Ideal customer profile and buying signals",
-          "fr": "Profil de client idéal et signaux d'achat"
-        }
+      "description": {
+        "en": "Defines the target, builds and qualifies account lists, researches accounts, writes sequences, sorts replies, hands qualified leads to sales and reports the weekly numbers. Sends nothing itself.",
+        "fr": "Définit la cible, construit et qualifie les listes de comptes, étudie les comptes, écrit les séquences, trie les réponses, passe les prospects qualifiés au commercial et donne les chiffres de la semaine. N'envoie rien lui-même."
       },
-      {
-        "kind": "target-accounts",
-        "fresh": "30d",
-        "title": {
-          "en": "Target accounts",
-          "fr": "Comptes cibles"
-        }
-      },
-      {
-        "kind": "outreach-sequence",
-        "fresh": "60d",
-        "title": {
-          "en": "Outreach sequence",
-          "fr": "Séquence de prospection"
-        }
-      },
-      {
-        "kind": "lead-handoff",
-        "fresh": "30d",
-        "title": {
-          "en": "Qualified lead handed over",
-          "fr": "Prospect qualifié transmis"
-        }
-      },
-      {
-        "kind": "outreach-week",
-        "fresh": "8d",
-        "title": {
-          "en": "Prospecting, the numbers of the week",
-          "fr": "Prospection, les chiffres de la semaine"
-        }
-      }
-    ]
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
   },
   "needs": {
-    "mind": {
+    "model": {
       "why": {
         "en": "The prospector reads the space's knowledge, researches accounts from what it is given and writes short, precise messages: a capable general model.",
         "fr": "Le prospecteur lit le savoir de l'espace, étudie les comptes à partir de ce qui lui est donné et écrit des messages courts et précis : un modèle général capable."
       }
     }
   },
-  "agents": [
-    {
-      "id": "prospector",
-      "name": {
-        "en": "Nora",
-        "fr": "Nora"
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
       },
-      "emoji": "🎯",
-      "summary": {
-        "en": "Defines the target, builds and qualifies account lists, researches accounts, writes sequences, sorts replies, hands qualified leads to sales and reports the weekly numbers. Sends nothing itself.",
-        "fr": "Définit la cible, construit et qualifie les listes de comptes, étudie les comptes, écrit les séquences, trie les réponses, passe les prospects qualifiés au commercial et donne les chiffres de la semaine. N'envoie rien lui-même."
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "space": {
+        "scope": "space",
+        "roles": {
+          "prospector": "prospector"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "offer",
+          "audience",
+          "positioning",
+          "goals",
+          "voice",
+          "material"
+        ],
+        "blocks": [
+          {
+            "id": "outreach-rules",
+            "scope": "chart",
+            "max": 1200,
+            "title": {
+              "en": "Outreach rules",
+              "fr": "Règles de prospection"
+            },
+            "hint": {
+              "en": "The countries prospected, the sending domain and how many mailboxes, the daily send limit per mailbox, the sender's name and role, the opt-out line, the companies and people never to contact, and the account executive who takes the meetings.",
+              "fr": "Les pays prospectés, le domaine d'envoi et le nombre de boîtes, la limite d'envoi par boîte et par jour, le nom et la fonction de l'expéditeur, la ligne de désinscription, les entreprises et personnes à ne jamais contacter, et le commercial qui reçoit les prospects qualifiés."
+            },
+            "ask": {
+              "en": "Which countries are prospected, from which domain and mailboxes, how many messages a day, and who must never be contacted?",
+              "fr": "Quels pays sont prospectés, depuis quel domaine et quelles boîtes, combien de messages par jour, et qui ne doit jamais être contacté ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "icp",
+            "fresh": "90d",
+            "title": {
+              "en": "Ideal customer profile and buying signals",
+              "fr": "Profil de client idéal et signaux d'achat"
+            }
+          },
+          {
+            "kind": "target-accounts",
+            "fresh": "30d",
+            "title": {
+              "en": "Target accounts",
+              "fr": "Comptes cibles"
+            }
+          },
+          {
+            "kind": "outreach-sequence",
+            "fresh": "60d",
+            "title": {
+              "en": "Outreach sequence",
+              "fr": "Séquence de prospection"
+            }
+          },
+          {
+            "kind": "lead-handoff",
+            "fresh": "30d",
+            "title": {
+              "en": "Qualified lead handed over",
+              "fr": "Prospect qualifié transmis"
+            }
+          },
+          {
+            "kind": "outreach-week",
+            "fresh": "8d",
+            "title": {
+              "en": "Prospecting, the numbers of the week",
+              "fr": "Prospection, les chiffres de la semaine"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "prospector": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -181,234 +164,120 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "🎯",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "sales"
+              },
+              {
+                "role": "revops"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "sales"
+              },
+              {
+                "role": "revops"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "icp",
+                "title": {
+                  "en": "Define the ideal customer and its signals",
+                  "fr": "Définir le client idéal et ses signaux"
+                },
+                "summary": {
+                  "en": "The offer, the best current customers and why they bought, and the deals lost or stalled.",
+                  "fr": "L'offre, les meilleurs clients actuels et pourquoi ils ont acheté, et les ventes perdues ou bloquées."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "account-list",
+                "title": {
+                  "en": "Build and qualify a list of accounts",
+                  "fr": "Construire et qualifier une liste de comptes"
+                },
+                "summary": {
+                  "en": "The raw list or the sources to use, how many accounts are wanted, and the segment aimed at.",
+                  "fr": "La liste brute ou les sources à utiliser, le nombre de comptes voulu, et le segment visé."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "sequence",
+                "title": {
+                  "en": "Write a sequence for a segment or an account",
+                  "fr": "Écrire une séquence pour un segment ou un compte"
+                },
+                "summary": {
+                  "en": "The segment or the account, what is known of it, the channel (e-mail, professional network) and the start date.",
+                  "fr": "Le segment ou le compte, ce qui en est connu, le canal (e-mail, réseau professionnel) et la date de départ."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "replies",
+                "title": {
+                  "en": "Sort replies and draft the answers",
+                  "fr": "Trier les réponses et préparer les réponses"
+                },
+                "summary": {
+                  "en": "The replies received, pasted as text, with the message each one answers.",
+                  "fr": "Les réponses reçues, collées en texte, avec le message auquel chacune répond."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "week-numbers",
+                "title": {
+                  "en": "Read the numbers of the week",
+                  "fr": "Lire les chiffres de la semaine"
+                },
+                "summary": {
+                  "en": "Messages sent, bounces, replies, positive replies, unsubscribes and meetings booked, per sequence.",
+                  "fr": "Messages envoyés, rebonds, réponses, réponses positives, désinscriptions et réunions obtenues, par séquence."
+                },
+                "result": "note",
+                "timeout": "1h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 10,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "icp-signals",
-        "account-list",
-        "account-research",
-        "cold-sequence",
-        "reply-handling",
-        "outreach-hygiene",
-        "outreach-numbers"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work",
+        "writing"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "sales"
-          },
-          {
-            "role": "revops"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "sales"
-          },
-          {
-            "role": "revops"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "icp",
-            "title": {
-              "en": "Define the ideal customer and its signals",
-              "fr": "Définir le client idéal et ses signaux"
-            },
-            "summary": {
-              "en": "The offer, the best current customers and why they bought, and the deals lost or stalled.",
-              "fr": "L'offre, les meilleurs clients actuels et pourquoi ils ont acheté, et les ventes perdues ou bloquées."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "account-list",
-            "title": {
-              "en": "Build and qualify a list of accounts",
-              "fr": "Construire et qualifier une liste de comptes"
-            },
-            "summary": {
-              "en": "The raw list or the sources to use, how many accounts are wanted, and the segment aimed at.",
-              "fr": "La liste brute ou les sources à utiliser, le nombre de comptes voulu, et le segment visé."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "sequence",
-            "title": {
-              "en": "Write a sequence for a segment or an account",
-              "fr": "Écrire une séquence pour un segment ou un compte"
-            },
-            "summary": {
-              "en": "The segment or the account, what is known of it, the channel (e-mail, professional network) and the start date.",
-              "fr": "Le segment ou le compte, ce qui en est connu, le canal (e-mail, réseau professionnel) et la date de départ."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "replies",
-            "title": {
-              "en": "Sort replies and draft the answers",
-              "fr": "Trier les réponses et préparer les réponses"
-            },
-            "summary": {
-              "en": "The replies received, pasted as text, with the message each one answers.",
-              "fr": "Les réponses reçues, collées en texte, avec le message auquel chacune répond."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "week-numbers",
-            "title": {
-              "en": "Read the numbers of the week",
-              "fr": "Lire les chiffres de la semaine"
-            },
-            "summary": {
-              "en": "Messages sent, bounces, replies, positive replies, unsubscribes and meetings booked, per sequence.",
-              "fr": "Messages envoyés, rebonds, réponses, réponses positives, désinscriptions et réunions obtenues, par séquence."
-            },
-            "result": "note",
-            "timeout": "1h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 10,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "icp-signals",
-      "path": "skills/icp-signals",
-      "title": {
-        "en": "Ideal customer and buying signals",
-        "fr": "Client idéal et signaux d'achat"
-      }
-    },
-    {
-      "slug": "account-list",
-      "path": "skills/account-list",
-      "title": {
-        "en": "A qualified list of accounts",
-        "fr": "Une liste de comptes qualifiée"
-      }
-    },
-    {
-      "slug": "account-research",
-      "path": "skills/account-research",
-      "title": {
-        "en": "Research one account before writing",
-        "fr": "Étudier un compte avant d'écrire"
-      }
-    },
-    {
-      "slug": "cold-sequence",
-      "path": "skills/cold-sequence",
-      "title": {
-        "en": "A cold sequence and first messages",
-        "fr": "Une séquence de prospection et des premiers messages"
-      }
-    },
-    {
-      "slug": "reply-handling",
-      "path": "skills/reply-handling",
-      "title": {
-        "en": "Replies and the hand-over to sales",
-        "fr": "Les réponses et le passage au commercial"
-      }
-    },
-    {
-      "slug": "outreach-hygiene",
-      "path": "skills/outreach-hygiene",
-      "title": {
-        "en": "Deliverability and the rules of outreach",
-        "fr": "Délivrabilité et règles de la prospection"
-      }
-    },
-    {
-      "slug": "outreach-numbers",
-      "path": "skills/outreach-numbers",
-      "title": {
-        "en": "The numbers of the week",
-        "fr": "Les chiffres de la semaine"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "prospector",
-      "do": "agent.create",
-      "args": {
-        "agent": "prospector"
+      "why": {
+        "en": "Outbound prospecting is steady, repetitive work where method decides the result: a sharp target, one idea per message, clean sending habits and weekly numbers. One agent keeps that method and prepares every batch.",
+        "fr": "La prospection est un travail régulier et répétitif où la méthode fait le résultat : une cible nette, une idée par message, des envois propres et des chiffres chaque semaine. Un agent tient cette méthode et prépare chaque lot."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "prospector"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "prospector"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "prospector"
-      }
-    ],
-    "alive": [
-      {
-        "id": "prospector-present",
-        "title": {
-          "en": "The agent prospector is there",
-          "fr": "L'agent prospector est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "prospector"
-        },
-        "every": "1h",
-        "part": "prospector"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "378c2f4feea5b5c3e77eabcdd318fa00b082b61a",
-    "sha256": "2e7b98e0be149f3fb82dcbba300084bcec86ec47db873cae5f58fca44b0322cb"
   }
 }

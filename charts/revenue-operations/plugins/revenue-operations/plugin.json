@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "revenue-operations",
+  "version": "1.0.0",
+  "description": "The skills of Revenue operations.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "crm-hygiene": {
+          "title": {
+            "en": "CRM hygiene audit from an export",
+            "fr": "Audit de l'hygiène du CRM à partir d'un export"
+          }
+        },
+        "sales-playbook": {
+          "title": {
+            "en": "Pipeline stages, exit criteria and the sales playbook",
+            "fr": "Étapes du pipeline, critères de sortie et playbook commercial"
+          }
+        },
+        "pipeline-review": {
+          "title": {
+            "en": "The weekly pipeline review pack",
+            "fr": "Le dossier de revue hebdomadaire du pipeline"
+          }
+        },
+        "sales-forecast": {
+          "title": {
+            "en": "The revenue forecast, weighted and by category",
+            "fr": "La prévision de chiffre d'affaires, pondérée et par catégorie"
+          }
+        },
+        "funnel-conversion": {
+          "title": {
+            "en": "Funnel conversion and sales velocity",
+            "fr": "Conversion du tunnel et vélocité commerciale"
+          }
+        },
+        "win-loss-analysis": {
+          "title": {
+            "en": "Win and loss patterns across closed deals",
+            "fr": "Les tendances des affaires gagnées et perdues"
+          }
+        },
+        "lead-scoring": {
+          "title": {
+            "en": "Lead scoring, qualification stages and follow-up times",
+            "fr": "Notation des prospects, étapes de qualification et délais de suivi"
+          }
+        },
+        "territory-routing": {
+          "title": {
+            "en": "Territories, account assignment and lead routing",
+            "fr": "Territoires, attribution des comptes et routage des prospects"
+          }
+        }
+      }
+    }
+  }
+}

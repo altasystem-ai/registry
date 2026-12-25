@@ -14,7 +14,7 @@ fetched or asked outside is prepared and taken to the owner by the workspace's l
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `researcher` (Elio) | answers the space's lead through threads (tasks `question`, `market-size`, `competitors`, `segments`, `pricing`, `watch`), keeps its files in its workspace, writes research documents for the space | the need `mind` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `product`, `sales` and `strategy`; no channel, no shell, no browser, no web, no secrets |
+| `researcher` (Elio) | answers the space's lead through threads (tasks `question`, `market-size`, `competitors`, `segments`, `pricing`, `watch`), keeps its files in its workspace, writes research documents for the space | the need `model` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `product`, `sales` and `strategy`; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -57,7 +57,7 @@ de travail.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `researcher` (Elio) | répond au responsable de l'espace par des fils (tâches `question`, `market-size`, `competitors`, `segments`, `pricing`, `watch`), tient ses fichiers dans son espace de travail, écrit des documents d'étude pour l'espace | le besoin `mind` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `product`, `sales` et `strategy` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
+| `researcher` (Elio) | répond au responsable de l'espace par des fils (tâches `question`, `market-size`, `competitors`, `segments`, `pricing`, `watch`), tient ses fichiers dans son espace de travail, écrit des documents d'étude pour l'espace | le besoin `model` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `product`, `sales` et `strategy` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
 
 ### Compétences
 

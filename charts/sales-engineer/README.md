@@ -16,7 +16,7 @@ price is the owner's decision; until then it is written "proposed" in every file
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `presales` (Louis) | answers the space's lead through threads (tasks `discovery`, `demo`, `poc`, `questions`, `solution`, `objection`, `battlecard`, `handover`), keeps the technical files of each deal and the answer library in its workspace, writes pre-sales documents for the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `sales`, `cto`, `security`, `tenders` and `project`; no channel, no shell, no browser, no web, no stored sign-in details |
+| `presales` (Louis) | answers the space's lead through threads (tasks `discovery`, `demo`, `poc`, `questions`, `solution`, `objection`, `battlecard`, `handover`), keeps the technical files of each deal and the answer library in its workspace, writes pre-sales documents for the space | the need `model`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `sales`, `cto`, `security`, `tenders` and `project`; no channel, no shell, no browser, no web, no stored sign-in details |
 
 ## Skills
 
@@ -64,7 +64,7 @@ dans chaque fichier.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `presales` (Louis) | répond au responsable de l'espace par des fils (tâches `discovery`, `demo`, `poc`, `questions`, `solution`, `objection`, `battlecard`, `handover`), tient les fichiers techniques de chaque affaire et la bibliothèque de réponses dans son espace de travail, écrit des documents d'avant-vente pour l'espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `sales`, `cto`, `security`, `tenders` et `project` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
+| `presales` (Louis) | répond au responsable de l'espace par des fils (tâches `discovery`, `demo`, `poc`, `questions`, `solution`, `objection`, `battlecard`, `handover`), tient les fichiers techniques de chaque affaire et la bibliothèque de réponses dans son espace de travail, écrit des documents d'avant-vente pour l'espace | le besoin `model`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `sales`, `cto`, `security`, `tenders` et `project` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
 
 ### Compétences
 

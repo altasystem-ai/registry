@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "video-scriptwriter",
+  "version": "1.0.0",
+  "description": "The skills of Video scriptwriter.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "video-brief": {
+          "title": {
+            "en": "The brief of a video",
+            "fr": "Le brief d'une vidéo"
+          }
+        },
+        "hooks": {
+          "title": {
+            "en": "Hooks for the first seconds",
+            "fr": "Accroches des premières secondes"
+          }
+        },
+        "short-script": {
+          "title": {
+            "en": "The script of a short video",
+            "fr": "Le script d'une vidéo courte"
+          }
+        },
+        "long-script": {
+          "title": {
+            "en": "The script of a long video",
+            "fr": "Le script d'une vidéo longue"
+          }
+        },
+        "shot-list": {
+          "title": {
+            "en": "Storyboard and shot list",
+            "fr": "Storyboard et liste des plans"
+          }
+        },
+        "packaging": {
+          "title": {
+            "en": "Titles, thumbnail and description",
+            "fr": "Titres, miniature et description"
+          }
+        },
+        "repurpose": {
+          "title": {
+            "en": "Short videos from a long one",
+            "fr": "Des vidéos courtes tirées d'une longue"
+          }
+        },
+        "content-plan": {
+          "title": {
+            "en": "Calendar, series and results",
+            "fr": "Calendrier, séries et résultats"
+          }
+        }
+      }
+    }
+  }
+}

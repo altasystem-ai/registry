@@ -15,7 +15,7 @@ needs; in a firm's space, it would handle the firm's own contracts, never a clie
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `paralegal` (Elsa) | answers the workspace's lead through threads (tasks `open-matter`, `intake`, `chronology`, `exhibits`, `deadlines`, `draft`, `research-memo`, `time-entries`) and keeps one folder per matter in its own workspace | the need `mind`, tier `strong` | read, write and edit in its workspace, read the workspace's knowledge, write five kinds of documents, propose its block `firm-setup`, threads with the lead, answers the role `bookkeeping`; no internet, no channel, no shell, no secrets |
+| `paralegal` (Elsa) | answers the workspace's lead through threads (tasks `open-matter`, `intake`, `chronology`, `exhibits`, `deadlines`, `draft`, `research-memo`, `time-entries`) and keeps one folder per matter in its own workspace | the need `model`, tier `strong` | read, write and edit in its workspace, read the workspace's knowledge, write five kinds of documents, propose its block `firm-setup`, threads with the lead, answers the role `bookkeeping`; no internet, no channel, no shell, no secrets |
 
 ## Skills
 
@@ -74,7 +74,7 @@ dossier client.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `paralegal` (Elsa) | répond au responsable de l'espace de travail par des fils (tâches `open-matter`, `intake`, `chronology`, `exhibits`, `deadlines`, `draft`, `research-memo`, `time-entries`) et tient un dossier par affaire dans son propre espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace, lire le savoir de l'espace de travail, écrire cinq types de documents, proposer son bloc `firm-setup`, fils avec le responsable, répond au rôle `bookkeeping` ; ni Internet, ni canal, ni terminal, ni secrets |
+| `paralegal` (Elsa) | répond au responsable de l'espace de travail par des fils (tâches `open-matter`, `intake`, `chronology`, `exhibits`, `deadlines`, `draft`, `research-memo`, `time-entries`) et tient un dossier par affaire dans son propre espace | le besoin `model`, niveau `strong` | lire, écrire et modifier dans son espace, lire le savoir de l'espace de travail, écrire cinq types de documents, proposer son bloc `firm-setup`, fils avec le responsable, répond au rôle `bookkeeping` ; ni Internet, ni canal, ni terminal, ni secrets |
 
 ## Compétences
 

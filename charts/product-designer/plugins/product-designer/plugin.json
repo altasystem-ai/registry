@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "product-designer",
+  "version": "1.0.0",
+  "description": "The skills of Product designer.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "design-brief": {
+          "title": {
+            "en": "A design brief",
+            "fr": "Un brief de design"
+          }
+        },
+        "user-flow": {
+          "title": {
+            "en": "A user flow and its screens",
+            "fr": "Un parcours et ses écrans"
+          }
+        },
+        "screen-spec": {
+          "title": {
+            "en": "The specification of a screen",
+            "fr": "La spécification d'un écran"
+          }
+        },
+        "interface-copy": {
+          "title": {
+            "en": "Interface texts",
+            "fr": "Les textes d'interface"
+          }
+        },
+        "heuristic-review": {
+          "title": {
+            "en": "A design critique against the ten heuristics",
+            "fr": "Une critique de design selon les dix heuristiques"
+          }
+        },
+        "accessibility-review": {
+          "title": {
+            "en": "An accessibility review, WCAG 2.2 AA",
+            "fr": "Une revue d'accessibilité, WCAG 2.2 AA"
+          }
+        },
+        "design-system": {
+          "title": {
+            "en": "Design system notes",
+            "fr": "Les notes du système de design"
+          }
+        },
+        "usability-test": {
+          "title": {
+            "en": "A usability test plan",
+            "fr": "Un plan de test utilisateur"
+          }
+        }
+      }
+    }
+  }
+}

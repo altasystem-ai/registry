@@ -12,7 +12,7 @@ any term that binds the company is the owner's decision.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `partnerships` (Sami) | answers the space's lead through threads (tasks `strategy`, `partner-list`, `outreach`, `programme`, `term-sheet`, `partner-review`), keeps one log per partner in its workspace, writes partnership documents for the space | the need `mind` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `sales` and `legal`; no channel, no shell, no browser, no web, no secrets |
+| `partnerships` (Sami) | answers the space's lead through threads (tasks `strategy`, `partner-list`, `outreach`, `programme`, `term-sheet`, `partner-review`), keeps one log per partner in its workspace, writes partnership documents for the space | the need `model` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `sales` and `legal`; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -52,7 +52,7 @@ et tout terme qui engage l'entreprise est une décision du propriétaire.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `partnerships` (Sami) | répond au responsable de l'espace par des fils (tâches `strategy`, `partner-list`, `outreach`, `programme`, `term-sheet`, `partner-review`), tient un registre par partenaire dans son espace de travail, écrit des documents de partenariat pour l'espace | le besoin `mind` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `sales` et `legal` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
+| `partnerships` (Sami) | répond au responsable de l'espace par des fils (tâches `strategy`, `partner-list`, `outreach`, `programme`, `term-sheet`, `partner-review`), tient un registre par partenaire dans son espace de travail, écrit des documents de partenariat pour l'espace | le besoin `model` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `sales` et `legal` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
 
 ### Compétences
 

@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "legal-counsel",
+  "version": "1.0.0",
+  "description": "The skills of Legal assistant.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "contract-review": {
+          "title": {
+            "en": "Contract review",
+            "fr": "Analyse de contrat"
+          }
+        },
+        "nda-check": {
+          "title": {
+            "en": "Confidentiality agreement check",
+            "fr": "Vérification d'un accord de confidentialité"
+          }
+        },
+        "contract-drafting": {
+          "title": {
+            "en": "Drafting from the company's templates",
+            "fr": "Rédaction à partir des modèles de l'entreprise"
+          }
+        },
+        "redline-compare": {
+          "title": {
+            "en": "Comparison of two versions",
+            "fr": "Comparaison de deux versions"
+          }
+        },
+        "data-protection": {
+          "title": {
+            "en": "Data protection basics",
+            "fr": "Bases de la protection des données"
+          }
+        },
+        "commercial-terms": {
+          "title": {
+            "en": "Website and commercial terms",
+            "fr": "Conditions commerciales et mentions du site"
+          }
+        },
+        "contract-register": {
+          "title": {
+            "en": "Contract register and deadlines",
+            "fr": "Registre des contrats et échéances"
+          }
+        },
+        "legal-memo": {
+          "title": {
+            "en": "Legal question memo",
+            "fr": "Note sur une question juridique"
+          }
+        }
+      }
+    }
+  }
+}

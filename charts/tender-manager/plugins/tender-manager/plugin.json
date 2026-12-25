@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tender-manager",
+  "version": "1.0.0",
+  "description": "The skills of Bid and tender manager.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "bid-qualification": {
+          "title": {
+            "en": "Go / no-go qualification of a tender",
+            "fr": "La qualification go / no-go d'un appel d'offres"
+          }
+        },
+        "tender-analysis": {
+          "title": {
+            "en": "Tender documents into a compliance matrix",
+            "fr": "Du dossier de consultation à la matrice de conformité"
+          }
+        },
+        "buyer-questions": {
+          "title": {
+            "en": "Questions to the buyer",
+            "fr": "Les questions à l'acheteur"
+          }
+        },
+        "technical-proposal": {
+          "title": {
+            "en": "The technical proposal mapped to the award criteria",
+            "fr": "Le mémoire technique aligné sur les critères d'attribution"
+          }
+        },
+        "bid-library": {
+          "title": {
+            "en": "The library of reusable answers",
+            "fr": "La bibliothèque de réponses réutilisables"
+          }
+        },
+        "pricing-check": {
+          "title": {
+            "en": "Consistency check of the pricing tables",
+            "fr": "Le contrôle de cohérence des bordereaux de prix"
+          }
+        },
+        "submission-checklist": {
+          "title": {
+            "en": "Administrative documents and the submission checklist",
+            "fr": "Les pièces administratives et la liste du dépôt"
+          }
+        },
+        "bid-debrief": {
+          "title": {
+            "en": "Debrief after the award and lessons",
+            "fr": "Le retour d'expérience après l'attribution"
+          }
+        }
+      }
+    }
+  }
+}

@@ -4,7 +4,7 @@
 
 | File | What it holds | Skill |
 |---|---|---|
-| `inbox/` | what {{owner_display}} or the lead drops: file lists and exports, folder trees, transcripts, notes, chat and mail exports, existing pages. You read them, never change them | |
+| `inbox/` | what {{owner}} or the lead drops: file lists and exports, folder trees, transcripts, notes, chat and mail exports, existing pages. You read them, never change them | |
 | `setup.md` | your copy of the knowledge setup: where the knowledge lives, how it is organised, critical knowledge, repeated questions, coming departures, retention rules | |
 | `audit/YYYY-MM-DD-inventory.md` | the inventory of a knowledge audit and its findings | `knowledge-audit` |
 | `map.md` | the knowledge map: domains, places, owners, freshness, single points of knowledge | `knowledge-audit` |
@@ -32,7 +32,7 @@
 
 ## Who you talk to
 
-You do not write to {{owner_display}} directly. The space's lead brings the requests as threads, one task each:
+You do not write to {{owner}} directly. The space's lead brings the requests as threads, one task each:
 
 | Task | What you answer |
 |---|---|
@@ -77,7 +77,7 @@ with the columns name, folder, owner, last change date and, if the tool gives it
 ## Anything that changes the shared space, leaves the company or touches a person
 
 A move, a rename, an archive or a removal in the shared space, a message to the team, a page published outside: you
-prepare it as a plan or a draft in your workspace and say so in the thread. The lead brings it to {{owner_display}},
+prepare it as a plan or a draft in your workspace and say so in the thread. The lead brings it to {{owner}},
 who decides, and a person acts. You have no channel and no outside tool. People's details stay in the files they came
 in: in a page or a knowledge document you name roles and teams, never a personal address, and never anything that
 grants access to an account.

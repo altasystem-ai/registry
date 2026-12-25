@@ -13,7 +13,7 @@ discount or a contract term goes to the space's lead as a decision for the owner
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `seller` (Hugo) | answers the space's lead through threads (tasks `call-prep`, `follow-up`, `proposal`, `objection`, `forecast`, `deal-close`), keeps the pipeline and the deal files, writes the space's sales documents | the need `mind` | read, write and edit in its workspace, read the space's knowledge, write its own kinds of documents, propose its block; threads with the lead, the prospector, the success role and presales; no channel, no shell, no browser, no web, no secrets |
+| `seller` (Hugo) | answers the space's lead through threads (tasks `call-prep`, `follow-up`, `proposal`, `objection`, `forecast`, `deal-close`), keeps the pipeline and the deal files, writes the space's sales documents | the need `model` | read, write and edit in its workspace, read the space's knowledge, write its own kinds of documents, propose its block; threads with the lead, the prospector, the success role and presales; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -54,7 +54,7 @@ une remise ou une condition de contrat va au responsable de l'espace, comme une 
 
 | Agent | Fait | Modèle | Permissions |
 |---|---|---|---|
-| `seller` (Hugo) | répond au responsable de l'espace par des fils (tâches `call-prep`, `follow-up`, `proposal`, `objection`, `forecast`, `deal-close`), tient le pipeline et les fiches d'affaires, rédige les documents commerciaux de l'espace | le besoin `mind` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres types de documents, proposer son bloc ; fils avec le responsable, la prospection, le suivi client et l'avant-vente ; pas de canal, pas de terminal, pas de navigateur, pas de web, pas de secrets |
+| `seller` (Hugo) | répond au responsable de l'espace par des fils (tâches `call-prep`, `follow-up`, `proposal`, `objection`, `forecast`, `deal-close`), tient le pipeline et les fiches d'affaires, rédige les documents commerciaux de l'espace | le besoin `model` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres types de documents, proposer son bloc ; fils avec le responsable, la prospection, le suivi client et l'avant-vente ; pas de canal, pas de terminal, pas de navigateur, pas de web, pas de secrets |
 
 ### Compétences
 

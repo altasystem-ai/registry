@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "fundraising-manager",
+  "version": "1.0.0",
+  "description": "The skills of Fundraising manager.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "raise-readiness": {
+          "title": {
+            "en": "Readiness, the kind of money and how much",
+            "fr": "Être prêt, le type de financement et le montant"
+          }
+        },
+        "pitch-narrative": {
+          "title": {
+            "en": "The investor story, the deck and the one-pager",
+            "fr": "Le récit pour investisseurs, la présentation et la fiche d'une page"
+          }
+        },
+        "model-review": {
+          "title": {
+            "en": "Reviewing the financial model for a round",
+            "fr": "La revue du modèle financier pour une levée"
+          }
+        },
+        "investor-pipeline": {
+          "title": {
+            "en": "The investor list, the tracker and the process",
+            "fr": "La liste d'investisseurs, le suivi et le processus"
+          }
+        },
+        "data-room": {
+          "title": {
+            "en": "The data room checklist",
+            "fr": "La liste de la salle de données"
+          }
+        },
+        "term-sheet-reading": {
+          "title": {
+            "en": "Reading a term sheet in plain words",
+            "fr": "Lire une lettre d'intention en mots simples"
+          }
+        },
+        "grant-application": {
+          "title": {
+            "en": "Grants, public aid and loans",
+            "fr": "Subventions, aides publiques et prêts"
+          }
+        },
+        "investor-update": {
+          "title": {
+            "en": "The monthly investor update",
+            "fr": "La lettre mensuelle aux investisseurs"
+          }
+        }
+      }
+    }
+  }
+}
