@@ -19,6 +19,8 @@
 //   pr.publisher-file     a publisher file added for someone else, with a tier other than community, or whose id,
 //                         login or tier is changed by its publisher
 //   pr.version            a chart whose files changed but whose version did not move up
+//   pr.changes            a new version of a listed chart that does not say what changed, in English and in French
+//                         (the index build refuses it after the merge)
 //   pr.shareable          an agent, team, module, package or skill chart that is not "privacy": "shareable"
 //   pr.origin             a chart whose origin is not community, or that says it is verified
 //   pr.official           a chart of an official publisher (Alta) that is not a pointer to modules/<id> of Alta's own
@@ -53,6 +55,8 @@ const PRIVACY_KINDS = ["agent", "team", "module", "package", "skill"];
 const SKIP = new Set([".git", "node_modules", "checkouts", "site", ".DS_Store"]);
 
 const readJson = (p) => { try { return JSON.parse(readFileSync(p, "utf8")); } catch { return undefined; } };
+/** Whether a chart says what its version changed, in English and in French. */
+export const saysChanges = (chart) => ["en", "fr"].every((l) => typeof chart?.changes?.[l] === "string" && chart.changes[l].trim() !== "");
 const reserved = (id) => RESERVED_NAMES.includes(id) || RESERVED_PREFIXES.some((p) => id.startsWith(p));
 
 /** Every file under a folder, as posix paths, without version control, dependencies and CI output. */
@@ -222,6 +226,7 @@ export function checkPr({ base, head, author, checkouts, baseCheckouts, moderato
     if (baseChart && typeof chart.version === "string" && typeof baseChart.version === "string" && compareVersions(chart.version, baseChart.version) <= 0) {
       say(where, "pr.version", `its files changed but its version did not move up from ${baseChart.version}: a published version never changes`);
     }
+    if (baseChart && !saysChanges(chart)) say(where, "pr.changes", `version ${chart.version} does not say what changed: "changes": { "en": "…", "fr": "…" }`);
     if (baseModeration[`${id}@${chart.version}`] && (!baseChart || baseChart.version !== chart.version)) {
       say(where, "pr.version", `${id}@${chart.version} was already reviewed: a published version never changes`);
     }

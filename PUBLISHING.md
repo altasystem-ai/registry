@@ -59,7 +59,7 @@ Either way, the name of the folder or of the file is the chart's `id`. A chart i
 | `license` | an SPDX identifier such as `MIT` or `Apache-2.0` | lint (`chart.license`, `chart.license-spdx`) |
 | `price` | `"free"` | the index entry |
 | `source` | an `https://` git address, a full commit and a digest, with no placeholder zeros | lint (`chart.community-source`, `chart.source-placeholder`) |
-| `changes` | from the second version on: what changed, as `{ "en": "…", "fr": "…" }` | the index build, after the merge |
+| `changes` | from the second version on: what changed, as `{ "en": "…", "fr": "…" }` | the pull request's check (`pr.changes`) |
 
 Say the truth in `locality` and `external.services`. `alta lint` refuses a chart that claims to be more local than
 what it names allows, and a text that sends people or the agent to a host the chart does not declare is flagged by
@@ -285,6 +285,7 @@ Open the red step of the job: each line names a rule or a file. The table lists 
 | What may change | `pr.publisher-change` | keep the chart's `publisher.id`; say in the pull request why it should change: a moderator does it |
 | What may change | `pr.publisher-file` | the file's `id` is its file name, its `github` is your login, its `tier` is `community`; leave `id`, `github` and `tier` as they are in a file already merged |
 | What may change | `pr.version` | raise `version` in `chart.json`: a version that was published never changes |
+| What may change | `pr.changes` | say in `chart.json` what the new version changes: `"changes": { "en": "…", "fr": "…" }` |
 | What may change | `pr.shareable` | write `"privacy": "shareable"` |
 | What may change | `pr.official` | only Alta's own charts are official: leave the publisher `alta` alone |
 | What may change | `pr.origin` | write `"origin": "community"` and remove `"verified"` |
@@ -301,7 +302,7 @@ Open the red step of the job: each line names a rule or a file. The table lists 
 | Text audit | status `review` | not a failure. Most findings go away by rewording ("the agent never reads `~/.ssh`" still mentions it: say "the agent reads only its own notes"), or by removing an invisible character your editor left. Otherwise a moderator reads the file |
 | Text audit | status `warn` | not a failure. Declare the host in `external.services`, or remove the address |
 | After the merge | the store shows the version as `pending` | a `review` finding waits for a moderator's decision: nothing to do |
-| After the merge | the new version does not appear after ten minutes | the index build stopped; a moderator sees it. The cause you can fix: `a version after the first needs changes (en and fr)`. Add `changes` in a new pull request, with a higher version |
+| After the merge | the new version does not appear after ten minutes | the index build stopped; a moderator sees it. Nothing to do |
 
 ## Update a chart
 

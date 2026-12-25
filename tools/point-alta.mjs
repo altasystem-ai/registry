@@ -6,14 +6,14 @@
 //   <id>...   point at these charts too (a chart listed the first time); without one, only the charts already listed
 //   --from    a clone to read in place of a fresh one; its origin/main is what is read
 // A pointer moves only when the chart's version went up: a published version never changes, so files that changed
-// under the same version are printed and stop the command (exit 1). Exit 0 otherwise.
+// under the same version are printed and stop the command (exit 1), as does a new version without its `changes`. Exit 0 otherwise.
 
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { ALTA_GIT, CHART_ID, compareVersions } from "./check-pr.mjs";
+import { ALTA_GIT, CHART_ID, compareVersions, saysChanges } from "./check-pr.mjs";
 
 const args = process.argv.slice(2), ids = [];
 const opt = {};
@@ -38,12 +38,13 @@ try {
     catch { failed++; console.log(`${id}: ${path} is not in ${ALTA_GIT} at ${commit}`); continue; }
     writeFileSync(`${at}.tar`, tar);
     run("tar", "-x", "-f", `${at}.tar`, "-C", tmp);
-    const version = readJson(join(at, "chart.json"))?.version;
+    const chart = readJson(join(at, "chart.json")), version = chart?.version;
     const sha256 = JSON.parse(String(run(opt.alta, "package", at, "--out", `${at}.packed`, "--json"))).tree;
     if (was?.sha256 === sha256) { console.log(`${id} ${version}: up to date`); continue; }
     if (was) {
       const before = JSON.parse(String(run("git", "-C", clone, "show", `${was.commit}:${path}/chart.json`))).version;
       if (compareVersions(version, before) <= 0) { failed++; console.log(`${id}: its files changed and its version is still ${before}: raise it in ${ALTA_GIT} first`); continue; }
+      if (!saysChanges(chart)) { failed++; console.log(`${id} ${version}: it does not say what changed since ${before} ("changes", en and fr): write it in ${ALTA_GIT} first`); continue; }
     }
     writeFileSync(file, JSON.stringify({ git: ALTA_GIT, commit, path, sha256 }, null, 2) + "\n");
     console.log(`${id} ${version}: ${was ? "moved to" : "listed at"} ${commit.slice(0, 12)}`);
