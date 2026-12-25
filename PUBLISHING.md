@@ -8,7 +8,7 @@ The whole path, for a chart whose folder and id are `evening-walk`:
 
 ```sh
 alta lint --strict evening-walk      # must end with: 1 checked, 0 errors, 0 warnings
-alta publish evening-walk            # reads git, sends nothing: prints the source block and the pointer
+alta publish evening-walk            # reads git, sends nothing: prints the pointer
 ```
 
 Then one pull request from your fork: `publishers/<your id>.json` the first time, and either the pointer
@@ -45,25 +45,29 @@ Either way, the name of the folder or of the file is the chart's `id`. A chart i
 
 ## 2. Make the chart pass on your machine
 
-`chart.json` must say this. The right column names the check that reads it.
+The whole format of `chart.json` is on [one page](https://docs.altasystem.ai/reference/advanced/specs/alta-chart-0.2).
+This repository asks for this. The right column names the check that reads it.
 
 | Field | Must say | Read by |
 |---|---|---|
-| `id` | the name of its folder, and of `charts/<id>/` or `sources/<id>.json` here | lint (`chart.id`), `pr.id`, `pr.reserved-id`, `pr.taken` |
-| `version` | a semver version; for an update, a higher one than the version listed | lint (`chart.version`), `pr.version` |
-| `origin` | `"community"`. Never `"verified": true`: that badge comes from a review, not from the chart | `pr.origin`, lint (`chart.community-verified`) |
-| `privacy` | `"shareable"` on an agent, team, module, package or skill chart. It turns on the privacy rules: no secret, token, e-mail address, home path or word of your private keyword list in any file | `pr.shareable`, lint (`chart.privacy-…`) |
-| `locality` | `"local"`, `"local-first"` or `"cloud"`: what the chart needs of the network at run time. A content chart says neither `locality` nor `privacy` | lint (`chart.locality-required`, `chart.locality-floor`) |
-| `external.services` | every online service the chart talks to: its name, its hosts, when (`phase`), what data leaves the machine (`data`) | lint, text audit (`undeclared-host`) |
-| `publisher` | `{ "id": "<your publisher id>", "name": "<your name>" }` (step 3) | `pr.publisher-unknown`, `pr.publisher-login` |
-| `license` | an SPDX identifier such as `MIT` or `Apache-2.0` | lint (`chart.license`, `chart.license-spdx`) |
-| `price` | `"free"` | the index entry |
-| `source` | an `https://` git address, a full commit and a digest, with no placeholder zeros | lint (`chart.community-source`, `chart.source-placeholder`) |
-| `changes` | from the second version on: what changed, as `{ "en": "…", "fr": "…" }` | the pull request's check (`pr.changes`) |
+| `schema` | `"alta.chart/0.2"` | lint (`chart.schema`) |
+| `name` | the name of its folder, and of `charts/<id>/` or `sources/<id>.json` here: it is the id of the chart | lint (`chart.id`), `pr.id`, `pr.reserved-id`, `pr.taken` |
+| `version` | three numbers, such as `1.0.0`; for an update, a higher one than the version listed | lint (`chart.version`), `pr.version` |
+| `author` | `{ "name": "…" }`. Your publisher id is made from that name: `Quiet Lab` gives `quiet-lab` (step 3) | `pr.publisher-unknown`, `pr.publisher-login` |
+| `license` | an SPDX identifier such as `MIT` or `Apache-2.0` | lint (`chart.license-spdx`) |
 
-Say the truth in `locality` and `external.services`. `alta lint` refuses a chart that claims to be more local than
-what it names allows, and a text that sends people or the agent to a host the chart does not declare is flagged by
-the text audit and shown next to the version.
+And in its `extensions`, where the fields of the store and of Alta OS are:
+
+| Field | Must say | Read by |
+|---|---|---|
+| `ai.altasystem.store`: `privacy` | `"shareable"`, except on a pack and on a chart of kind `content`, which have none. It turns on the privacy rules: no secret, token, e-mail address, home path or word of your private keyword list in any file | `pr.shareable`, lint (`chart.privacy-…`) |
+| `ai.altasystem.store`: `changes` | from the second version on: what changed, as `{ "en": "…", "fr": "…" }` | `pr.changes` |
+| `ai.altasystem.engine`: `external.services` | every online service the chart talks to: its name, its hosts, when (`phase`), what data leaves the machine (`data`) | lint, text audit (`undeclared-host`) |
+
+A chart never says who reviewed it, who publishes it or where its files come from: this repository says it, in its
+index. How local a chart is (`local`, `local-first`, `cloud`) is worked out from what it names. Say the truth in
+`external.services`: a text that sends people or the agent to a host the chart does not declare is flagged by the text
+audit and shown next to the version.
 
 The folder holds only:
 
@@ -82,28 +86,10 @@ alta lint --strict evening-walk
 
 ```text
 ok   evening-walk (chart)
-     runs on: openclaw, hermes (without agents[0].permissions.tools.allow[0], agents[0].permissions.tools.allow[1])
 1 checked, 0 errors, 0 warnings
 ```
 
 The last line is the one that matters: `0 errors, 0 warnings`. With `--strict`, a warning fails too.
-
-### Fill `source`
-
-A chart made with `alta chart new` holds zeros in `source`, and `alta lint --strict` refuses them
-(`chart.source-placeholder`). `alta publish` prints the real block once the folder is committed and pushed, in a git
-repository of yours (your fork of this one works too):
-
-```sh
-git add evening-walk
-git commit -m "Evening walk 1.0.0"
-git push
-alta publish evening-walk       # answers: ready to publish (dry run: nothing sent)
-```
-
-Copy the block printed under `source:` into `chart.json`, run `alta lint --strict evening-walk` again, then commit
-and push that change. `source` then names the commit before the one that holds it: that is expected. The checks of
-this repository need it well formed and free of zeros, nothing more.
 
 ## 3. Add your publisher file
 
@@ -121,7 +107,7 @@ The first time, your pull request also adds `publishers/<your id>.json`:
 
 | Field | Value |
 |---|---|
-| `id` | the file name: lower-case letters, digits and dashes, 2 to 39 characters, not reserved. Your charts name it in `"publisher": { "id": … }` |
+| `id` | the file name: lower-case letters, digits and dashes, 2 to 39 characters, not reserved. It is the name of your charts' `author`, in that form: `Quiet Lab` gives `quiet-lab` |
 | `name` | the name the store shows. Required |
 | `url` | optional: your site, in `https://` |
 | `tier` | `community`. A moderator sets `verified` after checking who you are ([MODERATION.md](MODERATION.md#verified-publishers)); you never set it yourself |
@@ -175,18 +161,14 @@ after the id:
 cp -r ../evening-walk charts/evening-walk
 ```
 
-For a chart kept here, the index does not read the chart's `source`: it records this repository and the commit of
-the merge. The block must still pass the lint. If the chart has no repository of its own, fill it in your fork:
-commit and push the folder, run `alta publish charts/evening-walk`, copy the `source` block into
-`charts/evening-walk/chart.json`, then commit and push again.
+For a chart kept here, the index records this repository and the commit of the merge as its source.
 
 ### A pack: a whole service in one install
 
-A pack is a chart of kind `bundle`: its only content is `requires.charts`, 2 to 12 charts of this repository (kept
-here or pointed at from it), each with a version range. It copies nothing: each member keeps its own folder, role,
-settings and updates, and is installed as its own instance after the pack's one agreement. It has `"parts": []`,
-`"capabilities": []`, no proofs (they are generated), no `privacy` and no `locality`. A member may be
-`"optional": true`.
+A pack says `"kind": "bundle"` in `extensions["ai.altasystem.engine"]`. Its only content is `requires.charts`, beside
+it: 2 to 12 charts of this repository (kept here or pointed at from it), each with a version range. It copies nothing:
+each member keeps its own folder, role, settings and updates, and is installed as its own instance after the pack's one
+agreement. It has no agent, no plugin and no `privacy`. A member may be `"optional": true`.
 
 A pack is kept here or pointed at like any chart. The check of the pull request refuses a member that is not in this
 repository, is withdrawn, is another pack, or has no version in the range (`pr.bundle-member`). An example is
@@ -235,8 +217,8 @@ The audit reads every text file and gives the version one status, written in the
 | `review` | hidden or bidirectional Unicode, zero-width characters, a download piped into a shell, an instruction to ignore rules or to send secrets away, a mention of a credential store (SSH keys, keychains) | a moderator reads the files before merging. Once merged, the version is `pending` (not installable) until a moderator records a decision |
 | `error` | a file of a type the audit refuses | the check fails: fix the files |
 
-A host counts as declared when it is in `external.services`, is the host of the chart's `homepage`, `publisher.url`
-or `source.git`, or belongs to a provider one of its needs may take. The example names (`example.com`,
+A host counts as declared when it is in `external.services`, is the host of the chart's `homepage` or `author.url`,
+or belongs to a provider one of its needs may take. The example names (`example.com`,
 `example.org`, `example.net`, `localhost`, and names ending in `.example`, `.invalid` or `.test`) are always fine.
 
 A finding names the file, the line and the rule. It never quotes the text, so the report can be read in public:
@@ -276,28 +258,28 @@ Open the red step of the job: each line names a rule or a file. The table lists 
 | What may change | `pr.delete` | put the chart back: a chart is never deleted. Ask for a withdrawal ([below](#deprecate-rename-or-withdraw-your-chart)) |
 | What may change | `pr.chart` with `no readable chart.json` | fix the JSON of `charts/<id>/chart.json` |
 | What may change | `pr.chart` with `no checkout of the pointer at its commit` | fix the pointer: see the rows "Fetch the pointers" |
-| What may change | `pr.id` | make `"id"` in `chart.json` equal the folder or the file name |
+| What may change | `pr.id` | make `"name"` in `chart.json` equal the folder or the file name |
 | What may change | `pr.reserved-id`, `pr.taken` | choose another id: this one is reserved, or was listed before |
 | What may change | `pr.owner` | the chart belongs to another publisher: only its publisher or a moderator changes it |
 | What may change | `pr.owner-unknown` | say so in the pull request: a moderator adds the chart's `CODEOWNERS` line first |
-| What may change | `pr.publisher-unknown` | add `publishers/<id>.json`, or fix `publisher.id` in `chart.json` |
+| What may change | `pr.publisher-unknown` | add `publishers/<id>.json`, or fix `author.name` in `chart.json` |
 | What may change | `pr.publisher-login` | open the pull request with the login your publisher file names in `github` |
-| What may change | `pr.publisher-change` | keep the chart's `publisher.id`; say in the pull request why it should change: a moderator does it |
+| What may change | `pr.publisher-change` | keep the chart's `author.name`; say in the pull request why it should change: a moderator does it |
 | What may change | `pr.publisher-file` | the file's `id` is its file name, its `github` is your login, its `tier` is `community`; leave `id`, `github` and `tier` as they are in a file already merged |
 | What may change | `pr.version` | raise `version` in `chart.json`: a version that was published never changes |
-| What may change | `pr.changes` | say in `chart.json` what the new version changes: `"changes": { "en": "…", "fr": "…" }` |
-| What may change | `pr.shareable` | write `"privacy": "shareable"` |
+| What may change | `pr.changes` | say in `chart.json` what the new version changes: `"changes": { "en": "…", "fr": "…" }` in `extensions["ai.altasystem.store"]` |
+| What may change | `pr.shareable` | write `"privacy": "shareable"` in `extensions["ai.altasystem.store"]` |
 | What may change | `pr.official` | only Alta's own charts are official: leave the publisher `alta` alone |
-| What may change | `pr.origin` | write `"origin": "community"` and remove `"verified"` |
+| What may change | `pr.origin` | remove `origin` from `extensions["ai.altasystem.engine"]` |
 | What may change | `pr.bundle-member` | a pack lists only charts of this repository that are not withdrawn, are not packs themselves, and have a version in the range it gives |
 | Lint | `FAIL <folder> (chart)`, then one problem per line with its rule in brackets | each problem prints a `fix:` line and a `docs:` link: apply the fix and run `alta lint --strict` again |
-| Lint | `[chart.source-placeholder]` | fill `source` ([step 2](#fill-source)) |
-| Lint | `[chart.id]` | name the folder after the id, also in your own repository |
-| Lint | `[chart.locality-required]`, `[chart.locality-floor]` | say the `locality` the message names, and list every online service in `external.services` |
+| Lint | `[chart.id]` | name the folder after the `name` of the chart, also in your own repository |
+| Lint | `[chart.schema]` | write the chart in the format `alta.chart/0.2` ([step 2](#2-make-the-chart-pass-on-your-machine)) |
+| Lint | `[external.undeclared]` | list every online service in `external.services` |
 | Lint | `[chart.privacy-secret]`, `[chart.privacy-token]`, `[chart.privacy-email]`, `[chart.privacy-home-path]` | remove what the rule names from the file or the field it names |
 | Digests and the index entry | `the checkout's tree digest is <A>, the pointer says <B>` | run `alta publish` after your last push and copy its pointer again. Keep `.DS_Store`, `node_modules` and `*.alta.tar` out of git: the digest leaves them out |
 | Digests and the index entry | `publisher <id>: name needed` | add `name` to your publisher file |
-| Digests and the index entry | `paid charts are not open yet (a community repository lists free charts only)` | write `"price": "free"` |
+| Digests and the index entry | `paid charts are not open yet (a community repository lists free charts only)` | take `price` out |
 | Text audit | status `error`, rules `file-type`, `file-archive`, `file-exec`, `file-link`, `file-hidden`, `file-binary` | remove the file, or make it an allowed one: take the executable bit off (`chmod -x`), replace a link by the file, save a text as UTF-8 |
 | Text audit | status `review` | not a failure. Most findings go away by rewording ("the agent never reads `~/.ssh`" still mentions it: say "the agent reads only its own notes"), or by removing an invisible character your editor left. Otherwise a moderator reads the file |
 | Text audit | status `warn` | not a failure. Declare the host in `external.services`, or remove the address |
@@ -308,9 +290,8 @@ Open the red step of the job: each line names a rule or a file. The table lists 
 
 1. Change the chart and raise `version` in `chart.json`. Any change to a listed chart needs a higher version, even
    one character of a text: a version that was published never changes.
-2. Write `changes`, in English and French: `"changes": { "en": "…", "fr": "…" }`. The people who update read it.
-   It is required from the second version on. The checks of the pull request do not look at it: without it, the
-   index build stops after the merge.
+2. Write `changes`, in English and French: `"changes": { "en": "…", "fr": "…" }`, in
+   `extensions["ai.altasystem.store"]`. The people who update read it. It is required from the second version on.
 3. With a pointer: commit, push, run `alta publish` again, and replace `commit` and `sha256` in `sources/<id>.json`.
    Kept here: change the files in `charts/<id>/`.
 4. Open a pull request. The same checks run.

@@ -11,13 +11,13 @@ body:
         Before you send:
 
         - the chart passes `alta lint --strict <chart folder>`: its last line says `0 errors, 0 warnings`;
-        - it says `"origin": "community"`, and `"privacy": "shareable"` if it is an agent, team, module, package or skill chart;
+        - it says `"privacy": "shareable"` in `extensions["ai.altasystem.store"]`, unless it is a pack or a chart of content;
         - it is committed and pushed to a public git repository of yours. `alta publish <chart folder>` then prints the git address, the commit, the folder and the tree digest this form asks for.
   - type: input
     id: chart
     attributes:
       label: Chart id
-      description: The id of chart.json. The chart's folder is named after it.
+      description: The name in chart.json. The chart's folder is named after it.
       placeholder: evening-walk
     validations:
       required: true
@@ -60,7 +60,7 @@ body:
     id: publisher
     attributes:
       label: Publisher id
-      description: Your id in publishers/, as the chart's publisher.id says it. New publishers get one with their first chart, in lower-case letters, digits and dashes, 2 to 39 characters.
+      description: Your id in publishers/, made from the author's name of your chart (Quiet Lab gives quiet-lab). New publishers get one with their first chart, in lower-case letters, digits and dashes, 2 to 39 characters.
       placeholder: your-name
     validations:
       required: true

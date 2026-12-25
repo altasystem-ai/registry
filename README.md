@@ -68,9 +68,8 @@ it again with `--key`.
 You list a chart with one pull request. `evening-walk` stands for your chart's folder and id, `your-id` for your
 publisher id.
 
-1. **Make the chart pass on your machine.** It says `"origin": "community"`, `"privacy": "shareable"`, its
-   `locality`, its `publisher` and a `source` without placeholder zeros (a content chart says neither `privacy` nor
-   `locality`).
+1. **Make the chart pass on your machine.** Its `author` is you, and it says `"privacy": "shareable"` in
+   `extensions["ai.altasystem.store"]` (a chart of kind `content` says no `privacy`).
 
    ```sh
    alta lint --strict evening-walk     # must end with: 1 checked, 0 errors, 0 warnings

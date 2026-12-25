@@ -33,6 +33,6 @@ Optional. What the text audit may point at, and why it is there: an address, a m
 
 - [ ] The chart is mine, or its licence lets me share it.
 - [ ] `alta lint --strict` ends with `0 errors, 0 warnings`.
-- [ ] `external.services` lists every online service the chart talks to, and `locality` says what is true.
+- [ ] `external.services` lists every online service the chart talks to.
 - [ ] No file holds a secret, a token, personal data or a home path.
 - [ ] I read [PUBLISHING.md](https://github.com/altasystem-ai/registry/blob/main/PUBLISHING.md) and [MODERATION.md](https://github.com/altasystem-ai/registry/blob/main/MODERATION.md).

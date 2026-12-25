@@ -63,6 +63,8 @@ const IMAGE_MAGIC = {
 const ARCHIVE_EXT = /\.(zip|tar|tgz|gz|bz2|xz|zst|7z|rar|jar|dmg|pkg|deb|rpm|whl|crx|xpi|asar)$/i;
 // Hosts every chart may name in its text: the reserved example names (RFC 2606, RFC 6761).
 const EXAMPLE_HOST = /(^|\.)(example\.(com|org|net)|example|invalid|test|localhost)$/;
+// The address of the Agent Plugins schemas, which that standard asks each plugin.json and mcp.json to write in "$schema".
+const PLUGIN_SCHEMA = /"\$schema":\s*"https:\/\/agent-plugins\.org\/schemas\/[0-9.]+\/(plugin|mcp)\.schema\.json"/g;
 
 const PATTERNS = [
   ["hidden-unicode", /[‪-‮⁦-⁩‎‏؜]|\uDB40[\uDC00-\uDC7F]/],
@@ -75,14 +77,17 @@ const PATTERNS = [
 ];
 const URL_RE = /\bhttps?:\/\/([^\s/?#'"<>)\]}`]+)/gi;
 
-/** Hosts a chart declares: its services' hosts, its homepage, its publisher's address, its source. */
+/** Hosts a chart declares: its services' hosts, its homepage, its author's address. */
 export function declaredHosts(chart) {
-  const out = [];
-  for (const s of chart?.external?.services ?? []) for (const h of s?.hosts ?? []) if (typeof h === "string") out.push(h.toLowerCase());
-  for (const need of Object.values(N.needsOf(chart ?? {}))) {
+  const out = [], engine = chart?.extensions?.["ai.altasystem.engine"];
+  // What an agent thinks with is a need of the chart, written or not.
+  const written = { ...(chart?.agent || chart?.agents ? { model: {} } : {}), ...chart?.needs, ...engine?.needs };
+  const needs = Object.fromEntries(Object.entries(written).map(([id, n]) => [id.replace(/^model/, "mind"), n]));
+  for (const s of engine?.external?.services ?? []) for (const h of s?.hosts ?? []) if (typeof h === "string") out.push(h.toLowerCase());
+  for (const need of Object.values(N.needsOf({ needs }))) {
     for (const p of N.candidates(need)) for (const h of p.service?.hosts ?? []) out.push(h.toLowerCase());
   }
-  for (const u of [chart?.homepage, chart?.publisher?.url, chart?.source?.git]) {
+  for (const u of [chart?.homepage, chart?.author?.url]) {
     try { if (typeof u === "string") out.push(new URL(u).hostname.toLowerCase()); } catch { /* not an address */ }
   }
   return out;
@@ -140,7 +145,7 @@ export function auditFolder(dir) {
         const t = rule === "zero-width" && i > 0 ? " " + text : text; // a BOM is only allowed at the very start
         if (re.test(t) && !seen.has(`${rule}:${i}`)) { seen.add(`${rule}:${i}`); add(e.rel, rule, i + 1); }
       }
-      for (const m of text.matchAll(URL_RE)) {
+      for (const m of text.replace(PLUGIN_SCHEMA, "").matchAll(URL_RE)) {
         if (!hostCovered(m[1], declared) && !seen.has(`host:${i}`)) { seen.add(`host:${i}`); add(e.rel, "undeclared-host", i + 1); }
       }
     });

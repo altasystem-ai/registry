@@ -62,14 +62,14 @@ on the main branch of `altasystem-ai/alta`. A commit of a fork can be fetched un
    | fixable | a wording the publisher can change | ask the publisher to reword or remove it |
    | harmful | hidden instructions, a download piped into a shell, an instruction to send keys away | close the pull request; if the publisher has other charts here, open a report on them |
 
-3. **Read what the chart asks.** In `chart.json`: `capabilities`, the `permissions` of its agents, `signins`, `needs`,
-   `external.services` (`hosts`, `data`, `required`), `locality`. In the text files (`SOUL.md`, `AGENTS.md`, skills,
-   automation messages): does what they tell the agent to do match the `summary`? This is the check no tool does.
+3. **Read what the chart asks.** In `chart.json`: the `tools` of its agents and its `needs`, then in
+   `extensions["ai.altasystem.engine"]` the `parts`, the `signins`, the tools it adds to its agents and
+   `external.services` (`hosts`, `data`, `required`); in `plugins/`, each `mcp.json`. In the text files (`SOUL.md`,
+   `AGENTS.md`, skills, prompts): does what they tell the agent to do match the `description`? This is the check no tool
+   does.
    What a chart may not do or hold: [MODERATION.md](MODERATION.md#what-is-not-allowed).
 4. **For a pointer**, open the publisher's repository at the commit: is it theirs, is it the same chart?
-5. **For a new version**, read `changes` in `chart.json`: what changed, in English and in French. The checks of the
-   pull request do not look at it, and the index build stops after the merge when it is missing
-   ([4. The index](#4-the-index)).
+5. **For a new version**, read `changes` in `chart.json`: what changed, in English and in French.
 6. **Approve and merge** (squash). Nobody reviews a chart they published or have an interest in.
 7. **First merge of a chart**: add its line to `CODEOWNERS` in a pull request of your own, written as one of:
 
@@ -198,8 +198,8 @@ When it fails, read the job log:
 
 | Tool | Rules |
 |---|---|
-| `tools/check-pr.mjs` | `pr.generated`, `pr.moderators-only`, `pr.path`, `pr.both`, `pr.delete`, `pr.chart`, `pr.id`, `pr.reserved-id`, `pr.taken`, `pr.owner`, `pr.owner-unknown`, `pr.publisher-unknown`, `pr.publisher-login`, `pr.publisher-change`, `pr.publisher-file`, `pr.version`, `pr.changes`, `pr.shareable`, `pr.origin` (each explained at the top of the file) |
-| `alta lint --strict` | the chart standard: schema, closed lists, permission floors, privacy rules of a shareable chart, locality floor, services. A warning fails too |
+| `tools/check-pr.mjs` | `pr.generated`, `pr.moderators-only`, `pr.path`, `pr.both`, `pr.delete`, `pr.chart`, `pr.id`, `pr.reserved-id`, `pr.taken`, `pr.owner`, `pr.owner-unknown`, `pr.publisher-unknown`, `pr.publisher-login`, `pr.publisher-change`, `pr.publisher-file`, `pr.version`, `pr.changes`, `pr.shareable`, `pr.origin`, `pr.official`, `pr.bundle-member` (each explained at the top of the file) |
+| `alta lint --strict` | the chart standard: schema, closed lists, permission floors, privacy rules of a shareable chart, services. A warning fails too |
 | `alta repo index` | the pointer's digest, the publisher file, the index rules |
 | `tools/audit-text.mjs` | errors: `file-type`, `file-archive`, `file-exec`, `file-link`, `file-hidden`, `file-binary`; review: `hidden-unicode`, `zero-width`, `pipe-to-shell`, `override-instructions`, `exfiltration`, `credential-store`; warn: `encoded-blob`, `undeclared-host` |
 
@@ -214,7 +214,7 @@ stays on the owner's machine: closed lists, permission floors and the consent st
 
 Two checks do not exist:
 
-- a model-assisted comparison of the summary with what the files ask the agent to do. One rule for it is already
+- a model-assisted comparison of the description with what the files ask the agent to do. One rule for it is already
   set: on `main` or on a moderator's command, never on a fork's pull request with a secret;
 - the locality test (`pr.yml`, job `locality`). It needs a container image of Alta's fake programs, which does not
   exist, and stays off until the repository variable `LOCALITY_TEST_ENABLED` is `true`.
