@@ -6,7 +6,8 @@
 //   <id>...   point at these charts too (a chart listed the first time); without one, only the charts already listed
 //   --from    a clone to read in place of a fresh one; its origin/main is what is read
 // A pointer moves only when the chart's version went up: a published version never changes, so files that changed
-// under the same version are printed and stop the command (exit 1), as does a new version without its `changes`. Exit 0 otherwise.
+// under the same version are printed and stop the command (exit 1), as do a new version without its `changes`
+// and one this alta program refuses; the other charts are still moved. Exit 0 otherwise.
 
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
@@ -39,7 +40,9 @@ try {
     writeFileSync(`${at}.tar`, tar);
     run("tar", "-x", "-f", `${at}.tar`, "-C", tmp);
     const chart = readJson(join(at, "chart.json")), version = chart?.version;
-    const sha256 = JSON.parse(String(run(opt.alta, "package", at, "--out", `${at}.packed`, "--json"))).tree;
+    let sha256;
+    try { sha256 = JSON.parse(String(run(opt.alta, "package", at, "--out", `${at}.packed`, "--json"))).tree; }
+    catch { failed++; console.log(`${id} ${version}: refused by this alta program (its reasons are above); its pointer stays`); continue; }
     if (was?.sha256 === sha256) { console.log(`${id} ${version}: up to date`); continue; }
     if (was) {
       const before = JSON.parse(String(run("git", "-C", clone, "show", `${was.commit}:${path}/chart.json`))).version;
