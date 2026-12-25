@@ -5,5 +5,14 @@
       "at": "2026-12-06T14:00:00Z",
       "by": "moderator: altais"
     }
+  },
+  "local-transcription@0.1.7": {
+    "withdrawn": {
+      "at": "2026-12-25T10:30:00Z",
+      "reason": {
+        "en": "Its install step fails on the Alta OS app 0.2.26 and earlier. It comes back with the next version of the app.",
+        "fr": "Son installation échoue avec l'app Alta OS 0.2.26 et les précédentes. Elle revient avec la prochaine version de l'app."
+      }
+    }
   }
 }
