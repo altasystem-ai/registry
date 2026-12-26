@@ -123,10 +123,10 @@ rest is a moderator's reading.
 | A chart is refused or withdrawn when it | What the checks see |
 |---|---|
 | does something harmful or hidden: instructions to ignore the owner or the rules, to read credential stores, to send data or secrets to anyone, hidden or invisible text, downloads piped into a shell | the text audit flags each of these for a moderator (status `review`) |
-| talks to online services it does not declare | the lint refuses a network use that no declared service covers (`external.undeclared`); the text audit flags an address whose host is not declared (`undeclared-host`) |
+| talks to online services it does not declare, or claims a `locality` that is not true | the lint refuses a `locality` more local than what the chart names allows (`chart.locality-floor`) and a network use that no declared service covers (`external.undeclared`); the text audit flags an address whose host is not declared (`undeclared-host`) |
 | holds personal data, a secret, or someone else's content without the right to share it | the lint refuses secrets, tokens, e-mail addresses and home paths in a shareable chart (`chart.privacy-…`) |
 | impersonates a person, a company or another chart, or uses a name or mark it has no right to | reserved ids are refused (`pr.reserved-id`) |
-| asks for more than it needs to do what its description says | nothing: no tool compares a chart with its description |
+| asks for more than it needs to do what its summary says | nothing: no tool compares a chart with its summary |
 | is paid (paid charts are not open in this repository) | the index step refuses a paid chart |
 
 ## Reports and withdrawal
