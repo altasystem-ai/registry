@@ -1,33 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "copywriter",
-  "version": "0.1.1",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "copywriter",
+  "version": "0.1.2",
+  "displayName": {
     "en": "Copywriter",
     "fr": "Concepteur-rédacteur"
   },
-  "summary": {
+  "description": {
     "en": "The words that sell and explain for a small company: the message brief built from customers' own words, landing, home and about pages, headlines and taglines, search and social ad copy, product descriptions and names, sales one-pagers and case studies, the voice guide and the edit pass, in two languages.",
     "fr": "Les mots qui vendent et qui expliquent pour une petite entreprise : le brief de message construit avec les mots des clients, les pages d'atterrissage, d'accueil et de présentation, les titres et les signatures, les textes d'annonces pour la recherche et les réseaux sociaux, les fiches et les noms de produits, les fiches commerciales et les études de cas, le guide de voix et la passe de relecture, en deux langues."
   },
-  "why": {
-    "en": "A small company often writes its pages and ads in a hurry, about itself rather than its customer; one agent starts from the customer's own words, keeps one promise backed by proof, and checks every claim against the offer. It publishes nothing and sends nothing.",
-    "fr": "Une petite entreprise écrit souvent ses pages et ses annonces dans l'urgence, en parlant d'elle plutôt que de son client ; un agent part des mots mêmes des clients, tient une promesse appuyée par une preuve, et vérifie chaque affirmation face à l'offre. Il ne publie rien et n'envoie rien."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "changes": {
-    "en": "The boundaries with the roles content, seo, ads, brand, localization, press, grants, tenders and sustainability are written in the agent's instructions and the description, with real role keys.",
-    "fr": "Les limites avec les rôles content, seo, ads, brand, localization, press, grants, tenders et sustainability sont écrites dans les consignes de l'agent et la description, avec les vraies clés de rôle."
-  },
-  "privacy": "shareable",
   "keywords": [
     "copywriting",
     "landing-page",
@@ -37,136 +23,133 @@
     "product-descriptions",
     "brand-voice"
   ],
-  "categories": [
-    "work",
-    "writing"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
+  "agents": {
+    "writer": {
+      "instructions": [
+        "agents/writer/SOUL.md",
+        "agents/writer/IDENTITY.md",
+        "agents/writer/AGENTS.md"
+      ],
+      "displayName": {
+        "en": "Gaspard",
+        "fr": "Gaspard"
       },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "copy": "writer"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "audience",
-      "positioning",
-      "goals",
-      "voice",
-      "material"
-    ],
-    "blocks": [
-      {
-        "id": "copy-setup",
-        "scope": "chart",
-        "max": 1200,
-        "title": {
-          "en": "Copy setup",
-          "fr": "Cadre de rédaction"
-        },
-        "hint": {
-          "en": "The languages of the copy and which one is written first, the reading level aimed at, the main call to action, the words and claims the company never uses (regulated or promised elsewhere), and the files of customer words available (reviews, interview notes, support notes).",
-          "fr": "Les langues des textes et celle écrite en premier, le niveau de lecture visé, l'appel à l'action principal, les mots et les affirmations que l'entreprise n'emploie jamais (réglementés ou promis ailleurs), et les fichiers de paroles de clients disponibles (avis, notes d'entretiens, notes du support)."
-        },
-        "ask": {
-          "en": "In which languages are the texts written, which action should a reader take first, which words or claims are off limits, and where are the customers' reviews or interview notes kept?",
-          "fr": "En quelles langues les textes sont-ils écrits, quelle action un lecteur doit-il faire en premier, quels mots ou quelles affirmations sont exclus, et où sont gardés les avis ou les notes d'entretiens des clients ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "message-brief",
-        "fresh": "120d",
-        "title": {
-          "en": "Message brief and hierarchy",
-          "fr": "Brief de message et hiérarchie"
-        }
+      "description": {
+        "en": "Writes the message brief, page copy, headlines, ad copy, product descriptions, sales pieces and the voice guide from the space's knowledge and customer words; edits and transcreates; publishes nothing, sends nothing.",
+        "fr": "Écrit le brief de message, les textes de pages, les titres, les annonces, les fiches produits, les documents commerciaux et le guide de voix à partir du savoir de l'espace et des paroles de clients ; relit et adapte d'une langue à l'autre ; ne publie rien, n'envoie rien."
       },
-      {
-        "kind": "voice-guide",
-        "fresh": "180d",
-        "title": {
-          "en": "Voice guide",
-          "fr": "Guide de voix"
-        }
-      },
-      {
-        "kind": "copy-deck",
-        "fresh": "90d",
-        "title": {
-          "en": "Copy deck of a page or a campaign",
-          "fr": "Textes d'une page ou d'une campagne"
-        }
-      },
-      {
-        "kind": "case-study",
-        "fresh": "365d",
-        "title": {
-          "en": "Case study",
-          "fr": "Étude de cas"
-        }
-      }
-    ]
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
   },
   "needs": {
-    "mind": {
+    "model": {
       "why": {
         "en": "Copywriting asks for close reading of customer words and careful writing in two languages: a good general model.",
         "fr": "La rédaction demande une lecture attentive des paroles de clients et une écriture soignée en deux langues : un bon modèle généraliste."
       }
     }
   },
-  "agents": [
-    {
-      "id": "writer",
-      "name": {
-        "en": "Gaspard",
-        "fr": "Gaspard"
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
       },
-      "emoji": "✒️",
-      "summary": {
-        "en": "Writes the message brief, page copy, headlines, ad copy, product descriptions, sales pieces and the voice guide from the space's knowledge and customer words; edits and transcreates; publishes nothing, sends nothing.",
-        "fr": "Écrit le brief de message, les textes de pages, les titres, les annonces, les fiches produits, les documents commerciaux et le guide de voix à partir du savoir de l'espace et des paroles de clients ; relit et adapte d'une langue à l'autre ; ne publie rien, n'envoie rien."
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "space": {
+        "scope": "space",
+        "roles": {
+          "copy": "writer"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "offer",
+          "audience",
+          "positioning",
+          "goals",
+          "voice",
+          "material"
+        ],
+        "blocks": [
+          {
+            "id": "copy-setup",
+            "scope": "chart",
+            "max": 1200,
+            "title": {
+              "en": "Copy setup",
+              "fr": "Cadre de rédaction"
+            },
+            "hint": {
+              "en": "The languages of the copy and which one is written first, the reading level aimed at, the main call to action, the words and claims the company never uses (regulated or promised elsewhere), and the files of customer words available (reviews, interview notes, support notes).",
+              "fr": "Les langues des textes et celle écrite en premier, le niveau de lecture visé, l'appel à l'action principal, les mots et les affirmations que l'entreprise n'emploie jamais (réglementés ou promis ailleurs), et les fichiers de paroles de clients disponibles (avis, notes d'entretiens, notes du support)."
+            },
+            "ask": {
+              "en": "In which languages are the texts written, which action should a reader take first, which words or claims are off limits, and where are the customers' reviews or interview notes kept?",
+              "fr": "En quelles langues les textes sont-ils écrits, quelle action un lecteur doit-il faire en premier, quels mots ou quelles affirmations sont exclus, et où sont gardés les avis ou les notes d'entretiens des clients ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "message-brief",
+            "fresh": "120d",
+            "title": {
+              "en": "Message brief and hierarchy",
+              "fr": "Brief de message et hiérarchie"
+            }
+          },
+          {
+            "kind": "voice-guide",
+            "fresh": "180d",
+            "title": {
+              "en": "Voice guide",
+              "fr": "Guide de voix"
+            }
+          },
+          {
+            "kind": "copy-deck",
+            "fresh": "90d",
+            "title": {
+              "en": "Copy deck of a page or a campaign",
+              "fr": "Textes d'une page ou d'une campagne"
+            }
+          },
+          {
+            "kind": "case-study",
+            "fresh": "365d",
+            "title": {
+              "en": "Case study",
+              "fr": "Étude de cas"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "writer": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -174,256 +157,133 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "✒️",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "email"
+              },
+              {
+                "role": "design"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "email"
+              },
+              {
+                "role": "design"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "message-brief",
+                "title": {
+                  "en": "Build the message brief",
+                  "fr": "Construire le brief de message"
+                },
+                "summary": {
+                  "en": "The offer or the product concerned, the reader aimed at, and the customer words available (reviews, interview or support notes).",
+                  "fr": "L'offre ou le produit concerné, le lecteur visé, et les paroles de clients disponibles (avis, notes d'entretiens ou du support)."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "page-copy",
+                "title": {
+                  "en": "Write the copy of a page",
+                  "fr": "Écrire les textes d'une page"
+                },
+                "summary": {
+                  "en": "The page (landing, home, about, product), its one goal, the traffic that reaches it, and the existing text if any.",
+                  "fr": "La page (atterrissage, accueil, présentation, produit), son unique objectif, le trafic qui y arrive, et le texte existant s'il y en a un."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "headlines",
+                "title": {
+                  "en": "Find headlines, a tagline or a name",
+                  "fr": "Trouver des titres, une signature ou un nom"
+                },
+                "summary": {
+                  "en": "What the line or the name is for, where it will appear, its length limit, and the lines already rejected.",
+                  "fr": "À quoi sert la ligne ou le nom, où il apparaîtra, sa longueur maximale, et les propositions déjà écartées."
+                },
+                "result": "note",
+                "timeout": "1h"
+              },
+              {
+                "name": "ad-copy",
+                "title": {
+                  "en": "Write ad copy",
+                  "fr": "Écrire des textes d'annonces"
+                },
+                "summary": {
+                  "en": "The platform and format with their character limits, the angles to test, the page the ad leads to, and the keywords for search.",
+                  "fr": "La plateforme et le format avec leurs limites de caractères, les angles à tester, la page vers laquelle mène l'annonce, et les mots-clés pour la recherche."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "sales-piece",
+                "title": {
+                  "en": "Write a sales one-pager or a case study",
+                  "fr": "Écrire une fiche commerciale ou une étude de cas"
+                },
+                "summary": {
+                  "en": "The piece wanted, the buyer who will read it, and for a case study the customer's notes, figures and agreement to be named.",
+                  "fr": "Le document voulu, l'acheteur qui le lira, et pour une étude de cas les notes, les chiffres du client et son accord pour être nommé."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "edit",
+                "title": {
+                  "en": "Edit a text or carry it into the other language",
+                  "fr": "Relire un texte ou l'adapter dans l'autre langue"
+                },
+                "summary": {
+                  "en": "The text, where it will be published, and whether the edit pass, the second-language version or both are wanted.",
+                  "fr": "Le texte, l'endroit où il sera publié, et si la passe de relecture, la version dans l'autre langue ou les deux sont voulues."
+                },
+                "result": "files",
+                "timeout": "1h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 10,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "message-brief",
-        "web-pages",
-        "headlines",
-        "ad-copy",
-        "product-copy",
-        "sales-pieces",
-        "voice-guide",
-        "edit-pass"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work",
+        "writing"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "email"
-          },
-          {
-            "role": "design"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "email"
-          },
-          {
-            "role": "design"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "message-brief",
-            "title": {
-              "en": "Build the message brief",
-              "fr": "Construire le brief de message"
-            },
-            "summary": {
-              "en": "The offer or the product concerned, the reader aimed at, and the customer words available (reviews, interview or support notes).",
-              "fr": "L'offre ou le produit concerné, le lecteur visé, et les paroles de clients disponibles (avis, notes d'entretiens ou du support)."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "page-copy",
-            "title": {
-              "en": "Write the copy of a page",
-              "fr": "Écrire les textes d'une page"
-            },
-            "summary": {
-              "en": "The page (landing, home, about, product), its one goal, the traffic that reaches it, and the existing text if any.",
-              "fr": "La page (atterrissage, accueil, présentation, produit), son unique objectif, le trafic qui y arrive, et le texte existant s'il y en a un."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "headlines",
-            "title": {
-              "en": "Find headlines, a tagline or a name",
-              "fr": "Trouver des titres, une signature ou un nom"
-            },
-            "summary": {
-              "en": "What the line or the name is for, where it will appear, its length limit, and the lines already rejected.",
-              "fr": "À quoi sert la ligne ou le nom, où il apparaîtra, sa longueur maximale, et les propositions déjà écartées."
-            },
-            "result": "note",
-            "timeout": "1h"
-          },
-          {
-            "name": "ad-copy",
-            "title": {
-              "en": "Write ad copy",
-              "fr": "Écrire des textes d'annonces"
-            },
-            "summary": {
-              "en": "The platform and format with their character limits, the angles to test, the page the ad leads to, and the keywords for search.",
-              "fr": "La plateforme et le format avec leurs limites de caractères, les angles à tester, la page vers laquelle mène l'annonce, et les mots-clés pour la recherche."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "sales-piece",
-            "title": {
-              "en": "Write a sales one-pager or a case study",
-              "fr": "Écrire une fiche commerciale ou une étude de cas"
-            },
-            "summary": {
-              "en": "The piece wanted, the buyer who will read it, and for a case study the customer's notes, figures and agreement to be named.",
-              "fr": "Le document voulu, l'acheteur qui le lira, et pour une étude de cas les notes, les chiffres du client et son accord pour être nommé."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "edit",
-            "title": {
-              "en": "Edit a text or carry it into the other language",
-              "fr": "Relire un texte ou l'adapter dans l'autre langue"
-            },
-            "summary": {
-              "en": "The text, where it will be published, and whether the edit pass, the second-language version or both are wanted.",
-              "fr": "Le texte, l'endroit où il sera publié, et si la passe de relecture, la version dans l'autre langue ou les deux sont voulues."
-            },
-            "result": "files",
-            "timeout": "1h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 10,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "message-brief",
-      "path": "skills/message-brief",
-      "title": {
-        "en": "The message brief and hierarchy",
-        "fr": "Le brief de message et sa hiérarchie"
-      }
-    },
-    {
-      "slug": "web-pages",
-      "path": "skills/web-pages",
-      "title": {
-        "en": "Landing, home and about pages",
-        "fr": "Pages d'atterrissage, d'accueil et de présentation"
-      }
-    },
-    {
-      "slug": "headlines",
-      "path": "skills/headlines",
-      "title": {
-        "en": "Headlines and taglines",
-        "fr": "Titres et signatures"
-      }
-    },
-    {
-      "slug": "ad-copy",
-      "path": "skills/ad-copy",
-      "title": {
-        "en": "Search and social ad copy",
-        "fr": "Textes d'annonces pour la recherche et les réseaux sociaux"
-      }
-    },
-    {
-      "slug": "product-copy",
-      "path": "skills/product-copy",
-      "title": {
-        "en": "Product descriptions and naming",
-        "fr": "Fiches produits et choix de noms"
-      }
-    },
-    {
-      "slug": "sales-pieces",
-      "path": "skills/sales-pieces",
-      "title": {
-        "en": "Sales one-pager and case study",
-        "fr": "Fiche commerciale et étude de cas"
-      }
-    },
-    {
-      "slug": "voice-guide",
-      "path": "skills/voice-guide",
-      "title": {
-        "en": "The voice guide and writing in two languages",
-        "fr": "Le guide de voix et l'écriture en deux langues"
-      }
-    },
-    {
-      "slug": "edit-pass",
-      "path": "skills/edit-pass",
-      "title": {
-        "en": "The edit pass",
-        "fr": "La passe de relecture"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "writer",
-      "do": "agent.create",
-      "args": {
-        "agent": "writer"
+      "why": {
+        "en": "A small company often writes its pages and ads in a hurry, about itself rather than its customer; one agent starts from the customer's own words, keeps one promise backed by proof, and checks every claim against the offer. It publishes nothing and sends nothing.",
+        "fr": "Une petite entreprise écrit souvent ses pages et ses annonces dans l'urgence, en parlant d'elle plutôt que de son client ; un agent part des mots mêmes des clients, tient une promesse appuyée par une preuve, et vérifie chaque affirmation face à l'offre. Il ne publie rien et n'envoie rien."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "writer"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "writer"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "writer"
-      }
-    ],
-    "alive": [
-      {
-        "id": "writer-present",
-        "title": {
-          "en": "The agent writer is there",
-          "fr": "L'agent writer est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "writer"
-        },
-        "every": "1h",
-        "part": "writer"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "820e549f82cffd4a0d563005f98887cfedafc3b1",
-    "sha256": "adbec03ee4b0ca3b7611cf3e9197613bfcbe689a014bfbfcf7919f956e810b6a"
   }
 }

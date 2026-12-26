@@ -9,7 +9,7 @@ precise enough for a person or a design tool to draw and for a developer to buil
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `designer` (Noe) | answers the workspace's lead, and the product manager, the UX researcher and the brand designer when there is one, through threads (tasks `brief`, `flow`, `screen-spec`, `review`, `copy`, `test-plan`); keeps its files in its workspace; writes the finished deliverables as documents of the workspace | the need `mind`, a capable general model chosen at install | read, write and edit in its workspace, read the workspace's knowledge, write documents of its own kinds, propose its own block; threads with the lead and the role `product`; no channel, no shell, no browser, no web, no secrets |
+| `designer` (Noe) | answers the workspace's lead, and the product manager, the UX researcher and the brand designer when there is one, through threads (tasks `brief`, `flow`, `screen-spec`, `review`, `copy`, `test-plan`); keeps its files in its workspace; writes the finished deliverables as documents of the workspace | the need `model`, a capable general model chosen at install | read, write and edit in its workspace, read the workspace's knowledge, write documents of its own kinds, propose its own block; threads with the lead and the role `product`; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -56,7 +56,7 @@ qu'une personne ou un outil de design les dessine et qu'un développeur les cons
 
 | Agent | Fait | Modèle | Permissions |
 |---|---|---|---|
-| `designer` (Noe) | répond au responsable de l'espace de travail, et au chef de produit, au chercheur UX et au designer de marque quand il y en a un, par des fils (tâches `brief`, `flow`, `screen-spec`, `review`, `copy`, `test-plan`) ; tient ses fichiers dans son espace ; écrit les livrables finis comme documents de l'espace de travail | le besoin `mind`, un modèle généraliste capable choisi à l'installation | lire, écrire et modifier dans son espace, lire le savoir de l'espace de travail, écrire des documents de ses propres types, proposer son propre bloc ; fils avec le responsable et le rôle `product` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
+| `designer` (Noe) | répond au responsable de l'espace de travail, et au chef de produit, au chercheur UX et au designer de marque quand il y en a un, par des fils (tâches `brief`, `flow`, `screen-spec`, `review`, `copy`, `test-plan`) ; tient ses fichiers dans son espace ; écrit les livrables finis comme documents de l'espace de travail | le besoin `model`, un modèle généraliste capable choisi à l'installation | lire, écrire et modifier dans son espace, lire le savoir de l'espace de travail, écrire des documents de ses propres types, proposer son propre bloc ; fils avec le responsable et le rôle `product` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
 
 ## Compétences
 

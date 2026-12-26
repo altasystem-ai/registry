@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "seo-specialist",
+  "version": "1.0.0",
+  "description": "The skills of SEO and AI search specialist.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "keyword-map": {
+          "title": {
+            "en": "Keyword and intent map",
+            "fr": "Carte des mots-clés et des intentions"
+          }
+        },
+        "content-brief": {
+          "title": {
+            "en": "The content brief of a page",
+            "fr": "Le brief de contenu d'une page"
+          }
+        },
+        "page-audit": {
+          "title": {
+            "en": "On-page audit of one page",
+            "fr": "Audit d'une page"
+          }
+        },
+        "technical-audit": {
+          "title": {
+            "en": "Technical audit from a crawl export",
+            "fr": "Audit technique à partir d'un export d'exploration"
+          }
+        },
+        "internal-linking": {
+          "title": {
+            "en": "The internal linking plan",
+            "fr": "Le plan de maillage interne"
+          }
+        },
+        "local-seo": {
+          "title": {
+            "en": "Local search: profile, citations, reviews",
+            "fr": "Recherche locale : fiche, citations, avis"
+          }
+        },
+        "ai-search-visibility": {
+          "title": {
+            "en": "Visibility in AI answers: entities, passages, structured data",
+            "fr": "Visibilité dans les réponses des IA : entités, passages, données structurées"
+          }
+        },
+        "seo-report": {
+          "title": {
+            "en": "The monthly SEO report",
+            "fr": "Le rapport SEO mensuel"
+          }
+        }
+      }
+    }
+  }
+}

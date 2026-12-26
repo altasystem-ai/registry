@@ -16,7 +16,7 @@ accountant, a lawyer or a building inspector, and judges no technical choice.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `trades` (Denis) | answers the space's lead through threads (tasks `quote`, `job-file`, `materials`, `payments`, `message`, `mentions`, `visibility`, `job-review`), keeps its quotes, job files, ledger and reviews in its workspace, writes job documents for the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `bookkeeping`, `purchasing` and `seo`; no channel, no shell, no browser, no web, no stored sign-in details |
+| `trades` (Denis) | answers the space's lead through threads (tasks `quote`, `job-file`, `materials`, `payments`, `message`, `mentions`, `visibility`, `job-review`), keeps its quotes, job files, ledger and reviews in its workspace, writes job documents for the space | the need `model`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `bookkeeping`, `purchasing` and `seo`; no channel, no shell, no browser, no web, no stored sign-in details |
 
 ## Skills
 
@@ -61,7 +61,7 @@ un comptable, ni un juriste, ni un contrôleur technique, et il ne juge aucun ch
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `trades` (Denis) | répond au responsable de l'espace par des fils (tâches `quote`, `job-file`, `materials`, `payments`, `message`, `mentions`, `visibility`, `job-review`), tient ses devis, fiches chantier, suivi des paiements et bilans dans son espace de travail, écrit des documents de chantier pour l'espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `bookkeeping`, `purchasing` et `seo` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
+| `trades` (Denis) | répond au responsable de l'espace par des fils (tâches `quote`, `job-file`, `materials`, `payments`, `message`, `mentions`, `visibility`, `job-review`), tient ses devis, fiches chantier, suivi des paiements et bilans dans son espace de travail, écrit des documents de chantier pour l'espace | le besoin `model`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `bookkeeping`, `purchasing` et `seo` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
 
 ### Compétences
 

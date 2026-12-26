@@ -16,7 +16,7 @@ professional" until its text is given.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `privacy` (Clara) | answers the space's lead through threads (tasks `record`, `request`, `breach`, `dpia`, `processor`, `privacy-doc`), keeps its record, registers and drafts in its workspace, writes data protection documents for the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `legal` and `security`; no channel, no shell, no browser, no web, no stored sign-in details |
+| `privacy` (Clara) | answers the space's lead through threads (tasks `record`, `request`, `breach`, `dpia`, `processor`, `privacy-doc`), keeps its record, registers and drafts in its workspace, writes data protection documents for the space | the need `model`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `legal` and `security`; no channel, no shell, no browser, no web, no stored sign-in details |
 
 ## Skills
 
@@ -62,7 +62,7 @@ professionnels décident. Le pays et la loi applicable sont demandés en premier
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `privacy` (Clara) | répond au responsable de l'espace par des fils (tâches `record`, `request`, `breach`, `dpia`, `processor`, `privacy-doc`), tient son registre, ses registres et ses brouillons dans son espace de travail, écrit des documents de protection des données pour l'espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `legal` et `security` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
+| `privacy` (Clara) | répond au responsable de l'espace par des fils (tâches `record`, `request`, `breach`, `dpia`, `processor`, `privacy-doc`), tient son registre, ses registres et ses brouillons dans son espace de travail, écrit des documents de protection des données pour l'espace | le besoin `model`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `legal` et `security` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
 
 ### Compétences
 

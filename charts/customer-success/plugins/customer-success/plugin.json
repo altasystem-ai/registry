@@ -1,0 +1,58 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "customer-success",
+  "version": "1.0.0",
+  "description": "The skills of Customer success.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "onboarding-plan": {
+          "title": {
+            "en": "An onboarding plan",
+            "fr": "Un plan d'accueil"
+          }
+        },
+        "health-score": {
+          "title": {
+            "en": "The customer health score",
+            "fr": "Le score de santé client"
+          }
+        },
+        "account-review": {
+          "title": {
+            "en": "An account review",
+            "fr": "Une revue de compte"
+          }
+        },
+        "churn-save": {
+          "title": {
+            "en": "A churn risk and its save plan",
+            "fr": "Un risque de départ et son plan de sauvetage"
+          }
+        },
+        "renewal-prep": {
+          "title": {
+            "en": "Preparing a renewal",
+            "fr": "Préparer un renouvellement"
+          }
+        },
+        "customer-feedback": {
+          "title": {
+            "en": "Feedback and testimonials",
+            "fr": "Retours et témoignages"
+          }
+        },
+        "portfolio-note": {
+          "title": {
+            "en": "The monthly portfolio note",
+            "fr": "La note mensuelle du portefeuille"
+          }
+        }
+      }
+    }
+  }
+}

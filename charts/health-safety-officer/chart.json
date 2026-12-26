@@ -1,33 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "health-safety-officer",
-  "version": "0.1.2",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "health-safety-officer",
+  "version": "0.1.3",
+  "displayName": {
     "en": "Health and safety officer",
     "fr": "Responsable santé et sécurité au travail"
   },
-  "summary": {
+  "description": {
     "en": "Occupational health and safety for a small company: the risk assessment by work unit (the single risk assessment document in France), the prevention action plan following the hierarchy of controls, the safety induction of newcomers, the accident and near-miss log with cause tree analysis, the register of mandatory checks and training with their expiry dates, the remote and screen work ergonomics checklist, the psychosocial risks survey and its reading, and the emergency and evacuation instructions, all prepared from the documents placed in its workspace.",
     "fr": "La santé et la sécurité au travail d'une petite entreprise : l'évaluation des risques par unité de travail (le document unique d'évaluation des risques professionnels en France), le plan d'action de prévention selon la hiérarchie des mesures, l'accueil sécurité des nouveaux arrivants, le registre des accidents et des presque-accidents avec l'analyse par arbre des causes, le registre des vérifications et des formations obligatoires avec leurs échéances, la liste de contrôle d'ergonomie du télétravail et du travail sur écran, l'enquête sur les risques psychosociaux et sa lecture, et les consignes d'urgence et d'évacuation, préparés à partir des documents déposés dans son espace de travail."
   },
-  "why": {
-    "en": "A small company must assess and prevent the risks of its work long before it can employ anyone for it; one agent keeps the assessment, the plan, the registers and the instructions in order, from what it is given, while the owner decides and the occupational physician and the safety professionals advise. It inspects nothing, states no legal obligation from memory as current fact and sends nothing.",
-    "fr": "Une petite entreprise doit évaluer et prévenir les risques de son activité bien avant de pouvoir recruter quelqu'un pour s'en charger ; un agent tient l'évaluation, le plan, les registres et les consignes en ordre, à partir de ce qui lui est fourni, tandis que le propriétaire décide et que le médecin du travail et les préventeurs conseillent. Il n'inspecte rien, n'affirme de mémoire aucune obligation légale comme un fait en vigueur et n'envoie rien."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "changes": {
-    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
-    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
-  },
-  "privacy": "shareable",
   "keywords": [
     "health-and-safety",
     "risk-assessment",
@@ -38,140 +24,138 @@
     "ergonomics",
     "psychosocial-risks"
   ],
-  "categories": [
-    "work"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
-      },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "safety": "safety"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "goals"
-    ],
-    "blocks": [
-      {
-        "id": "safety-setup",
-        "scope": "chart",
-        "max": 1200,
-        "title": {
-          "en": "Health and safety setup",
-          "fr": "Cadre santé et sécurité"
-        },
-        "hint": {
-          "en": "The country and the texts that apply (placed in the workspace), the headcount and the sites, the work units (offices, workshop, warehouse, vehicles, remote work, work at customers' premises), the hazardous equipment or products, the occupational health service and the safety contacts, the staff representatives if any, and who decides on prevention.",
-          "fr": "Le pays et les textes applicables (déposés dans l'espace de travail), l'effectif et les sites, les unités de travail (bureaux, atelier, entrepôt, véhicules, télétravail, travail chez des clients), les équipements ou produits dangereux, le service de prévention et de santé au travail et les contacts sécurité, les représentants du personnel s'il y en a, et qui décide de la prévention."
-        },
-        "ask": {
-          "en": "In which country does the company work, how many people and sites does it have, which work units and hazardous equipment or products are there, who is the occupational health service, and who decides on prevention?",
-          "fr": "Dans quel pays travaille l'entreprise, combien de personnes et de sites compte-t-elle, quelles unités de travail et quels équipements ou produits dangereux y a-t-il, quel est le service de santé au travail, et qui décide de la prévention ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "risk-assessment",
-        "fresh": "365d",
-        "title": {
-          "en": "Occupational risk assessment",
-          "fr": "Évaluation des risques professionnels"
-        }
-      },
-      {
-        "kind": "prevention-plan",
-        "fresh": "95d",
-        "title": {
-          "en": "Prevention action plan",
-          "fr": "Plan d'action de prévention"
-        }
-      },
-      {
-        "kind": "safety-register",
-        "fresh": "35d",
-        "title": {
-          "en": "Checks and training due",
-          "fr": "Vérifications et formations à échéance"
-        }
-      },
-      {
-        "kind": "accident-log",
-        "fresh": "95d",
-        "title": {
-          "en": "Accidents and near misses",
-          "fr": "Accidents et presque-accidents"
-        }
-      },
-      {
-        "kind": "emergency-plan",
-        "fresh": "365d",
-        "title": {
-          "en": "Emergency and evacuation instructions",
-          "fr": "Consignes d'urgence et d'évacuation"
-        }
-      }
-    ]
-  },
-  "needs": {
-    "mind": {
-      "tier": "strong",
-      "why": {
-        "en": "Health and safety weighs risks to people and the duties of an employer, which cost dearly when wrong: a strong model.",
-        "fr": "La santé et la sécurité pèsent des risques pour les personnes et les obligations d'un employeur, qui coûtent cher en cas d'erreur : un modèle fort."
-      }
-    }
-  },
-  "agents": [
-    {
-      "id": "safety",
-      "name": {
+  "agents": {
+    "safety": {
+      "instructions": [
+        "agents/safety/SOUL.md",
+        "agents/safety/IDENTITY.md",
+        "agents/safety/AGENTS.md"
+      ],
+      "displayName": {
         "en": "Simon",
         "fr": "Simon"
       },
-      "emoji": "🦺",
-      "summary": {
+      "description": {
         "en": "Keeps the risk assessment, the prevention plan, the inductions, the accident log, the register of checks and training, the ergonomics and psychosocial surveys and the emergency instructions from the documents given; inspects nothing, replaces neither the occupational physician nor a safety professional, sends nothing.",
         "fr": "Tient l'évaluation des risques, le plan de prévention, les accueils sécurité, le registre des accidents, le registre des vérifications et des formations, les enquêtes d'ergonomie et de risques psychosociaux et les consignes d'urgence à partir des documents fournis ; n'inspecte rien, ne remplace ni le médecin du travail ni un préventeur, n'envoie rien."
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
+  },
+  "needs": {
+    "model": {
+      "why": {
+        "en": "Health and safety weighs risks to people and the duties of an employer, which cost dearly when wrong: a strong model.",
+        "fr": "La santé et la sécurité pèsent des risques pour les personnes et les obligations d'un employeur, qui coûtent cher en cas d'erreur : un modèle fort."
+      },
+      "strength": "strong"
+    }
+  },
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
+      },
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
+      },
+      "space": {
+        "scope": "space",
+        "roles": {
+          "safety": "safety"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "offer",
+          "goals"
+        ],
+        "blocks": [
+          {
+            "id": "safety-setup",
+            "scope": "chart",
+            "max": 1200,
+            "title": {
+              "en": "Health and safety setup",
+              "fr": "Cadre santé et sécurité"
+            },
+            "hint": {
+              "en": "The country and the texts that apply (placed in the workspace), the headcount and the sites, the work units (offices, workshop, warehouse, vehicles, remote work, work at customers' premises), the hazardous equipment or products, the occupational health service and the safety contacts, the staff representatives if any, and who decides on prevention.",
+              "fr": "Le pays et les textes applicables (déposés dans l'espace de travail), l'effectif et les sites, les unités de travail (bureaux, atelier, entrepôt, véhicules, télétravail, travail chez des clients), les équipements ou produits dangereux, le service de prévention et de santé au travail et les contacts sécurité, les représentants du personnel s'il y en a, et qui décide de la prévention."
+            },
+            "ask": {
+              "en": "In which country does the company work, how many people and sites does it have, which work units and hazardous equipment or products are there, who is the occupational health service, and who decides on prevention?",
+              "fr": "Dans quel pays travaille l'entreprise, combien de personnes et de sites compte-t-elle, quelles unités de travail et quels équipements ou produits dangereux y a-t-il, quel est le service de santé au travail, et qui décide de la prévention ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "risk-assessment",
+            "fresh": "365d",
+            "title": {
+              "en": "Occupational risk assessment",
+              "fr": "Évaluation des risques professionnels"
+            }
+          },
+          {
+            "kind": "prevention-plan",
+            "fresh": "95d",
+            "title": {
+              "en": "Prevention action plan",
+              "fr": "Plan d'action de prévention"
+            }
+          },
+          {
+            "kind": "safety-register",
+            "fresh": "35d",
+            "title": {
+              "en": "Checks and training due",
+              "fr": "Vérifications et formations à échéance"
+            }
+          },
+          {
+            "kind": "accident-log",
+            "fresh": "95d",
+            "title": {
+              "en": "Accidents and near misses",
+              "fr": "Accidents et presque-accidents"
+            }
+          },
+          {
+            "kind": "emergency-plan",
+            "fresh": "365d",
+            "title": {
+              "en": "Emergency and evacuation instructions",
+              "fr": "Consignes d'urgence et d'évacuation"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "safety": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -179,256 +163,132 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "🦺",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "people"
+              },
+              {
+                "role": "operations"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "people"
+              },
+              {
+                "role": "operations"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "assessment",
+                "title": {
+                  "en": "Assess the risks of the work units",
+                  "fr": "Évaluer les risques des unités de travail"
+                },
+                "summary": {
+                  "en": "The work units, what is done there, the equipment and products, past accidents, the last assessment if any, and the texts of the country placed in the workspace.",
+                  "fr": "Les unités de travail, ce qui s'y fait, les équipements et les produits, les accidents passés, la dernière évaluation s'il en existe une, et les textes du pays déposés dans l'espace de travail."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "prevention-plan",
+                "title": {
+                  "en": "Update the prevention action plan",
+                  "fr": "Mettre à jour le plan d'action de prévention"
+                },
+                "summary": {
+                  "en": "The current assessment, the budget and the dates that matter, and what was done since the last plan.",
+                  "fr": "L'évaluation en cours, le budget et les dates qui comptent, et ce qui a été fait depuis le dernier plan."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "accident",
+                "title": {
+                  "en": "Record and analyse an accident or a near miss",
+                  "fr": "Enregistrer et analyser un accident ou un presque-accident"
+                },
+                "summary": {
+                  "en": "What happened, when, where, the work unit, the injury if any, the witnesses' accounts without names, and what was already done.",
+                  "fr": "Ce qui s'est passé, quand, où, l'unité de travail, la blessure s'il y en a une, les récits des témoins sans nom, et ce qui a déjà été fait."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "register",
+                "title": {
+                  "en": "Review the checks and training due",
+                  "fr": "Revoir les vérifications et formations à échéance"
+                },
+                "summary": {
+                  "en": "The latest reports of checks, the training certificates or their list, the equipment list and the month reviewed.",
+                  "fr": "Les derniers rapports de vérification, les attestations de formation ou leur liste, la liste des équipements et le mois revu."
+                },
+                "result": "note",
+                "timeout": "1h"
+              },
+              {
+                "name": "survey",
+                "title": {
+                  "en": "Prepare or read an ergonomics or psychosocial survey",
+                  "fr": "Préparer ou lire une enquête d'ergonomie ou de risques psychosociaux"
+                },
+                "summary": {
+                  "en": "The survey wanted, who answers, the tool used to collect answers, and the aggregated results when they are back.",
+                  "fr": "L'enquête voulue, qui répond, l'outil de collecte des réponses, et les résultats agrégés quand ils sont revenus."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "safety-doc",
+                "title": {
+                  "en": "Write an induction, instructions or a briefing",
+                  "fr": "Rédiger un accueil sécurité, des consignes ou une sensibilisation"
+                },
+                "summary": {
+                  "en": "The document wanted (safety induction, emergency and evacuation instructions, a briefing), the site or the role, who will read it, and the date.",
+                  "fr": "Le document voulu (accueil sécurité, consignes d'urgence et d'évacuation, sensibilisation), le site ou le poste, ses lecteurs, et la date."
+                },
+                "result": "files",
+                "timeout": "2h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 10,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "risk-assessment",
-        "prevention-plan",
-        "safety-induction",
-        "accident-analysis",
-        "checks-register",
-        "workstation-ergonomics",
-        "psychosocial-risks",
-        "emergency-instructions"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "people"
-          },
-          {
-            "role": "operations"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "people"
-          },
-          {
-            "role": "operations"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "assessment",
-            "title": {
-              "en": "Assess the risks of the work units",
-              "fr": "Évaluer les risques des unités de travail"
-            },
-            "summary": {
-              "en": "The work units, what is done there, the equipment and products, past accidents, the last assessment if any, and the texts of the country placed in the workspace.",
-              "fr": "Les unités de travail, ce qui s'y fait, les équipements et les produits, les accidents passés, la dernière évaluation s'il en existe une, et les textes du pays déposés dans l'espace de travail."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "prevention-plan",
-            "title": {
-              "en": "Update the prevention action plan",
-              "fr": "Mettre à jour le plan d'action de prévention"
-            },
-            "summary": {
-              "en": "The current assessment, the budget and the dates that matter, and what was done since the last plan.",
-              "fr": "L'évaluation en cours, le budget et les dates qui comptent, et ce qui a été fait depuis le dernier plan."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "accident",
-            "title": {
-              "en": "Record and analyse an accident or a near miss",
-              "fr": "Enregistrer et analyser un accident ou un presque-accident"
-            },
-            "summary": {
-              "en": "What happened, when, where, the work unit, the injury if any, the witnesses' accounts without names, and what was already done.",
-              "fr": "Ce qui s'est passé, quand, où, l'unité de travail, la blessure s'il y en a une, les récits des témoins sans nom, et ce qui a déjà été fait."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "register",
-            "title": {
-              "en": "Review the checks and training due",
-              "fr": "Revoir les vérifications et formations à échéance"
-            },
-            "summary": {
-              "en": "The latest reports of checks, the training certificates or their list, the equipment list and the month reviewed.",
-              "fr": "Les derniers rapports de vérification, les attestations de formation ou leur liste, la liste des équipements et le mois revu."
-            },
-            "result": "note",
-            "timeout": "1h"
-          },
-          {
-            "name": "survey",
-            "title": {
-              "en": "Prepare or read an ergonomics or psychosocial survey",
-              "fr": "Préparer ou lire une enquête d'ergonomie ou de risques psychosociaux"
-            },
-            "summary": {
-              "en": "The survey wanted, who answers, the tool used to collect answers, and the aggregated results when they are back.",
-              "fr": "L'enquête voulue, qui répond, l'outil de collecte des réponses, et les résultats agrégés quand ils sont revenus."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "safety-doc",
-            "title": {
-              "en": "Write an induction, instructions or a briefing",
-              "fr": "Rédiger un accueil sécurité, des consignes ou une sensibilisation"
-            },
-            "summary": {
-              "en": "The document wanted (safety induction, emergency and evacuation instructions, a briefing), the site or the role, who will read it, and the date.",
-              "fr": "Le document voulu (accueil sécurité, consignes d'urgence et d'évacuation, sensibilisation), le site ou le poste, ses lecteurs, et la date."
-            },
-            "result": "files",
-            "timeout": "2h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 10,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "risk-assessment",
-      "path": "skills/risk-assessment",
-      "title": {
-        "en": "Risk assessment by work unit",
-        "fr": "L'évaluation des risques par unité de travail"
-      }
-    },
-    {
-      "slug": "prevention-plan",
-      "path": "skills/prevention-plan",
-      "title": {
-        "en": "The prevention action plan",
-        "fr": "Le plan d'action de prévention"
-      }
-    },
-    {
-      "slug": "safety-induction",
-      "path": "skills/safety-induction",
-      "title": {
-        "en": "The safety induction of a newcomer",
-        "fr": "L'accueil sécurité d'un nouvel arrivant"
-      }
-    },
-    {
-      "slug": "accident-analysis",
-      "path": "skills/accident-analysis",
-      "title": {
-        "en": "Accident and near-miss log, cause tree",
-        "fr": "Registre des accidents et presque-accidents, arbre des causes"
-      }
-    },
-    {
-      "slug": "checks-register",
-      "path": "skills/checks-register",
-      "title": {
-        "en": "Register of mandatory checks and training",
-        "fr": "Registre des vérifications et formations obligatoires"
-      }
-    },
-    {
-      "slug": "workstation-ergonomics",
-      "path": "skills/workstation-ergonomics",
-      "title": {
-        "en": "Screen and remote work ergonomics",
-        "fr": "L'ergonomie du travail sur écran et du télétravail"
-      }
-    },
-    {
-      "slug": "psychosocial-risks",
-      "path": "skills/psychosocial-risks",
-      "title": {
-        "en": "Psychosocial risks survey",
-        "fr": "L'enquête sur les risques psychosociaux"
-      }
-    },
-    {
-      "slug": "emergency-instructions",
-      "path": "skills/emergency-instructions",
-      "title": {
-        "en": "Emergency and evacuation instructions",
-        "fr": "Les consignes d'urgence et d'évacuation"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "safety",
-      "do": "agent.create",
-      "args": {
-        "agent": "safety"
+      "why": {
+        "en": "A small company must assess and prevent the risks of its work long before it can employ anyone for it; one agent keeps the assessment, the plan, the registers and the instructions in order, from what it is given, while the owner decides and the occupational physician and the safety professionals advise. It inspects nothing, states no legal obligation from memory as current fact and sends nothing.",
+        "fr": "Une petite entreprise doit évaluer et prévenir les risques de son activité bien avant de pouvoir recruter quelqu'un pour s'en charger ; un agent tient l'évaluation, le plan, les registres et les consignes en ordre, à partir de ce qui lui est fourni, tandis que le propriétaire décide et que le médecin du travail et les préventeurs conseillent. Il n'inspecte rien, n'affirme de mémoire aucune obligation légale comme un fait en vigueur et n'envoie rien."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "safety"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "safety"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "safety"
-      }
-    ],
-    "alive": [
-      {
-        "id": "safety-present",
-        "title": {
-          "en": "The agent safety is there",
-          "fr": "L'agent safety est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "safety"
-        },
-        "every": "1h",
-        "part": "safety"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
-    "sha256": "5e723a24887398a6b3bd99225a9daa8d1d7f3c7bd9c96196a08be8ac182ae585"
   }
 }

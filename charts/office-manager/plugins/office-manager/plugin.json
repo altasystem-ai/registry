@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "office-manager",
+  "version": "1.0.0",
+  "description": "The skills of Office manager.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "premises-contracts": {
+          "title": {
+            "en": "Register of premises contracts and notice dates",
+            "fr": "Registre des contrats des locaux et dates de préavis"
+          }
+        },
+        "supplies-tracking": {
+          "title": {
+            "en": "Office supplies and small purchases",
+            "fr": "Fournitures et petits achats du bureau"
+          }
+        },
+        "premises-move": {
+          "title": {
+            "en": "Premises move or fit-out plan",
+            "fr": "Plan de déménagement ou d'aménagement des locaux"
+          }
+        },
+        "welcome-kit": {
+          "title": {
+            "en": "Visitor and newcomer welcome kit",
+            "fr": "Livret d'accueil des visiteurs et des nouveaux arrivants"
+          }
+        },
+        "travel-planning": {
+          "title": {
+            "en": "Business travel file",
+            "fr": "Dossier de déplacement professionnel"
+          }
+        },
+        "mail-triage": {
+          "title": {
+            "en": "Incoming mail and administrative documents",
+            "fr": "Courrier entrant et documents administratifs"
+          }
+        },
+        "team-calendar": {
+          "title": {
+            "en": "Team life calendar",
+            "fr": "Calendrier de la vie d'équipe"
+          }
+        },
+        "overhead-review": {
+          "title": {
+            "en": "Yearly general-expenses review",
+            "fr": "Revue annuelle des frais généraux"
+          }
+        }
+      }
+    }
+  }
+}

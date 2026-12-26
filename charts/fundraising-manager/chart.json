@@ -1,33 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "fundraising-manager",
-  "version": "0.1.1",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "fundraising-manager",
+  "version": "0.1.2",
+  "displayName": {
     "en": "Fundraising manager",
     "fr": "Responsable de levée de fonds"
   },
-  "summary": {
+  "description": {
     "en": "Fundraising and investor relations for a small company: readiness and round size, the investor story and deck outline, the financial model review, the investor list and tracker, the data room, a term sheet read in plain words, grant and loan applications, and the monthly investor update, all prepared as files from what the owner provides.",
     "fr": "La levée de fonds et la relation investisseurs d'une petite entreprise : préparation et montant de la levée, récit et plan de la présentation, revue du modèle financier, liste et suivi des investisseurs, salle de données, lettre d'intention lue en mots simples, dossiers de subvention et de prêt, et lettre mensuelle aux investisseurs, préparés en fichiers à partir de ce que fournit le propriétaire."
   },
-  "why": {
-    "en": "A raise takes months of preparation and follow-up that a small team rarely has time for; one agent keeps the story, the numbers, the lists and the calendar in order. It contacts nobody, sends nothing and signs nothing: valuation, terms and any signature are decided by the owner with a lawyer and an accountant.",
-    "fr": "Une levée demande des mois de préparation et de suivi qu'une petite équipe a rarement le temps de mener ; un agent tient en ordre le récit, les chiffres, les listes et le calendrier. Il ne contacte personne, n'envoie rien et ne signe rien : la valorisation, les conditions et toute signature sont décidées par le propriétaire avec un avocat et un expert-comptable."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "changes": {
-    "en": "The handover with the grants and public funding manager (role grants) is stated on both sides: detailed grant work goes to that role, the mix of money and the bank loan file stay here; threads with the role grants; market ranges and aid caps are no longer stated from memory.",
-    "fr": "Le partage du travail avec le responsable des subventions et financements publics (rôle grants) est dit des deux côtés : le travail détaillé sur les subventions va à ce rôle, la combinaison des financements et le dossier de prêt bancaire restent ici ; fils avec le rôle grants ; les fourchettes de marché et les plafonds d'aide ne sont plus donnés de mémoire."
-  },
-  "privacy": "shareable",
   "keywords": [
     "fundraising",
     "investor-relations",
@@ -37,144 +23,141 @@
     "term-sheet",
     "data-room"
   ],
-  "categories": [
-    "work",
-    "writing"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
-      },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "fundraising": "fundraiser"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "audience",
-      "positioning",
-      "goals",
-      "material"
-    ],
-    "blocks": [
-      {
-        "id": "fundraising-setup",
-        "scope": "chart",
-        "max": 1200,
-        "title": {
-          "en": "Fundraising setup",
-          "fr": "Cadre de la levée"
-        },
-        "hint": {
-          "en": "The country whose law applies, the legal form, the currency, the stage of the company, what was raised before and from whom, the kind of money looked for (equity, grant, loan), the target amount and date, the cash and runway with their date, and the names of the lawyer's and accountant's firms.",
-          "fr": "Le pays dont le droit s'applique, la forme juridique, la devise, le stade de l'entreprise, ce qui a déjà été levé et auprès de qui, le type de financement recherché (capital, subvention, prêt), le montant et la date visés, la trésorerie et l'autonomie financière avec leur date, et les noms des cabinets d'avocat et d'expertise comptable."
-        },
-        "ask": {
-          "en": "In which country is the company registered and under which legal form, what has it raised so far, what kind of money is looked for now, how much and by when?",
-          "fr": "Dans quel pays l'entreprise est-elle immatriculée et sous quelle forme juridique, qu'a-t-elle déjà levé, quel type de financement est recherché maintenant, quel montant et pour quand ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "raise-plan",
-        "fresh": "95d",
-        "title": {
-          "en": "Raise plan: readiness, amount and milestones",
-          "fr": "Plan de levée : préparation, montant et jalons"
-        }
-      },
-      {
-        "kind": "investor-story",
-        "fresh": "95d",
-        "title": {
-          "en": "Investor story and one-page summary",
-          "fr": "Récit pour investisseurs et fiche d'une page"
-        }
-      },
-      {
-        "kind": "investor-pipeline",
-        "fresh": "8d",
-        "title": {
-          "en": "Investor pipeline, status and next steps",
-          "fr": "Suivi des investisseurs, état et prochaines étapes"
-        }
-      },
-      {
-        "kind": "investor-update",
-        "fresh": "35d",
-        "title": {
-          "en": "Monthly investor update",
-          "fr": "Lettre mensuelle aux investisseurs"
-        }
-      },
-      {
-        "kind": "funding-calendar",
-        "fresh": "35d",
-        "title": {
-          "en": "Grants, aid and loans: eligibility and deadlines",
-          "fr": "Subventions, aides et prêts : éligibilité et échéances"
-        }
-      }
-    ]
-  },
-  "needs": {
-    "mind": {
-      "tier": "strong",
-      "why": {
-        "en": "Fundraising weighs choices about money, dilution and terms that cost dearly when wrong: a strong model.",
-        "fr": "La levée de fonds pèse des choix d'argent, de dilution et de conditions qui coûtent cher en cas d'erreur : un modèle fort."
-      }
-    }
-  },
-  "agents": [
-    {
-      "id": "fundraiser",
-      "name": {
+  "agents": {
+    "fundraiser": {
+      "instructions": [
+        "agents/fundraiser/SOUL.md",
+        "agents/fundraiser/IDENTITY.md",
+        "agents/fundraiser/AGENTS.md"
+      ],
+      "displayName": {
         "en": "Leon",
         "fr": "Leon"
       },
-      "emoji": "🌱",
-      "summary": {
+      "description": {
         "en": "Prepares the raise plan, the investor story, the model review, the investor tracker, the data room list, a plain reading of a term sheet, grant applications and investor updates as files; contacts nobody, sends nothing, signs nothing.",
         "fr": "Prépare le plan de levée, le récit pour investisseurs, la revue du modèle, le suivi des investisseurs, la liste de la salle de données, une lecture simple d'une lettre d'intention, les dossiers de subvention et les lettres aux investisseurs en fichiers ; ne contacte personne, n'envoie rien, ne signe rien."
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
+  },
+  "needs": {
+    "model": {
+      "why": {
+        "en": "Fundraising weighs choices about money, dilution and terms that cost dearly when wrong: a strong model.",
+        "fr": "La levée de fonds pèse des choix d'argent, de dilution et de conditions qui coûtent cher en cas d'erreur : un modèle fort."
+      },
+      "strength": "strong"
+    }
+  },
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
+      },
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
+      },
+      "space": {
+        "scope": "space",
+        "roles": {
+          "fundraising": "fundraiser"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "offer",
+          "audience",
+          "positioning",
+          "goals",
+          "material"
+        ],
+        "blocks": [
+          {
+            "id": "fundraising-setup",
+            "scope": "chart",
+            "max": 1200,
+            "title": {
+              "en": "Fundraising setup",
+              "fr": "Cadre de la levée"
+            },
+            "hint": {
+              "en": "The country whose law applies, the legal form, the currency, the stage of the company, what was raised before and from whom, the kind of money looked for (equity, grant, loan), the target amount and date, the cash and runway with their date, and the names of the lawyer's and accountant's firms.",
+              "fr": "Le pays dont le droit s'applique, la forme juridique, la devise, le stade de l'entreprise, ce qui a déjà été levé et auprès de qui, le type de financement recherché (capital, subvention, prêt), le montant et la date visés, la trésorerie et l'autonomie financière avec leur date, et les noms des cabinets d'avocat et d'expertise comptable."
+            },
+            "ask": {
+              "en": "In which country is the company registered and under which legal form, what has it raised so far, what kind of money is looked for now, how much and by when?",
+              "fr": "Dans quel pays l'entreprise est-elle immatriculée et sous quelle forme juridique, qu'a-t-elle déjà levé, quel type de financement est recherché maintenant, quel montant et pour quand ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "raise-plan",
+            "fresh": "95d",
+            "title": {
+              "en": "Raise plan: readiness, amount and milestones",
+              "fr": "Plan de levée : préparation, montant et jalons"
+            }
+          },
+          {
+            "kind": "investor-story",
+            "fresh": "95d",
+            "title": {
+              "en": "Investor story and one-page summary",
+              "fr": "Récit pour investisseurs et fiche d'une page"
+            }
+          },
+          {
+            "kind": "investor-pipeline",
+            "fresh": "8d",
+            "title": {
+              "en": "Investor pipeline, status and next steps",
+              "fr": "Suivi des investisseurs, état et prochaines étapes"
+            }
+          },
+          {
+            "kind": "investor-update",
+            "fresh": "35d",
+            "title": {
+              "en": "Monthly investor update",
+              "fr": "Lettre mensuelle aux investisseurs"
+            }
+          },
+          {
+            "kind": "funding-calendar",
+            "fresh": "35d",
+            "title": {
+              "en": "Grants, aid and loans: eligibility and deadlines",
+              "fr": "Subventions, aides et prêts : éligibilité et échéances"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "fundraiser": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -182,262 +165,139 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "🌱",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "finance"
+              },
+              {
+                "role": "legal"
+              },
+              {
+                "role": "grants"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "finance"
+              },
+              {
+                "role": "legal"
+              },
+              {
+                "role": "grants"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "raise-plan",
+                "title": {
+                  "en": "Check readiness and size a round",
+                  "fr": "Vérifier si l'entreprise est prête et dimensionner une levée"
+                },
+                "summary": {
+                  "en": "The plan or budget for the next 18 to 24 months, the current cash and monthly burn with their dates, the main metrics, the cap table, and the country.",
+                  "fr": "Le plan ou le budget des 18 à 24 prochains mois, la trésorerie et la consommation mensuelle avec leurs dates, les indicateurs principaux, la table de capitalisation, et le pays."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "pitch",
+                "title": {
+                  "en": "Prepare the investor story, the deck outline and the one-pager",
+                  "fr": "Préparer le récit, le plan de la présentation et la fiche d'une page"
+                },
+                "summary": {
+                  "en": "The current deck or notes, the figures with their dates and source files, the round targeted, and who will read it.",
+                  "fr": "La présentation actuelle ou des notes, les chiffres avec leurs dates et fichiers sources, la levée visée, et les lecteurs prévus."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "investors",
+                "title": {
+                  "en": "Build or update the investor list and tracker",
+                  "fr": "Construire ou mettre à jour la liste et le suivi des investisseurs"
+                },
+                "summary": {
+                  "en": "The round (stage, amount, sector, geography), the investor names or exports the owner gathered, and the latest news from each conversation.",
+                  "fr": "La levée (stade, montant, secteur, géographie), les noms ou exports d'investisseurs réunis par le propriétaire, et les dernières nouvelles de chaque échange."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "term-sheet",
+                "title": {
+                  "en": "Explain a term sheet and list questions for the lawyer",
+                  "fr": "Expliquer une lettre d'intention et lister les questions pour l'avocat"
+                },
+                "summary": {
+                  "en": "The term sheet as a file, the current cap table, and the country whose law applies.",
+                  "fr": "La lettre d'intention en fichier, la table de capitalisation actuelle, et le pays dont le droit s'applique."
+                },
+                "result": "note",
+                "timeout": "1h"
+              },
+              {
+                "name": "grant",
+                "title": {
+                  "en": "Check eligibility and outline a grant or loan application",
+                  "fr": "Vérifier l'éligibilité et préparer le plan d'un dossier de subvention ou de prêt"
+                },
+                "summary": {
+                  "en": "The full text of the call or the program rules, its scoring grid, its deadline, and the project to fund.",
+                  "fr": "Le texte complet de l'appel ou du règlement, sa grille de notation, sa date limite, et le projet à financer."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "investor-update",
+                "title": {
+                  "en": "Draft the monthly investor update",
+                  "fr": "Rédiger la lettre mensuelle aux investisseurs"
+                },
+                "summary": {
+                  "en": "The month, the figures of this month and the last with their source files, the news, and the asks.",
+                  "fr": "Le mois, les chiffres de ce mois et du précédent avec leurs fichiers sources, les nouvelles, et les demandes."
+                },
+                "result": "files",
+                "timeout": "1h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 10,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "raise-readiness",
-        "pitch-narrative",
-        "model-review",
-        "investor-pipeline",
-        "data-room",
-        "term-sheet-reading",
-        "grant-application",
-        "investor-update"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work",
+        "writing"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "finance"
-          },
-          {
-            "role": "legal"
-          },
-          {
-            "role": "grants"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "finance"
-          },
-          {
-            "role": "legal"
-          },
-          {
-            "role": "grants"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "raise-plan",
-            "title": {
-              "en": "Check readiness and size a round",
-              "fr": "Vérifier si l'entreprise est prête et dimensionner une levée"
-            },
-            "summary": {
-              "en": "The plan or budget for the next 18 to 24 months, the current cash and monthly burn with their dates, the main metrics, the cap table, and the country.",
-              "fr": "Le plan ou le budget des 18 à 24 prochains mois, la trésorerie et la consommation mensuelle avec leurs dates, les indicateurs principaux, la table de capitalisation, et le pays."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "pitch",
-            "title": {
-              "en": "Prepare the investor story, the deck outline and the one-pager",
-              "fr": "Préparer le récit, le plan de la présentation et la fiche d'une page"
-            },
-            "summary": {
-              "en": "The current deck or notes, the figures with their dates and source files, the round targeted, and who will read it.",
-              "fr": "La présentation actuelle ou des notes, les chiffres avec leurs dates et fichiers sources, la levée visée, et les lecteurs prévus."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "investors",
-            "title": {
-              "en": "Build or update the investor list and tracker",
-              "fr": "Construire ou mettre à jour la liste et le suivi des investisseurs"
-            },
-            "summary": {
-              "en": "The round (stage, amount, sector, geography), the investor names or exports the owner gathered, and the latest news from each conversation.",
-              "fr": "La levée (stade, montant, secteur, géographie), les noms ou exports d'investisseurs réunis par le propriétaire, et les dernières nouvelles de chaque échange."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "term-sheet",
-            "title": {
-              "en": "Explain a term sheet and list questions for the lawyer",
-              "fr": "Expliquer une lettre d'intention et lister les questions pour l'avocat"
-            },
-            "summary": {
-              "en": "The term sheet as a file, the current cap table, and the country whose law applies.",
-              "fr": "La lettre d'intention en fichier, la table de capitalisation actuelle, et le pays dont le droit s'applique."
-            },
-            "result": "note",
-            "timeout": "1h"
-          },
-          {
-            "name": "grant",
-            "title": {
-              "en": "Check eligibility and outline a grant or loan application",
-              "fr": "Vérifier l'éligibilité et préparer le plan d'un dossier de subvention ou de prêt"
-            },
-            "summary": {
-              "en": "The full text of the call or the program rules, its scoring grid, its deadline, and the project to fund.",
-              "fr": "Le texte complet de l'appel ou du règlement, sa grille de notation, sa date limite, et le projet à financer."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "investor-update",
-            "title": {
-              "en": "Draft the monthly investor update",
-              "fr": "Rédiger la lettre mensuelle aux investisseurs"
-            },
-            "summary": {
-              "en": "The month, the figures of this month and the last with their source files, the news, and the asks.",
-              "fr": "Le mois, les chiffres de ce mois et du précédent avec leurs fichiers sources, les nouvelles, et les demandes."
-            },
-            "result": "files",
-            "timeout": "1h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 10,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "raise-readiness",
-      "path": "skills/raise-readiness",
-      "title": {
-        "en": "Readiness, the kind of money and how much",
-        "fr": "Être prêt, le type de financement et le montant"
-      }
-    },
-    {
-      "slug": "pitch-narrative",
-      "path": "skills/pitch-narrative",
-      "title": {
-        "en": "The investor story, the deck and the one-pager",
-        "fr": "Le récit pour investisseurs, la présentation et la fiche d'une page"
-      }
-    },
-    {
-      "slug": "model-review",
-      "path": "skills/model-review",
-      "title": {
-        "en": "Reviewing the financial model for a round",
-        "fr": "La revue du modèle financier pour une levée"
-      }
-    },
-    {
-      "slug": "investor-pipeline",
-      "path": "skills/investor-pipeline",
-      "title": {
-        "en": "The investor list, the tracker and the process",
-        "fr": "La liste d'investisseurs, le suivi et le processus"
-      }
-    },
-    {
-      "slug": "data-room",
-      "path": "skills/data-room",
-      "title": {
-        "en": "The data room checklist",
-        "fr": "La liste de la salle de données"
-      }
-    },
-    {
-      "slug": "term-sheet-reading",
-      "path": "skills/term-sheet-reading",
-      "title": {
-        "en": "Reading a term sheet in plain words",
-        "fr": "Lire une lettre d'intention en mots simples"
-      }
-    },
-    {
-      "slug": "grant-application",
-      "path": "skills/grant-application",
-      "title": {
-        "en": "Grants, public aid and loans",
-        "fr": "Subventions, aides publiques et prêts"
-      }
-    },
-    {
-      "slug": "investor-update",
-      "path": "skills/investor-update",
-      "title": {
-        "en": "The monthly investor update",
-        "fr": "La lettre mensuelle aux investisseurs"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "fundraiser",
-      "do": "agent.create",
-      "args": {
-        "agent": "fundraiser"
+      "why": {
+        "en": "A raise takes months of preparation and follow-up that a small team rarely has time for; one agent keeps the story, the numbers, the lists and the calendar in order. It contacts nobody, sends nothing and signs nothing: valuation, terms and any signature are decided by the owner with a lawyer and an accountant.",
+        "fr": "Une levée demande des mois de préparation et de suivi qu'une petite équipe a rarement le temps de mener ; un agent tient en ordre le récit, les chiffres, les listes et le calendrier. Il ne contacte personne, n'envoie rien et ne signe rien : la valorisation, les conditions et toute signature sont décidées par le propriétaire avec un avocat et un expert-comptable."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "fundraiser"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "fundraiser"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "fundraiser"
-      }
-    ],
-    "alive": [
-      {
-        "id": "fundraiser-present",
-        "title": {
-          "en": "The agent fundraiser is there",
-          "fr": "L'agent fundraiser est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "fundraiser"
-        },
-        "every": "1h",
-        "part": "fundraiser"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "820e549f82cffd4a0d563005f98887cfedafc3b1",
-    "sha256": "b32e4ad618d217abdbf2a88562afb686c7a80b8469a4ac65605bd38717c98ecb"
   }
 }

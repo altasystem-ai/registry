@@ -1,29 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "freelance-business-assistant",
-  "version": "0.1.0",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "freelance-business-assistant",
+  "version": "0.1.1",
+  "displayName": {
     "en": "Freelance business assistant",
     "fr": "Assistant d'activité indépendante"
   },
-  "summary": {
+  "description": {
     "en": "The one business assistant of a freelancer or solo consultant: positioning and offer sheet with the day rate reasoning, proposals and statements of work from call notes, the pipeline and its weekly follow-up list, invoice drafts from the time log and late payment reminder drafts, client onboarding and offboarding checklists, the weekly plan with its capacity check, case studies and the quarterly review. It prepares drafts and sends nothing.",
     "fr": "L'unique assistant d'activité d'un indépendant ou d'un consultant seul : positionnement et fiche d'offre avec le raisonnement du taux journalier, propositions et cahiers des prestations à partir des notes d'appel, le suivi des pistes et sa liste de relances hebdomadaire, brouillons de factures à partir du relevé de temps et brouillons de relances d'impayés, listes d'arrivée et de départ d'un client, le plan de la semaine avec son contrôle de capacité, études de cas et revue trimestrielle. Il rédige et n'envoie rien."
   },
-  "why": {
-    "en": "A freelancer with no team is also the sales, billing and planning department, and those tasks slip first: a rate set by feel, a proposal written late at night, an invoice sent weeks after the work, a lead forgotten, one client weighing too much. One generalist keeps them in order from what is placed in its workspace. When the space has a specialist for a task, it hands that task over and gives its inputs.",
-    "fr": "Un indépendant sans équipe est aussi son service commercial, sa facturation et sa planification, et ces tâches glissent en premier : un taux fixé au jugé, une proposition écrite tard le soir, une facture envoyée des semaines après le travail, une piste oubliée, un client qui pèse trop. Un généraliste les tient en ordre à partir de ce qui est déposé dans son espace de travail. Quand l'espace a un spécialiste pour une tâche, il la lui confie et lui donne ses éléments."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "privacy": "shareable",
   "keywords": [
     "freelance",
     "consultant",
@@ -33,143 +23,141 @@
     "pipeline",
     "capacity"
   ],
-  "categories": [
-    "work"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
-      },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "freelance": "freelance"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "audience",
-      "positioning",
-      "goals",
-      "material"
-    ],
-    "blocks": [
-      {
-        "id": "freelance-setup",
-        "scope": "chart",
-        "max": 1200,
-        "title": {
-          "en": "Freelance practice",
-          "fr": "Activité indépendante"
-        },
-        "hint": {
-          "en": "The trade and the services sold, the country and the legal status (which set the invoice mentions and the VAT), the currency, the current day or hourly rate, the target yearly income before tax, the yearly business costs, the share of income set aside for contributions and taxes as given by the accountant, the days off planned, the usual payment terms, the invoicing tool, and the clients in progress.",
-          "fr": "Le métier et les prestations vendues, le pays et le statut juridique (qui fixent les mentions de facture et la TVA), la devise, le taux journalier ou horaire actuel, le revenu annuel visé avant impôt, les frais annuels de l'activité, la part du chiffre d'affaires mise de côté pour les cotisations et les impôts telle que donnée par le comptable, les jours de congé prévus, les délais de paiement habituels, l'outil de facturation, et les clients en cours."
-        },
-        "ask": {
-          "en": "What is sold and to whom, in which country and under which status, at what rate today, with which income target and which yearly costs, and who are the current clients?",
-          "fr": "Que vendre et à qui, dans quel pays et sous quel statut, à quel taux aujourd'hui, avec quel revenu visé et quels frais annuels, et quels sont les clients en cours ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "freelance-offer",
-        "fresh": "180d",
-        "title": {
-          "en": "Offer sheet and day rate",
-          "fr": "Fiche d'offre et taux journalier"
-        }
-      },
-      {
-        "kind": "freelance-pipeline",
-        "fresh": "8d",
-        "title": {
-          "en": "Pipeline and follow-up list",
-          "fr": "Suivi des pistes et liste de relances"
-        }
-      },
-      {
-        "kind": "freelance-receivables",
-        "fresh": "8d",
-        "title": {
-          "en": "Invoices to issue and payments due",
-          "fr": "Factures à émettre et paiements attendus"
-        }
-      },
-      {
-        "kind": "freelance-week",
-        "fresh": "8d",
-        "title": {
-          "en": "Week plan and capacity",
-          "fr": "Plan de la semaine et capacité"
-        }
-      },
-      {
-        "kind": "freelance-quarter",
-        "fresh": "100d",
-        "title": {
-          "en": "Quarterly review",
-          "fr": "Revue trimestrielle"
-        }
-      }
-    ]
-  },
-  "needs": {
-    "mind": {
-      "tier": "strong",
-      "why": {
-        "en": "It reasons about rates, scopes and money owed, and writes proposals and reminders that bind a person's income when wrong: a strong model.",
-        "fr": "Il raisonne sur des taux, des périmètres et de l'argent dû, et rédige des propositions et des relances qui engagent le revenu d'une personne en cas d'erreur : un modèle fort."
-      }
-    }
-  },
-  "agents": [
-    {
-      "id": "freelance",
-      "name": {
+  "agents": {
+    "freelance": {
+      "instructions": [
+        "agents/freelance/SOUL.md",
+        "agents/freelance/IDENTITY.md",
+        "agents/freelance/AGENTS.md"
+      ],
+      "displayName": {
         "en": "Karim",
         "fr": "Karim"
       },
-      "emoji": "🧰",
-      "summary": {
+      "description": {
         "en": "Keeps the business side of a solo practice: the offer and the day rate with its formula, proposals and statements of work, the pipeline and its follow-ups, invoice and reminder drafts, client checklists, the week plan and its capacity, case studies and the quarterly review; works from what is placed in its workspace, sends nothing, and hands a task to the space's specialist when there is one.",
         "fr": "Tient le côté affaires d'une activité en solo : l'offre et le taux journalier avec sa formule, propositions et cahiers des prestations, le suivi des pistes et ses relances, brouillons de factures et de relances, listes d'arrivée et de départ des clients, le plan de la semaine et sa capacité, études de cas et revue trimestrielle ; travaille à partir de ce qui est déposé dans son espace de travail, n'envoie rien, et confie une tâche au spécialiste de l'espace quand il y en a un."
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
+  },
+  "needs": {
+    "model": {
+      "why": {
+        "en": "It reasons about rates, scopes and money owed, and writes proposals and reminders that bind a person's income when wrong: a strong model.",
+        "fr": "Il raisonne sur des taux, des périmètres et de l'argent dû, et rédige des propositions et des relances qui engagent le revenu d'une personne en cas d'erreur : un modèle fort."
+      },
+      "strength": "strong"
+    }
+  },
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
+      },
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
+      },
+      "space": {
+        "scope": "space",
+        "roles": {
+          "freelance": "freelance"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "offer",
+          "audience",
+          "positioning",
+          "goals",
+          "material"
+        ],
+        "blocks": [
+          {
+            "id": "freelance-setup",
+            "scope": "chart",
+            "max": 1200,
+            "title": {
+              "en": "Freelance practice",
+              "fr": "Activité indépendante"
+            },
+            "hint": {
+              "en": "The trade and the services sold, the country and the legal status (which set the invoice mentions and the VAT), the currency, the current day or hourly rate, the target yearly income before tax, the yearly business costs, the share of income set aside for contributions and taxes as given by the accountant, the days off planned, the usual payment terms, the invoicing tool, and the clients in progress.",
+              "fr": "Le métier et les prestations vendues, le pays et le statut juridique (qui fixent les mentions de facture et la TVA), la devise, le taux journalier ou horaire actuel, le revenu annuel visé avant impôt, les frais annuels de l'activité, la part du chiffre d'affaires mise de côté pour les cotisations et les impôts telle que donnée par le comptable, les jours de congé prévus, les délais de paiement habituels, l'outil de facturation, et les clients en cours."
+            },
+            "ask": {
+              "en": "What is sold and to whom, in which country and under which status, at what rate today, with which income target and which yearly costs, and who are the current clients?",
+              "fr": "Que vendre et à qui, dans quel pays et sous quel statut, à quel taux aujourd'hui, avec quel revenu visé et quels frais annuels, et quels sont les clients en cours ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "freelance-offer",
+            "fresh": "180d",
+            "title": {
+              "en": "Offer sheet and day rate",
+              "fr": "Fiche d'offre et taux journalier"
+            }
+          },
+          {
+            "kind": "freelance-pipeline",
+            "fresh": "8d",
+            "title": {
+              "en": "Pipeline and follow-up list",
+              "fr": "Suivi des pistes et liste de relances"
+            }
+          },
+          {
+            "kind": "freelance-receivables",
+            "fresh": "8d",
+            "title": {
+              "en": "Invoices to issue and payments due",
+              "fr": "Factures à émettre et paiements attendus"
+            }
+          },
+          {
+            "kind": "freelance-week",
+            "fresh": "8d",
+            "title": {
+              "en": "Week plan and capacity",
+              "fr": "Plan de la semaine et capacité"
+            }
+          },
+          {
+            "kind": "freelance-quarter",
+            "fresh": "100d",
+            "title": {
+              "en": "Quarterly review",
+              "fr": "Revue trimestrielle"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "freelance": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -177,288 +165,164 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "🧰",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "bookkeeping"
+              },
+              {
+                "role": "sales"
+              },
+              {
+                "role": "project"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "bookkeeping"
+              },
+              {
+                "role": "sales"
+              },
+              {
+                "role": "project"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "offer",
+                "title": {
+                  "en": "Write the offer sheet and the day rate",
+                  "fr": "Rédiger la fiche d'offre et le taux journalier"
+                },
+                "summary": {
+                  "en": "The services, the clients targeted, the income target, the yearly costs, the contribution rate from the accountant, the days off, and last year's billed days if known.",
+                  "fr": "Les prestations, les clients visés, le revenu visé, les frais annuels, le taux de cotisations donné par le comptable, les congés, et les jours facturés l'an passé s'ils sont connus."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "proposal",
+                "title": {
+                  "en": "Draft a proposal and its statement of work",
+                  "fr": "Rédiger une proposition et son cahier des prestations"
+                },
+                "summary": {
+                  "en": "The notes of the call, the client, the budget or the range mentioned, the deadline, and any document the client sent.",
+                  "fr": "Les notes de l'appel, le client, le budget ou la fourchette évoqués, l'échéance, et tout document envoyé par le client."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "pipeline",
+                "title": {
+                  "en": "Update the pipeline and the follow-up list",
+                  "fr": "Mettre à jour le suivi des pistes et la liste de relances"
+                },
+                "summary": {
+                  "en": "New leads, calls held, answers received and proposals sent since the last update.",
+                  "fr": "Les nouvelles pistes, les appels tenus, les réponses reçues et les propositions envoyées depuis la dernière mise à jour."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "invoice",
+                "title": {
+                  "en": "Draft invoices and payment reminders",
+                  "fr": "Rédiger factures et relances de paiement"
+                },
+                "summary": {
+                  "en": "The time log or the milestones reached, the period, the client, and the list of invoices sent with their due dates and payments received.",
+                  "fr": "Le relevé de temps ou les jalons atteints, la période, le client, et la liste des factures envoyées avec leurs échéances et les paiements reçus."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "client",
+                "title": {
+                  "en": "Prepare a client's start or end",
+                  "fr": "Préparer l'arrivée ou le départ d'un client"
+                },
+                "summary": {
+                  "en": "The client, the signed proposal or contract, the start or end date, and what is known of the accesses and documents exchanged.",
+                  "fr": "Le client, la proposition ou le contrat signés, la date de début ou de fin, et ce qui est connu des accès et documents échangés."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "week",
+                "title": {
+                  "en": "Plan the week and check capacity",
+                  "fr": "Planifier la semaine et vérifier la capacité"
+                },
+                "summary": {
+                  "en": "The agenda as text, the commitments per client, the deadlines, and the days off.",
+                  "fr": "L'agenda en texte, les engagements par client, les échéances, et les jours d'absence."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "case-study",
+                "title": {
+                  "en": "Write a case study from a finished mission",
+                  "fr": "Rédiger une étude de cas à partir d'une mission terminée"
+                },
+                "summary": {
+                  "en": "The mission, the proposal, the deliverables, the results the client confirmed, and whether the client agreed to be named.",
+                  "fr": "La mission, la proposition, les livrables, les résultats confirmés par le client, et si le client accepte d'être nommé."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "quarter",
+                "title": {
+                  "en": "Write the quarterly review",
+                  "fr": "Rédiger la revue trimestrielle"
+                },
+                "summary": {
+                  "en": "The quarter, the invoices issued and paid, the time log, the pipeline, and the targets set last quarter.",
+                  "fr": "Le trimestre, les factures émises et payées, le relevé de temps, le suivi des pistes, et les objectifs fixés le trimestre précédent."
+                },
+                "result": "files",
+                "timeout": "2h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 10,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "rate-and-offer",
-        "proposal-from-call",
-        "lead-follow-up",
-        "time-to-invoice",
-        "client-checklists",
-        "week-capacity",
-        "case-study",
-        "quarter-review"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "bookkeeping"
-          },
-          {
-            "role": "sales"
-          },
-          {
-            "role": "project"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "bookkeeping"
-          },
-          {
-            "role": "sales"
-          },
-          {
-            "role": "project"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "offer",
-            "title": {
-              "en": "Write the offer sheet and the day rate",
-              "fr": "Rédiger la fiche d'offre et le taux journalier"
-            },
-            "summary": {
-              "en": "The services, the clients targeted, the income target, the yearly costs, the contribution rate from the accountant, the days off, and last year's billed days if known.",
-              "fr": "Les prestations, les clients visés, le revenu visé, les frais annuels, le taux de cotisations donné par le comptable, les congés, et les jours facturés l'an passé s'ils sont connus."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "proposal",
-            "title": {
-              "en": "Draft a proposal and its statement of work",
-              "fr": "Rédiger une proposition et son cahier des prestations"
-            },
-            "summary": {
-              "en": "The notes of the call, the client, the budget or the range mentioned, the deadline, and any document the client sent.",
-              "fr": "Les notes de l'appel, le client, le budget ou la fourchette évoqués, l'échéance, et tout document envoyé par le client."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "pipeline",
-            "title": {
-              "en": "Update the pipeline and the follow-up list",
-              "fr": "Mettre à jour le suivi des pistes et la liste de relances"
-            },
-            "summary": {
-              "en": "New leads, calls held, answers received and proposals sent since the last update.",
-              "fr": "Les nouvelles pistes, les appels tenus, les réponses reçues et les propositions envoyées depuis la dernière mise à jour."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "invoice",
-            "title": {
-              "en": "Draft invoices and payment reminders",
-              "fr": "Rédiger factures et relances de paiement"
-            },
-            "summary": {
-              "en": "The time log or the milestones reached, the period, the client, and the list of invoices sent with their due dates and payments received.",
-              "fr": "Le relevé de temps ou les jalons atteints, la période, le client, et la liste des factures envoyées avec leurs échéances et les paiements reçus."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "client",
-            "title": {
-              "en": "Prepare a client's start or end",
-              "fr": "Préparer l'arrivée ou le départ d'un client"
-            },
-            "summary": {
-              "en": "The client, the signed proposal or contract, the start or end date, and what is known of the accesses and documents exchanged.",
-              "fr": "Le client, la proposition ou le contrat signés, la date de début ou de fin, et ce qui est connu des accès et documents échangés."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "week",
-            "title": {
-              "en": "Plan the week and check capacity",
-              "fr": "Planifier la semaine et vérifier la capacité"
-            },
-            "summary": {
-              "en": "The agenda as text, the commitments per client, the deadlines, and the days off.",
-              "fr": "L'agenda en texte, les engagements par client, les échéances, et les jours d'absence."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "case-study",
-            "title": {
-              "en": "Write a case study from a finished mission",
-              "fr": "Rédiger une étude de cas à partir d'une mission terminée"
-            },
-            "summary": {
-              "en": "The mission, the proposal, the deliverables, the results the client confirmed, and whether the client agreed to be named.",
-              "fr": "La mission, la proposition, les livrables, les résultats confirmés par le client, et si le client accepte d'être nommé."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "quarter",
-            "title": {
-              "en": "Write the quarterly review",
-              "fr": "Rédiger la revue trimestrielle"
-            },
-            "summary": {
-              "en": "The quarter, the invoices issued and paid, the time log, the pipeline, and the targets set last quarter.",
-              "fr": "Le trimestre, les factures émises et payées, le relevé de temps, le suivi des pistes, et les objectifs fixés le trimestre précédent."
-            },
-            "result": "files",
-            "timeout": "2h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 10,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "rate-and-offer",
-      "path": "skills/rate-and-offer",
-      "title": {
-        "en": "Positioning, offer sheet and day rate",
-        "fr": "Positionnement, fiche d'offre et taux journalier"
-      }
-    },
-    {
-      "slug": "proposal-from-call",
-      "path": "skills/proposal-from-call",
-      "title": {
-        "en": "Proposal and statement of work from call notes",
-        "fr": "Proposition et cahier des prestations à partir des notes d'appel"
-      }
-    },
-    {
-      "slug": "lead-follow-up",
-      "path": "skills/lead-follow-up",
-      "title": {
-        "en": "Pipeline of leads and the weekly follow-up list",
-        "fr": "Suivi des pistes et liste de relances hebdomadaire"
-      }
-    },
-    {
-      "slug": "time-to-invoice",
-      "path": "skills/time-to-invoice",
-      "title": {
-        "en": "From time log to invoice draft, and payment reminders",
-        "fr": "Du relevé de temps au brouillon de facture, et relances de paiement"
-      }
-    },
-    {
-      "slug": "client-checklists",
-      "path": "skills/client-checklists",
-      "title": {
-        "en": "Client onboarding and offboarding checklists",
-        "fr": "Listes d'arrivée et de départ d'un client"
-      }
-    },
-    {
-      "slug": "week-capacity",
-      "path": "skills/week-capacity",
-      "title": {
-        "en": "Week plan and capacity check",
-        "fr": "Plan de la semaine et contrôle de capacité"
-      }
-    },
-    {
-      "slug": "case-study",
-      "path": "skills/case-study",
-      "title": {
-        "en": "Case study from a finished mission",
-        "fr": "Étude de cas à partir d'une mission terminée"
-      }
-    },
-    {
-      "slug": "quarter-review",
-      "path": "skills/quarter-review",
-      "title": {
-        "en": "Quarterly review: income, client concentration, targets",
-        "fr": "Revue trimestrielle : revenus, concentration des clients, objectifs"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "freelance",
-      "do": "agent.create",
-      "args": {
-        "agent": "freelance"
+      "why": {
+        "en": "A freelancer with no team is also the sales, billing and planning department, and those tasks slip first: a rate set by feel, a proposal written late at night, an invoice sent weeks after the work, a lead forgotten, one client weighing too much. One generalist keeps them in order from what is placed in its workspace. When the space has a specialist for a task, it hands that task over and gives its inputs.",
+        "fr": "Un indépendant sans équipe est aussi son service commercial, sa facturation et sa planification, et ces tâches glissent en premier : un taux fixé au jugé, une proposition écrite tard le soir, une facture envoyée des semaines après le travail, une piste oubliée, un client qui pèse trop. Un généraliste les tient en ordre à partir de ce qui est déposé dans son espace de travail. Quand l'espace a un spécialiste pour une tâche, il la lui confie et lui donne ses éléments."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "freelance"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "freelance"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "freelance"
-      }
-    ],
-    "alive": [
-      {
-        "id": "freelance-present",
-        "title": {
-          "en": "The agent freelance is there",
-          "fr": "L'agent freelance est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "freelance"
-        },
-        "every": "1h",
-        "part": "freelance"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
-    "sha256": "f23b7e42528071558fe6b35e11b527aed55dcbd7f9bdc82ea08a59be10d7ecc6"
   }
 }

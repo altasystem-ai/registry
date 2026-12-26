@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "accounting-firm-assistant",
+  "version": "1.0.0",
+  "description": "The skills of Accounting firm practice assistant.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "client-onboarding": {
+          "title": {
+            "en": "A new client's onboarding file and engagement checklist",
+            "fr": "Le dossier d'entrée d'un nouveau client et la liste de contrôle de la mission"
+          }
+        },
+        "document-chase": {
+          "title": {
+            "en": "The monthly document chase list and reminder drafts",
+            "fr": "La liste mensuelle des pièces à relancer et les brouillons de relance"
+          }
+        },
+        "pre-accounting-review": {
+          "title": {
+            "en": "Reviewing a client's export before entry",
+            "fr": "Revoir l'export d'un client avant saisie"
+          }
+        },
+        "working-papers": {
+          "title": {
+            "en": "Working paper index and lead schedules",
+            "fr": "Index du dossier de travail et feuilles maîtresses"
+          }
+        },
+        "client-deadlines": {
+          "title": {
+            "en": "A client's deadline calendar from the firm's dates",
+            "fr": "Le calendrier des échéances d'un client à partir des dates du cabinet"
+          }
+        },
+        "year-end-questions": {
+          "title": {
+            "en": "The year-end questions list for a client",
+            "fr": "La liste des questions de fin d'exercice pour un client"
+          }
+        },
+        "accounts-explained": {
+          "title": {
+            "en": "A client's accounts in plain words, for the meeting",
+            "fr": "Les comptes d'un client en mots simples, pour l'entretien"
+          }
+        },
+        "workload-board": {
+          "title": {
+            "en": "The practice workload board",
+            "fr": "Le tableau de charge du cabinet"
+          }
+        }
+      }
+    }
+  }
+}

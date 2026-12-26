@@ -16,7 +16,7 @@ decides; quotas and pay are never set by it.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `revops` (Remy) | answers the space's lead through threads (tasks `crm-audit`, `sales-process`, `weekly-review`, `forecast`, `analysis`, `routing`), keeps its audits, rules, reviews and forecasts in its workspace, writes revenue documents for the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `sales`, `prospector` and `success`; no channel, no shell, no browser, no web, no stored sign-in details |
+| `revops` (Remy) | answers the space's lead through threads (tasks `crm-audit`, `sales-process`, `weekly-review`, `forecast`, `analysis`, `routing`), keeps its audits, rules, reviews and forecasts in its workspace, writes revenue documents for the space | the need `model`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `sales`, `prospector` and `success`; no channel, no shell, no browser, no web, no stored sign-in details |
 
 ## Skills
 
@@ -62,7 +62,7 @@ rémunérations ne sont jamais fixés par lui.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `revops` (Remy) | répond au responsable de l'espace par des fils (tâches `crm-audit`, `sales-process`, `weekly-review`, `forecast`, `analysis`, `routing`), tient ses audits, règles, revues et prévisions dans son espace de travail, écrit des documents sur le chiffre d'affaires pour l'espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `sales`, `prospector` et `success` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
+| `revops` (Remy) | répond au responsable de l'espace par des fils (tâches `crm-audit`, `sales-process`, `weekly-review`, `forecast`, `analysis`, `routing`), tient ses audits, règles, revues et prévisions dans son espace de travail, écrit des documents sur le chiffre d'affaires pour l'espace | le besoin `model`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `sales`, `prospector` et `success` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
 
 ### Compétences
 

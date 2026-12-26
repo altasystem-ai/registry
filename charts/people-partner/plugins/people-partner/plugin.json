@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "people-partner",
+  "version": "1.0.0",
+  "description": "The skills of People partner.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "onboarding-plan": {
+          "title": {
+            "en": "An onboarding plan, from before day one to day 90",
+            "fr": "Un plan d'intégration, d'avant le premier jour au jour 90"
+          }
+        },
+        "team-handbook": {
+          "title": {
+            "en": "A handbook page, one policy in plain words",
+            "fr": "Une page du règlement, une règle en mots simples"
+          }
+        },
+        "one-to-one": {
+          "title": {
+            "en": "One-to-ones and feedback",
+            "fr": "Entretiens individuels et retours"
+          }
+        },
+        "performance-review": {
+          "title": {
+            "en": "A performance and growth review",
+            "fr": "Une revue de performance et de progression"
+          }
+        },
+        "pay-levels": {
+          "title": {
+            "en": "Levels, pay bands and raises",
+            "fr": "Niveaux, fourchettes de salaire et augmentations"
+          }
+        },
+        "pulse-survey": {
+          "title": {
+            "en": "A pulse survey and its three actions",
+            "fr": "Une enquête courte et ses trois actions"
+          }
+        },
+        "offboarding": {
+          "title": {
+            "en": "A departure, from notice to last access",
+            "fr": "Un départ, du préavis au dernier accès"
+          }
+        },
+        "sensitive-situation": {
+          "title": {
+            "en": "A sensitive situation, written down and handed over",
+            "fr": "Une situation délicate, consignée et transmise"
+          }
+        }
+      }
+    }
+  }
+}

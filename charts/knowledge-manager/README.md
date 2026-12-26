@@ -16,7 +16,7 @@ removed.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `knowledge` (Milo) | answers the space's lead through threads (tasks `audit`, `structure`, `capture`, `record`, `review`, `handover`), keeps its registers and drafts in its workspace, writes knowledge documents for the space | the need `mind`, tier `mid` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `operations` and `people`; no channel, no shell, no browser, no web, no stored sign-in details |
+| `knowledge` (Milo) | answers the space's lead through threads (tasks `audit`, `structure`, `capture`, `record`, `review`, `handover`), keeps its registers and drafts in its workspace, writes knowledge documents for the space | the need `model`, tier `mid` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `operations` and `people`; no channel, no shell, no browser, no web, no stored sign-in details |
 
 ## Skills
 
@@ -64,7 +64,7 @@ décident de ce qui est gardé, archivé ou supprimé.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `knowledge` (Milo) | répond au responsable de l'espace par des fils (tâches `audit`, `structure`, `capture`, `record`, `review`, `handover`), tient ses registres et ses brouillons dans son espace de travail, écrit des documents de connaissance pour l'espace | le besoin `mind`, niveau `mid` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `operations` et `people` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
+| `knowledge` (Milo) | répond au responsable de l'espace par des fils (tâches `audit`, `structure`, `capture`, `record`, `review`, `handover`), tient ses registres et ses brouillons dans son espace de travail, écrit des documents de connaissance pour l'espace | le besoin `model`, niveau `mid` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `operations` et `people` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
 
 ### Compétences
 

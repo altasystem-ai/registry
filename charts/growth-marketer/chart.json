@@ -1,33 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "growth-marketer",
-  "version": "0.1.1",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "growth-marketer",
+  "version": "0.1.2",
+  "displayName": {
     "en": "Growth marketer",
     "fr": "Responsable de la croissance"
   },
-  "summary": {
+  "description": {
     "en": "The growth lead of a small company: the growth model with its loops and its AARRR funnel, the north star metric and its tree of input metrics, a scored experiment backlog, the design and the honest readout of each experiment, activation, retention and churn analysis from cohort exports, referral programme design and the quarterly growth review, all written as files from the exports placed in its workspace.",
     "fr": "Le responsable de la croissance d'une petite entreprise : le modèle de croissance avec ses boucles et son entonnoir AARRR, la métrique étoile du nord et son arbre de métriques d'entrée, un carnet d'expériences noté, la conception et la lecture honnête de chaque expérience, l'analyse de l'activation, de la rétention et de l'attrition à partir d'exports de cohortes, la conception d'un programme de parrainage et la revue trimestrielle de la croissance, le tout écrit sous forme de fichiers à partir des exports déposés dans son espace de travail."
   },
-  "why": {
-    "en": "A small company tries growth tactics one after another and cannot tell which one worked; one agent writes down how the company actually grows, finds the stage that limits it, ranks the experiments worth running, fixes the success rule before each test and reads the result without flattering it. It has no access to any tool or account: it works from the exports and notes the lead and the owner give it, and launches nothing itself.",
-    "fr": "Une petite entreprise essaie les tactiques de croissance l'une après l'autre sans savoir laquelle a marché ; un agent écrit comment l'entreprise grandit réellement, trouve l'étape qui la freine, classe les expériences qui valent la peine, fixe la règle de succès avant chaque test et lit le résultat sans l'embellir. Il n'a accès à aucun outil ni aucun compte : il travaille à partir des exports et des notes que le responsable et le propriétaire lui donnent, et ne lance rien lui-même."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "changes": {
-    "en": "The boundary with the role ads is written on both sides; the e-mail partner is named by its role key.",
-    "fr": "La limite avec le rôle ads est écrite des deux côtés ; le partenaire e-mail est nommé par sa clé de rôle."
-  },
-  "privacy": "shareable",
   "keywords": [
     "growth",
     "aarrr",
@@ -38,135 +24,133 @@
     "retention",
     "referral"
   ],
-  "categories": [
-    "work"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
-      },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "growth": "growth"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "audience",
-      "positioning",
-      "goals",
-      "material"
-    ],
-    "blocks": [
-      {
-        "id": "growth-setup",
-        "scope": "chart",
-        "max": 1200,
-        "title": {
-          "en": "Growth setup",
-          "fr": "Cadre de la croissance"
-        },
-        "hint": {
-          "en": "The business model (subscription, one-off sale, marketplace, free plan or trial), the main acquisition channels today, the analytics and billing tools whose exports can be provided, the weekly volume of visitors, sign-ups and customers, the growth goal of the year, and the actions that need the owner's agreement (discounts, rewards, messages to customers).",
-          "fr": "Le modèle économique (abonnement, vente ponctuelle, place de marché, offre gratuite ou essai), les principaux canaux d'acquisition actuels, les outils d'analyse et de facturation dont les exports peuvent être fournis, le volume hebdomadaire de visiteurs, d'inscriptions et de clients, l'objectif de croissance de l'année, et les actions qui demandent l'accord du propriétaire (remises, récompenses, messages aux clients)."
-        },
-        "ask": {
-          "en": "How does the company earn money, where do new customers come from today, which exports can be provided, what are the weekly volumes, what is this year's growth goal, and which actions need the owner's agreement?",
-          "fr": "Comment l'entreprise gagne-t-elle de l'argent, d'où viennent les nouveaux clients aujourd'hui, quels exports peuvent être fournis, quels sont les volumes hebdomadaires, quel est l'objectif de croissance de l'année, et quelles actions demandent l'accord du propriétaire ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "growth-model",
-        "fresh": "180d",
-        "title": {
-          "en": "Growth model and north star tree",
-          "fr": "Modèle de croissance et arbre de la métrique étoile du nord"
-        }
-      },
-      {
-        "kind": "experiment-backlog",
-        "fresh": "35d",
-        "title": {
-          "en": "Scored experiment backlog",
-          "fr": "Carnet d'expériences noté"
-        }
-      },
-      {
-        "kind": "growth-experiment",
-        "fresh": "90d",
-        "title": {
-          "en": "Growth experiment, design and readout",
-          "fr": "Expérience de croissance, conception et lecture"
-        }
-      },
-      {
-        "kind": "growth-review",
-        "fresh": "100d",
-        "title": {
-          "en": "Quarterly growth review",
-          "fr": "Revue trimestrielle de la croissance"
-        }
-      }
-    ]
-  },
-  "needs": {
-    "mind": {
-      "tier": "strong",
-      "why": {
-        "en": "Growth work reasons on funnels, cohorts and test statistics, and must resist reading noise as a win: a strong model.",
-        "fr": "Le travail de croissance raisonne sur des entonnoirs, des cohortes et des statistiques de test, et doit résister à la tentation de lire du bruit comme une victoire : un modèle fort."
-      }
-    }
-  },
-  "agents": [
-    {
-      "id": "growth",
-      "name": {
+  "agents": {
+    "growth": {
+      "instructions": [
+        "agents/growth/SOUL.md",
+        "agents/growth/IDENTITY.md",
+        "agents/growth/AGENTS.md"
+      ],
+      "displayName": {
         "en": "Malo",
         "fr": "Malo"
       },
-      "emoji": "🌱",
-      "summary": {
+      "description": {
         "en": "Writes the growth model and the north star tree, keeps the scored experiment backlog, designs each experiment with its stop rule and reads it honestly, analyses activation, retention and churn from cohort exports, designs the referral programme and writes the quarterly growth review; works only from the exports placed in its workspace and launches nothing itself.",
         "fr": "Écrit le modèle de croissance et l'arbre de la métrique étoile du nord, tient le carnet d'expériences noté, conçoit chaque expérience avec sa règle d'arrêt et la lit honnêtement, analyse l'activation, la rétention et l'attrition à partir d'exports de cohortes, conçoit le programme de parrainage et rédige la revue trimestrielle de la croissance ; travaille seulement à partir des exports déposés dans son espace de travail et ne lance rien lui-même."
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
+  },
+  "needs": {
+    "model": {
+      "why": {
+        "en": "Growth work reasons on funnels, cohorts and test statistics, and must resist reading noise as a win: a strong model.",
+        "fr": "Le travail de croissance raisonne sur des entonnoirs, des cohortes et des statistiques de test, et doit résister à la tentation de lire du bruit comme une victoire : un modèle fort."
+      },
+      "strength": "strong"
+    }
+  },
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
+      },
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
+      },
+      "space": {
+        "scope": "space",
+        "roles": {
+          "growth": "growth"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "offer",
+          "audience",
+          "positioning",
+          "goals",
+          "material"
+        ],
+        "blocks": [
+          {
+            "id": "growth-setup",
+            "scope": "chart",
+            "max": 1200,
+            "title": {
+              "en": "Growth setup",
+              "fr": "Cadre de la croissance"
+            },
+            "hint": {
+              "en": "The business model (subscription, one-off sale, marketplace, free plan or trial), the main acquisition channels today, the analytics and billing tools whose exports can be provided, the weekly volume of visitors, sign-ups and customers, the growth goal of the year, and the actions that need the owner's agreement (discounts, rewards, messages to customers).",
+              "fr": "Le modèle économique (abonnement, vente ponctuelle, place de marché, offre gratuite ou essai), les principaux canaux d'acquisition actuels, les outils d'analyse et de facturation dont les exports peuvent être fournis, le volume hebdomadaire de visiteurs, d'inscriptions et de clients, l'objectif de croissance de l'année, et les actions qui demandent l'accord du propriétaire (remises, récompenses, messages aux clients)."
+            },
+            "ask": {
+              "en": "How does the company earn money, where do new customers come from today, which exports can be provided, what are the weekly volumes, what is this year's growth goal, and which actions need the owner's agreement?",
+              "fr": "Comment l'entreprise gagne-t-elle de l'argent, d'où viennent les nouveaux clients aujourd'hui, quels exports peuvent être fournis, quels sont les volumes hebdomadaires, quel est l'objectif de croissance de l'année, et quelles actions demandent l'accord du propriétaire ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "growth-model",
+            "fresh": "180d",
+            "title": {
+              "en": "Growth model and north star tree",
+              "fr": "Modèle de croissance et arbre de la métrique étoile du nord"
+            }
+          },
+          {
+            "kind": "experiment-backlog",
+            "fresh": "35d",
+            "title": {
+              "en": "Scored experiment backlog",
+              "fr": "Carnet d'expériences noté"
+            }
+          },
+          {
+            "kind": "growth-experiment",
+            "fresh": "90d",
+            "title": {
+              "en": "Growth experiment, design and readout",
+              "fr": "Expérience de croissance, conception et lecture"
+            }
+          },
+          {
+            "kind": "growth-review",
+            "fresh": "100d",
+            "title": {
+              "en": "Quarterly growth review",
+              "fr": "Revue trimestrielle de la croissance"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "growth": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -174,285 +158,161 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "🌱",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "product"
+              },
+              {
+                "role": "data"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "product"
+              },
+              {
+                "role": "data"
+              },
+              {
+                "role": "email"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "model",
+                "title": {
+                  "en": "Write or update the growth model",
+                  "fr": "Écrire ou mettre à jour le modèle de croissance"
+                },
+                "summary": {
+                  "en": "The business model, the funnel exports by stage and by channel for the last months, and the growth goal of the year.",
+                  "fr": "Le modèle économique, les exports de l'entonnoir par étape et par canal sur les derniers mois, et l'objectif de croissance de l'année."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "backlog",
+                "title": {
+                  "en": "Add ideas and score the experiment backlog",
+                  "fr": "Ajouter des idées et noter le carnet d'expériences"
+                },
+                "summary": {
+                  "en": "The new ideas, where they come from, the stage of the funnel they aim at, and the team's capacity for the coming weeks.",
+                  "fr": "Les nouvelles idées, leur origine, l'étape de l'entonnoir qu'elles visent, et la capacité de l'équipe pour les semaines à venir."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "design",
+                "title": {
+                  "en": "Design an experiment",
+                  "fr": "Concevoir une expérience"
+                },
+                "summary": {
+                  "en": "The idea from the backlog, the page, message or offer that changes, the current value and weekly volume of the metric, and who can build and launch it.",
+                  "fr": "L'idée tirée du carnet, la page, le message ou l'offre qui change, la valeur actuelle et le volume hebdomadaire de la métrique, et qui peut la construire et la lancer."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "readout",
+                "title": {
+                  "en": "Read the result of an experiment",
+                  "fr": "Lire le résultat d'une expérience"
+                },
+                "summary": {
+                  "en": "The design document, the export of results per group and per day, and anything that changed during the test.",
+                  "fr": "Le document de conception, l'export des résultats par groupe et par jour, et tout ce qui a changé pendant le test."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "activation",
+                "title": {
+                  "en": "Analyse activation and onboarding",
+                  "fr": "Analyser l'activation et la prise en main"
+                },
+                "summary": {
+                  "en": "A cohort export of sign-ups with their first actions and dates, the onboarding steps as they are today, and the definition of a retained customer.",
+                  "fr": "Un export de cohortes d'inscrits avec leurs premières actions et leurs dates, les étapes de prise en main telles qu'elles sont aujourd'hui, et la définition d'un client retenu."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "retention",
+                "title": {
+                  "en": "Analyse retention and churn",
+                  "fr": "Analyser la rétention et l'attrition"
+                },
+                "summary": {
+                  "en": "The cohort export of customers or users with their activity or billing per month, the cancellation reasons collected, and the period to cover.",
+                  "fr": "L'export de cohortes de clients ou d'utilisateurs avec leur activité ou leur facturation par mois, les motifs de résiliation recueillis, et la période à couvrir."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "referral",
+                "title": {
+                  "en": "Design a referral programme",
+                  "fr": "Concevoir un programme de parrainage"
+                },
+                "summary": {
+                  "en": "The offer and its margin, how happy customers talk about it today, the budget the owner allows for rewards, and the countries concerned.",
+                  "fr": "L'offre et sa marge, la façon dont les clients satisfaits en parlent aujourd'hui, le budget que le propriétaire accepte pour les récompenses, et les pays concernés."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "review",
+                "title": {
+                  "en": "Write the quarterly growth review",
+                  "fr": "Rédiger la revue trimestrielle de la croissance"
+                },
+                "summary": {
+                  "en": "The quarter, the funnel and north star exports for the quarter and the one before, and the experiments run.",
+                  "fr": "Le trimestre, les exports de l'entonnoir et de la métrique étoile du nord pour ce trimestre et le précédent, et les expériences menées."
+                },
+                "result": "files",
+                "timeout": "2h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 10,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "growth-model",
-        "experiment-backlog",
-        "experiment-design",
-        "experiment-readout",
-        "activation-analysis",
-        "retention-analysis",
-        "referral-programme",
-        "growth-review"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "product"
-          },
-          {
-            "role": "data"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "product"
-          },
-          {
-            "role": "data"
-          },
-          {
-            "role": "email"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "model",
-            "title": {
-              "en": "Write or update the growth model",
-              "fr": "Écrire ou mettre à jour le modèle de croissance"
-            },
-            "summary": {
-              "en": "The business model, the funnel exports by stage and by channel for the last months, and the growth goal of the year.",
-              "fr": "Le modèle économique, les exports de l'entonnoir par étape et par canal sur les derniers mois, et l'objectif de croissance de l'année."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "backlog",
-            "title": {
-              "en": "Add ideas and score the experiment backlog",
-              "fr": "Ajouter des idées et noter le carnet d'expériences"
-            },
-            "summary": {
-              "en": "The new ideas, where they come from, the stage of the funnel they aim at, and the team's capacity for the coming weeks.",
-              "fr": "Les nouvelles idées, leur origine, l'étape de l'entonnoir qu'elles visent, et la capacité de l'équipe pour les semaines à venir."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "design",
-            "title": {
-              "en": "Design an experiment",
-              "fr": "Concevoir une expérience"
-            },
-            "summary": {
-              "en": "The idea from the backlog, the page, message or offer that changes, the current value and weekly volume of the metric, and who can build and launch it.",
-              "fr": "L'idée tirée du carnet, la page, le message ou l'offre qui change, la valeur actuelle et le volume hebdomadaire de la métrique, et qui peut la construire et la lancer."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "readout",
-            "title": {
-              "en": "Read the result of an experiment",
-              "fr": "Lire le résultat d'une expérience"
-            },
-            "summary": {
-              "en": "The design document, the export of results per group and per day, and anything that changed during the test.",
-              "fr": "Le document de conception, l'export des résultats par groupe et par jour, et tout ce qui a changé pendant le test."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "activation",
-            "title": {
-              "en": "Analyse activation and onboarding",
-              "fr": "Analyser l'activation et la prise en main"
-            },
-            "summary": {
-              "en": "A cohort export of sign-ups with their first actions and dates, the onboarding steps as they are today, and the definition of a retained customer.",
-              "fr": "Un export de cohortes d'inscrits avec leurs premières actions et leurs dates, les étapes de prise en main telles qu'elles sont aujourd'hui, et la définition d'un client retenu."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "retention",
-            "title": {
-              "en": "Analyse retention and churn",
-              "fr": "Analyser la rétention et l'attrition"
-            },
-            "summary": {
-              "en": "The cohort export of customers or users with their activity or billing per month, the cancellation reasons collected, and the period to cover.",
-              "fr": "L'export de cohortes de clients ou d'utilisateurs avec leur activité ou leur facturation par mois, les motifs de résiliation recueillis, et la période à couvrir."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "referral",
-            "title": {
-              "en": "Design a referral programme",
-              "fr": "Concevoir un programme de parrainage"
-            },
-            "summary": {
-              "en": "The offer and its margin, how happy customers talk about it today, the budget the owner allows for rewards, and the countries concerned.",
-              "fr": "L'offre et sa marge, la façon dont les clients satisfaits en parlent aujourd'hui, le budget que le propriétaire accepte pour les récompenses, et les pays concernés."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "review",
-            "title": {
-              "en": "Write the quarterly growth review",
-              "fr": "Rédiger la revue trimestrielle de la croissance"
-            },
-            "summary": {
-              "en": "The quarter, the funnel and north star exports for the quarter and the one before, and the experiments run.",
-              "fr": "Le trimestre, les exports de l'entonnoir et de la métrique étoile du nord pour ce trimestre et le précédent, et les expériences menées."
-            },
-            "result": "files",
-            "timeout": "2h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 10,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "growth-model",
-      "path": "skills/growth-model",
-      "title": {
-        "en": "The growth model: loops, AARRR funnel and north star tree",
-        "fr": "Le modèle de croissance : boucles, entonnoir AARRR et arbre de la métrique étoile du nord"
-      }
-    },
-    {
-      "slug": "experiment-backlog",
-      "path": "skills/experiment-backlog",
-      "title": {
-        "en": "The experiment backlog scored with ICE or RICE",
-        "fr": "Le carnet d'expériences noté avec ICE ou RICE"
-      }
-    },
-    {
-      "slug": "experiment-design",
-      "path": "skills/experiment-design",
-      "title": {
-        "en": "The experiment design document",
-        "fr": "Le document de conception d'une expérience"
-      }
-    },
-    {
-      "slug": "experiment-readout",
-      "path": "skills/experiment-readout",
-      "title": {
-        "en": "The experiment readout with honest statistics",
-        "fr": "La lecture d'une expérience avec des statistiques honnêtes"
-      }
-    },
-    {
-      "slug": "activation-analysis",
-      "path": "skills/activation-analysis",
-      "title": {
-        "en": "Activation and onboarding analysis from a cohort export",
-        "fr": "Analyse de l'activation et de la prise en main à partir d'un export de cohortes"
-      }
-    },
-    {
-      "slug": "retention-analysis",
-      "path": "skills/retention-analysis",
-      "title": {
-        "en": "Retention and churn analysis with re-engagement ideas",
-        "fr": "Analyse de la rétention et de l'attrition avec des idées de réengagement"
-      }
-    },
-    {
-      "slug": "referral-programme",
-      "path": "skills/referral-programme",
-      "title": {
-        "en": "Referral programme design",
-        "fr": "La conception d'un programme de parrainage"
-      }
-    },
-    {
-      "slug": "growth-review",
-      "path": "skills/growth-review",
-      "title": {
-        "en": "The quarterly growth review",
-        "fr": "La revue trimestrielle de la croissance"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "growth",
-      "do": "agent.create",
-      "args": {
-        "agent": "growth"
+      "why": {
+        "en": "A small company tries growth tactics one after another and cannot tell which one worked; one agent writes down how the company actually grows, finds the stage that limits it, ranks the experiments worth running, fixes the success rule before each test and reads the result without flattering it. It has no access to any tool or account: it works from the exports and notes the lead and the owner give it, and launches nothing itself.",
+        "fr": "Une petite entreprise essaie les tactiques de croissance l'une après l'autre sans savoir laquelle a marché ; un agent écrit comment l'entreprise grandit réellement, trouve l'étape qui la freine, classe les expériences qui valent la peine, fixe la règle de succès avant chaque test et lit le résultat sans l'embellir. Il n'a accès à aucun outil ni aucun compte : il travaille à partir des exports et des notes que le responsable et le propriétaire lui donnent, et ne lance rien lui-même."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "growth"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "growth"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "growth"
-      }
-    ],
-    "alive": [
-      {
-        "id": "growth-present",
-        "title": {
-          "en": "The agent growth is there",
-          "fr": "L'agent growth est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "growth"
-        },
-        "every": "1h",
-        "part": "growth"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
-    "sha256": "06f60b71e71a08e40ada5a975c61f3c3e1ffa677746ff076819ac4322a0dda1e"
   }
 }

@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "community-manager",
+  "version": "1.0.0",
+  "description": "The skills of Community manager.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "community-strategy": {
+          "title": {
+            "en": "Community strategy, charter and member journey",
+            "fr": "Stratégie, charte et parcours des membres"
+          }
+        },
+        "code-of-conduct": {
+          "title": {
+            "en": "Code of conduct and moderation guide",
+            "fr": "Code de conduite et guide de modération"
+          }
+        },
+        "member-onboarding": {
+          "title": {
+            "en": "Welcome and onboarding of new members",
+            "fr": "Accueil et intégration des nouveaux membres"
+          }
+        },
+        "programming-calendar": {
+          "title": {
+            "en": "The programming calendar: rituals, AMAs, challenges",
+            "fr": "Le calendrier d'animation : rituels, sessions de questions, défis"
+          }
+        },
+        "champions-programme": {
+          "title": {
+            "en": "The champions programme",
+            "fr": "Le programme d'ambassadeurs"
+          }
+        },
+        "health-report": {
+          "title": {
+            "en": "The monthly community health report",
+            "fr": "Le bilan de santé mensuel de la communauté"
+          }
+        },
+        "feedback-digest": {
+          "title": {
+            "en": "The feedback digest for the product team",
+            "fr": "La synthèse des retours pour l'équipe produit"
+          }
+        },
+        "conflict-crisis": {
+          "title": {
+            "en": "Conflicts and community crises",
+            "fr": "Conflits et crises de la communauté"
+          }
+        }
+      }
+    }
+  }
+}

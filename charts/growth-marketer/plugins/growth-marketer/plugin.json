@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "growth-marketer",
+  "version": "1.0.0",
+  "description": "The skills of Growth marketer.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "growth-model": {
+          "title": {
+            "en": "The growth model: loops, AARRR funnel and north star tree",
+            "fr": "Le modèle de croissance : boucles, entonnoir AARRR et arbre de la métrique étoile du nord"
+          }
+        },
+        "experiment-backlog": {
+          "title": {
+            "en": "The experiment backlog scored with ICE or RICE",
+            "fr": "Le carnet d'expériences noté avec ICE ou RICE"
+          }
+        },
+        "experiment-design": {
+          "title": {
+            "en": "The experiment design document",
+            "fr": "Le document de conception d'une expérience"
+          }
+        },
+        "experiment-readout": {
+          "title": {
+            "en": "The experiment readout with honest statistics",
+            "fr": "La lecture d'une expérience avec des statistiques honnêtes"
+          }
+        },
+        "activation-analysis": {
+          "title": {
+            "en": "Activation and onboarding analysis from a cohort export",
+            "fr": "Analyse de l'activation et de la prise en main à partir d'un export de cohortes"
+          }
+        },
+        "retention-analysis": {
+          "title": {
+            "en": "Retention and churn analysis with re-engagement ideas",
+            "fr": "Analyse de la rétention et de l'attrition avec des idées de réengagement"
+          }
+        },
+        "referral-programme": {
+          "title": {
+            "en": "Referral programme design",
+            "fr": "La conception d'un programme de parrainage"
+          }
+        },
+        "growth-review": {
+          "title": {
+            "en": "The quarterly growth review",
+            "fr": "La revue trimestrielle de la croissance"
+          }
+        }
+      }
+    }
+  }
+}

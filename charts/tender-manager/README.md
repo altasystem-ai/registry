@@ -16,7 +16,7 @@ written in the tender file or the setup is marked to be confirmed.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `tenders` (Agathe) | answers the space's lead through threads (tasks `qualify`, `analyse`, `proposal`, `pricing-check`, `submission`, `debrief`), keeps its matrices, plans, checklists and library in its workspace, writes tender documents for the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `sales`, `legal` and `finance`; no channel, no shell, no browser, no web, no stored sign-in details |
+| `tenders` (Agathe) | answers the space's lead through threads (tasks `qualify`, `analyse`, `proposal`, `pricing-check`, `submission`, `debrief`), keeps its matrices, plans, checklists and library in its workspace, writes tender documents for the space | the need `model`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `sales`, `legal` and `finance`; no channel, no shell, no browser, no web, no stored sign-in details |
 
 ## Skills
 
@@ -61,7 +61,7 @@ toute règle absente du dossier de consultation et du cadrage est marquée à co
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `tenders` (Agathe) | répond au responsable de l'espace par des fils (tâches `qualify`, `analyse`, `proposal`, `pricing-check`, `submission`, `debrief`), tient ses matrices, plans, listes et sa bibliothèque dans son espace de travail, écrit des documents d'appels d'offres pour l'espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `sales`, `legal` et `finance` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
+| `tenders` (Agathe) | répond au responsable de l'espace par des fils (tâches `qualify`, `analyse`, `proposal`, `pricing-check`, `submission`, `debrief`), tient ses matrices, plans, listes et sa bibliothèque dans son espace de travail, écrit des documents d'appels d'offres pour l'espace | le besoin `model`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `sales`, `legal` et `finance` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
 
 ### Compétences
 

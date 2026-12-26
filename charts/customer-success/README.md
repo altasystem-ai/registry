@@ -9,7 +9,7 @@ no customer: every message is a draft in its workspace, and a commercial gesture
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `success` (Theo) | answers the workspace's lead through threads (tasks `onboarding`, `account-review`, `churn-risk`, `renewal`, `feedback`, `portfolio`), keeps `accounts.md` and one file per piece of work | the need `mind` | read, write and edit in its workspace, read the space's knowledge, write its documents, propose its block, threads with the lead, support, sales and revenue operations; no channel, no shell, no browser, no web, no secrets |
+| `success` (Theo) | answers the workspace's lead through threads (tasks `onboarding`, `account-review`, `churn-risk`, `renewal`, `feedback`, `portfolio`), keeps `accounts.md` and one file per piece of work | the need `model` | read, write and edit in its workspace, read the space's knowledge, write its documents, propose its block, threads with the lead, support, sales and revenue operations; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -51,7 +51,7 @@ geste commercial est la décision du propriétaire.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `success` (Theo) | répond au responsable de l'espace de travail par des fils (tâches `onboarding`, `account-review`, `churn-risk`, `renewal`, `feedback`, `portfolio`), tient `accounts.md` et un fichier par travail | le besoin `mind` | lire, écrire et modifier dans son espace, lire la connaissance de l'espace, écrire ses documents, proposer son bloc, fils avec le responsable, le support, les ventes et les opérations commerciales ; pas de canal, pas de terminal, pas de navigateur, pas de web, pas de secrets |
+| `success` (Theo) | répond au responsable de l'espace de travail par des fils (tâches `onboarding`, `account-review`, `churn-risk`, `renewal`, `feedback`, `portfolio`), tient `accounts.md` et un fichier par travail | le besoin `model` | lire, écrire et modifier dans son espace, lire la connaissance de l'espace, écrire ses documents, proposer son bloc, fils avec le responsable, le support, les ventes et les opérations commerciales ; pas de canal, pas de terminal, pas de navigateur, pas de web, pas de secrets |
 
 ### Compétences
 

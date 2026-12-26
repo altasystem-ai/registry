@@ -1,0 +1,58 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "product-manager",
+  "version": "1.0.0",
+  "description": "The skills of Product manager.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "discovery": {
+          "title": {
+            "en": "Interviews and their synthesis",
+            "fr": "Entretiens et leur synthèse"
+          }
+        },
+        "opportunity-tree": {
+          "title": {
+            "en": "Opportunity tree and problem framing",
+            "fr": "Arbre des opportunités et cadrage du problème"
+          }
+        },
+        "product-spec": {
+          "title": {
+            "en": "A one-page spec",
+            "fr": "Une spécification d'une page"
+          }
+        },
+        "prioritisation": {
+          "title": {
+            "en": "Scoring and the roadmap",
+            "fr": "Notation et feuille de route"
+          }
+        },
+        "product-metrics": {
+          "title": {
+            "en": "Metrics and experiments",
+            "fr": "Métriques et expériences"
+          }
+        },
+        "launch": {
+          "title": {
+            "en": "Launch checklist and release notes",
+            "fr": "Liste de lancement et notes de version"
+          }
+        },
+        "feedback-log": {
+          "title": {
+            "en": "The feedback log",
+            "fr": "Le registre des retours"
+          }
+        }
+      }
+    }
+  }
+}

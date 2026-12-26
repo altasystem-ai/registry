@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "content-strategist",
+  "version": "1.0.0",
+  "description": "The skills of Content strategist.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "content-strategy": {
+          "title": {
+            "en": "Content strategy, pillars and clusters",
+            "fr": "Stratégie de contenu, piliers et grappes"
+          }
+        },
+        "content-audit": {
+          "title": {
+            "en": "The content audit: keep, improve, merge, remove",
+            "fr": "L'audit des contenus : garder, améliorer, fusionner, retirer"
+          }
+        },
+        "editorial-calendar": {
+          "title": {
+            "en": "An editorial calendar sized to the team",
+            "fr": "Un calendrier éditorial à la mesure de l'équipe"
+          }
+        },
+        "editorial-line": {
+          "title": {
+            "en": "The editorial line and the contribution guide",
+            "fr": "La ligne éditoriale et le guide de contribution"
+          }
+        },
+        "repurposing-plan": {
+          "title": {
+            "en": "One long piece, many formats",
+            "fr": "Un contenu long, plusieurs formats"
+          }
+        },
+        "newsletter-plan": {
+          "title": {
+            "en": "The newsletter concept and issue plan",
+            "fr": "Le concept de la lettre d'information et le plan des numéros"
+          }
+        },
+        "expert-interview": {
+          "title": {
+            "en": "The expert interview that draws out ideas",
+            "fr": "L'entretien d'expert qui fait émerger les idées"
+          }
+        },
+        "content-review": {
+          "title": {
+            "en": "The quarterly content review",
+            "fr": "La revue trimestrielle des contenus"
+          }
+        }
+      }
+    }
+  }
+}

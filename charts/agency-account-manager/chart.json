@@ -1,29 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "agency-account-manager",
-  "version": "0.1.0",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "agency-account-manager",
+  "version": "0.1.1",
+  "displayName": {
     "en": "Agency account and delivery manager",
     "fr": "Chargée de compte et de production en agence"
   },
-  "summary": {
+  "description": {
     "en": "Account and delivery management for a small agency or service studio (marketing, design, web, consulting) running many client engagements: brief intake and the brief-back, the scope of work and the estimate from the agency's rate card, the resourcing plan across clients, the monthly client report and meeting agenda, the scope creep log and change order drafts, retainer burn and profitability per client from a timesheet export, the client health review and renewal plan, and the review checklist before anything goes to a client, all prepared from the files placed in its workspace.",
     "fr": "La gestion des comptes et de la production d'une petite agence ou d'un studio de services (marketing, design, web, conseil) qui mène de nombreuses missions clients : la prise de brief et sa reformulation, le cahier des charges et le devis à partir de la grille tarifaire de l'agence, le plan de charge entre les clients, le rapport client mensuel et l'ordre du jour des réunions, le registre des dérives de périmètre et les projets d'avenants, la consommation des forfaits et la rentabilité par client à partir d'un export des feuilles de temps, la revue de santé des clients et le plan de renouvellement, et la liste de contrôle avant tout envoi à un client, préparés à partir des fichiers déposés dans son espace de travail."
   },
-  "why": {
-    "en": "A small agency loses its margin in unbilled extra requests, retainers that burn before the month ends and teams booked twice; one agent keeps every client's scope, hours, reports and health in the same order, from the rate card and the timesheet export it is given. It sends nothing to clients, signs nothing and sets no price outside the rate card: the owner decides and sends.",
-    "fr": "Une petite agence perd sa marge dans les demandes supplémentaires non facturées, les forfaits consommés avant la fin du mois et les équipes réservées deux fois ; un agent tient le périmètre, les heures, les rapports et la santé de chaque client dans le même ordre, à partir de la grille tarifaire et de l'export des feuilles de temps qui lui sont fournis. Il n'envoie rien aux clients, ne signe rien et ne fixe aucun prix hors de la grille : le propriétaire décide et envoie."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "privacy": "shareable",
   "keywords": [
     "agency",
     "account-management",
@@ -34,142 +24,140 @@
     "profitability",
     "change-order"
   ],
-  "categories": [
-    "work"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
-      },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "agency": "agency"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "audience",
-      "goals",
-      "material"
-    ],
-    "blocks": [
-      {
-        "id": "agency-setup",
-        "scope": "chart",
-        "max": 1200,
-        "title": {
-          "en": "Agency setup",
-          "fr": "Paramètres de l'agence"
-        },
-        "hint": {
-          "en": "The services sold, the name of the rate card file in the workspace and its currency, the team (roles, contract hours, billable target), the clients with their engagement type (retainer, fixed-price project, time and materials) and contract end dates, the timesheet tool whose export is used, the target delivery margin, the number of revision rounds included, and the report rhythm agreed with clients.",
-          "fr": "Les services vendus, le nom du fichier de la grille tarifaire dans l'espace de travail et sa devise, l'équipe (rôles, heures contractuelles, objectif d'heures facturables), les clients avec leur type de mission (forfait récurrent, projet au forfait, régie) et leurs dates de fin de contrat, l'outil de feuilles de temps dont l'export est utilisé, la marge de production visée, le nombre de tours de corrections inclus, et le rythme des rapports convenu avec les clients."
-        },
-        "ask": {
-          "en": "Which services does the agency sell, where is the rate card, who is on the team and for how many hours, which clients are active under which type of contract, which timesheet export is available, and what margin is aimed for?",
-          "fr": "Quels services l'agence vend-elle, où se trouve la grille tarifaire, qui compose l'équipe et pour combien d'heures, quels clients sont actifs et sous quel type de contrat, quel export des feuilles de temps est disponible, et quelle marge est visée ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "scope-of-work",
-        "fresh": "90d",
-        "title": {
-          "en": "Scope of work and estimate",
-          "fr": "Cahier des charges et devis"
-        }
-      },
-      {
-        "kind": "capacity-plan",
-        "fresh": "14d",
-        "title": {
-          "en": "Resourcing and capacity plan",
-          "fr": "Plan de charge et de capacité"
-        }
-      },
-      {
-        "kind": "client-report",
-        "fresh": "35d",
-        "title": {
-          "en": "Monthly client report",
-          "fr": "Rapport client mensuel"
-        }
-      },
-      {
-        "kind": "client-profitability",
-        "fresh": "35d",
-        "title": {
-          "en": "Retainer burn and profitability per client",
-          "fr": "Consommation des forfaits et rentabilité par client"
-        }
-      },
-      {
-        "kind": "client-health",
-        "fresh": "95d",
-        "title": {
-          "en": "Client health and renewals",
-          "fr": "Santé des clients et renouvellements"
-        }
-      }
-    ]
-  },
-  "needs": {
-    "mind": {
-      "tier": "strong",
-      "why": {
-        "en": "Account management reads briefs and client exchanges, does careful arithmetic on hours, rates and margins, and writes documents a client will read: a capable general model.",
-        "fr": "La gestion de comptes lit des briefs et des échanges avec les clients, calcule avec soin des heures, des taux et des marges, et rédige des documents qu'un client lira : un modèle général capable."
-      }
-    }
-  },
-  "agents": [
-    {
-      "id": "agency",
-      "name": {
+  "agents": {
+    "agency": {
+      "instructions": [
+        "agents/agency/SOUL.md",
+        "agents/agency/IDENTITY.md",
+        "agents/agency/AGENTS.md"
+      ],
+      "displayName": {
         "en": "Lise",
         "fr": "Lise"
       },
-      "emoji": "📐",
-      "summary": {
+      "description": {
         "en": "Turns client briefs into brief-backs, scopes and estimates from the rate card, plans the team across clients, prepares monthly reports and agendas, logs scope changes and drafts change orders, tracks retainer burn and margin per client, reviews client health and renewals, and checks deliverables before they go out; works only from the files placed in its workspace and sends nothing.",
         "fr": "Transforme les briefs clients en reformulations, établit cahiers des charges et devis à partir de la grille tarifaire, planifie l'équipe entre les clients, prépare rapports mensuels et ordres du jour, consigne les changements de périmètre et rédige les avenants, suit la consommation des forfaits et la marge par client, revoit la santé des clients et les renouvellements, et vérifie les livrables avant leur envoi ; travaille seulement à partir des fichiers déposés dans son espace de travail et n'envoie rien."
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
+  },
+  "needs": {
+    "model": {
+      "why": {
+        "en": "Account management reads briefs and client exchanges, does careful arithmetic on hours, rates and margins, and writes documents a client will read: a capable general model.",
+        "fr": "La gestion de comptes lit des briefs et des échanges avec les clients, calcule avec soin des heures, des taux et des marges, et rédige des documents qu'un client lira : un modèle général capable."
+      },
+      "strength": "strong"
+    }
+  },
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
+      },
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
+      },
+      "space": {
+        "scope": "space",
+        "roles": {
+          "agency": "agency"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "offer",
+          "audience",
+          "goals",
+          "material"
+        ],
+        "blocks": [
+          {
+            "id": "agency-setup",
+            "scope": "chart",
+            "max": 1200,
+            "title": {
+              "en": "Agency setup",
+              "fr": "Paramètres de l'agence"
+            },
+            "hint": {
+              "en": "The services sold, the name of the rate card file in the workspace and its currency, the team (roles, contract hours, billable target), the clients with their engagement type (retainer, fixed-price project, time and materials) and contract end dates, the timesheet tool whose export is used, the target delivery margin, the number of revision rounds included, and the report rhythm agreed with clients.",
+              "fr": "Les services vendus, le nom du fichier de la grille tarifaire dans l'espace de travail et sa devise, l'équipe (rôles, heures contractuelles, objectif d'heures facturables), les clients avec leur type de mission (forfait récurrent, projet au forfait, régie) et leurs dates de fin de contrat, l'outil de feuilles de temps dont l'export est utilisé, la marge de production visée, le nombre de tours de corrections inclus, et le rythme des rapports convenu avec les clients."
+            },
+            "ask": {
+              "en": "Which services does the agency sell, where is the rate card, who is on the team and for how many hours, which clients are active under which type of contract, which timesheet export is available, and what margin is aimed for?",
+              "fr": "Quels services l'agence vend-elle, où se trouve la grille tarifaire, qui compose l'équipe et pour combien d'heures, quels clients sont actifs et sous quel type de contrat, quel export des feuilles de temps est disponible, et quelle marge est visée ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "scope-of-work",
+            "fresh": "90d",
+            "title": {
+              "en": "Scope of work and estimate",
+              "fr": "Cahier des charges et devis"
+            }
+          },
+          {
+            "kind": "capacity-plan",
+            "fresh": "14d",
+            "title": {
+              "en": "Resourcing and capacity plan",
+              "fr": "Plan de charge et de capacité"
+            }
+          },
+          {
+            "kind": "client-report",
+            "fresh": "35d",
+            "title": {
+              "en": "Monthly client report",
+              "fr": "Rapport client mensuel"
+            }
+          },
+          {
+            "kind": "client-profitability",
+            "fresh": "35d",
+            "title": {
+              "en": "Retainer burn and profitability per client",
+              "fr": "Consommation des forfaits et rentabilité par client"
+            }
+          },
+          {
+            "kind": "client-health",
+            "fresh": "95d",
+            "title": {
+              "en": "Client health and renewals",
+              "fr": "Santé des clients et renouvellements"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "agency": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -177,288 +165,164 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "📐",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "project"
+              },
+              {
+                "role": "sales"
+              },
+              {
+                "role": "finance"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "project"
+              },
+              {
+                "role": "sales"
+              },
+              {
+                "role": "finance"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "brief",
+                "title": {
+                  "en": "Turn a client brief into a brief-back",
+                  "fr": "Transformer le brief d'un client en reformulation"
+                },
+                "summary": {
+                  "en": "The client's brief or the notes of the call, the client's earlier work and guidelines, the deadline and the budget if stated.",
+                  "fr": "Le brief du client ou les notes de l'appel, les travaux antérieurs et les chartes du client, l'échéance et le budget s'ils sont donnés."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "estimate",
+                "title": {
+                  "en": "Write a scope of work and an estimate",
+                  "fr": "Rédiger un cahier des charges et un devis estimatif"
+                },
+                "summary": {
+                  "en": "The brief-back agreed, the rate card in the workspace, the team that would do the work, and any comparable past job with its actual hours.",
+                  "fr": "La reformulation validée, la grille tarifaire déposée dans l'espace de travail, l'équipe qui ferait le travail, et tout projet comparable passé avec ses heures réelles."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "capacity",
+                "title": {
+                  "en": "Plan resourcing across clients",
+                  "fr": "Planifier les ressources entre les clients"
+                },
+                "summary": {
+                  "en": "The team list with contract hours and absences, the commitments of each client for the coming weeks, and the new work waiting to start.",
+                  "fr": "La liste de l'équipe avec ses heures contractuelles et ses absences, les engagements de chaque client pour les semaines à venir, et le nouveau travail en attente."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "report",
+                "title": {
+                  "en": "Prepare the monthly client report and meeting agenda",
+                  "fr": "Préparer le rapport client mensuel et l'ordre du jour"
+                },
+                "summary": {
+                  "en": "The client, the month, the work delivered, the figures the client tracks (exports saved as files), and the open points from the last meeting.",
+                  "fr": "Le client, le mois, le travail livré, les indicateurs suivis par le client (exports enregistrés en fichiers), et les points ouverts de la dernière réunion."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "change-order",
+                "title": {
+                  "en": "Log a scope change and draft a change order",
+                  "fr": "Consigner un changement de périmètre et rédiger un avenant"
+                },
+                "summary": {
+                  "en": "The client's request as written, the signed scope of work, the hours already spent and the rate card.",
+                  "fr": "La demande du client telle qu'écrite, le cahier des charges signé, les heures déjà passées et la grille tarifaire."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "burn",
+                "title": {
+                  "en": "Compute retainer burn and client profitability",
+                  "fr": "Calculer la consommation du forfait et la rentabilité par client"
+                },
+                "summary": {
+                  "en": "The timesheet export for the period, the fee of each client for the period, the internal cost rates or salaries given by the owner, and outside costs re-billed or not.",
+                  "fr": "L'export des feuilles de temps de la période, les honoraires de chaque client sur la période, les coûts horaires internes ou salaires donnés par le propriétaire, et les frais externes refacturés ou non."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "health",
+                "title": {
+                  "en": "Review client health and plan the renewal",
+                  "fr": "Revoir la santé d'un client et préparer le renouvellement"
+                },
+                "summary": {
+                  "en": "The client or the whole portfolio, the contract end dates, the last reports and profitability, and the notes of recent exchanges.",
+                  "fr": "Le client ou tout le portefeuille, les dates de fin de contrat, les derniers rapports et la rentabilité, et les notes des derniers échanges."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "review",
+                "title": {
+                  "en": "Check a deliverable before it goes to the client",
+                  "fr": "Vérifier un livrable avant son envoi au client"
+                },
+                "summary": {
+                  "en": "The deliverable or its description, the brief-back and scope of work, the client's brand or style guide, and the rights of images, fonts and music used.",
+                  "fr": "Le livrable ou sa description, la reformulation et le cahier des charges, la charte de marque ou de style du client, et les droits des images, polices et musiques utilisées."
+                },
+                "result": "files",
+                "timeout": "1h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 12,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "brief-intake",
-        "scope-estimate",
-        "capacity-plan",
-        "client-report",
-        "scope-change",
-        "retainer-profitability",
-        "client-health",
-        "delivery-review"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "project"
-          },
-          {
-            "role": "sales"
-          },
-          {
-            "role": "finance"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "project"
-          },
-          {
-            "role": "sales"
-          },
-          {
-            "role": "finance"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "brief",
-            "title": {
-              "en": "Turn a client brief into a brief-back",
-              "fr": "Transformer le brief d'un client en reformulation"
-            },
-            "summary": {
-              "en": "The client's brief or the notes of the call, the client's earlier work and guidelines, the deadline and the budget if stated.",
-              "fr": "Le brief du client ou les notes de l'appel, les travaux antérieurs et les chartes du client, l'échéance et le budget s'ils sont donnés."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "estimate",
-            "title": {
-              "en": "Write a scope of work and an estimate",
-              "fr": "Rédiger un cahier des charges et un devis estimatif"
-            },
-            "summary": {
-              "en": "The brief-back agreed, the rate card in the workspace, the team that would do the work, and any comparable past job with its actual hours.",
-              "fr": "La reformulation validée, la grille tarifaire déposée dans l'espace de travail, l'équipe qui ferait le travail, et tout projet comparable passé avec ses heures réelles."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "capacity",
-            "title": {
-              "en": "Plan resourcing across clients",
-              "fr": "Planifier les ressources entre les clients"
-            },
-            "summary": {
-              "en": "The team list with contract hours and absences, the commitments of each client for the coming weeks, and the new work waiting to start.",
-              "fr": "La liste de l'équipe avec ses heures contractuelles et ses absences, les engagements de chaque client pour les semaines à venir, et le nouveau travail en attente."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "report",
-            "title": {
-              "en": "Prepare the monthly client report and meeting agenda",
-              "fr": "Préparer le rapport client mensuel et l'ordre du jour"
-            },
-            "summary": {
-              "en": "The client, the month, the work delivered, the figures the client tracks (exports saved as files), and the open points from the last meeting.",
-              "fr": "Le client, le mois, le travail livré, les indicateurs suivis par le client (exports enregistrés en fichiers), et les points ouverts de la dernière réunion."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "change-order",
-            "title": {
-              "en": "Log a scope change and draft a change order",
-              "fr": "Consigner un changement de périmètre et rédiger un avenant"
-            },
-            "summary": {
-              "en": "The client's request as written, the signed scope of work, the hours already spent and the rate card.",
-              "fr": "La demande du client telle qu'écrite, le cahier des charges signé, les heures déjà passées et la grille tarifaire."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "burn",
-            "title": {
-              "en": "Compute retainer burn and client profitability",
-              "fr": "Calculer la consommation du forfait et la rentabilité par client"
-            },
-            "summary": {
-              "en": "The timesheet export for the period, the fee of each client for the period, the internal cost rates or salaries given by the owner, and outside costs re-billed or not.",
-              "fr": "L'export des feuilles de temps de la période, les honoraires de chaque client sur la période, les coûts horaires internes ou salaires donnés par le propriétaire, et les frais externes refacturés ou non."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "health",
-            "title": {
-              "en": "Review client health and plan the renewal",
-              "fr": "Revoir la santé d'un client et préparer le renouvellement"
-            },
-            "summary": {
-              "en": "The client or the whole portfolio, the contract end dates, the last reports and profitability, and the notes of recent exchanges.",
-              "fr": "Le client ou tout le portefeuille, les dates de fin de contrat, les derniers rapports et la rentabilité, et les notes des derniers échanges."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "review",
-            "title": {
-              "en": "Check a deliverable before it goes to the client",
-              "fr": "Vérifier un livrable avant son envoi au client"
-            },
-            "summary": {
-              "en": "The deliverable or its description, the brief-back and scope of work, the client's brand or style guide, and the rights of images, fonts and music used.",
-              "fr": "Le livrable ou sa description, la reformulation et le cahier des charges, la charte de marque ou de style du client, et les droits des images, polices et musiques utilisées."
-            },
-            "result": "files",
-            "timeout": "1h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 12,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "brief-intake",
-      "path": "skills/brief-intake",
-      "title": {
-        "en": "From client brief to brief-back",
-        "fr": "Du brief client à la reformulation"
-      }
-    },
-    {
-      "slug": "scope-estimate",
-      "path": "skills/scope-estimate",
-      "title": {
-        "en": "Scope of work and estimate from the rate card",
-        "fr": "Cahier des charges et devis à partir de la grille tarifaire"
-      }
-    },
-    {
-      "slug": "capacity-plan",
-      "path": "skills/capacity-plan",
-      "title": {
-        "en": "Resourcing and capacity across clients",
-        "fr": "Ressources et capacité entre les clients"
-      }
-    },
-    {
-      "slug": "client-report",
-      "path": "skills/client-report",
-      "title": {
-        "en": "Monthly client report and meeting agenda",
-        "fr": "Rapport client mensuel et ordre du jour"
-      }
-    },
-    {
-      "slug": "scope-change",
-      "path": "skills/scope-change",
-      "title": {
-        "en": "Scope creep log and change orders",
-        "fr": "Registre des dérives de périmètre et avenants"
-      }
-    },
-    {
-      "slug": "retainer-profitability",
-      "path": "skills/retainer-profitability",
-      "title": {
-        "en": "Retainer burn and profitability per client",
-        "fr": "Consommation des forfaits et rentabilité par client"
-      }
-    },
-    {
-      "slug": "client-health",
-      "path": "skills/client-health",
-      "title": {
-        "en": "Client health review and renewal plan",
-        "fr": "Revue de santé client et plan de renouvellement"
-      }
-    },
-    {
-      "slug": "delivery-review",
-      "path": "skills/delivery-review",
-      "title": {
-        "en": "Review checklist before delivery to the client",
-        "fr": "Liste de contrôle avant livraison au client"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "agency",
-      "do": "agent.create",
-      "args": {
-        "agent": "agency"
+      "why": {
+        "en": "A small agency loses its margin in unbilled extra requests, retainers that burn before the month ends and teams booked twice; one agent keeps every client's scope, hours, reports and health in the same order, from the rate card and the timesheet export it is given. It sends nothing to clients, signs nothing and sets no price outside the rate card: the owner decides and sends.",
+        "fr": "Une petite agence perd sa marge dans les demandes supplémentaires non facturées, les forfaits consommés avant la fin du mois et les équipes réservées deux fois ; un agent tient le périmètre, les heures, les rapports et la santé de chaque client dans le même ordre, à partir de la grille tarifaire et de l'export des feuilles de temps qui lui sont fournis. Il n'envoie rien aux clients, ne signe rien et ne fixe aucun prix hors de la grille : le propriétaire décide et envoie."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "agency"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "agency"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "agency"
-      }
-    ],
-    "alive": [
-      {
-        "id": "agency-present",
-        "title": {
-          "en": "The agent agency is there",
-          "fr": "L'agent agency est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "agency"
-        },
-        "every": "1h",
-        "part": "agency"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
-    "sha256": "c8fc9283b14cf50f6452898336d022cc0caaf1d96f402822aa159a91c6878648"
   }
 }

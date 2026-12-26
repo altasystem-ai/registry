@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "purchasing-manager",
+  "version": "1.0.0",
+  "description": "The skills of Purchasing manager.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "need-spec": {
+          "title": {
+            "en": "The written need before any supplier",
+            "fr": "Le besoin écrit avant tout fournisseur"
+          }
+        },
+        "rfq-compare": {
+          "title": {
+            "en": "Request for quotation and comparison on total cost",
+            "fr": "Appel d'offres et comparaison en coût total"
+          }
+        },
+        "supplier-vetting": {
+          "title": {
+            "en": "Supplier checks and onboarding",
+            "fr": "Vérification et référencement d'un fournisseur"
+          }
+        },
+        "negotiation-prep": {
+          "title": {
+            "en": "Negotiation preparation",
+            "fr": "La préparation d'une négociation"
+          }
+        },
+        "order-receiving": {
+          "title": {
+            "en": "Purchase orders and receiving",
+            "fr": "Bons de commande et réception"
+          }
+        },
+        "stock-replenishment": {
+          "title": {
+            "en": "Stock and replenishment",
+            "fr": "Le stock et le réapprovisionnement"
+          }
+        },
+        "supplier-scorecard": {
+          "title": {
+            "en": "The supplier scorecard and review",
+            "fr": "L'évaluation et la revue des fournisseurs"
+          }
+        },
+        "spend-review": {
+          "title": {
+            "en": "Spend review and renewal calendar",
+            "fr": "Revue des dépenses et calendrier des renouvellements"
+          }
+        }
+      }
+    }
+  }
+}

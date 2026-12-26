@@ -1,33 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "sustainability-officer",
-  "version": "0.1.2",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "sustainability-officer",
+  "version": "0.1.3",
+  "displayName": {
     "en": "Sustainability (CSR / ESG) manager",
     "fr": "Responsable RSE et développement durable"
   },
-  "summary": {
+  "description": {
     "en": "Sustainability for a small company: a simple double materiality assessment, the greenhouse gas inventory of scopes 1, 2 and the main scope 3 categories following the GHG Protocol, the reduction plan with costs and savings, answers to customers' and funders' sustainability questionnaires, the supplier code of conduct and the responsible purchasing grid, the outline of a yearly sustainability report, the check of marketing texts against green claims rules, and the indicator dashboard, all prepared from the data and source files placed in its workspace.",
     "fr": "Le développement durable d'une petite entreprise : une analyse de double matérialité simple, l'inventaire des gaz à effet de serre des scopes 1, 2 et des principales catégories du scope 3 selon le GHG Protocol, le plan de réduction avec ses coûts et ses économies, les réponses aux questionnaires RSE des clients et des financeurs, le code de conduite fournisseurs et la grille d'achats responsables, le plan d'un rapport de durabilité annuel, la vérification des textes marketing face aux règles sur les allégations environnementales, et le tableau de bord des indicateurs, préparés à partir des données et des fichiers sources déposés dans son espace de travail."
   },
-  "why": {
-    "en": "Customers, banks and investors ask a small company for its carbon footprint and its sustainability practices long before it can hire anyone for them; one agent keeps the inventory, the plan, the answers and the claims in order from what it is given. Every emission factor comes from a source file with its reference, never from memory. It certifies nothing, verifies nothing as an auditor would, and sends nothing.",
-    "fr": "Clients, banques et investisseurs demandent à une petite entreprise son empreinte carbone et ses pratiques RSE bien avant qu'elle puisse recruter quelqu'un pour s'en charger ; un agent tient l'inventaire, le plan, les réponses et les allégations en ordre à partir de ce qui lui est fourni. Chaque facteur d'émission vient d'un fichier source avec sa référence, jamais de mémoire. Il ne certifie rien, ne vérifie rien à la manière d'un auditeur et n'envoie rien."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "changes": {
-    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
-    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
-  },
-  "privacy": "shareable",
   "keywords": [
     "sustainability",
     "csr",
@@ -38,141 +24,139 @@
     "green-claims",
     "responsible-purchasing"
   ],
-  "categories": [
-    "work"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
-      },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "sustainability": "sustainability"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "audience",
-      "goals"
-    ],
-    "blocks": [
-      {
-        "id": "sustainability-setup",
-        "scope": "chart",
-        "max": 1200,
-        "title": {
-          "en": "Sustainability setup",
-          "fr": "Cadre RSE"
-        },
-        "hint": {
-          "en": "The country and the rules that apply, the sector, the sites, the number of people, the reporting year and the currency, the activity data available (energy bills, fuel, travel, purchases, freight, waste), the emission factor sources held, who asks for sustainability information (customers, banks, investors, tenders) and the commitments already made.",
-          "fr": "Le pays et les règles qui s'appliquent, le secteur, les sites, l'effectif, l'année de reporting et la devise, les données d'activité disponibles (factures d'énergie, carburant, déplacements, achats, transport, déchets), les sources de facteurs d'émission détenues, qui demande des informations RSE (clients, banques, investisseurs, appels d'offres) et les engagements déjà pris."
-        },
-        "ask": {
-          "en": "In which country and sector does the company work, with how many sites and people, which year is reported, which activity data and emission factor sources are at hand, who asks for sustainability information, and which commitments have already been made?",
-          "fr": "Dans quel pays et quel secteur travaille l'entreprise, avec combien de sites et de personnes, quelle année est couverte, quelles données d'activité et quelles sources de facteurs d'émission sont disponibles, qui demande des informations RSE, et quels engagements ont déjà été pris ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "materiality-matrix",
-        "fresh": "365d",
-        "title": {
-          "en": "Materiality assessment",
-          "fr": "Analyse de matérialité"
-        }
-      },
-      {
-        "kind": "ghg-inventory",
-        "fresh": "365d",
-        "title": {
-          "en": "Greenhouse gas inventory",
-          "fr": "Inventaire des gaz à effet de serre"
-        }
-      },
-      {
-        "kind": "reduction-plan",
-        "fresh": "190d",
-        "title": {
-          "en": "Reduction action plan",
-          "fr": "Plan d'actions de réduction"
-        }
-      },
-      {
-        "kind": "sustainability-answers",
-        "fresh": "190d",
-        "title": {
-          "en": "Sustainability answer library",
-          "fr": "Bibliothèque de réponses RSE"
-        }
-      },
-      {
-        "kind": "sustainability-dashboard",
-        "fresh": "95d",
-        "title": {
-          "en": "Sustainability indicator dashboard",
-          "fr": "Tableau de bord des indicateurs RSE"
-        }
-      }
-    ]
-  },
-  "needs": {
-    "mind": {
-      "tier": "strong",
-      "why": {
-        "en": "Sustainability work chains unit conversions and emission factors, weighs impacts and writes claims that cost dearly when wrong: a strong model.",
-        "fr": "Le travail RSE enchaîne des conversions d'unités et des facteurs d'émission, pèse des impacts et rédige des allégations qui coûtent cher en cas d'erreur : un modèle fort."
-      }
-    }
-  },
-  "agents": [
-    {
-      "id": "sustainability",
-      "name": {
+  "agents": {
+    "sustainability": {
+      "instructions": [
+        "agents/sustainability/SOUL.md",
+        "agents/sustainability/IDENTITY.md",
+        "agents/sustainability/AGENTS.md"
+      ],
+      "displayName": {
         "en": "Lea",
         "fr": "Lea"
       },
-      "emoji": "🌱",
-      "summary": {
+      "description": {
         "en": "Keeps the materiality assessment, the greenhouse gas inventory, the reduction plan, the questionnaire answers, the responsible purchasing documents, the report outline, the claims checks and the dashboard from the data and sources given; invents no emission factor, certifies nothing, sends nothing.",
         "fr": "Tient l'analyse de matérialité, l'inventaire des gaz à effet de serre, le plan de réduction, les réponses aux questionnaires, les documents d'achats responsables, le plan du rapport, la vérification des allégations et le tableau de bord à partir des données et des sources fournies ; n'invente aucun facteur d'émission, ne certifie rien, n'envoie rien."
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
+  },
+  "needs": {
+    "model": {
+      "why": {
+        "en": "Sustainability work chains unit conversions and emission factors, weighs impacts and writes claims that cost dearly when wrong: a strong model.",
+        "fr": "Le travail RSE enchaîne des conversions d'unités et des facteurs d'émission, pèse des impacts et rédige des allégations qui coûtent cher en cas d'erreur : un modèle fort."
+      },
+      "strength": "strong"
+    }
+  },
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
+      },
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
+      },
+      "space": {
+        "scope": "space",
+        "roles": {
+          "sustainability": "sustainability"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "offer",
+          "audience",
+          "goals"
+        ],
+        "blocks": [
+          {
+            "id": "sustainability-setup",
+            "scope": "chart",
+            "max": 1200,
+            "title": {
+              "en": "Sustainability setup",
+              "fr": "Cadre RSE"
+            },
+            "hint": {
+              "en": "The country and the rules that apply, the sector, the sites, the number of people, the reporting year and the currency, the activity data available (energy bills, fuel, travel, purchases, freight, waste), the emission factor sources held, who asks for sustainability information (customers, banks, investors, tenders) and the commitments already made.",
+              "fr": "Le pays et les règles qui s'appliquent, le secteur, les sites, l'effectif, l'année de reporting et la devise, les données d'activité disponibles (factures d'énergie, carburant, déplacements, achats, transport, déchets), les sources de facteurs d'émission détenues, qui demande des informations RSE (clients, banques, investisseurs, appels d'offres) et les engagements déjà pris."
+            },
+            "ask": {
+              "en": "In which country and sector does the company work, with how many sites and people, which year is reported, which activity data and emission factor sources are at hand, who asks for sustainability information, and which commitments have already been made?",
+              "fr": "Dans quel pays et quel secteur travaille l'entreprise, avec combien de sites et de personnes, quelle année est couverte, quelles données d'activité et quelles sources de facteurs d'émission sont disponibles, qui demande des informations RSE, et quels engagements ont déjà été pris ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "materiality-matrix",
+            "fresh": "365d",
+            "title": {
+              "en": "Materiality assessment",
+              "fr": "Analyse de matérialité"
+            }
+          },
+          {
+            "kind": "ghg-inventory",
+            "fresh": "365d",
+            "title": {
+              "en": "Greenhouse gas inventory",
+              "fr": "Inventaire des gaz à effet de serre"
+            }
+          },
+          {
+            "kind": "reduction-plan",
+            "fresh": "190d",
+            "title": {
+              "en": "Reduction action plan",
+              "fr": "Plan d'actions de réduction"
+            }
+          },
+          {
+            "kind": "sustainability-answers",
+            "fresh": "190d",
+            "title": {
+              "en": "Sustainability answer library",
+              "fr": "Bibliothèque de réponses RSE"
+            }
+          },
+          {
+            "kind": "sustainability-dashboard",
+            "fresh": "95d",
+            "title": {
+              "en": "Sustainability indicator dashboard",
+              "fr": "Tableau de bord des indicateurs RSE"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "sustainability": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -180,262 +164,138 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "🌱",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "finance"
+              },
+              {
+                "role": "purchasing"
+              },
+              {
+                "role": "legal"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "finance"
+              },
+              {
+                "role": "purchasing"
+              },
+              {
+                "role": "legal"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "materiality",
+                "title": {
+                  "en": "Run the materiality assessment",
+                  "fr": "Mener l'analyse de matérialité"
+                },
+                "summary": {
+                  "en": "The activities and the value chain, the stakeholders and what they asked, the questionnaires received, and the last assessment if any.",
+                  "fr": "Les activités et la chaîne de valeur, les parties prenantes et ce qu'elles ont demandé, les questionnaires reçus, et la dernière analyse s'il en existe une."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "ghg-inventory",
+                "title": {
+                  "en": "Build the greenhouse gas inventory",
+                  "fr": "Établir l'inventaire des gaz à effet de serre"
+                },
+                "summary": {
+                  "en": "The year covered, the energy and fuel bills, the travel, purchase, freight and waste exports, and the emission factor source files with their version.",
+                  "fr": "L'année couverte, les factures d'énergie et de carburant, les exports des déplacements, des achats, du transport et des déchets, et les fichiers sources des facteurs d'émission avec leur version."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "reduction-plan",
+                "title": {
+                  "en": "Write or update the reduction plan",
+                  "fr": "Rédiger ou mettre à jour le plan de réduction"
+                },
+                "summary": {
+                  "en": "The latest inventory, the actions already considered, the quotes and costs held, and the budget or target the owner has in mind.",
+                  "fr": "Le dernier inventaire, les actions déjà envisagées, les devis et les coûts disponibles, et le budget ou l'objectif que le propriétaire a en tête."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "questionnaire",
+                "title": {
+                  "en": "Answer a sustainability questionnaire",
+                  "fr": "Répondre à un questionnaire RSE"
+                },
+                "summary": {
+                  "en": "The questionnaire, who sends it (customer, bank, investor, tender), the deadline, and the documents that may be shared.",
+                  "fr": "Le questionnaire, qui l'envoie (client, banque, investisseur, appel d'offres), l'échéance, et les documents qui peuvent être transmis."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "claims-check",
+                "title": {
+                  "en": "Check environmental claims in a text",
+                  "fr": "Vérifier les allégations environnementales d'un texte"
+                },
+                "summary": {
+                  "en": "The text or the packaging wording, where it will appear, the market and the country, and the evidence behind each claim.",
+                  "fr": "Le texte ou la mention d'emballage, où il paraîtra, le marché et le pays, et les preuves derrière chaque allégation."
+                },
+                "result": "note",
+                "timeout": "1h"
+              },
+              {
+                "name": "sustainability-doc",
+                "title": {
+                  "en": "Write a code of conduct, a purchasing grid, a report outline or the dashboard",
+                  "fr": "Rédiger un code de conduite, une grille d'achats, un plan de rapport ou le tableau de bord"
+                },
+                "summary": {
+                  "en": "The document wanted, who will read it, the period or the purchase categories concerned, and the date.",
+                  "fr": "Le document voulu, ses lecteurs, la période ou les catégories d'achats concernées, et la date."
+                },
+                "result": "files",
+                "timeout": "2h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 10,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "materiality-assessment",
-        "ghg-inventory",
-        "reduction-plan",
-        "esg-questionnaire",
-        "responsible-purchasing",
-        "sustainability-report",
-        "green-claims",
-        "indicator-dashboard"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "finance"
-          },
-          {
-            "role": "purchasing"
-          },
-          {
-            "role": "legal"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "finance"
-          },
-          {
-            "role": "purchasing"
-          },
-          {
-            "role": "legal"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "materiality",
-            "title": {
-              "en": "Run the materiality assessment",
-              "fr": "Mener l'analyse de matérialité"
-            },
-            "summary": {
-              "en": "The activities and the value chain, the stakeholders and what they asked, the questionnaires received, and the last assessment if any.",
-              "fr": "Les activités et la chaîne de valeur, les parties prenantes et ce qu'elles ont demandé, les questionnaires reçus, et la dernière analyse s'il en existe une."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "ghg-inventory",
-            "title": {
-              "en": "Build the greenhouse gas inventory",
-              "fr": "Établir l'inventaire des gaz à effet de serre"
-            },
-            "summary": {
-              "en": "The year covered, the energy and fuel bills, the travel, purchase, freight and waste exports, and the emission factor source files with their version.",
-              "fr": "L'année couverte, les factures d'énergie et de carburant, les exports des déplacements, des achats, du transport et des déchets, et les fichiers sources des facteurs d'émission avec leur version."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "reduction-plan",
-            "title": {
-              "en": "Write or update the reduction plan",
-              "fr": "Rédiger ou mettre à jour le plan de réduction"
-            },
-            "summary": {
-              "en": "The latest inventory, the actions already considered, the quotes and costs held, and the budget or target the owner has in mind.",
-              "fr": "Le dernier inventaire, les actions déjà envisagées, les devis et les coûts disponibles, et le budget ou l'objectif que le propriétaire a en tête."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "questionnaire",
-            "title": {
-              "en": "Answer a sustainability questionnaire",
-              "fr": "Répondre à un questionnaire RSE"
-            },
-            "summary": {
-              "en": "The questionnaire, who sends it (customer, bank, investor, tender), the deadline, and the documents that may be shared.",
-              "fr": "Le questionnaire, qui l'envoie (client, banque, investisseur, appel d'offres), l'échéance, et les documents qui peuvent être transmis."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "claims-check",
-            "title": {
-              "en": "Check environmental claims in a text",
-              "fr": "Vérifier les allégations environnementales d'un texte"
-            },
-            "summary": {
-              "en": "The text or the packaging wording, where it will appear, the market and the country, and the evidence behind each claim.",
-              "fr": "Le texte ou la mention d'emballage, où il paraîtra, le marché et le pays, et les preuves derrière chaque allégation."
-            },
-            "result": "note",
-            "timeout": "1h"
-          },
-          {
-            "name": "sustainability-doc",
-            "title": {
-              "en": "Write a code of conduct, a purchasing grid, a report outline or the dashboard",
-              "fr": "Rédiger un code de conduite, une grille d'achats, un plan de rapport ou le tableau de bord"
-            },
-            "summary": {
-              "en": "The document wanted, who will read it, the period or the purchase categories concerned, and the date.",
-              "fr": "Le document voulu, ses lecteurs, la période ou les catégories d'achats concernées, et la date."
-            },
-            "result": "files",
-            "timeout": "2h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 10,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "materiality-assessment",
-      "path": "skills/materiality-assessment",
-      "title": {
-        "en": "Double materiality, in simple form",
-        "fr": "La double matérialité, sous une forme simple"
-      }
-    },
-    {
-      "slug": "ghg-inventory",
-      "path": "skills/ghg-inventory",
-      "title": {
-        "en": "Greenhouse gas inventory worksheet (GHG Protocol)",
-        "fr": "Feuille d'inventaire des gaz à effet de serre (GHG Protocol)"
-      }
-    },
-    {
-      "slug": "reduction-plan",
-      "path": "skills/reduction-plan",
-      "title": {
-        "en": "Reduction action plan with costs and savings",
-        "fr": "Plan d'actions de réduction avec coûts et économies"
-      }
-    },
-    {
-      "slug": "esg-questionnaire",
-      "path": "skills/esg-questionnaire",
-      "title": {
-        "en": "Customers' and funders' sustainability questionnaires",
-        "fr": "Les questionnaires RSE des clients et des financeurs"
-      }
-    },
-    {
-      "slug": "responsible-purchasing",
-      "path": "skills/responsible-purchasing",
-      "title": {
-        "en": "Supplier code of conduct and responsible purchasing grid",
-        "fr": "Code de conduite fournisseurs et grille d'achats responsables"
-      }
-    },
-    {
-      "slug": "sustainability-report",
-      "path": "skills/sustainability-report",
-      "title": {
-        "en": "The yearly sustainability report of a small company",
-        "fr": "Le rapport de durabilité annuel d'une petite entreprise"
-      }
-    },
-    {
-      "slug": "green-claims",
-      "path": "skills/green-claims",
-      "title": {
-        "en": "Green claims check against greenwashing rules",
-        "fr": "Vérification des allégations environnementales face aux règles anti-écoblanchiment"
-      }
-    },
-    {
-      "slug": "indicator-dashboard",
-      "path": "skills/indicator-dashboard",
-      "title": {
-        "en": "The sustainability indicator dashboard",
-        "fr": "Le tableau de bord des indicateurs RSE"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "sustainability",
-      "do": "agent.create",
-      "args": {
-        "agent": "sustainability"
+      "why": {
+        "en": "Customers, banks and investors ask a small company for its carbon footprint and its sustainability practices long before it can hire anyone for them; one agent keeps the inventory, the plan, the answers and the claims in order from what it is given. Every emission factor comes from a source file with its reference, never from memory. It certifies nothing, verifies nothing as an auditor would, and sends nothing.",
+        "fr": "Clients, banques et investisseurs demandent à une petite entreprise son empreinte carbone et ses pratiques RSE bien avant qu'elle puisse recruter quelqu'un pour s'en charger ; un agent tient l'inventaire, le plan, les réponses et les allégations en ordre à partir de ce qui lui est fourni. Chaque facteur d'émission vient d'un fichier source avec sa référence, jamais de mémoire. Il ne certifie rien, ne vérifie rien à la manière d'un auditeur et n'envoie rien."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "sustainability"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "sustainability"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "sustainability"
-      }
-    ],
-    "alive": [
-      {
-        "id": "sustainability-present",
-        "title": {
-          "en": "The agent sustainability is there",
-          "fr": "L'agent sustainability est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "sustainability"
-        },
-        "every": "1h",
-        "part": "sustainability"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
-    "sha256": "49f3f1349bacc7dacd9a3a5dfbedefabe3df533bae1d622d9922cdc4541930f2"
   }
 }

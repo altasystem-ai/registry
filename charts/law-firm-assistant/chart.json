@@ -1,29 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "law-firm-assistant",
-  "version": "0.1.0",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "law-firm-assistant",
+  "version": "0.1.1",
+  "displayName": {
     "en": "Paralegal and practice assistant",
     "fr": "Assistante juridique de cabinet d'avocats"
   },
-  "summary": {
+  "description": {
     "en": "The paralegal of a small law firm: matter opening sheet and conflict-check list, client intake questionnaire, chronology of facts with the source page of each fact, document inventory and exhibit list, deadline calendar built only from the dates the lawyer gives or the documents state, first drafts of routine letters and notes from the lawyer's instructions, research memo structure quoting the sources placed in its workspace, and time entries with their billing narrative. Gives no legal advice and files nothing.",
     "fr": "L'assistante juridique d'un petit cabinet d'avocats : fiche d'ouverture de dossier et liste de vérification des conflits d'intérêts, questionnaire d'accueil du client, chronologie des faits avec la page source de chaque fait, inventaire des documents et bordereau de pièces, calendrier des échéances construit seulement à partir des dates données par l'avocat ou écrites dans les documents, premiers jets de courriers courants et de notes sur instructions de l'avocat, plan de note de recherche citant les sources déposées dans son espace de travail, et saisie des temps avec leur libellé de facturation. Ne donne aucun conseil juridique et ne dépose rien."
   },
-  "why": {
-    "en": "In a small firm, the lawyer's hours go to sorting documents, rebuilding timelines, numbering exhibits and writing time entries at the end of the week. One agent does this groundwork the same careful way on every matter, keeps each matter separate, ties every fact and every date to a page, and leaves the law, the advice and every filing to the lawyer.",
-    "fr": "Dans un petit cabinet, les heures de l'avocat partent dans le tri des documents, la reconstitution des faits, la numérotation des pièces et la saisie des temps en fin de semaine. Un agent fait ce travail de fond avec le même soin sur chaque dossier, garde chaque dossier à part, rattache chaque fait et chaque date à une page, et laisse le droit, le conseil et tout dépôt à l'avocat."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "privacy": "shareable",
   "keywords": [
     "law-firm",
     "paralegal",
@@ -34,143 +24,140 @@
     "deadlines",
     "time-entries"
   ],
-  "categories": [
-    "work",
-    "assistant"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
-      },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "paralegal": "paralegal"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "audience",
-      "goals",
-      "material"
-    ],
-    "blocks": [
-      {
-        "id": "firm-setup",
-        "scope": "chart",
-        "max": 1200,
-        "title": {
-          "en": "Law firm setup",
-          "fr": "Cadre du cabinet"
-        },
-        "hint": {
-          "en": "The country and the bar of the firm, its practice areas, the lawyers and their initials, how matters are numbered, where the list of past and present clients and opposing parties is kept for conflict checks, the exhibit numbering and citation conventions, the time unit and the billing arrangements used, and where the firm's letter and note templates are kept.",
-          "fr": "Le pays et le barreau du cabinet, ses domaines d'activité, les avocats et leurs initiales, la numérotation des dossiers, l'endroit où est tenue la liste des clients et des parties adverses passés et présents pour la vérification des conflits, les conventions de numérotation des pièces et de citation, l'unité de temps et les modes de facturation utilisés, et l'endroit où sont gardés les modèles de courriers et de notes du cabinet."
-        },
-        "ask": {
-          "en": "In which country and at which bar does the firm practise, in which areas, how are matters numbered and exhibits listed, where is the conflict list kept, and which time unit and billing arrangements apply?",
-          "fr": "Dans quel pays et à quel barreau le cabinet exerce-t-il, dans quels domaines, comment les dossiers sont-ils numérotés et les pièces listées, où est tenue la liste pour les conflits, et quelles unité de temps et modes de facturation s'appliquent ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "matter-sheet",
-        "fresh": "90d",
-        "title": {
-          "en": "Matter opening sheet",
-          "fr": "Fiche d'ouverture de dossier"
-        }
-      },
-      {
-        "kind": "fact-chronology",
-        "fresh": "90d",
-        "title": {
-          "en": "Chronology of facts",
-          "fr": "Chronologie des faits"
-        }
-      },
-      {
-        "kind": "exhibit-list",
-        "fresh": "90d",
-        "title": {
-          "en": "Document inventory and exhibit list",
-          "fr": "Inventaire des documents et bordereau de pièces"
-        }
-      },
-      {
-        "kind": "matter-deadlines",
-        "fresh": "7d",
-        "title": {
-          "en": "Deadline calendar of the matters",
-          "fr": "Calendrier des échéances des dossiers"
-        }
-      },
-      {
-        "kind": "research-memo",
-        "fresh": "90d",
-        "title": {
-          "en": "Research memo structure",
-          "fr": "Plan de note de recherche"
-        }
-      }
-    ]
-  },
-  "needs": {
-    "mind": {
-      "tier": "strong",
-      "why": {
-        "en": "Reading long case files, tying each fact to its page and quoting sources word for word without adding to them ask for care and precision: a strong model.",
-        "fr": "Lire de longs dossiers, rattacher chaque fait à sa page et citer les sources mot pour mot sans rien y ajouter demandent soin et précision : un modèle fort."
-      }
-    }
-  },
-  "agents": [
-    {
-      "id": "paralegal",
-      "name": {
+  "agents": {
+    "paralegal": {
+      "instructions": [
+        "agents/paralegal/SOUL.md",
+        "agents/paralegal/IDENTITY.md",
+        "agents/paralegal/AGENTS.md"
+      ],
+      "displayName": {
         "en": "Elsa",
         "fr": "Elsa"
       },
-      "emoji": "📁",
-      "summary": {
+      "description": {
         "en": "Opens matters with their conflict-check list, prepares the client intake questionnaire, builds chronologies with page references, inventories documents and numbers exhibits, keeps the deadline calendar from given dates only, drafts routine letters and notes from the lawyer's instructions, structures research memos from the sources placed in its workspace, and drafts time entries. Gives no legal advice, sends nothing and files nothing.",
         "fr": "Ouvre les dossiers avec leur liste de vérification des conflits, prépare le questionnaire d'accueil du client, construit des chronologies avec les renvois aux pages, inventorie les documents et numérote les pièces, tient le calendrier des échéances à partir des seules dates données, rédige les courriers et notes courants sur instructions de l'avocat, structure les notes de recherche à partir des sources déposées dans son espace, et prépare la saisie des temps. Ne donne aucun conseil juridique, n'envoie rien et ne dépose rien."
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
+  },
+  "needs": {
+    "model": {
+      "why": {
+        "en": "Reading long case files, tying each fact to its page and quoting sources word for word without adding to them ask for care and precision: a strong model.",
+        "fr": "Lire de longs dossiers, rattacher chaque fait à sa page et citer les sources mot pour mot sans rien y ajouter demandent soin et précision : un modèle fort."
+      },
+      "strength": "strong"
+    }
+  },
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
+      },
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
+      },
+      "space": {
+        "scope": "space",
+        "roles": {
+          "paralegal": "paralegal"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "offer",
+          "audience",
+          "goals",
+          "material"
+        ],
+        "blocks": [
+          {
+            "id": "firm-setup",
+            "scope": "chart",
+            "max": 1200,
+            "title": {
+              "en": "Law firm setup",
+              "fr": "Cadre du cabinet"
+            },
+            "hint": {
+              "en": "The country and the bar of the firm, its practice areas, the lawyers and their initials, how matters are numbered, where the list of past and present clients and opposing parties is kept for conflict checks, the exhibit numbering and citation conventions, the time unit and the billing arrangements used, and where the firm's letter and note templates are kept.",
+              "fr": "Le pays et le barreau du cabinet, ses domaines d'activité, les avocats et leurs initiales, la numérotation des dossiers, l'endroit où est tenue la liste des clients et des parties adverses passés et présents pour la vérification des conflits, les conventions de numérotation des pièces et de citation, l'unité de temps et les modes de facturation utilisés, et l'endroit où sont gardés les modèles de courriers et de notes du cabinet."
+            },
+            "ask": {
+              "en": "In which country and at which bar does the firm practise, in which areas, how are matters numbered and exhibits listed, where is the conflict list kept, and which time unit and billing arrangements apply?",
+              "fr": "Dans quel pays et à quel barreau le cabinet exerce-t-il, dans quels domaines, comment les dossiers sont-ils numérotés et les pièces listées, où est tenue la liste pour les conflits, et quelles unité de temps et modes de facturation s'appliquent ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "matter-sheet",
+            "fresh": "90d",
+            "title": {
+              "en": "Matter opening sheet",
+              "fr": "Fiche d'ouverture de dossier"
+            }
+          },
+          {
+            "kind": "fact-chronology",
+            "fresh": "90d",
+            "title": {
+              "en": "Chronology of facts",
+              "fr": "Chronologie des faits"
+            }
+          },
+          {
+            "kind": "exhibit-list",
+            "fresh": "90d",
+            "title": {
+              "en": "Document inventory and exhibit list",
+              "fr": "Inventaire des documents et bordereau de pièces"
+            }
+          },
+          {
+            "kind": "matter-deadlines",
+            "fresh": "7d",
+            "title": {
+              "en": "Deadline calendar of the matters",
+              "fr": "Calendrier des échéances des dossiers"
+            }
+          },
+          {
+            "kind": "research-memo",
+            "fresh": "90d",
+            "title": {
+              "en": "Research memo structure",
+              "fr": "Plan de note de recherche"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "paralegal": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -178,273 +165,150 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "📁",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "bookkeeping"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "open-matter",
+                "title": {
+                  "en": "Open a matter",
+                  "fr": "Ouvrir un dossier"
+                },
+                "summary": {
+                  "en": "The client, the other parties and their representatives, the subject of the matter, the lawyer in charge, the billing arrangement, and any date already known.",
+                  "fr": "Le client, les autres parties et leurs représentants, l'objet du dossier, l'avocat responsable, le mode de facturation, et toute date déjà connue."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "intake",
+                "title": {
+                  "en": "Prepare a client intake questionnaire",
+                  "fr": "Préparer un questionnaire d'accueil du client"
+                },
+                "summary": {
+                  "en": "The practice area, the kind of client (person or company), what is already known of the request, and the language of the client.",
+                  "fr": "Le domaine, le type de client (personne ou société), ce qui est déjà connu de la demande, et la langue du client."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "chronology",
+                "title": {
+                  "en": "Build a chronology of facts",
+                  "fr": "Construire une chronologie des faits"
+                },
+                "summary": {
+                  "en": "The matter, the documents placed in its folder, the period that matters, and the issues the lawyer wants the facts sorted by.",
+                  "fr": "Le dossier, les documents déposés dans son dossier, la période qui compte, et les questions selon lesquelles l'avocat veut classer les faits."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "exhibits",
+                "title": {
+                  "en": "Inventory documents and list exhibits",
+                  "fr": "Inventorier les documents et établir le bordereau de pièces"
+                },
+                "summary": {
+                  "en": "The matter, the documents placed in its folder, the exhibits the lawyer selected if any, and the numbering convention to follow.",
+                  "fr": "Le dossier, les documents déposés dans son dossier, les pièces choisies par l'avocat le cas échéant, et la convention de numérotation à suivre."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "deadlines",
+                "title": {
+                  "en": "Update the deadline calendar",
+                  "fr": "Mettre à jour le calendrier des échéances"
+                },
+                "summary": {
+                  "en": "The matter, each date the lawyer gives or the document that states it, and who handles each deadline.",
+                  "fr": "Le dossier, chaque date donnée par l'avocat ou le document qui l'indique, et qui traite chaque échéance."
+                },
+                "result": "note",
+                "timeout": "1h"
+              },
+              {
+                "name": "draft",
+                "title": {
+                  "en": "Draft a routine letter or note",
+                  "fr": "Rédiger un courrier ou une note courants"
+                },
+                "summary": {
+                  "en": "The matter, the kind of letter or note, the addressee, the lawyer's instructions point by point, and the template to start from.",
+                  "fr": "Le dossier, le type de courrier ou de note, le destinataire, les instructions de l'avocat point par point, et le modèle de départ."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "research-memo",
+                "title": {
+                  "en": "Structure a research memo",
+                  "fr": "Structurer une note de recherche"
+                },
+                "summary": {
+                  "en": "The matter, the question as the lawyer frames it, and the texts, decisions and commentaries placed in the workspace for it.",
+                  "fr": "Le dossier, la question telle que l'avocat la pose, et les textes, décisions et commentaires déposés dans l'espace de travail pour elle."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "time-entries",
+                "title": {
+                  "en": "Draft time entries",
+                  "fr": "Préparer la saisie des temps"
+                },
+                "summary": {
+                  "en": "The period, the lawyer's notes of the work done per matter with the time spent, and the client's billing guidelines if any.",
+                  "fr": "La période, les notes de l'avocat sur le travail fait par dossier avec le temps passé, et les consignes de facturation du client le cas échéant."
+                },
+                "result": "files",
+                "timeout": "1h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 12,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "matter-opening",
-        "client-intake",
-        "fact-chronology",
-        "document-inventory",
-        "deadline-calendar",
-        "routine-drafting",
-        "research-memo",
-        "time-entries"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work",
+        "assistant"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "bookkeeping"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "open-matter",
-            "title": {
-              "en": "Open a matter",
-              "fr": "Ouvrir un dossier"
-            },
-            "summary": {
-              "en": "The client, the other parties and their representatives, the subject of the matter, the lawyer in charge, the billing arrangement, and any date already known.",
-              "fr": "Le client, les autres parties et leurs représentants, l'objet du dossier, l'avocat responsable, le mode de facturation, et toute date déjà connue."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "intake",
-            "title": {
-              "en": "Prepare a client intake questionnaire",
-              "fr": "Préparer un questionnaire d'accueil du client"
-            },
-            "summary": {
-              "en": "The practice area, the kind of client (person or company), what is already known of the request, and the language of the client.",
-              "fr": "Le domaine, le type de client (personne ou société), ce qui est déjà connu de la demande, et la langue du client."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "chronology",
-            "title": {
-              "en": "Build a chronology of facts",
-              "fr": "Construire une chronologie des faits"
-            },
-            "summary": {
-              "en": "The matter, the documents placed in its folder, the period that matters, and the issues the lawyer wants the facts sorted by.",
-              "fr": "Le dossier, les documents déposés dans son dossier, la période qui compte, et les questions selon lesquelles l'avocat veut classer les faits."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "exhibits",
-            "title": {
-              "en": "Inventory documents and list exhibits",
-              "fr": "Inventorier les documents et établir le bordereau de pièces"
-            },
-            "summary": {
-              "en": "The matter, the documents placed in its folder, the exhibits the lawyer selected if any, and the numbering convention to follow.",
-              "fr": "Le dossier, les documents déposés dans son dossier, les pièces choisies par l'avocat le cas échéant, et la convention de numérotation à suivre."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "deadlines",
-            "title": {
-              "en": "Update the deadline calendar",
-              "fr": "Mettre à jour le calendrier des échéances"
-            },
-            "summary": {
-              "en": "The matter, each date the lawyer gives or the document that states it, and who handles each deadline.",
-              "fr": "Le dossier, chaque date donnée par l'avocat ou le document qui l'indique, et qui traite chaque échéance."
-            },
-            "result": "note",
-            "timeout": "1h"
-          },
-          {
-            "name": "draft",
-            "title": {
-              "en": "Draft a routine letter or note",
-              "fr": "Rédiger un courrier ou une note courants"
-            },
-            "summary": {
-              "en": "The matter, the kind of letter or note, the addressee, the lawyer's instructions point by point, and the template to start from.",
-              "fr": "Le dossier, le type de courrier ou de note, le destinataire, les instructions de l'avocat point par point, et le modèle de départ."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "research-memo",
-            "title": {
-              "en": "Structure a research memo",
-              "fr": "Structurer une note de recherche"
-            },
-            "summary": {
-              "en": "The matter, the question as the lawyer frames it, and the texts, decisions and commentaries placed in the workspace for it.",
-              "fr": "Le dossier, la question telle que l'avocat la pose, et les textes, décisions et commentaires déposés dans l'espace de travail pour elle."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "time-entries",
-            "title": {
-              "en": "Draft time entries",
-              "fr": "Préparer la saisie des temps"
-            },
-            "summary": {
-              "en": "The period, the lawyer's notes of the work done per matter with the time spent, and the client's billing guidelines if any.",
-              "fr": "La période, les notes de l'avocat sur le travail fait par dossier avec le temps passé, et les consignes de facturation du client le cas échéant."
-            },
-            "result": "files",
-            "timeout": "1h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 12,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "matter-opening",
-      "path": "skills/matter-opening",
-      "title": {
-        "en": "Matter opening and conflict-check list",
-        "fr": "Ouverture de dossier et vérification des conflits"
-      }
-    },
-    {
-      "slug": "client-intake",
-      "path": "skills/client-intake",
-      "title": {
-        "en": "Client intake questionnaire",
-        "fr": "Questionnaire d'accueil du client"
-      }
-    },
-    {
-      "slug": "fact-chronology",
-      "path": "skills/fact-chronology",
-      "title": {
-        "en": "Chronology of facts with sources",
-        "fr": "Chronologie des faits avec leurs sources"
-      }
-    },
-    {
-      "slug": "document-inventory",
-      "path": "skills/document-inventory",
-      "title": {
-        "en": "Document inventory and exhibit list",
-        "fr": "Inventaire des documents et bordereau de pièces"
-      }
-    },
-    {
-      "slug": "deadline-calendar",
-      "path": "skills/deadline-calendar",
-      "title": {
-        "en": "Deadline calendar from given dates",
-        "fr": "Calendrier des échéances à partir des dates données"
-      }
-    },
-    {
-      "slug": "routine-drafting",
-      "path": "skills/routine-drafting",
-      "title": {
-        "en": "Routine letters and notes from instructions",
-        "fr": "Courriers et notes courants sur instructions"
-      }
-    },
-    {
-      "slug": "research-memo",
-      "path": "skills/research-memo",
-      "title": {
-        "en": "Research memo from the sources provided",
-        "fr": "Note de recherche à partir des sources fournies"
-      }
-    },
-    {
-      "slug": "time-entries",
-      "path": "skills/time-entries",
-      "title": {
-        "en": "Time entries and billing narratives",
-        "fr": "Saisie des temps et libellés de facturation"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "paralegal",
-      "do": "agent.create",
-      "args": {
-        "agent": "paralegal"
+      "why": {
+        "en": "In a small firm, the lawyer's hours go to sorting documents, rebuilding timelines, numbering exhibits and writing time entries at the end of the week. One agent does this groundwork the same careful way on every matter, keeps each matter separate, ties every fact and every date to a page, and leaves the law, the advice and every filing to the lawyer.",
+        "fr": "Dans un petit cabinet, les heures de l'avocat partent dans le tri des documents, la reconstitution des faits, la numérotation des pièces et la saisie des temps en fin de semaine. Un agent fait ce travail de fond avec le même soin sur chaque dossier, garde chaque dossier à part, rattache chaque fait et chaque date à une page, et laisse le droit, le conseil et tout dépôt à l'avocat."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "paralegal"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "paralegal"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "paralegal"
-      }
-    ],
-    "alive": [
-      {
-        "id": "paralegal-present",
-        "title": {
-          "en": "The agent paralegal is there",
-          "fr": "L'agent paralegal est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "paralegal"
-        },
-        "every": "1h",
-        "part": "paralegal"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
-    "sha256": "e8602db8a390dbf29019a3d1f606ac04b0e0a8a349609bd7c38b2774571fc6b7"
   }
 }

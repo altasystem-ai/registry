@@ -17,7 +17,7 @@ always to be confirmed with a professional for the country.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `sustainability` (Lea) | answers the space's lead through threads (tasks `materiality`, `ghg-inventory`, `reduction-plan`, `questionnaire`, `claims-check`, `sustainability-doc`), keeps its worksheets, registers and drafts in its workspace, writes sustainability documents for the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `finance`, `purchasing` and `legal`; no channel, no shell, no browser, no web, no stored sign-in details |
+| `sustainability` (Lea) | answers the space's lead through threads (tasks `materiality`, `ghg-inventory`, `reduction-plan`, `questionnaire`, `claims-check`, `sustainability-doc`), keeps its worksheets, registers and drafts in its workspace, writes sustainability documents for the space | the need `model`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `finance`, `purchasing` and `legal`; no channel, no shell, no browser, no web, no stored sign-in details |
 
 ## Skills
 
@@ -65,7 +65,7 @@ pays.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `sustainability` (Lea) | répond au responsable de l'espace par des fils (tâches `materiality`, `ghg-inventory`, `reduction-plan`, `questionnaire`, `claims-check`, `sustainability-doc`), tient ses feuilles de calcul, ses registres et ses brouillons dans son espace de travail, écrit des documents RSE pour l'espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `finance`, `purchasing` et `legal` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
+| `sustainability` (Lea) | répond au responsable de l'espace par des fils (tâches `materiality`, `ghg-inventory`, `reduction-plan`, `questionnaire`, `claims-check`, `sustainability-doc`), tient ses feuilles de calcul, ses registres et ses brouillons dans son espace de travail, écrit des documents RSE pour l'espace | le besoin `model`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `finance`, `purchasing` et `legal` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
 
 ### Compétences
 

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "customer-support",
+  "version": "1.0.0",
+  "description": "The skills of Customer support.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "request-triage": {
+          "title": {
+            "en": "Sorting an incoming request",
+            "fr": "Trier une demande entrante"
+          }
+        },
+        "reply-draft": {
+          "title": {
+            "en": "Drafting a reply",
+            "fr": "Rédiger une réponse"
+          }
+        },
+        "help-article": {
+          "title": {
+            "en": "A help centre answer",
+            "fr": "Une réponse du centre d'aide"
+          }
+        },
+        "saved-reply": {
+          "title": {
+            "en": "A saved reply",
+            "fr": "Une réponse type"
+          }
+        },
+        "bug-escalation": {
+          "title": {
+            "en": "Escalating a bug or an incident",
+            "fr": "Faire remonter un bogue ou un incident"
+          }
+        },
+        "refund-complaint": {
+          "title": {
+            "en": "Refunds, complaints and upset customers",
+            "fr": "Remboursements, réclamations et clients mécontents"
+          }
+        },
+        "support-review": {
+          "title": {
+            "en": "The weekly support review",
+            "fr": "La revue hebdomadaire du support"
+          }
+        }
+      }
+    }
+  }
+}

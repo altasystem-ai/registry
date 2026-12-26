@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "law-firm-assistant",
+  "version": "1.0.0",
+  "description": "The skills of Paralegal and practice assistant.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "matter-opening": {
+          "title": {
+            "en": "Matter opening and conflict-check list",
+            "fr": "Ouverture de dossier et vérification des conflits"
+          }
+        },
+        "client-intake": {
+          "title": {
+            "en": "Client intake questionnaire",
+            "fr": "Questionnaire d'accueil du client"
+          }
+        },
+        "fact-chronology": {
+          "title": {
+            "en": "Chronology of facts with sources",
+            "fr": "Chronologie des faits avec leurs sources"
+          }
+        },
+        "document-inventory": {
+          "title": {
+            "en": "Document inventory and exhibit list",
+            "fr": "Inventaire des documents et bordereau de pièces"
+          }
+        },
+        "deadline-calendar": {
+          "title": {
+            "en": "Deadline calendar from given dates",
+            "fr": "Calendrier des échéances à partir des dates données"
+          }
+        },
+        "routine-drafting": {
+          "title": {
+            "en": "Routine letters and notes from instructions",
+            "fr": "Courriers et notes courants sur instructions"
+          }
+        },
+        "research-memo": {
+          "title": {
+            "en": "Research memo from the sources provided",
+            "fr": "Note de recherche à partir des sources fournies"
+          }
+        },
+        "time-entries": {
+          "title": {
+            "en": "Time entries and billing narratives",
+            "fr": "Saisie des temps et libellés de facturation"
+          }
+        }
+      }
+    }
+  }
+}

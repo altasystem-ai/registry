@@ -1,28 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "sales-team-pack",
-  "version": "0.1.0",
-  "kind": "bundle",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "sales-team-pack",
+  "version": "0.1.1",
+  "displayName": {
     "en": "Sales team",
     "fr": "Équipe commerciale"
   },
-  "summary": {
+  "description": {
     "en": "A small company's sales team in one install: prospecting, closing, presales and, if wanted, revenue operations.",
     "fr": "L'équipe commerciale d'une petite entreprise en une installation : prospection, signature, avant-vente et, au choix, opérations commerciales."
   },
-  "why": {
-    "en": "Each employee is a chart of its own, with its own role in the workspace: this pack installs them together, after one agreement, and copies nothing.",
-    "fr": "Chaque employé est un chart à part, avec son propre rôle dans l'espace de travail : ce pack les installe ensemble, après un seul accord, et ne copie rien."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
   "keywords": [
     "pack",
     "sales",
@@ -30,45 +21,56 @@
     "pipeline",
     "team"
   ],
-  "categories": [
-    "work"
+  "requires": [
+    "ai.altasystem.engine"
   ],
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "ba6031d5bd359ba9066c810aebfae3c30d88749c",
-    "sha256": "aebdfeaa6483d381fab33efbd6fa838e9a80fa22e11a6574d05f163b65f316f9"
-  },
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
+  "extensions": {
+    "ai.altasystem.engine": {
+      "kind": "bundle",
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
       },
-      {
-        "os": "linux"
+      "requires": {
+        "charts": [
+          {
+            "id": "sales-prospector",
+            "version": "^0.1.0"
+          },
+          {
+            "id": "account-executive",
+            "version": "^0.1.0"
+          },
+          {
+            "id": "sales-engineer",
+            "version": "^0.1.0"
+          },
+          {
+            "id": "revenue-operations",
+            "version": "^0.1.0",
+            "optional": true
+          }
+        ]
       }
-    ]
-  },
-  "capabilities": [],
-  "parts": [],
-  "requires": {
-    "charts": [
-      {
-        "id": "sales-prospector",
-        "version": "^0.1.0"
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work"
+      ],
+      "why": {
+        "en": "Each employee is a chart of its own, with its own role in the workspace: this pack installs them together, after one agreement, and copies nothing.",
+        "fr": "Chaque employé est un chart à part, avec son propre rôle dans l'espace de travail : ce pack les installe ensemble, après un seul accord, et ne copie rien."
       },
-      {
-        "id": "account-executive",
-        "version": "^0.1.0"
-      },
-      {
-        "id": "sales-engineer",
-        "version": "^0.1.0"
-      },
-      {
-        "id": "revenue-operations",
-        "version": "^0.1.0",
-        "optional": true
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
       }
-    ]
+    }
   }
 }

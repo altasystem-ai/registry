@@ -17,7 +17,7 @@ time.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `localization` (Yuna) | answers the space's lead and the roles `copy`, `docs` and `product` through threads (tasks `translate`, `transcreate`, `review`, `strings`, `terms`, `market`), keeps its termbase, style guides, translations and notes in its workspace, writes localization documents for the space | the need `mind`, a capable general model | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `copy`, `docs` and `product`; no channel, no shell, no browser, no web, no secrets |
+| `localization` (Yuna) | answers the space's lead and the roles `copy`, `docs` and `product` through threads (tasks `translate`, `transcreate`, `review`, `strings`, `terms`, `market`), keeps its termbase, style guides, translations and notes in its workspace, writes localization documents for the space | the need `model`, a capable general model | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `copy`, `docs` and `product`; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -63,7 +63,7 @@ qualifié, et les langues qui demandent un lecteur natif sont nommées à chaque
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `localization` (Yuna) | répond au responsable de l'espace et aux rôles `copy`, `docs` et `product` par des fils (tâches `translate`, `transcreate`, `review`, `strings`, `terms`, `market`), tient sa base terminologique, ses guides de style, ses traductions et ses notes dans son espace de travail, écrit des documents de localisation pour l'espace | le besoin `mind`, un modèle général capable | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `copy`, `docs` et `product` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
+| `localization` (Yuna) | répond au responsable de l'espace et aux rôles `copy`, `docs` et `product` par des fils (tâches `translate`, `transcreate`, `review`, `strings`, `terms`, `market`), tient sa base terminologique, ses guides de style, ses traductions et ses notes dans son espace de travail, écrit des documents de localisation pour l'espace | le besoin `model`, un modèle général capable | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `copy`, `docs` et `product` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
 
 ### Compétences
 

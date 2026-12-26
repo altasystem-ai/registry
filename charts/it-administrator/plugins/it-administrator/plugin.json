@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "it-administrator",
+  "version": "1.0.0",
+  "description": "The skills of IT administrator.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "device-inventory": {
+          "title": {
+            "en": "Device inventory and life cycle",
+            "fr": "Inventaire et cycle de vie des appareils"
+          }
+        },
+        "software-register": {
+          "title": {
+            "en": "Software and licence register",
+            "fr": "Registre des logiciels et des licences"
+          }
+        },
+        "joiner-leaver": {
+          "title": {
+            "en": "Arrival, move and departure checklists",
+            "fr": "Listes d'arrivée, de changement de poste et de départ"
+          }
+        },
+        "backup-restore": {
+          "title": {
+            "en": "Backup plan and restore test log",
+            "fr": "Plan de sauvegarde et journal des tests de restauration"
+          }
+        },
+        "helpdesk-kb": {
+          "title": {
+            "en": "Helpdesk answers and troubleshooting knowledge base",
+            "fr": "Réponses d'assistance et base de dépannage"
+          }
+        },
+        "it-purchase": {
+          "title": {
+            "en": "IT purchase recommendation from quotes",
+            "fr": "Recommandation d'achat informatique à partir de devis"
+          }
+        },
+        "sign-in-rollout": {
+          "title": {
+            "en": "Sign-in manager and multi-factor rollout",
+            "fr": "Déploiement du gestionnaire de mots de passe et de la connexion à plusieurs facteurs"
+          }
+        },
+        "it-budget": {
+          "title": {
+            "en": "Yearly IT budget and renewal calendar",
+            "fr": "Budget informatique annuel et calendrier des renouvellements"
+          }
+        }
+      }
+    }
+  }
+}

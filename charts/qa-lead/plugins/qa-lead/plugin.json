@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "qa-lead",
+  "version": "1.0.0",
+  "description": "The skills of QA lead.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "test-strategy": {
+          "title": {
+            "en": "The test strategy of a product",
+            "fr": "La stratégie de test d'un produit"
+          }
+        },
+        "spec-review": {
+          "title": {
+            "en": "Reviewing a spec for testability",
+            "fr": "Relire une spécification pour sa testabilité"
+          }
+        },
+        "test-design": {
+          "title": {
+            "en": "Designing test cases",
+            "fr": "Concevoir des cas de test"
+          }
+        },
+        "exploratory-session": {
+          "title": {
+            "en": "An exploratory testing session",
+            "fr": "Une session de test exploratoire"
+          }
+        },
+        "bug-report": {
+          "title": {
+            "en": "Bug reports and triage",
+            "fr": "Rapports d'anomalie et tri"
+          }
+        },
+        "release-check": {
+          "title": {
+            "en": "Regression suite and release decision",
+            "fr": "Suite de non-régression et décision de mise en production"
+          }
+        },
+        "non-functional": {
+          "title": {
+            "en": "Non-functional checks to request",
+            "fr": "Vérifications non fonctionnelles à demander"
+          }
+        },
+        "quality-report": {
+          "title": {
+            "en": "Quality numbers and the monthly note",
+            "fr": "Indicateurs qualité et note du mois"
+          }
+        }
+      }
+    }
+  }
+}

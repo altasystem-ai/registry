@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "supply-chain-planner",
+  "version": "1.0.0",
+  "description": "The skills of Supply chain and inventory planner.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "demand-forecast": {
+          "title": {
+            "en": "Demand forecast per item, with its error",
+            "fr": "Prévision de la demande par article, avec son erreur"
+          }
+        },
+        "abc-xyz": {
+          "title": {
+            "en": "ABC/XYZ classification and the policy of each class",
+            "fr": "Classification ABC/XYZ et la politique de chaque classe"
+          }
+        },
+        "inventory-policy": {
+          "title": {
+            "en": "Safety stock, reorder point and order quantity worksheet",
+            "fr": "Feuille de calcul du stock de sécurité, du point de commande et de la quantité à commander"
+          }
+        },
+        "replenishment-proposal": {
+          "title": {
+            "en": "The replenishment proposal of the week",
+            "fr": "La proposition de réapprovisionnement de la semaine"
+          }
+        },
+        "stock-health": {
+          "title": {
+            "en": "Stock-out and overstock report",
+            "fr": "Rapport des ruptures et des surstocks"
+          }
+        },
+        "lead-time-tracking": {
+          "title": {
+            "en": "Supplier lead time and reliability tracking",
+            "fr": "Suivi des délais et de la fiabilité des fournisseurs"
+          }
+        },
+        "cycle-count": {
+          "title": {
+            "en": "Inventory count plan and variance analysis",
+            "fr": "Plan d'inventaire et analyse des écarts"
+          }
+        },
+        "sop-pack": {
+          "title": {
+            "en": "The monthly sales and operations planning pack",
+            "fr": "Le dossier mensuel du plan industriel et commercial (S&OP)"
+          }
+        }
+      }
+    }
+  }
+}

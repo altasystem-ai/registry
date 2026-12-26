@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "influencer-manager",
+  "version": "1.0.0",
+  "description": "The skills of Influencer and creator partnerships manager.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "creator-strategy": {
+          "title": {
+            "en": "The creator programme strategy",
+            "fr": "La stratégie du programme de créateurs"
+          }
+        },
+        "creator-vetting": {
+          "title": {
+            "en": "Evaluating a creator shortlist",
+            "fr": "Évaluer une sélection de créateurs"
+          }
+        },
+        "creator-outreach": {
+          "title": {
+            "en": "Outreach drafts to creators",
+            "fr": "Les brouillons de prise de contact avec les créateurs"
+          }
+        },
+        "creator-brief": {
+          "title": {
+            "en": "The creator brief, disclosure and usage rights",
+            "fr": "Le brief créateur, la mention commerciale et les droits d'utilisation"
+          }
+        },
+        "contract-points": {
+          "title": {
+            "en": "Contract points for the lawyer",
+            "fr": "Les points de contrat pour le juriste"
+          }
+        },
+        "campaign-tracker": {
+          "title": {
+            "en": "Campaign tracker and content approval log",
+            "fr": "Suivi des campagnes et journal de validation des contenus"
+          }
+        },
+        "affiliate-programme": {
+          "title": {
+            "en": "Affiliate terms and commission grid",
+            "fr": "Conditions d'affiliation et grille de commissions"
+          }
+        },
+        "campaign-report": {
+          "title": {
+            "en": "Campaign report: cost per result and lessons",
+            "fr": "Bilan de campagne : coût par résultat et enseignements"
+          }
+        }
+      }
+    }
+  }
+}

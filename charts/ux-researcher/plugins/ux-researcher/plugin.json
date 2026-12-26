@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ux-researcher",
+  "version": "1.0.0",
+  "description": "The skills of User researcher.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "research-plan": {
+          "title": {
+            "en": "The research plan and its questions",
+            "fr": "Le plan d'étude et ses questions"
+          }
+        },
+        "recruitment-screener": {
+          "title": {
+            "en": "The recruitment screener",
+            "fr": "Le questionnaire de recrutement"
+          }
+        },
+        "interview-guide": {
+          "title": {
+            "en": "The interview guide that does not lead",
+            "fr": "Le guide d'entretien qui n'oriente pas"
+          }
+        },
+        "affinity-synthesis": {
+          "title": {
+            "en": "From transcripts to themes, affinity mapping",
+            "fr": "Des transcriptions aux thèmes, le regroupement par affinités"
+          }
+        },
+        "jobs-and-personas": {
+          "title": {
+            "en": "Jobs to be done and personas from evidence",
+            "fr": "Tâches à accomplir et personas fondés sur des preuves"
+          }
+        },
+        "usability-study": {
+          "title": {
+            "en": "The usability study and its rated findings",
+            "fr": "Le test d'utilisabilité et ses constats notés"
+          }
+        },
+        "survey-design": {
+          "title": {
+            "en": "Survey design and the analysis of an export",
+            "fr": "Conception d'enquête et analyse d'un export"
+          }
+        },
+        "insight-repository": {
+          "title": {
+            "en": "The research repository and its insight cards",
+            "fr": "Le référentiel de recherche et ses fiches d'enseignements"
+          }
+        }
+      }
+    }
+  }
+}

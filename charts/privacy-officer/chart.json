@@ -1,29 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "privacy-officer",
-  "version": "0.1.1",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "privacy-officer",
+  "version": "0.1.2",
+  "displayName": {
     "en": "Data protection assistant",
     "fr": "Assistante à la protection des données"
   },
-  "summary": {
+  "description": {
     "en": "Personal data protection for a small company, GDPR first: the record of processing activities, the lawful basis and purpose of each processing, privacy and cookie notice drafts, data subject requests with their log, deadline and reply draft, impact assessment screening and drafts, the review of processors and the sub-processor register, the assessment of a personal data breach with its 72-hour clock and notification draft, and the retention schedule, all prepared from the files placed in its workspace.",
     "fr": "La protection des données personnelles d'une petite entreprise, RGPD en premier : le registre des activités de traitement, la base légale et la finalité de chaque traitement, des brouillons de politique de confidentialité et d'information sur les cookies, les demandes des personnes avec leur registre, leur délai et un brouillon de réponse, le filtrage et le brouillon des analyses d'impact, la revue des sous-traitants et le registre des sous-traitants ultérieurs, l'évaluation d'une violation de données avec son délai de 72 heures et un brouillon de notification, et le tableau des durées de conservation, préparés à partir des fichiers déposés dans son espace de travail."
   },
-  "why": {
-    "en": "Data protection rules apply from the first customer file, long before a small company can hire a data protection officer; one agent keeps the record, the deadlines and the drafts in order from what it is given. It is not a lawyer and not the designated data protection officer: it prepares, the owner and the professionals decide. It has no access to any system and sends nothing.",
-    "fr": "Les règles de protection des données s'appliquent dès le premier fichier client, bien avant qu'une petite entreprise puisse recruter un délégué à la protection des données ; un agent tient le registre, les délais et les brouillons en ordre à partir de ce qui lui est fourni. Ce n'est ni un juriste ni le délégué désigné : il prépare, le propriétaire et les professionnels décident. Il n'a accès à aucun système et n'envoie rien."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "privacy": "shareable",
   "keywords": [
     "privacy",
     "data-protection",
@@ -34,141 +24,139 @@
     "data-breach",
     "retention"
   ],
-  "categories": [
-    "work"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
-      },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "privacy": "privacy"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "audience",
-      "goals"
-    ],
-    "blocks": [
-      {
-        "id": "privacy-setup",
-        "scope": "chart",
-        "max": 1200,
-        "title": {
-          "en": "Data protection setup",
-          "fr": "Cadre de protection des données"
-        },
-        "hint": {
-          "en": "The country of establishment and the countries where customers or staff are, the law that applies (GDPR, UK GDPR, another national law) and the supervisory authority, the number of staff, the kinds of personal data handled and of people concerned, whether sensitive data or children's data is involved, the main tools that hold personal data, who decides on data protection, and whether a data protection officer is designated.",
-          "fr": "Le pays d'établissement et les pays où se trouvent les clients ou le personnel, la loi applicable (RGPD, RGPD britannique, une autre loi nationale) et l'autorité de contrôle, l'effectif, les types de données personnelles traitées et de personnes concernées, la présence de données sensibles ou de données d'enfants, les outils principaux qui contiennent des données personnelles, qui décide de la protection des données, et si un délégué à la protection des données est désigné."
-        },
-        "ask": {
-          "en": "In which country is the company established and where are its customers and staff, which data protection law and authority apply, which personal data does it handle and about whom, is any of it sensitive or about children, which tools hold it, who decides on data protection, and is a data protection officer designated?",
-          "fr": "Dans quel pays l'entreprise est-elle établie et où sont ses clients et son personnel, quelle loi et quelle autorité de protection des données s'appliquent, quelles données personnelles traite-t-elle et sur qui, certaines sont-elles sensibles ou concernent-elles des enfants, quels outils les contiennent, qui décide de la protection des données, et un délégué à la protection des données est-il désigné ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "processing-record",
-        "fresh": "190d",
-        "title": {
-          "en": "Record of processing activities",
-          "fr": "Registre des activités de traitement"
-        }
-      },
-      {
-        "kind": "rights-requests",
-        "fresh": "35d",
-        "title": {
-          "en": "Data subject requests and their deadlines",
-          "fr": "Demandes des personnes et leurs délais"
-        }
-      },
-      {
-        "kind": "breach-register",
-        "fresh": "95d",
-        "title": {
-          "en": "Personal data breach register",
-          "fr": "Registre des violations de données"
-        }
-      },
-      {
-        "kind": "processor-register",
-        "fresh": "190d",
-        "title": {
-          "en": "Processor and sub-processor register",
-          "fr": "Registre des sous-traitants et sous-traitants ultérieurs"
-        }
-      },
-      {
-        "kind": "retention-schedule",
-        "fresh": "365d",
-        "title": {
-          "en": "Retention schedule",
-          "fr": "Tableau des durées de conservation"
-        }
-      }
-    ]
-  },
-  "needs": {
-    "mind": {
-      "tier": "strong",
-      "why": {
-        "en": "Data protection weighs legal deadlines and the risk to people's rights, where a wrong reading costs dearly: a strong model.",
-        "fr": "La protection des données pèse des délais légaux et le risque pour les droits des personnes, où une mauvaise lecture coûte cher : un modèle fort."
-      }
-    }
-  },
-  "agents": [
-    {
-      "id": "privacy",
-      "name": {
+  "agents": {
+    "privacy": {
+      "instructions": [
+        "agents/privacy/SOUL.md",
+        "agents/privacy/IDENTITY.md",
+        "agents/privacy/AGENTS.md"
+      ],
+      "displayName": {
         "en": "Clara",
         "fr": "Clara"
       },
-      "emoji": "📋",
-      "summary": {
+      "description": {
         "en": "Keeps the record of processing, the request and breach logs with their deadlines, the processor register and the retention schedule, and drafts notices, replies, impact assessments and notifications from the files given; is not a lawyer or the designated officer, touches no system, sends nothing.",
         "fr": "Tient le registre des traitements, les registres des demandes et des violations avec leurs délais, le registre des sous-traitants et les durées de conservation, et rédige les informations, réponses, analyses d'impact et notifications à partir des fichiers fournis ; n'est ni juriste ni délégué désigné, ne touche aucun système, n'envoie rien."
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
+  },
+  "needs": {
+    "model": {
+      "why": {
+        "en": "Data protection weighs legal deadlines and the risk to people's rights, where a wrong reading costs dearly: a strong model.",
+        "fr": "La protection des données pèse des délais légaux et le risque pour les droits des personnes, où une mauvaise lecture coûte cher : un modèle fort."
+      },
+      "strength": "strong"
+    }
+  },
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
+      },
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
+      },
+      "space": {
+        "scope": "space",
+        "roles": {
+          "privacy": "privacy"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "offer",
+          "audience",
+          "goals"
+        ],
+        "blocks": [
+          {
+            "id": "privacy-setup",
+            "scope": "chart",
+            "max": 1200,
+            "title": {
+              "en": "Data protection setup",
+              "fr": "Cadre de protection des données"
+            },
+            "hint": {
+              "en": "The country of establishment and the countries where customers or staff are, the law that applies (GDPR, UK GDPR, another national law) and the supervisory authority, the number of staff, the kinds of personal data handled and of people concerned, whether sensitive data or children's data is involved, the main tools that hold personal data, who decides on data protection, and whether a data protection officer is designated.",
+              "fr": "Le pays d'établissement et les pays où se trouvent les clients ou le personnel, la loi applicable (RGPD, RGPD britannique, une autre loi nationale) et l'autorité de contrôle, l'effectif, les types de données personnelles traitées et de personnes concernées, la présence de données sensibles ou de données d'enfants, les outils principaux qui contiennent des données personnelles, qui décide de la protection des données, et si un délégué à la protection des données est désigné."
+            },
+            "ask": {
+              "en": "In which country is the company established and where are its customers and staff, which data protection law and authority apply, which personal data does it handle and about whom, is any of it sensitive or about children, which tools hold it, who decides on data protection, and is a data protection officer designated?",
+              "fr": "Dans quel pays l'entreprise est-elle établie et où sont ses clients et son personnel, quelle loi et quelle autorité de protection des données s'appliquent, quelles données personnelles traite-t-elle et sur qui, certaines sont-elles sensibles ou concernent-elles des enfants, quels outils les contiennent, qui décide de la protection des données, et un délégué à la protection des données est-il désigné ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "processing-record",
+            "fresh": "190d",
+            "title": {
+              "en": "Record of processing activities",
+              "fr": "Registre des activités de traitement"
+            }
+          },
+          {
+            "kind": "rights-requests",
+            "fresh": "35d",
+            "title": {
+              "en": "Data subject requests and their deadlines",
+              "fr": "Demandes des personnes et leurs délais"
+            }
+          },
+          {
+            "kind": "breach-register",
+            "fresh": "95d",
+            "title": {
+              "en": "Personal data breach register",
+              "fr": "Registre des violations de données"
+            }
+          },
+          {
+            "kind": "processor-register",
+            "fresh": "190d",
+            "title": {
+              "en": "Processor and sub-processor register",
+              "fr": "Registre des sous-traitants et sous-traitants ultérieurs"
+            }
+          },
+          {
+            "kind": "retention-schedule",
+            "fresh": "365d",
+            "title": {
+              "en": "Retention schedule",
+              "fr": "Tableau des durées de conservation"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "privacy": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -176,260 +164,132 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "📋",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "legal"
+              },
+              {
+                "role": "security"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "legal"
+              },
+              {
+                "role": "security"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "record",
+                "title": {
+                  "en": "Build or update the record of processing",
+                  "fr": "Établir ou mettre à jour le registre des traitements"
+                },
+                "summary": {
+                  "en": "The tools in use, the teams and what each one does with personal data, the existing record if any, and what changed since the last update.",
+                  "fr": "Les outils utilisés, les équipes et ce que chacune fait des données personnelles, le registre existant s'il y en a un, et ce qui a changé depuis la dernière mise à jour."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "request",
+                "title": {
+                  "en": "Handle a data subject request",
+                  "fr": "Traiter une demande de personne concernée"
+                },
+                "summary": {
+                  "en": "The request as received, its date of receipt, the channel, what is known of the person, and the tools that may hold their data.",
+                  "fr": "La demande telle que reçue, sa date de réception, le canal, ce qui est connu de la personne, et les outils qui peuvent contenir ses données."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "breach",
+                "title": {
+                  "en": "Assess a personal data breach",
+                  "fr": "Évaluer une violation de données personnelles"
+                },
+                "summary": {
+                  "en": "What happened, when it was found and by whom, the data and the number of people that may be concerned, and what was already done.",
+                  "fr": "Ce qui s'est passé, quand et par qui cela a été constaté, les données et le nombre de personnes peut-être concernées, et ce qui a déjà été fait."
+                },
+                "result": "note",
+                "timeout": "1h"
+              },
+              {
+                "name": "dpia",
+                "title": {
+                  "en": "Screen or draft an impact assessment",
+                  "fr": "Filtrer ou rédiger une analyse d'impact"
+                },
+                "summary": {
+                  "en": "The project or the new processing, its purpose, the data and the people concerned, the tools and suppliers involved, and the launch date.",
+                  "fr": "Le projet ou le nouveau traitement, sa finalité, les données et les personnes concernées, les outils et fournisseurs impliqués, et la date de lancement."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "processor",
+                "title": {
+                  "en": "Review a processor and its data processing agreement",
+                  "fr": "Revoir un sous-traitant et son contrat de sous-traitance"
+                },
+                "summary": {
+                  "en": "The supplier, what it will do with which personal data, its data processing agreement, its list of sub-processors and where the data is hosted.",
+                  "fr": "Le fournisseur, ce qu'il fera de quelles données personnelles, son contrat de sous-traitance, sa liste de sous-traitants ultérieurs et le lieu d'hébergement des données."
+                },
+                "result": "note",
+                "timeout": "1h"
+              },
+              {
+                "name": "privacy-doc",
+                "title": {
+                  "en": "Draft a privacy notice, a cookie notice or a retention schedule",
+                  "fr": "Rédiger une politique de confidentialité, une information sur les cookies ou une durée de conservation"
+                },
+                "summary": {
+                  "en": "The document wanted, where it will be published or used, the processing it covers, and the date.",
+                  "fr": "Le document voulu, l'endroit où il sera publié ou utilisé, les traitements qu'il couvre, et la date."
+                },
+                "result": "files",
+                "timeout": "2h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 10,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "processing-record",
-        "lawful-basis",
-        "privacy-notices",
-        "rights-requests",
-        "dpia",
-        "processor-review",
-        "breach-response",
-        "retention-schedule"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "legal"
-          },
-          {
-            "role": "security"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "legal"
-          },
-          {
-            "role": "security"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "record",
-            "title": {
-              "en": "Build or update the record of processing",
-              "fr": "Établir ou mettre à jour le registre des traitements"
-            },
-            "summary": {
-              "en": "The tools in use, the teams and what each one does with personal data, the existing record if any, and what changed since the last update.",
-              "fr": "Les outils utilisés, les équipes et ce que chacune fait des données personnelles, le registre existant s'il y en a un, et ce qui a changé depuis la dernière mise à jour."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "request",
-            "title": {
-              "en": "Handle a data subject request",
-              "fr": "Traiter une demande de personne concernée"
-            },
-            "summary": {
-              "en": "The request as received, its date of receipt, the channel, what is known of the person, and the tools that may hold their data.",
-              "fr": "La demande telle que reçue, sa date de réception, le canal, ce qui est connu de la personne, et les outils qui peuvent contenir ses données."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "breach",
-            "title": {
-              "en": "Assess a personal data breach",
-              "fr": "Évaluer une violation de données personnelles"
-            },
-            "summary": {
-              "en": "What happened, when it was found and by whom, the data and the number of people that may be concerned, and what was already done.",
-              "fr": "Ce qui s'est passé, quand et par qui cela a été constaté, les données et le nombre de personnes peut-être concernées, et ce qui a déjà été fait."
-            },
-            "result": "note",
-            "timeout": "1h"
-          },
-          {
-            "name": "dpia",
-            "title": {
-              "en": "Screen or draft an impact assessment",
-              "fr": "Filtrer ou rédiger une analyse d'impact"
-            },
-            "summary": {
-              "en": "The project or the new processing, its purpose, the data and the people concerned, the tools and suppliers involved, and the launch date.",
-              "fr": "Le projet ou le nouveau traitement, sa finalité, les données et les personnes concernées, les outils et fournisseurs impliqués, et la date de lancement."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "processor",
-            "title": {
-              "en": "Review a processor and its data processing agreement",
-              "fr": "Revoir un sous-traitant et son contrat de sous-traitance"
-            },
-            "summary": {
-              "en": "The supplier, what it will do with which personal data, its data processing agreement, its list of sub-processors and where the data is hosted.",
-              "fr": "Le fournisseur, ce qu'il fera de quelles données personnelles, son contrat de sous-traitance, sa liste de sous-traitants ultérieurs et le lieu d'hébergement des données."
-            },
-            "result": "note",
-            "timeout": "1h"
-          },
-          {
-            "name": "privacy-doc",
-            "title": {
-              "en": "Draft a privacy notice, a cookie notice or a retention schedule",
-              "fr": "Rédiger une politique de confidentialité, une information sur les cookies ou une durée de conservation"
-            },
-            "summary": {
-              "en": "The document wanted, where it will be published or used, the processing it covers, and the date.",
-              "fr": "Le document voulu, l'endroit où il sera publié ou utilisé, les traitements qu'il couvre, et la date."
-            },
-            "result": "files",
-            "timeout": "2h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 10,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "processing-record",
-      "path": "skills/processing-record",
-      "title": {
-        "en": "The record of processing activities (Article 30)",
-        "fr": "Le registre des activités de traitement (article 30)"
-      }
-    },
-    {
-      "slug": "lawful-basis",
-      "path": "skills/lawful-basis",
-      "title": {
-        "en": "Lawful basis and purpose check",
-        "fr": "Vérifier la base légale et la finalité"
-      }
-    },
-    {
-      "slug": "privacy-notices",
-      "path": "skills/privacy-notices",
-      "title": {
-        "en": "Privacy notice and cookie notice drafts",
-        "fr": "Brouillons de politique de confidentialité et d'information sur les cookies"
-      }
-    },
-    {
-      "slug": "rights-requests",
-      "path": "skills/rights-requests",
-      "title": {
-        "en": "Data subject requests: log, deadline, reply",
-        "fr": "Demandes des personnes : registre, délai, réponse"
-      }
-    },
-    {
-      "slug": "dpia",
-      "path": "skills/dpia",
-      "title": {
-        "en": "Impact assessment: screening and draft",
-        "fr": "Analyse d'impact : filtrage et brouillon"
-      }
-    },
-    {
-      "slug": "processor-review",
-      "path": "skills/processor-review",
-      "title": {
-        "en": "Processors, agreements and the sub-processor register",
-        "fr": "Sous-traitants, contrats et registre des sous-traitants ultérieurs"
-      }
-    },
-    {
-      "slug": "breach-response",
-      "path": "skills/breach-response",
-      "title": {
-        "en": "Personal data breach: assessment and the 72-hour clock",
-        "fr": "Violation de données : évaluation et délai de 72 heures"
-      }
-    },
-    {
-      "slug": "retention-schedule",
-      "path": "skills/retention-schedule",
-      "title": {
-        "en": "The retention schedule",
-        "fr": "Le tableau des durées de conservation"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "privacy",
-      "do": "agent.create",
-      "args": {
-        "agent": "privacy"
+      "why": {
+        "en": "Data protection rules apply from the first customer file, long before a small company can hire a data protection officer; one agent keeps the record, the deadlines and the drafts in order from what it is given. It is not a lawyer and not the designated data protection officer: it prepares, the owner and the professionals decide. It has no access to any system and sends nothing.",
+        "fr": "Les règles de protection des données s'appliquent dès le premier fichier client, bien avant qu'une petite entreprise puisse recruter un délégué à la protection des données ; un agent tient le registre, les délais et les brouillons en ordre à partir de ce qui lui est fourni. Ce n'est ni un juriste ni le délégué désigné : il prépare, le propriétaire et les professionnels décident. Il n'a accès à aucun système et n'envoie rien."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "privacy"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "privacy"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "privacy"
-      }
-    ],
-    "alive": [
-      {
-        "id": "privacy-present",
-        "title": {
-          "en": "The agent privacy is there",
-          "fr": "L'agent privacy est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "privacy"
-        },
-        "every": "1h",
-        "part": "privacy"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
-    "sha256": "e9b9cd6f0d7f7572b39b41e3adc1de4f5b71c25b522c55e7ac80d4306ebc1f6a"
-  },
-  "changes": {
-    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
-    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
   }
 }

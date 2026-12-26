@@ -15,7 +15,7 @@ touches a participant is prepared and taken to the owner by the workspace's lead
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `research` (Irene) | answers the space's lead through threads (tasks `plan`, `guide`, `synthesis`, `personas`, `usability`, `survey`), keeps its studies and insight cards in its workspace, writes research documents for the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `product` and `design`; no channel, no shell, no browser, no web, no secrets |
+| `research` (Irene) | answers the space's lead through threads (tasks `plan`, `guide`, `synthesis`, `personas`, `usability`, `survey`), keeps its studies and insight cards in its workspace, writes research documents for the space | the need `model`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `product` and `design`; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -61,7 +61,7 @@ par le responsable de l'espace de travail.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `research` (Irene) | répond au responsable de l'espace par des fils (tâches `plan`, `guide`, `synthesis`, `personas`, `usability`, `survey`), tient ses études et ses fiches d'enseignements dans son espace de travail, écrit des documents de recherche pour l'espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `product` et `design` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
+| `research` (Irene) | répond au responsable de l'espace par des fils (tâches `plan`, `guide`, `synthesis`, `personas`, `usability`, `survey`), tient ses études et ses fiches d'enseignements dans son espace de travail, écrit des documents de recherche pour l'espace | le besoin `model`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `product` et `design` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
 
 ### Compétences
 

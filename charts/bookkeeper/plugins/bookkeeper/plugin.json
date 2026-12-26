@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "bookkeeper",
+  "version": "1.0.0",
+  "description": "The skills of Bookkeeper.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "transaction-coding": {
+          "title": {
+            "en": "Categorising bank transactions",
+            "fr": "L'imputation des opérations bancaires"
+          }
+        },
+        "bank-reconciliation": {
+          "title": {
+            "en": "The bank reconciliation",
+            "fr": "Le rapprochement bancaire"
+          }
+        },
+        "customer-invoices": {
+          "title": {
+            "en": "Customer invoices, ageing and reminders",
+            "fr": "Factures clients, balance âgée et relances"
+          }
+        },
+        "supplier-bills": {
+          "title": {
+            "en": "Supplier bills and the payment calendar",
+            "fr": "Factures fournisseurs et calendrier de paiement"
+          }
+        },
+        "expense-reports": {
+          "title": {
+            "en": "Checking expense reports",
+            "fr": "Le contrôle des notes de frais"
+          }
+        },
+        "vat-worksheet": {
+          "title": {
+            "en": "The VAT or sales tax worksheet",
+            "fr": "La feuille de préparation de la TVA ou de la taxe sur les ventes"
+          }
+        },
+        "month-end-books": {
+          "title": {
+            "en": "The month-end checklist of the books",
+            "fr": "La liste de clôture mensuelle des comptes"
+          }
+        },
+        "accountant-file": {
+          "title": {
+            "en": "The file for the accountant",
+            "fr": "Le dossier pour l'expert-comptable"
+          }
+        }
+      }
+    }
+  }
+}

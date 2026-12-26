@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "learning-manager",
+  "version": "1.0.0",
+  "description": "The skills of Learning and development manager.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "skills-matrix": {
+          "title": {
+            "en": "The skills matrix and gap analysis",
+            "fr": "La matrice des compétences et l'analyse des écarts"
+          }
+        },
+        "training-needs": {
+          "title": {
+            "en": "Training needs analysis",
+            "fr": "L'analyse des besoins de formation"
+          }
+        },
+        "role-learning-path": {
+          "title": {
+            "en": "The learning path of a role, 30-60-90",
+            "fr": "Le parcours d'apprentissage d'un poste, 30-60-90"
+          }
+        },
+        "course-design": {
+          "title": {
+            "en": "Course design from source material",
+            "fr": "Concevoir une formation à partir de supports"
+          }
+        },
+        "assessment-design": {
+          "title": {
+            "en": "Quizzes and practical exercises with answer keys",
+            "fr": "Quiz et exercices pratiques avec corrigés"
+          }
+        },
+        "training-evaluation": {
+          "title": {
+            "en": "Training evaluation, the four Kirkpatrick levels",
+            "fr": "L'évaluation d'une formation, les quatre niveaux de Kirkpatrick"
+          }
+        },
+        "training-plan": {
+          "title": {
+            "en": "The yearly training plan and budget table",
+            "fr": "Le plan de formation annuel et le tableau de budget"
+          }
+        },
+        "knowledge-session": {
+          "title": {
+            "en": "The internal knowledge-sharing session kit",
+            "fr": "Le kit d'une session interne de partage de savoir"
+          }
+        }
+      }
+    }
+  }
+}

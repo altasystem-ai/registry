@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "copywriter",
+  "version": "1.0.0",
+  "description": "The skills of Copywriter.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "message-brief": {
+          "title": {
+            "en": "The message brief and hierarchy",
+            "fr": "Le brief de message et sa hiérarchie"
+          }
+        },
+        "web-pages": {
+          "title": {
+            "en": "Landing, home and about pages",
+            "fr": "Pages d'atterrissage, d'accueil et de présentation"
+          }
+        },
+        "headlines": {
+          "title": {
+            "en": "Headlines and taglines",
+            "fr": "Titres et signatures"
+          }
+        },
+        "ad-copy": {
+          "title": {
+            "en": "Search and social ad copy",
+            "fr": "Textes d'annonces pour la recherche et les réseaux sociaux"
+          }
+        },
+        "product-copy": {
+          "title": {
+            "en": "Product descriptions and naming",
+            "fr": "Fiches produits et choix de noms"
+          }
+        },
+        "sales-pieces": {
+          "title": {
+            "en": "Sales one-pager and case study",
+            "fr": "Fiche commerciale et étude de cas"
+          }
+        },
+        "voice-guide": {
+          "title": {
+            "en": "The voice guide and writing in two languages",
+            "fr": "Le guide de voix et l'écriture en deux langues"
+          }
+        },
+        "edit-pass": {
+          "title": {
+            "en": "The edit pass",
+            "fr": "La passe de relecture"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,33 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "business-analyst",
-  "version": "0.1.1",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "business-analyst",
+  "version": "0.1.2",
+  "displayName": {
     "en": "Business analyst",
     "fr": "Analyste métier"
   },
-  "summary": {
+  "description": {
     "en": "Business analysis for the internal tools and processes of a small company: the problem statement and the elicitation plan, the as-is and to-be process in structured text, the requirements specification with business rules and acceptance criteria, user stories checked against INVEST, the software selection grid, the business case, the gap and impact analysis, and the user acceptance test plan, all prepared from the notes and files placed in its workspace.",
     "fr": "Analyse métier pour les outils et les processus internes d'une petite entreprise : l'énoncé du problème et le plan de recueil des besoins, le processus actuel et cible en texte structuré, la spécification des exigences avec les règles de gestion et les critères d'acceptation, les récits utilisateur vérifiés selon INVEST, la grille de choix d'un logiciel, l'étude d'opportunité, l'analyse des écarts et des impacts, et le plan de recette utilisateur, préparés à partir des notes et des fichiers déposés dans son espace de travail."
   },
-  "why": {
-    "en": "A small company buys a tool or changes a process from a list of wishes, and finds the missing need after the contract is signed. One agent writes down the problem, who is concerned, what the process must become, what the solution must do and how to check it, the options with their costs and benefits, and the scenarios the users test before saying yes. It interviews no one and buys nothing: it prepares the questions, the grids and the plans, and works from what the lead and the owner give it.",
-    "fr": "Une petite entreprise achète un outil ou change un processus à partir d'une liste de souhaits, et découvre le besoin oublié une fois le contrat signé. Un agent écrit le problème, qui est concerné, ce que le processus doit devenir, ce que la solution doit faire et comment le vérifier, les options avec leurs coûts et leurs bénéfices, et les scénarios que les utilisateurs testent avant de dire oui. Il n'interroge personne et n'achète rien : il prépare les questions, les grilles et les plans, et travaille à partir de ce que le responsable et le propriétaire lui donnent."
-  },
-  "changes": {
-    "en": "Names the roles it and purchasing for the technical fit, the software register, the accounts and the order of a chosen tool.",
-    "fr": "Nomme les rôles it et purchasing pour l'adéquation technique, le registre des logiciels, les comptes et la commande d'un outil choisi."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "privacy": "shareable",
   "keywords": [
     "business-analysis",
     "requirements",
@@ -37,141 +23,139 @@
     "business-case",
     "user-acceptance-testing"
   ],
-  "categories": [
-    "work"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
-      },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "analysis": "analysis"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "goals",
-      "material"
-    ],
-    "blocks": [
-      {
-        "id": "analysis-scope",
-        "scope": "chart",
-        "max": 1200,
-        "title": {
-          "en": "Analysis scope",
-          "fr": "Périmètre d'analyse"
-        },
-        "hint": {
-          "en": "The internal processes and tools under study, the teams and roles concerned (no names needed), the tools already in use, the budget envelope and the currency, the person who decides, and the decisions or deadlines coming in the next six months.",
-          "fr": "Les processus et les outils internes étudiés, les équipes et les rôles concernés (sans nom de personne), les outils déjà utilisés, l'enveloppe budgétaire et la devise, la personne qui décide, et les décisions ou échéances des six prochains mois."
-        },
-        "ask": {
-          "en": "Which processes or tools are under study, which teams and roles are concerned, which tools are already in use, what budget envelope and currency apply, who decides, and which decisions are coming?",
-          "fr": "Quels processus ou outils sont étudiés, quelles équipes et quels rôles sont concernés, quels outils sont déjà utilisés, quelle enveloppe budgétaire et quelle devise s'appliquent, qui décide, et quelles décisions approchent ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "requirements-spec",
-        "fresh": "180d",
-        "title": {
-          "en": "Requirements specification",
-          "fr": "Spécification des exigences"
-        }
-      },
-      {
-        "kind": "process-model",
-        "fresh": "365d",
-        "title": {
-          "en": "Process model, as-is and to-be",
-          "fr": "Modèle de processus, actuel et cible"
-        }
-      },
-      {
-        "kind": "selection-grid",
-        "fresh": "120d",
-        "title": {
-          "en": "Software selection grid",
-          "fr": "Grille de choix d'un logiciel"
-        }
-      },
-      {
-        "kind": "business-case",
-        "fresh": "180d",
-        "title": {
-          "en": "Business case",
-          "fr": "Étude d'opportunité"
-        }
-      },
-      {
-        "kind": "uat-plan",
-        "fresh": "90d",
-        "title": {
-          "en": "User acceptance test plan",
-          "fr": "Plan de recette utilisateur"
-        }
-      }
-    ]
-  },
-  "needs": {
-    "mind": {
-      "tier": "strong",
-      "why": {
-        "en": "Business analysis keeps long specifications consistent and traced from need to test, and weighs options whose costs fall on the company when an assumption is wrong: a strong model.",
-        "fr": "L'analyse métier garde de longues spécifications cohérentes et tracées du besoin au test, et pèse des options dont le coût retombe sur l'entreprise quand une hypothèse est fausse : un modèle fort."
-      }
-    }
-  },
-  "agents": [
-    {
-      "id": "analysis",
-      "name": {
+  "agents": {
+    "analysis": {
+      "instructions": [
+        "agents/analysis/SOUL.md",
+        "agents/analysis/IDENTITY.md",
+        "agents/analysis/AGENTS.md"
+      ],
+      "displayName": {
         "en": "Eva",
         "fr": "Eva"
       },
-      "emoji": "🧩",
-      "summary": {
+      "description": {
         "en": "Frames the problem and the elicitation plan, describes the process as it is and as it should be, writes requirements, business rules and user stories with acceptance criteria, builds the software selection grid and the business case, analyses gaps and impacts, and prepares the user acceptance tests; works only from the files placed in its workspace and names what it still needs.",
         "fr": "Cadre le problème et le plan de recueil des besoins, décrit le processus tel qu'il est et tel qu'il doit être, écrit les exigences, les règles de gestion et les récits utilisateur avec leurs critères d'acceptation, construit la grille de choix d'un logiciel et l'étude d'opportunité, analyse les écarts et les impacts, et prépare la recette utilisateur ; travaille seulement à partir des fichiers déposés dans son espace de travail et nomme ce qui lui manque."
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
+  },
+  "needs": {
+    "model": {
+      "why": {
+        "en": "Business analysis keeps long specifications consistent and traced from need to test, and weighs options whose costs fall on the company when an assumption is wrong: a strong model.",
+        "fr": "L'analyse métier garde de longues spécifications cohérentes et tracées du besoin au test, et pèse des options dont le coût retombe sur l'entreprise quand une hypothèse est fausse : un modèle fort."
+      },
+      "strength": "strong"
+    }
+  },
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
+      },
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
+      },
+      "space": {
+        "scope": "space",
+        "roles": {
+          "analysis": "analysis"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "offer",
+          "goals",
+          "material"
+        ],
+        "blocks": [
+          {
+            "id": "analysis-scope",
+            "scope": "chart",
+            "max": 1200,
+            "title": {
+              "en": "Analysis scope",
+              "fr": "Périmètre d'analyse"
+            },
+            "hint": {
+              "en": "The internal processes and tools under study, the teams and roles concerned (no names needed), the tools already in use, the budget envelope and the currency, the person who decides, and the decisions or deadlines coming in the next six months.",
+              "fr": "Les processus et les outils internes étudiés, les équipes et les rôles concernés (sans nom de personne), les outils déjà utilisés, l'enveloppe budgétaire et la devise, la personne qui décide, et les décisions ou échéances des six prochains mois."
+            },
+            "ask": {
+              "en": "Which processes or tools are under study, which teams and roles are concerned, which tools are already in use, what budget envelope and currency apply, who decides, and which decisions are coming?",
+              "fr": "Quels processus ou outils sont étudiés, quelles équipes et quels rôles sont concernés, quels outils sont déjà utilisés, quelle enveloppe budgétaire et quelle devise s'appliquent, qui décide, et quelles décisions approchent ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "requirements-spec",
+            "fresh": "180d",
+            "title": {
+              "en": "Requirements specification",
+              "fr": "Spécification des exigences"
+            }
+          },
+          {
+            "kind": "process-model",
+            "fresh": "365d",
+            "title": {
+              "en": "Process model, as-is and to-be",
+              "fr": "Modèle de processus, actuel et cible"
+            }
+          },
+          {
+            "kind": "selection-grid",
+            "fresh": "120d",
+            "title": {
+              "en": "Software selection grid",
+              "fr": "Grille de choix d'un logiciel"
+            }
+          },
+          {
+            "kind": "business-case",
+            "fresh": "180d",
+            "title": {
+              "en": "Business case",
+              "fr": "Étude d'opportunité"
+            }
+          },
+          {
+            "kind": "uat-plan",
+            "fresh": "90d",
+            "title": {
+              "en": "User acceptance test plan",
+              "fr": "Plan de recette utilisateur"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "analysis": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -179,269 +163,145 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "🧩",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "operations"
+              },
+              {
+                "role": "project"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "operations"
+              },
+              {
+                "role": "project"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "elicitation",
+                "title": {
+                  "en": "Frame a problem and plan the elicitation",
+                  "fr": "Cadrer un problème et planifier le recueil des besoins"
+                },
+                "summary": {
+                  "en": "The situation in a few lines, who raised it, the teams concerned, what is already known, and the deadline of the decision.",
+                  "fr": "La situation en quelques lignes, qui l'a signalée, les équipes concernées, ce qui est déjà connu, et l'échéance de la décision."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "process",
+                "title": {
+                  "en": "Describe the process as it is and as it should be",
+                  "fr": "Décrire le processus actuel et le processus cible"
+                },
+                "summary": {
+                  "en": "The process, its start and its end, the notes of the people who run it, the forms, exports or procedures that exist, and the problem to solve.",
+                  "fr": "Le processus, son début et sa fin, les notes des personnes qui le font tourner, les formulaires, exports ou procédures existants, et le problème à résoudre."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "requirements",
+                "title": {
+                  "en": "Write the requirements or the user stories",
+                  "fr": "Rédiger les exigences ou les récits utilisateur"
+                },
+                "summary": {
+                  "en": "The problem statement or the to-be process, the elicitation notes, the rules the company applies, and whether a specification or a backlog of stories is wanted.",
+                  "fr": "L'énoncé du problème ou le processus cible, les notes de recueil, les règles que l'entreprise applique, et s'il faut une spécification ou un carnet de récits."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "selection",
+                "title": {
+                  "en": "Build a software selection grid",
+                  "fr": "Construire une grille de choix d'un logiciel"
+                },
+                "summary": {
+                  "en": "The need, the requirements if written, the vendors considered, their brochures, price lists, answers or demo notes saved as text, and the budget envelope.",
+                  "fr": "Le besoin, les exigences si elles existent, les éditeurs envisagés, leurs brochures, grilles tarifaires, réponses ou notes de démonstration enregistrées en texte, et l'enveloppe budgétaire."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "business-case",
+                "title": {
+                  "en": "Write a business case",
+                  "fr": "Rédiger une étude d'opportunité"
+                },
+                "summary": {
+                  "en": "The change proposed, the options, the costs known (quotes, price lists, hours), the time spent today, the currency, and the horizon of the decision.",
+                  "fr": "Le changement proposé, les options, les coûts connus (devis, grilles tarifaires, heures), le temps passé aujourd'hui, la devise, et l'horizon de la décision."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "gap",
+                "title": {
+                  "en": "Analyse gaps and the impact of a change",
+                  "fr": "Analyser les écarts et l'impact d'un changement"
+                },
+                "summary": {
+                  "en": "The current and target states (process, tool or rule), the teams and documents concerned, and the date of the change.",
+                  "fr": "L'état actuel et l'état cible (processus, outil ou règle), les équipes et les documents concernés, et la date du changement."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "uat",
+                "title": {
+                  "en": "Prepare the user acceptance tests",
+                  "fr": "Préparer la recette utilisateur"
+                },
+                "summary": {
+                  "en": "The solution to accept, the requirements or stories with their acceptance criteria, the to-be process, the testers available by role, and the go-live date.",
+                  "fr": "La solution à recetter, les exigences ou les récits avec leurs critères d'acceptation, le processus cible, les testeurs disponibles par rôle, et la date de mise en service."
+                },
+                "result": "files",
+                "timeout": "2h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 10,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "problem-elicitation",
-        "process-model",
-        "requirements-spec",
-        "user-stories",
-        "software-selection",
-        "business-case",
-        "gap-impact",
-        "uat-plan"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "operations"
-          },
-          {
-            "role": "project"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "operations"
-          },
-          {
-            "role": "project"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "elicitation",
-            "title": {
-              "en": "Frame a problem and plan the elicitation",
-              "fr": "Cadrer un problème et planifier le recueil des besoins"
-            },
-            "summary": {
-              "en": "The situation in a few lines, who raised it, the teams concerned, what is already known, and the deadline of the decision.",
-              "fr": "La situation en quelques lignes, qui l'a signalée, les équipes concernées, ce qui est déjà connu, et l'échéance de la décision."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "process",
-            "title": {
-              "en": "Describe the process as it is and as it should be",
-              "fr": "Décrire le processus actuel et le processus cible"
-            },
-            "summary": {
-              "en": "The process, its start and its end, the notes of the people who run it, the forms, exports or procedures that exist, and the problem to solve.",
-              "fr": "Le processus, son début et sa fin, les notes des personnes qui le font tourner, les formulaires, exports ou procédures existants, et le problème à résoudre."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "requirements",
-            "title": {
-              "en": "Write the requirements or the user stories",
-              "fr": "Rédiger les exigences ou les récits utilisateur"
-            },
-            "summary": {
-              "en": "The problem statement or the to-be process, the elicitation notes, the rules the company applies, and whether a specification or a backlog of stories is wanted.",
-              "fr": "L'énoncé du problème ou le processus cible, les notes de recueil, les règles que l'entreprise applique, et s'il faut une spécification ou un carnet de récits."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "selection",
-            "title": {
-              "en": "Build a software selection grid",
-              "fr": "Construire une grille de choix d'un logiciel"
-            },
-            "summary": {
-              "en": "The need, the requirements if written, the vendors considered, their brochures, price lists, answers or demo notes saved as text, and the budget envelope.",
-              "fr": "Le besoin, les exigences si elles existent, les éditeurs envisagés, leurs brochures, grilles tarifaires, réponses ou notes de démonstration enregistrées en texte, et l'enveloppe budgétaire."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "business-case",
-            "title": {
-              "en": "Write a business case",
-              "fr": "Rédiger une étude d'opportunité"
-            },
-            "summary": {
-              "en": "The change proposed, the options, the costs known (quotes, price lists, hours), the time spent today, the currency, and the horizon of the decision.",
-              "fr": "Le changement proposé, les options, les coûts connus (devis, grilles tarifaires, heures), le temps passé aujourd'hui, la devise, et l'horizon de la décision."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "gap",
-            "title": {
-              "en": "Analyse gaps and the impact of a change",
-              "fr": "Analyser les écarts et l'impact d'un changement"
-            },
-            "summary": {
-              "en": "The current and target states (process, tool or rule), the teams and documents concerned, and the date of the change.",
-              "fr": "L'état actuel et l'état cible (processus, outil ou règle), les équipes et les documents concernés, et la date du changement."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "uat",
-            "title": {
-              "en": "Prepare the user acceptance tests",
-              "fr": "Préparer la recette utilisateur"
-            },
-            "summary": {
-              "en": "The solution to accept, the requirements or stories with their acceptance criteria, the to-be process, the testers available by role, and the go-live date.",
-              "fr": "La solution à recetter, les exigences ou les récits avec leurs critères d'acceptation, le processus cible, les testeurs disponibles par rôle, et la date de mise en service."
-            },
-            "result": "files",
-            "timeout": "2h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 10,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "problem-elicitation",
-      "path": "skills/problem-elicitation",
-      "title": {
-        "en": "Problem statement, stakeholders and the elicitation plan",
-        "fr": "Énoncé du problème, parties prenantes et plan de recueil"
-      }
-    },
-    {
-      "slug": "process-model",
-      "path": "skills/process-model",
-      "title": {
-        "en": "The as-is and to-be process in structured text",
-        "fr": "Le processus actuel et cible en texte structuré"
-      }
-    },
-    {
-      "slug": "requirements-spec",
-      "path": "skills/requirements-spec",
-      "title": {
-        "en": "The requirements specification and business rules",
-        "fr": "La spécification des exigences et les règles de gestion"
-      }
-    },
-    {
-      "slug": "user-stories",
-      "path": "skills/user-stories",
-      "title": {
-        "en": "User stories, the INVEST check and splitting",
-        "fr": "Récits utilisateur, contrôle INVEST et découpage"
-      }
-    },
-    {
-      "slug": "software-selection",
-      "path": "skills/software-selection",
-      "title": {
-        "en": "The software selection grid",
-        "fr": "La grille de choix d'un logiciel"
-      }
-    },
-    {
-      "slug": "business-case",
-      "path": "skills/business-case",
-      "title": {
-        "en": "The business case: options, costs, benefits, assumptions",
-        "fr": "L'étude d'opportunité : options, coûts, bénéfices, hypothèses"
-      }
-    },
-    {
-      "slug": "gap-impact",
-      "path": "skills/gap-impact",
-      "title": {
-        "en": "Gap analysis and impact analysis",
-        "fr": "Analyse des écarts et analyse d'impact"
-      }
-    },
-    {
-      "slug": "uat-plan",
-      "path": "skills/uat-plan",
-      "title": {
-        "en": "The user acceptance test plan and scenarios",
-        "fr": "Le plan de recette utilisateur et ses scénarios"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "analysis",
-      "do": "agent.create",
-      "args": {
-        "agent": "analysis"
+      "why": {
+        "en": "A small company buys a tool or changes a process from a list of wishes, and finds the missing need after the contract is signed. One agent writes down the problem, who is concerned, what the process must become, what the solution must do and how to check it, the options with their costs and benefits, and the scenarios the users test before saying yes. It interviews no one and buys nothing: it prepares the questions, the grids and the plans, and works from what the lead and the owner give it.",
+        "fr": "Une petite entreprise achète un outil ou change un processus à partir d'une liste de souhaits, et découvre le besoin oublié une fois le contrat signé. Un agent écrit le problème, qui est concerné, ce que le processus doit devenir, ce que la solution doit faire et comment le vérifier, les options avec leurs coûts et leurs bénéfices, et les scénarios que les utilisateurs testent avant de dire oui. Il n'interroge personne et n'achète rien : il prépare les questions, les grilles et les plans, et travaille à partir de ce que le responsable et le propriétaire lui donnent."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "analysis"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "analysis"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "analysis"
-      }
-    ],
-    "alive": [
-      {
-        "id": "analysis-present",
-        "title": {
-          "en": "The agent analysis is there",
-          "fr": "L'agent analysis est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "analysis"
-        },
-        "every": "1h",
-        "part": "analysis"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
-    "sha256": "a0a50c7c7a8b9ad2789b0fce66b6e1c0ac3420de315dad623cce612236089967"
   }
 }

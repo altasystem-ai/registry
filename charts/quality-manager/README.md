@@ -16,7 +16,7 @@ out by a person, who gives it the notes. Software testing is the work of the cha
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `quality` (Henri) | answers the space's lead through threads (tasks `process`, `nonconformity`, `actions`, `audit`, `supplier`, `quality-doc`), keeps its registers and logs in its workspace, writes quality documents for the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `operations`, `purchasing` and `support`; no channel, no shell, no browser, no web, no stored sign-in details |
+| `quality` (Henri) | answers the space's lead through threads (tasks `process`, `nonconformity`, `actions`, `audit`, `supplier`, `quality-doc`), keeps its registers and logs in its workspace, writes quality documents for the space | the need `model`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `operations`, `purchasing` and `support`; no channel, no shell, no browser, no web, no stored sign-in details |
 
 ## Skills
 
@@ -62,7 +62,7 @@ chart `qa-lead`.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `quality` (Henri) | répond au responsable de l'espace par des fils (tâches `process`, `nonconformity`, `actions`, `audit`, `supplier`, `quality-doc`), tient ses registres et ses journaux dans son espace de travail, écrit des documents qualité pour l'espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `operations`, `purchasing` et `support` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
+| `quality` (Henri) | répond au responsable de l'espace par des fils (tâches `process`, `nonconformity`, `actions`, `audit`, `supplier`, `quality-doc`), tient ses registres et ses journaux dans son espace de travail, écrit des documents qualité pour l'espace | le besoin `model`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `operations`, `purchasing` et `support` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
 
 ### Compétences
 

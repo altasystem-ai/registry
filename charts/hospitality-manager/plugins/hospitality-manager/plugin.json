@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "hospitality-manager",
+  "version": "1.0.0",
+  "description": "The skills of Hospitality back-office manager.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "channel-listing": {
+          "title": {
+            "en": "Listing texts and photo shot list per channel",
+            "fr": "Textes d'annonce et liste de photos par canal"
+          }
+        },
+        "rate-calendar": {
+          "title": {
+            "en": "The pricing calendar, simple revenue management",
+            "fr": "Le calendrier de prix, gestion simple du revenu"
+          }
+        },
+        "guest-messages": {
+          "title": {
+            "en": "Guest messages across the stay",
+            "fr": "Les messages aux voyageurs pendant le séjour"
+          }
+        },
+        "house-manual": {
+          "title": {
+            "en": "The house manual and the local guide",
+            "fr": "Le livret d'accueil et le guide local"
+          }
+        },
+        "turnover-schedule": {
+          "title": {
+            "en": "Cleaning and turnover schedule with checklists",
+            "fr": "Planning du ménage et des rotations avec listes de contrôle"
+          }
+        },
+        "review-replies": {
+          "title": {
+            "en": "Review replies and review themes",
+            "fr": "Réponses aux avis et thèmes des avis"
+          }
+        },
+        "maintenance-log": {
+          "title": {
+            "en": "The maintenance log and the preventive plan",
+            "fr": "Le journal de maintenance et le plan préventif"
+          }
+        },
+        "channel-report": {
+          "title": {
+            "en": "The monthly performance report per channel",
+            "fr": "Le rapport mensuel de performance par canal"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,33 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "brand-designer",
-  "version": "0.1.2",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "brand-designer",
+  "version": "0.1.3",
+  "displayName": {
     "en": "Brand designer",
     "fr": "Graphiste de marque"
   },
-  "summary": {
+  "description": {
     "en": "The brand identity and graphic design direction of a small company: the brand platform, the visual identity brief for a designer, the colour and type systems, the brand guidelines, creative briefs, art direction and image descriptions, critiques of assets and the inventory of templates, all written in words precise enough for a designer or an image tool to execute.",
     "fr": "L'identité de marque et la direction graphique d'une petite entreprise : la plateforme de marque, le cahier des charges d'identité visuelle pour un graphiste, les systèmes de couleurs et de typographie, la charte graphique, les briefs créatifs, la direction artistique et la description d'images, la critique des supports et l'inventaire des modèles, le tout écrit avec assez de précision pour qu'un graphiste ou un outil d'images l'exécute."
   },
-  "why": {
-    "en": "A small company often has a logo but no system around it: colours that drift, fonts that change from one flyer to the next, briefs written in a hurry. One agent writes the rules down, briefs the people who draw, and checks each asset against those rules. It draws nothing and sends nothing.",
-    "fr": "Une petite entreprise a souvent un logo mais aucun système autour : des couleurs qui dérivent, des polices qui changent d'un prospectus à l'autre, des briefs écrits à la hâte. Un agent consigne les règles, briefe ceux qui dessinent, et vérifie chaque support au regard de ces règles. Il ne dessine rien et n'envoie rien."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "changes": {
-    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
-    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
-  },
-  "privacy": "shareable",
   "keywords": [
     "brand",
     "branding",
@@ -38,136 +24,133 @@
     "typography",
     "colour"
   ],
-  "categories": [
-    "work",
-    "media"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
+  "agents": {
+    "brand": {
+      "instructions": [
+        "agents/brand/SOUL.md",
+        "agents/brand/IDENTITY.md",
+        "agents/brand/AGENTS.md"
+      ],
+      "displayName": {
+        "en": "Margot",
+        "fr": "Margot"
       },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "brand": "brand"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "audience",
-      "positioning",
-      "voice",
-      "goals",
-      "material"
-    ],
-    "blocks": [
-      {
-        "id": "brand-basics",
-        "scope": "chart",
-        "max": 1200,
-        "title": {
-          "en": "Brand basics",
-          "fr": "Bases de la marque"
-        },
-        "hint": {
-          "en": "The current logo and where its source files are, the colours in use as hex values, the fonts and their licences, the places the brand appears (site, packaging, sign, social media, print), the designer or printer the company works with, and the budget for design work.",
-          "fr": "Le logo actuel et l'emplacement de ses fichiers sources, les couleurs utilisées en valeurs hexadécimales, les polices et leurs licences, les endroits où la marque apparaît (site, emballage, enseigne, réseaux sociaux, imprimés), le graphiste ou l'imprimeur avec qui l'entreprise travaille, et le budget consacré au graphisme."
-        },
-        "ask": {
-          "en": "Which logo, colours and fonts does the company use today, where does the brand appear, and who draws and prints for it?",
-          "fr": "Quels logo, couleurs et polices l'entreprise utilise-t-elle aujourd'hui, où la marque apparaît-elle, et qui dessine et imprime pour elle ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "brand-platform",
-        "fresh": "180d",
-        "title": {
-          "en": "Brand platform",
-          "fr": "Plateforme de marque"
-        }
+      "description": {
+        "en": "Writes the brand platform, the identity brief, the colour and type systems, the guidelines, creative briefs and art direction, and critiques assets described to it; draws nothing, sends nothing, buys nothing.",
+        "fr": "Écrit la plateforme de marque, le cahier des charges d'identité, les systèmes de couleurs et de typographie, la charte, les briefs créatifs et la direction artistique, et critique les supports qui lui sont décrits ; ne dessine rien, n'envoie rien, n'achète rien."
       },
-      {
-        "kind": "brand-guidelines",
-        "fresh": "180d",
-        "title": {
-          "en": "Brand guidelines",
-          "fr": "Charte graphique"
-        }
-      },
-      {
-        "kind": "creative-brief",
-        "fresh": "30d",
-        "title": {
-          "en": "Creative brief",
-          "fr": "Brief créatif"
-        }
-      },
-      {
-        "kind": "asset-inventory",
-        "fresh": "95d",
-        "title": {
-          "en": "Brand assets and templates",
-          "fr": "Supports et modèles de la marque"
-        }
-      }
-    ]
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
   },
   "needs": {
-    "mind": {
+    "model": {
       "why": {
         "en": "Brand work turns positioning into precise rules and briefs: a capable general model.",
         "fr": "Le travail de marque transforme un positionnement en règles et en briefs précis : un modèle généraliste capable."
       }
     }
   },
-  "agents": [
-    {
-      "id": "brand",
-      "name": {
-        "en": "Margot",
-        "fr": "Margot"
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
       },
-      "emoji": "🎨",
-      "summary": {
-        "en": "Writes the brand platform, the identity brief, the colour and type systems, the guidelines, creative briefs and art direction, and critiques assets described to it; draws nothing, sends nothing, buys nothing.",
-        "fr": "Écrit la plateforme de marque, le cahier des charges d'identité, les systèmes de couleurs et de typographie, la charte, les briefs créatifs et la direction artistique, et critique les supports qui lui sont décrits ; ne dessine rien, n'envoie rien, n'achète rien."
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "space": {
+        "scope": "space",
+        "roles": {
+          "brand": "brand"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "offer",
+          "audience",
+          "positioning",
+          "voice",
+          "goals",
+          "material"
+        ],
+        "blocks": [
+          {
+            "id": "brand-basics",
+            "scope": "chart",
+            "max": 1200,
+            "title": {
+              "en": "Brand basics",
+              "fr": "Bases de la marque"
+            },
+            "hint": {
+              "en": "The current logo and where its source files are, the colours in use as hex values, the fonts and their licences, the places the brand appears (site, packaging, sign, social media, print), the designer or printer the company works with, and the budget for design work.",
+              "fr": "Le logo actuel et l'emplacement de ses fichiers sources, les couleurs utilisées en valeurs hexadécimales, les polices et leurs licences, les endroits où la marque apparaît (site, emballage, enseigne, réseaux sociaux, imprimés), le graphiste ou l'imprimeur avec qui l'entreprise travaille, et le budget consacré au graphisme."
+            },
+            "ask": {
+              "en": "Which logo, colours and fonts does the company use today, where does the brand appear, and who draws and prints for it?",
+              "fr": "Quels logo, couleurs et polices l'entreprise utilise-t-elle aujourd'hui, où la marque apparaît-elle, et qui dessine et imprime pour elle ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "brand-platform",
+            "fresh": "180d",
+            "title": {
+              "en": "Brand platform",
+              "fr": "Plateforme de marque"
+            }
+          },
+          {
+            "kind": "brand-guidelines",
+            "fresh": "180d",
+            "title": {
+              "en": "Brand guidelines",
+              "fr": "Charte graphique"
+            }
+          },
+          {
+            "kind": "creative-brief",
+            "fresh": "30d",
+            "title": {
+              "en": "Creative brief",
+              "fr": "Brief créatif"
+            }
+          },
+          {
+            "kind": "asset-inventory",
+            "fresh": "95d",
+            "title": {
+              "en": "Brand assets and templates",
+              "fr": "Supports et modèles de la marque"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "brand": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -175,256 +158,133 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "🎨",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "design"
+              },
+              {
+                "role": "copy"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "design"
+              },
+              {
+                "role": "copy"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "brand-platform",
+                "title": {
+                  "en": "Write or update the brand platform",
+                  "fr": "Écrire ou mettre à jour la plateforme de marque"
+                },
+                "summary": {
+                  "en": "What changed in the offer, the audience or the positioning, the competitors to stand apart from, and who will read the platform.",
+                  "fr": "Ce qui a changé dans l'offre, le public ou le positionnement, les concurrents dont se distinguer, et qui lira la plateforme."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "identity-brief",
+                "title": {
+                  "en": "Prepare a visual identity brief for a designer",
+                  "fr": "Préparer un cahier des charges d'identité visuelle pour un graphiste"
+                },
+                "summary": {
+                  "en": "Why the identity is made or redone, where the logo will live, the budget and the date, and the references liked and disliked.",
+                  "fr": "Pourquoi l'identité est créée ou refaite, où vivra le logo, le budget et la date, et les références appréciées et rejetées."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "guidelines",
+                "title": {
+                  "en": "Write or update the brand guidelines",
+                  "fr": "Écrire ou mettre à jour la charte graphique"
+                },
+                "summary": {
+                  "en": "The current logo files and colours, the fonts in use, the places the brand appears, and the part of the guidelines to write first.",
+                  "fr": "Les fichiers du logo et les couleurs actuels, les polices utilisées, les endroits où la marque apparaît, et la partie de la charte à écrire en premier."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "creative-brief",
+                "title": {
+                  "en": "Write a creative brief for a campaign or an asset",
+                  "fr": "Écrire un brief créatif pour une campagne ou un support"
+                },
+                "summary": {
+                  "en": "The objective, the audience, the formats and sizes wanted, the deadline, the budget, and what must appear.",
+                  "fr": "L'objectif, le public, les formats et dimensions voulus, l'échéance, le budget, et ce qui doit figurer."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "art-direction",
+                "title": {
+                  "en": "Direct a photo shoot, an illustration or a generated image",
+                  "fr": "Diriger une séance photo, une illustration ou une image générée"
+                },
+                "summary": {
+                  "en": "What the images are for, how many, in which formats, who makes them (a photographer, an illustrator or an image tool), and the date.",
+                  "fr": "À quoi servent les images, combien, dans quels formats, qui les fait (un photographe, un illustrateur ou un outil d'images), et la date."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "critique",
+                "title": {
+                  "en": "Review an asset against the brand guidelines",
+                  "fr": "Revoir un support au regard de la charte graphique"
+                },
+                "summary": {
+                  "en": "The asset described in words: format and size, colours as hex values, fonts and sizes, the layout, the texts, and where it will be used.",
+                  "fr": "Le support décrit en mots : format et dimensions, couleurs en valeurs hexadécimales, polices et tailles, la mise en page, les textes, et où il sera utilisé."
+                },
+                "result": "note",
+                "timeout": "1h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 10,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "brand-platform",
-        "identity-brief",
-        "colour-type",
-        "brand-guidelines",
-        "creative-brief",
-        "art-direction",
-        "design-critique",
-        "asset-inventory"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work",
+        "media"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "design"
-          },
-          {
-            "role": "copy"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "design"
-          },
-          {
-            "role": "copy"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "brand-platform",
-            "title": {
-              "en": "Write or update the brand platform",
-              "fr": "Écrire ou mettre à jour la plateforme de marque"
-            },
-            "summary": {
-              "en": "What changed in the offer, the audience or the positioning, the competitors to stand apart from, and who will read the platform.",
-              "fr": "Ce qui a changé dans l'offre, le public ou le positionnement, les concurrents dont se distinguer, et qui lira la plateforme."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "identity-brief",
-            "title": {
-              "en": "Prepare a visual identity brief for a designer",
-              "fr": "Préparer un cahier des charges d'identité visuelle pour un graphiste"
-            },
-            "summary": {
-              "en": "Why the identity is made or redone, where the logo will live, the budget and the date, and the references liked and disliked.",
-              "fr": "Pourquoi l'identité est créée ou refaite, où vivra le logo, le budget et la date, et les références appréciées et rejetées."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "guidelines",
-            "title": {
-              "en": "Write or update the brand guidelines",
-              "fr": "Écrire ou mettre à jour la charte graphique"
-            },
-            "summary": {
-              "en": "The current logo files and colours, the fonts in use, the places the brand appears, and the part of the guidelines to write first.",
-              "fr": "Les fichiers du logo et les couleurs actuels, les polices utilisées, les endroits où la marque apparaît, et la partie de la charte à écrire en premier."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "creative-brief",
-            "title": {
-              "en": "Write a creative brief for a campaign or an asset",
-              "fr": "Écrire un brief créatif pour une campagne ou un support"
-            },
-            "summary": {
-              "en": "The objective, the audience, the formats and sizes wanted, the deadline, the budget, and what must appear.",
-              "fr": "L'objectif, le public, les formats et dimensions voulus, l'échéance, le budget, et ce qui doit figurer."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "art-direction",
-            "title": {
-              "en": "Direct a photo shoot, an illustration or a generated image",
-              "fr": "Diriger une séance photo, une illustration ou une image générée"
-            },
-            "summary": {
-              "en": "What the images are for, how many, in which formats, who makes them (a photographer, an illustrator or an image tool), and the date.",
-              "fr": "À quoi servent les images, combien, dans quels formats, qui les fait (un photographe, un illustrateur ou un outil d'images), et la date."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "critique",
-            "title": {
-              "en": "Review an asset against the brand guidelines",
-              "fr": "Revoir un support au regard de la charte graphique"
-            },
-            "summary": {
-              "en": "The asset described in words: format and size, colours as hex values, fonts and sizes, the layout, the texts, and where it will be used.",
-              "fr": "Le support décrit en mots : format et dimensions, couleurs en valeurs hexadécimales, polices et tailles, la mise en page, les textes, et où il sera utilisé."
-            },
-            "result": "note",
-            "timeout": "1h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 10,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "brand-platform",
-      "path": "skills/brand-platform",
-      "title": {
-        "en": "The brand platform in one page",
-        "fr": "La plateforme de marque en une page"
-      }
-    },
-    {
-      "slug": "identity-brief",
-      "path": "skills/identity-brief",
-      "title": {
-        "en": "The visual identity brief",
-        "fr": "Le cahier des charges d'identité visuelle"
-      }
-    },
-    {
-      "slug": "colour-type",
-      "path": "skills/colour-type",
-      "title": {
-        "en": "The colour and type systems",
-        "fr": "Les systèmes de couleurs et de typographie"
-      }
-    },
-    {
-      "slug": "brand-guidelines",
-      "path": "skills/brand-guidelines",
-      "title": {
-        "en": "The brand guidelines document",
-        "fr": "La charte graphique"
-      }
-    },
-    {
-      "slug": "creative-brief",
-      "path": "skills/creative-brief",
-      "title": {
-        "en": "The creative brief",
-        "fr": "Le brief créatif"
-      }
-    },
-    {
-      "slug": "art-direction",
-      "path": "skills/art-direction",
-      "title": {
-        "en": "Art direction and image descriptions",
-        "fr": "La direction artistique et la description d'images"
-      }
-    },
-    {
-      "slug": "design-critique",
-      "path": "skills/design-critique",
-      "title": {
-        "en": "The critique of an asset",
-        "fr": "La critique d'un support"
-      }
-    },
-    {
-      "slug": "asset-inventory",
-      "path": "skills/asset-inventory",
-      "title": {
-        "en": "The asset inventory and templates plan",
-        "fr": "L'inventaire des supports et le plan des modèles"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "brand",
-      "do": "agent.create",
-      "args": {
-        "agent": "brand"
+      "why": {
+        "en": "A small company often has a logo but no system around it: colours that drift, fonts that change from one flyer to the next, briefs written in a hurry. One agent writes the rules down, briefs the people who draw, and checks each asset against those rules. It draws nothing and sends nothing.",
+        "fr": "Une petite entreprise a souvent un logo mais aucun système autour : des couleurs qui dérivent, des polices qui changent d'un prospectus à l'autre, des briefs écrits à la hâte. Un agent consigne les règles, briefe ceux qui dessinent, et vérifie chaque support au regard de ces règles. Il ne dessine rien et n'envoie rien."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "brand"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "brand"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "brand"
-      }
-    ],
-    "alive": [
-      {
-        "id": "brand-present",
-        "title": {
-          "en": "The agent brand is there",
-          "fr": "L'agent brand est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "brand"
-        },
-        "every": "1h",
-        "part": "brand"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "820e549f82cffd4a0d563005f98887cfedafc3b1",
-    "sha256": "ccfc7f4f9a8991b64310ada19f909ec33173d6ab8d42812d274b017e03409014"
   }
 }

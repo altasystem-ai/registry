@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "saas-metrics-analyst",
+  "version": "1.0.0",
+  "description": "The skills of Subscription metrics analyst.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "metric-definitions": {
+          "title": {
+            "en": "The written definitions of the subscription metrics",
+            "fr": "Les définitions écrites des indicateurs d'abonnement"
+          }
+        },
+        "mrr-movements": {
+          "title": {
+            "en": "The MRR movements statement and its reconciliation",
+            "fr": "L'état des mouvements de MRR et son rapprochement"
+          }
+        },
+        "cohort-retention": {
+          "title": {
+            "en": "Logo and revenue cohort retention, GRR and NRR",
+            "fr": "Rétention par cohorte en clients et en revenu, GRR et NRR"
+          }
+        },
+        "saas-unit-economics": {
+          "title": {
+            "en": "CAC, payback and LTV of a subscription business",
+            "fr": "CAC, délai de récupération et LTV d'une activité d'abonnement"
+          }
+        },
+        "churn-reasons": {
+          "title": {
+            "en": "Churn reasons from cancellation notes",
+            "fr": "Les motifs d'attrition à partir des notes de résiliation"
+          }
+        },
+        "trial-conversion": {
+          "title": {
+            "en": "The trial-to-paid funnel",
+            "fr": "L'entonnoir de l'essai au payant"
+          }
+        },
+        "plan-mix": {
+          "title": {
+            "en": "The plan and pricing-tier mix review",
+            "fr": "La revue de la répartition par offre et par palier"
+          }
+        },
+        "metrics-pack": {
+          "title": {
+            "en": "The monthly metrics pack for the board and the investor update",
+            "fr": "Le dossier mensuel d'indicateurs pour le conseil et la lettre aux investisseurs"
+          }
+        }
+      }
+    }
+  }
+}

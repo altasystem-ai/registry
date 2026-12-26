@@ -15,7 +15,7 @@ processing agreements, national rules and what goes to a lawyer, and answers the
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `counsel` (Marius) | answers the workspace's lead through threads (tasks `contract-review`, `nda-check`, `draft`, `redline`, `privacy`, `legal-memo`) and keeps its files in its own workspace | the need `mind`, tier `strong` | read, write and edit in its workspace, read the workspace's knowledge, write four kinds of documents, propose its block `legal-setup`, threads with the lead and the role `privacy`, answers the roles `fundraising` and `grants`; no internet, no channel, no shell, no secrets |
+| `counsel` (Marius) | answers the workspace's lead through threads (tasks `contract-review`, `nda-check`, `draft`, `redline`, `privacy`, `legal-memo`) and keeps its files in its own workspace | the need `model`, tier `strong` | read, write and edit in its workspace, read the workspace's knowledge, write four kinds of documents, propose its block `legal-setup`, threads with the lead and the role `privacy`, answers the roles `fundraising` and `grants`; no internet, no channel, no shell, no secrets |
 
 ## Skills
 
@@ -70,7 +70,7 @@ ce qui part chez un avocat, et répond aux questions que lui envoie le rôle `pr
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `counsel` (Marius) | répond au responsable de l'espace de travail par des fils (tâches `contract-review`, `nda-check`, `draft`, `redline`, `privacy`, `legal-memo`) et tient ses fichiers dans son propre espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace, lire le savoir de l'espace de travail, écrire quatre types de documents, proposer son bloc `legal-setup`, fils avec le responsable et le rôle `privacy`, répond aux rôles `fundraising` et `grants` ; ni Internet, ni canal, ni terminal, ni secrets |
+| `counsel` (Marius) | répond au responsable de l'espace de travail par des fils (tâches `contract-review`, `nda-check`, `draft`, `redline`, `privacy`, `legal-memo`) et tient ses fichiers dans son propre espace | le besoin `model`, niveau `strong` | lire, écrire et modifier dans son espace, lire le savoir de l'espace de travail, écrire quatre types de documents, proposer son bloc `legal-setup`, fils avec le responsable et le rôle `privacy`, répond aux rôles `fundraising` et `grants` ; ni Internet, ni canal, ni terminal, ni secrets |
 
 ## Compétences
 

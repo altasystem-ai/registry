@@ -14,7 +14,7 @@ is asked first, and legal notification deadlines are always to be confirmed with
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `security` (Ines) | answers the space's lead through threads (tasks `baseline`, `access-review`, `questionnaire`, `supplier-review`, `incident`, `security-doc`), keeps its registers and policies in its workspace, writes security documents for the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `cto`, `privacy` and `it`; no channel, no shell, no browser, no web, no stored sign-in details |
+| `security` (Ines) | answers the space's lead through threads (tasks `baseline`, `access-review`, `questionnaire`, `supplier-review`, `incident`, `security-doc`), keeps its registers and policies in its workspace, writes security documents for the space | the need `model`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `cto`, `privacy` and `it`; no channel, no shell, no browser, no web, no stored sign-in details |
 
 ## Skills
 
@@ -57,7 +57,7 @@ est demandé en premier, et les délais légaux de notification sont toujours à
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `security` (Ines) | répond au responsable de l'espace par des fils (tâches `baseline`, `access-review`, `questionnaire`, `supplier-review`, `incident`, `security-doc`), tient ses registres et ses politiques dans son espace de travail, écrit des documents de sécurité pour l'espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `cto`, `privacy` et `it` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
+| `security` (Ines) | répond au responsable de l'espace par des fils (tâches `baseline`, `access-review`, `questionnaire`, `supplier-review`, `incident`, `security-doc`), tient ses registres et ses politiques dans son espace de travail, écrit des documents de sécurité pour l'espace | le besoin `model`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `cto`, `privacy` et `it` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
 
 ### Compétences
 

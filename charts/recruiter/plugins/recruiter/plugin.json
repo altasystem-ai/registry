@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "recruiter",
+  "version": "1.0.0",
+  "description": "The skills of Recruiter.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "role-scorecard": {
+          "title": {
+            "en": "Role intake and scorecard",
+            "fr": "Cadrage du poste et grille d'évaluation"
+          }
+        },
+        "job-advert": {
+          "title": {
+            "en": "Job advert",
+            "fr": "Annonce d'emploi"
+          }
+        },
+        "sourcing-plan": {
+          "title": {
+            "en": "Sourcing plan",
+            "fr": "Plan de recherche de candidats"
+          }
+        },
+        "application-screening": {
+          "title": {
+            "en": "Screening applications",
+            "fr": "Tri des candidatures"
+          }
+        },
+        "structured-interview": {
+          "title": {
+            "en": "Structured interviews",
+            "fr": "Entretiens structurés"
+          }
+        },
+        "hiring-debrief": {
+          "title": {
+            "en": "Debrief and decision note",
+            "fr": "Bilan et note de décision"
+          }
+        },
+        "candidate-messages": {
+          "title": {
+            "en": "Messages to candidates",
+            "fr": "Messages aux candidats"
+          }
+        },
+        "pipeline-numbers": {
+          "title": {
+            "en": "Hiring numbers",
+            "fr": "Chiffres du recrutement"
+          }
+        }
+      }
+    }
+  }
+}

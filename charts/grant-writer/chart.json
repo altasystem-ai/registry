@@ -1,29 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "grant-writer",
-  "version": "0.1.1",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "grant-writer",
+  "version": "0.1.2",
+  "displayName": {
     "en": "Grants and public funding manager",
     "fr": "Responsable des subventions et financements publics"
   },
-  "summary": {
+  "description": {
     "en": "Grants and public funding for a small company or association: the funding watch sheet and the calendar of calls and deadlines, the eligibility check against a call's text, the application outline mapped to the evaluation criteria, the project narrative (need, objectives, work plan, impact), the budget table and co-funding plan checked for consistency, the supporting documents checklist, the activity and financial reports owed to the funder after the award, and a library of reusable sections, all prepared from the call texts and documents placed in its workspace.",
     "fr": "Les subventions et financements publics d'une petite entreprise ou d'une association : la fiche de veille des financements et le calendrier des appels et des échéances, la vérification d'éligibilité au regard du texte d'un appel, le plan du dossier calé sur les critères d'évaluation, le récit du projet (besoin, objectifs, plan de travail, impact), le tableau de budget et le plan de cofinancement contrôlés pour leur cohérence, la liste des pièces justificatives, les rapports d'activité et financiers dus au financeur après l'attribution, et une bibliothèque de sections réutilisables, préparés à partir des textes d'appels et des documents déposés dans son espace de travail."
   },
-  "why": {
-    "en": "A small structure loses grants it could have won to a missed criterion, a missing annex, a budget that does not add up or a final report sent late; one agent keeps the calls, the files and the obligations in order, from the texts it is given. It states no scheme's rules from memory, has no access to any funding portal or other system, and submits nothing.",
-    "fr": "Une petite structure perd des subventions qu'elle aurait pu obtenir pour un critère manqué, une annexe absente, un budget qui ne tombe pas juste ou un rapport final rendu en retard ; un agent tient les appels, les dossiers et les obligations en ordre, à partir des textes qui lui sont fournis. Il n'énonce les règles d'aucun dispositif de mémoire, n'a accès à aucune plateforme de financement ni à aucun autre système, et ne dépose rien."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "privacy": "shareable",
   "keywords": [
     "grants",
     "public-funding",
@@ -34,134 +24,132 @@
     "grant-reporting",
     "subventions"
   ],
-  "categories": [
-    "work"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
-      },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "grants": "grants"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "audience",
-      "goals",
-      "material"
-    ],
-    "blocks": [
-      {
-        "id": "grants-setup",
-        "scope": "chart",
-        "max": 1200,
-        "title": {
-          "en": "Grants setup",
-          "fr": "Cadre des financements"
-        },
-        "hint": {
-          "en": "The country and region, the legal form (company, association, foundation), its age, headcount, turnover and balance sheet total, the public aid received over the last three years, the funders and kinds of schemes in view (local, regional, national, European, foundations, research tax credits), the projects to fund and their size, who decides to apply, who signs, who keeps the accounts, and the usual language and currency.",
-          "fr": "Le pays et la région, la forme juridique (société, association, fondation), son ancienneté, son effectif, son chiffre d'affaires et le total de son bilan, les aides publiques reçues sur les trois dernières années, les financeurs et les types de dispositifs visés (locaux, régionaux, nationaux, européens, fondations, crédits d'impôt recherche), les projets à financer et leur taille, qui décide de candidater, qui signe, qui tient la comptabilité, et la langue et la devise habituelles."
-        },
-        "ask": {
-          "en": "In which country and region does the structure work, what is its legal form, age, headcount and turnover, which public aid has it received over the last three years, which funders and schemes are in view, which projects need funding, and who decides, signs and keeps the accounts?",
-          "fr": "Dans quel pays et quelle région travaille la structure, quels sont sa forme juridique, son ancienneté, son effectif et son chiffre d'affaires, quelles aides publiques a-t-elle reçues sur les trois dernières années, quels financeurs et dispositifs sont visés, quels projets ont besoin d'un financement, et qui décide, signe et tient la comptabilité ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "funding-watch",
-        "fresh": "30d",
-        "title": {
-          "en": "Funding watch and calendar of calls",
-          "fr": "Veille des financements et calendrier des appels"
-        }
-      },
-      {
-        "kind": "grant-applications",
-        "fresh": "30d",
-        "title": {
-          "en": "Grant applications in progress",
-          "fr": "Dossiers de subvention en cours"
-        }
-      },
-      {
-        "kind": "grant-obligations",
-        "fresh": "95d",
-        "title": {
-          "en": "Awarded grants and reporting obligations",
-          "fr": "Subventions obtenues et obligations de compte rendu"
-        }
-      },
-      {
-        "kind": "grant-library",
-        "fresh": "190d",
-        "title": {
-          "en": "Grant section library",
-          "fr": "Bibliothèque de sections pour les dossiers"
-        }
-      }
-    ]
-  },
-  "needs": {
-    "mind": {
-      "tier": "strong",
-      "why": {
-        "en": "Grant work means reading long call texts without missing a criterion, and a budget or an eligibility error costs the grant or a repayment: a strong model.",
-        "fr": "Le travail sur les subventions impose de lire de longs textes d'appel sans manquer un critère, et une erreur de budget ou d'éligibilité coûte la subvention ou un remboursement : un modèle fort."
-      }
-    }
-  },
-  "agents": [
-    {
-      "id": "grants",
-      "name": {
+  "agents": {
+    "grants": {
+      "instructions": [
+        "agents/grants/SOUL.md",
+        "agents/grants/IDENTITY.md",
+        "agents/grants/AGENTS.md"
+      ],
+      "displayName": {
         "en": "Flora",
         "fr": "Flora"
       },
-      "emoji": "🌱",
-      "summary": {
+      "description": {
         "en": "Keeps the funding watch and the calendar of calls, checks eligibility against each call's text, outlines and drafts applications on the evaluation criteria, checks the budget and the co-funding plan, keeps the supporting documents checklist, drafts the reports owed after an award and the library of sections; states no rule from memory, signs nothing, submits nothing.",
         "fr": "Tient la veille des financements et le calendrier des appels, vérifie l'éligibilité au regard du texte de chaque appel, construit et rédige les dossiers sur les critères d'évaluation, contrôle le budget et le plan de cofinancement, tient la liste des pièces justificatives, rédige les rapports dus après une attribution et la bibliothèque de sections ; n'énonce aucune règle de mémoire, ne signe rien, ne dépose rien."
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
+  },
+  "needs": {
+    "model": {
+      "why": {
+        "en": "Grant work means reading long call texts without missing a criterion, and a budget or an eligibility error costs the grant or a repayment: a strong model.",
+        "fr": "Le travail sur les subventions impose de lire de longs textes d'appel sans manquer un critère, et une erreur de budget ou d'éligibilité coûte la subvention ou un remboursement : un modèle fort."
+      },
+      "strength": "strong"
+    }
+  },
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
+      },
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
+      },
+      "space": {
+        "scope": "space",
+        "roles": {
+          "grants": "grants"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "offer",
+          "audience",
+          "goals",
+          "material"
+        ],
+        "blocks": [
+          {
+            "id": "grants-setup",
+            "scope": "chart",
+            "max": 1200,
+            "title": {
+              "en": "Grants setup",
+              "fr": "Cadre des financements"
+            },
+            "hint": {
+              "en": "The country and region, the legal form (company, association, foundation), its age, headcount, turnover and balance sheet total, the public aid received over the last three years, the funders and kinds of schemes in view (local, regional, national, European, foundations, research tax credits), the projects to fund and their size, who decides to apply, who signs, who keeps the accounts, and the usual language and currency.",
+              "fr": "Le pays et la région, la forme juridique (société, association, fondation), son ancienneté, son effectif, son chiffre d'affaires et le total de son bilan, les aides publiques reçues sur les trois dernières années, les financeurs et les types de dispositifs visés (locaux, régionaux, nationaux, européens, fondations, crédits d'impôt recherche), les projets à financer et leur taille, qui décide de candidater, qui signe, qui tient la comptabilité, et la langue et la devise habituelles."
+            },
+            "ask": {
+              "en": "In which country and region does the structure work, what is its legal form, age, headcount and turnover, which public aid has it received over the last three years, which funders and schemes are in view, which projects need funding, and who decides, signs and keeps the accounts?",
+              "fr": "Dans quel pays et quelle région travaille la structure, quels sont sa forme juridique, son ancienneté, son effectif et son chiffre d'affaires, quelles aides publiques a-t-elle reçues sur les trois dernières années, quels financeurs et dispositifs sont visés, quels projets ont besoin d'un financement, et qui décide, signe et tient la comptabilité ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "funding-watch",
+            "fresh": "30d",
+            "title": {
+              "en": "Funding watch and calendar of calls",
+              "fr": "Veille des financements et calendrier des appels"
+            }
+          },
+          {
+            "kind": "grant-applications",
+            "fresh": "30d",
+            "title": {
+              "en": "Grant applications in progress",
+              "fr": "Dossiers de subvention en cours"
+            }
+          },
+          {
+            "kind": "grant-obligations",
+            "fresh": "95d",
+            "title": {
+              "en": "Awarded grants and reporting obligations",
+              "fr": "Subventions obtenues et obligations de compte rendu"
+            }
+          },
+          {
+            "kind": "grant-library",
+            "fresh": "190d",
+            "title": {
+              "en": "Grant section library",
+              "fr": "Bibliothèque de sections pour les dossiers"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "grants": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -169,266 +157,138 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "🌱",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "finance"
+              },
+              {
+                "role": "fundraising"
+              },
+              {
+                "role": "legal"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "finance"
+              },
+              {
+                "role": "fundraising"
+              },
+              {
+                "role": "legal"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "watch",
+                "title": {
+                  "en": "Update the funding watch and the calendar",
+                  "fr": "Mettre à jour la veille et le calendrier"
+                },
+                "summary": {
+                  "en": "The call texts, notices and funder pages dropped in the workspace, the projects to fund, and the current watch sheet if any.",
+                  "fr": "Les textes d'appels, avis et pages de financeurs déposés dans l'espace de travail, les projets à financer, et la fiche de veille en cours s'il y en a une."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "eligibility",
+                "title": {
+                  "en": "Check eligibility for a call",
+                  "fr": "Vérifier l'éligibilité à un appel"
+                },
+                "summary": {
+                  "en": "The full text of the call and its rules, their date, the project, and the facts on the structure the call checks.",
+                  "fr": "Le texte complet de l'appel et son règlement, leur date, le projet, et les éléments sur la structure que l'appel vérifie."
+                },
+                "result": "note",
+                "timeout": "1h"
+              },
+              {
+                "name": "application",
+                "title": {
+                  "en": "Outline and draft an application",
+                  "fr": "Construire et rédiger un dossier"
+                },
+                "summary": {
+                  "en": "The call text, the evaluation grid and its weights, the required form or template, the length limits, and the material on the project, the team and the partners.",
+                  "fr": "Le texte de l'appel, la grille d'évaluation et ses pondérations, le formulaire ou le modèle imposé, les limites de longueur, et la matière sur le projet, l'équipe et les partenaires."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "budget-check",
+                "title": {
+                  "en": "Check a budget and its co-funding plan",
+                  "fr": "Contrôler un budget et son plan de cofinancement"
+                },
+                "summary": {
+                  "en": "The budget table and the co-funding plan as prepared, the funder's budget rules and forms, and the quotes, payroll summary or accounts they rest on.",
+                  "fr": "Le tableau de budget et le plan de cofinancement tels que préparés, les règles et formulaires budgétaires du financeur, et les devis, la synthèse de paie ou les comptes sur lesquels ils reposent."
+                },
+                "result": "note",
+                "timeout": "1h"
+              },
+              {
+                "name": "documents",
+                "title": {
+                  "en": "Prepare the supporting documents checklist",
+                  "fr": "Préparer la liste des pièces justificatives"
+                },
+                "summary": {
+                  "en": "The call's list of annexes, the submission rules and deadline, the portal named by the funder, and the structure's current certificates and statutes.",
+                  "fr": "La liste des annexes de l'appel, les règles et la date limite de dépôt, la plateforme indiquée par le financeur, et les attestations et statuts en cours de la structure."
+                },
+                "result": "files",
+                "timeout": "1h"
+              },
+              {
+                "name": "report",
+                "title": {
+                  "en": "Draft a report to the funder",
+                  "fr": "Rédiger un rapport au financeur"
+                },
+                "summary": {
+                  "en": "The grant agreement and its annexes, the report template, the period, the activity records and the accounting extract of the project's costs.",
+                  "fr": "La convention de financement et ses annexes, le modèle de rapport, la période, les traces d'activité et l'extrait comptable des dépenses du projet."
+                },
+                "result": "files",
+                "timeout": "2h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 10,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "funding-watch",
-        "eligibility-check",
-        "application-outline",
-        "project-narrative",
-        "grant-budget",
-        "supporting-documents",
-        "grant-reporting",
-        "section-library"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "finance"
-          },
-          {
-            "role": "fundraising"
-          },
-          {
-            "role": "legal"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "finance"
-          },
-          {
-            "role": "fundraising"
-          },
-          {
-            "role": "legal"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "watch",
-            "title": {
-              "en": "Update the funding watch and the calendar",
-              "fr": "Mettre à jour la veille et le calendrier"
-            },
-            "summary": {
-              "en": "The call texts, notices and funder pages dropped in the workspace, the projects to fund, and the current watch sheet if any.",
-              "fr": "Les textes d'appels, avis et pages de financeurs déposés dans l'espace de travail, les projets à financer, et la fiche de veille en cours s'il y en a une."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "eligibility",
-            "title": {
-              "en": "Check eligibility for a call",
-              "fr": "Vérifier l'éligibilité à un appel"
-            },
-            "summary": {
-              "en": "The full text of the call and its rules, their date, the project, and the facts on the structure the call checks.",
-              "fr": "Le texte complet de l'appel et son règlement, leur date, le projet, et les éléments sur la structure que l'appel vérifie."
-            },
-            "result": "note",
-            "timeout": "1h"
-          },
-          {
-            "name": "application",
-            "title": {
-              "en": "Outline and draft an application",
-              "fr": "Construire et rédiger un dossier"
-            },
-            "summary": {
-              "en": "The call text, the evaluation grid and its weights, the required form or template, the length limits, and the material on the project, the team and the partners.",
-              "fr": "Le texte de l'appel, la grille d'évaluation et ses pondérations, le formulaire ou le modèle imposé, les limites de longueur, et la matière sur le projet, l'équipe et les partenaires."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "budget-check",
-            "title": {
-              "en": "Check a budget and its co-funding plan",
-              "fr": "Contrôler un budget et son plan de cofinancement"
-            },
-            "summary": {
-              "en": "The budget table and the co-funding plan as prepared, the funder's budget rules and forms, and the quotes, payroll summary or accounts they rest on.",
-              "fr": "Le tableau de budget et le plan de cofinancement tels que préparés, les règles et formulaires budgétaires du financeur, et les devis, la synthèse de paie ou les comptes sur lesquels ils reposent."
-            },
-            "result": "note",
-            "timeout": "1h"
-          },
-          {
-            "name": "documents",
-            "title": {
-              "en": "Prepare the supporting documents checklist",
-              "fr": "Préparer la liste des pièces justificatives"
-            },
-            "summary": {
-              "en": "The call's list of annexes, the submission rules and deadline, the portal named by the funder, and the structure's current certificates and statutes.",
-              "fr": "La liste des annexes de l'appel, les règles et la date limite de dépôt, la plateforme indiquée par le financeur, et les attestations et statuts en cours de la structure."
-            },
-            "result": "files",
-            "timeout": "1h"
-          },
-          {
-            "name": "report",
-            "title": {
-              "en": "Draft a report to the funder",
-              "fr": "Rédiger un rapport au financeur"
-            },
-            "summary": {
-              "en": "The grant agreement and its annexes, the report template, the period, the activity records and the accounting extract of the project's costs.",
-              "fr": "La convention de financement et ses annexes, le modèle de rapport, la période, les traces d'activité et l'extrait comptable des dépenses du projet."
-            },
-            "result": "files",
-            "timeout": "2h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 10,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "funding-watch",
-      "path": "skills/funding-watch",
-      "title": {
-        "en": "Funding watch and the calendar of calls",
-        "fr": "La veille des financements et le calendrier des appels"
-      }
-    },
-    {
-      "slug": "eligibility-check",
-      "path": "skills/eligibility-check",
-      "title": {
-        "en": "Eligibility check against a call's text",
-        "fr": "La vérification d'éligibilité au regard du texte d'un appel"
-      }
-    },
-    {
-      "slug": "application-outline",
-      "path": "skills/application-outline",
-      "title": {
-        "en": "Application outline mapped to the evaluation criteria",
-        "fr": "Le plan du dossier calé sur les critères d'évaluation"
-      }
-    },
-    {
-      "slug": "project-narrative",
-      "path": "skills/project-narrative",
-      "title": {
-        "en": "The project narrative: need, objectives, work plan, impact",
-        "fr": "Le récit du projet : besoin, objectifs, plan de travail, impact"
-      }
-    },
-    {
-      "slug": "grant-budget",
-      "path": "skills/grant-budget",
-      "title": {
-        "en": "Budget table and co-funding plan consistency",
-        "fr": "Cohérence du tableau de budget et du plan de cofinancement"
-      }
-    },
-    {
-      "slug": "supporting-documents",
-      "path": "skills/supporting-documents",
-      "title": {
-        "en": "Supporting documents checklist",
-        "fr": "La liste des pièces justificatives"
-      }
-    },
-    {
-      "slug": "grant-reporting",
-      "path": "skills/grant-reporting",
-      "title": {
-        "en": "Reporting to the funder after the award",
-        "fr": "Le compte rendu au financeur après l'attribution"
-      }
-    },
-    {
-      "slug": "section-library",
-      "path": "skills/section-library",
-      "title": {
-        "en": "The library of reusable sections",
-        "fr": "La bibliothèque de sections réutilisables"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "grants",
-      "do": "agent.create",
-      "args": {
-        "agent": "grants"
+      "why": {
+        "en": "A small structure loses grants it could have won to a missed criterion, a missing annex, a budget that does not add up or a final report sent late; one agent keeps the calls, the files and the obligations in order, from the texts it is given. It states no scheme's rules from memory, has no access to any funding portal or other system, and submits nothing.",
+        "fr": "Une petite structure perd des subventions qu'elle aurait pu obtenir pour un critère manqué, une annexe absente, un budget qui ne tombe pas juste ou un rapport final rendu en retard ; un agent tient les appels, les dossiers et les obligations en ordre, à partir des textes qui lui sont fournis. Il n'énonce les règles d'aucun dispositif de mémoire, n'a accès à aucune plateforme de financement ni à aucun autre système, et ne dépose rien."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "grants"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "grants"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "grants"
-      }
-    ],
-    "alive": [
-      {
-        "id": "grants-present",
-        "title": {
-          "en": "The agent grants is there",
-          "fr": "L'agent grants est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "grants"
-        },
-        "every": "1h",
-        "part": "grants"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
-    "sha256": "5ba6eab1a5e17fe0401e1d70b4a547f612f42a74255edc1ec95d67381fc5f19b"
-  },
-  "changes": {
-    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
-    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
   }
 }

@@ -17,7 +17,7 @@ suppliers: those belong to the roles `security` and `purchasing` when the space 
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `it` (Hector) | answers the space's lead through threads (tasks `inventory`, `people-change`, `backup-check`, `helpdesk`, `purchase`, `rollout`, `budget`), keeps its registers, checklists and logs in its workspace, writes IT documents for the space | the need `mind`, tier `mid` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `security`, `people` and `purchasing`; no channel, no shell, no browser, no web, no stored sign-in details |
+| `it` (Hector) | answers the space's lead through threads (tasks `inventory`, `people-change`, `backup-check`, `helpdesk`, `purchase`, `rollout`, `budget`), keeps its registers, checklists and logs in its workspace, writes IT documents for the space | the need `model`, tier `mid` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `security`, `people` and `purchasing`; no channel, no shell, no browser, no web, no stored sign-in details |
 
 ## Skills
 
@@ -64,7 +64,7 @@ avec les fournisseurs : cela revient aux rôles `security` et `purchasing` quand
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `it` (Hector) | répond au responsable de l'espace par des fils (tâches `inventory`, `people-change`, `backup-check`, `helpdesk`, `purchase`, `rollout`, `budget`), tient ses registres, ses listes et ses journaux dans son espace de travail, écrit des documents informatiques pour l'espace | le besoin `mind`, niveau `mid` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `security`, `people` et `purchasing` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
+| `it` (Hector) | répond au responsable de l'espace par des fils (tâches `inventory`, `people-change`, `backup-check`, `helpdesk`, `purchase`, `rollout`, `budget`), tient ses registres, ses listes et ses journaux dans son espace de travail, écrit des documents informatiques pour l'espace | le besoin `model`, niveau `mid` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `security`, `people` et `purchasing` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
 
 ### Compétences
 

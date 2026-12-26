@@ -15,7 +15,7 @@ quantities with their reasons, and a person decides and acts. A forecast always 
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `supply` (Jules) | answers the space's lead through threads (tasks `forecast`, `policy`, `replenishment`, `stock-report`, `count`, `sop`), keeps its forecasts, worksheets and logs in its workspace, writes planning documents for the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `purchasing`, `ecommerce` and `finance`; no channel, no shell, no browser, no web, no stored sign-in details |
+| `supply` (Jules) | answers the space's lead through threads (tasks `forecast`, `policy`, `replenishment`, `stock-report`, `count`, `sop`), keeps its forecasts, worksheets and logs in its workspace, writes planning documents for the space | the need `model`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `purchasing`, `ecommerce` and `finance`; no channel, no shell, no browser, no web, no stored sign-in details |
 
 ## Skills
 
@@ -61,7 +61,7 @@ toujours donnée avec son erreur.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `supply` (Jules) | répond au responsable de l'espace par des fils (tâches `forecast`, `policy`, `replenishment`, `stock-report`, `count`, `sop`), tient ses prévisions, ses feuilles de calcul et ses journaux dans son espace de travail, écrit des documents de planification pour l'espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `purchasing`, `ecommerce` et `finance` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
+| `supply` (Jules) | répond au responsable de l'espace par des fils (tâches `forecast`, `policy`, `replenishment`, `stock-report`, `count`, `sop`), tient ses prévisions, ses feuilles de calcul et ses journaux dans son espace de travail, écrit des documents de planification pour l'espace | le besoin `model`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `purchasing`, `ecommerce` et `finance` ; ni canal, ni shell, ni navigateur, ni web, ni identifiants enregistrés |
 
 ### Compétences
 

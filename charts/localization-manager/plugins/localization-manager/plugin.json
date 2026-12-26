@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "localization-manager",
+  "version": "1.0.0",
+  "description": "The skills of Localization manager.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "termbase": {
+          "title": {
+            "en": "The glossary and the termbase",
+            "fr": "Le glossaire et la base terminologique"
+          }
+        },
+        "locale-style": {
+          "title": {
+            "en": "The style guide of each language",
+            "fr": "Le guide de style de chaque langue"
+          }
+        },
+        "document-translation": {
+          "title": {
+            "en": "Translating a document with the glossary applied",
+            "fr": "Traduire un document en appliquant le glossaire"
+          }
+        },
+        "transcreation": {
+          "title": {
+            "en": "Transcreation of marketing copy, with its rationale",
+            "fr": "La transcréation d'un texte marketing, avec ses raisons"
+          }
+        },
+        "translation-review": {
+          "title": {
+            "en": "Reviewing a translation with an error typology",
+            "fr": "Réviser une traduction avec une typologie d'erreurs"
+          }
+        },
+        "ui-strings": {
+          "title": {
+            "en": "Localizing interface strings",
+            "fr": "Localiser les chaînes d'interface"
+          }
+        },
+        "market-readiness": {
+          "title": {
+            "en": "The adaptation checklist for a new country",
+            "fr": "La liste d'adaptation pour un nouveau pays"
+          }
+        },
+        "translation-memory": {
+          "title": {
+            "en": "Translation memory upkeep notes",
+            "fr": "Les notes d'entretien de la mémoire de traduction"
+          }
+        }
+      }
+    }
+  }
+}

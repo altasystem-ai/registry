@@ -1,33 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "security-officer",
-  "version": "0.1.2",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "security-officer",
+  "version": "0.1.3",
+  "displayName": {
     "en": "Security and compliance officer",
     "fr": "Responsable sécurité et conformité"
   },
-  "summary": {
+  "description": {
     "en": "Information security and compliance for a small company: the security baseline and its next three actions, the access register and the quarterly access review, the risk register, short policies, answers to customers' security questionnaires, supplier reviews, the incident plan and log, and the gap plan toward ISO 27001 or SOC 2, all prepared from the lists and exports placed in its workspace.",
     "fr": "La sécurité de l'information et la conformité d'une petite entreprise : le socle de sécurité et ses trois prochaines actions, le registre des accès et leur revue trimestrielle, le registre des risques, des politiques courtes, les réponses aux questionnaires de sécurité des clients, la revue des fournisseurs, le plan et le journal des incidents, et le plan d'écarts vers ISO 27001 ou SOC 2, préparés à partir des listes et des exports déposés dans son espace de travail."
   },
-  "why": {
-    "en": "A small company is asked for proof of security long before it can hire anyone for it; one agent keeps the registers, the policies and the answers in order, from what it is given, while the owner decides and the professionals certify. It has no access to any system, certifies nothing and sends nothing.",
-    "fr": "Une petite entreprise doit prouver sa sécurité bien avant de pouvoir recruter quelqu'un pour s'en charger ; un agent tient les registres, les politiques et les réponses en ordre, à partir de ce qui lui est fourni, tandis que le propriétaire décide et que les professionnels certifient. Il n'a accès à aucun système, ne certifie rien et n'envoie rien."
-  },
-  "changes": {
-    "en": "The skills name the owner in words: a skill is copied as it is, so the mark written there reached the agent unreplaced.",
-    "fr": "Les compétences nomment le propriétaire en toutes lettres : une compétence est copiée telle quelle, la marque écrite là arrivait à l'agent sans être remplacée."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "privacy": "shareable",
   "keywords": [
     "security",
     "compliance",
@@ -38,141 +24,139 @@
     "soc-2",
     "policies"
   ],
-  "categories": [
-    "work"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
-      },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "security": "security"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "audience",
-      "goals"
-    ],
-    "blocks": [
-      {
-        "id": "security-setup",
-        "scope": "chart",
-        "max": 1200,
-        "title": {
-          "en": "Security setup",
-          "fr": "Cadre de sécurité"
-        },
-        "hint": {
-          "en": "The country and the rules that apply, the number of people and devices, the main tools (mail and office suite, file storage, code hosting, accounting), the kinds of personal data handled, who decides on security, the framework aimed at if any (ISO 27001, SOC 2) and its target date, and the customers that ask for security proof.",
-          "fr": "Le pays et les règles qui s'appliquent, le nombre de personnes et d'appareils, les outils principaux (messagerie et bureautique, stockage de fichiers, hébergement du code, comptabilité), les types de données personnelles traitées, qui décide de la sécurité, le référentiel visé s'il y en a un (ISO 27001, SOC 2) et sa date cible, et les clients qui demandent des preuves de sécurité."
-        },
-        "ask": {
-          "en": "In which country does the company work, how many people and devices does it have, which main tools does it use, which personal data does it handle, who decides on security, and is a certification such as ISO 27001 or SOC 2 aimed at?",
-          "fr": "Dans quel pays travaille l'entreprise, combien de personnes et d'appareils compte-t-elle, quels outils principaux utilise-t-elle, quelles données personnelles traite-t-elle, qui décide de la sécurité, et une certification comme ISO 27001 ou SOC 2 est-elle visée ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "security-baseline",
-        "fresh": "95d",
-        "title": {
-          "en": "Security baseline and next actions",
-          "fr": "Socle de sécurité et prochaines actions"
-        }
-      },
-      {
-        "kind": "risk-register",
-        "fresh": "95d",
-        "title": {
-          "en": "Risk register",
-          "fr": "Registre des risques"
-        }
-      },
-      {
-        "kind": "access-review",
-        "fresh": "95d",
-        "title": {
-          "en": "Access review",
-          "fr": "Revue des accès"
-        }
-      },
-      {
-        "kind": "incident-plan",
-        "fresh": "190d",
-        "title": {
-          "en": "Incident response plan",
-          "fr": "Plan de réponse aux incidents"
-        }
-      },
-      {
-        "kind": "answer-library",
-        "fresh": "190d",
-        "title": {
-          "en": "Security answer library",
-          "fr": "Bibliothèque de réponses de sécurité"
-        }
-      }
-    ]
-  },
-  "needs": {
-    "mind": {
-      "tier": "strong",
-      "why": {
-        "en": "Security weighs risks and claims made to customers that cost dearly when wrong: a strong model.",
-        "fr": "La sécurité pèse des risques et des engagements pris envers des clients qui coûtent cher en cas d'erreur : un modèle fort."
-      }
-    }
-  },
-  "agents": [
-    {
-      "id": "security",
-      "name": {
+  "agents": {
+    "security": {
+      "instructions": [
+        "agents/security/SOUL.md",
+        "agents/security/IDENTITY.md",
+        "agents/security/AGENTS.md"
+      ],
+      "displayName": {
         "en": "Ines",
         "fr": "Ines"
       },
-      "emoji": "🔒",
-      "summary": {
+      "description": {
         "en": "Keeps the security baseline, the access and risk registers, the policies, the questionnaire answers, the supplier reviews and the incident plan from the lists and exports given; touches no system, certifies nothing, sends nothing.",
         "fr": "Tient le socle de sécurité, les registres des accès et des risques, les politiques, les réponses aux questionnaires, la revue des fournisseurs et le plan d'incident à partir des listes et des exports fournis ; ne touche aucun système, ne certifie rien, n'envoie rien."
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
+  },
+  "needs": {
+    "model": {
+      "why": {
+        "en": "Security weighs risks and claims made to customers that cost dearly when wrong: a strong model.",
+        "fr": "La sécurité pèse des risques et des engagements pris envers des clients qui coûtent cher en cas d'erreur : un modèle fort."
+      },
+      "strength": "strong"
+    }
+  },
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
+      },
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
+      },
+      "space": {
+        "scope": "space",
+        "roles": {
+          "security": "security"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "offer",
+          "audience",
+          "goals"
+        ],
+        "blocks": [
+          {
+            "id": "security-setup",
+            "scope": "chart",
+            "max": 1200,
+            "title": {
+              "en": "Security setup",
+              "fr": "Cadre de sécurité"
+            },
+            "hint": {
+              "en": "The country and the rules that apply, the number of people and devices, the main tools (mail and office suite, file storage, code hosting, accounting), the kinds of personal data handled, who decides on security, the framework aimed at if any (ISO 27001, SOC 2) and its target date, and the customers that ask for security proof.",
+              "fr": "Le pays et les règles qui s'appliquent, le nombre de personnes et d'appareils, les outils principaux (messagerie et bureautique, stockage de fichiers, hébergement du code, comptabilité), les types de données personnelles traitées, qui décide de la sécurité, le référentiel visé s'il y en a un (ISO 27001, SOC 2) et sa date cible, et les clients qui demandent des preuves de sécurité."
+            },
+            "ask": {
+              "en": "In which country does the company work, how many people and devices does it have, which main tools does it use, which personal data does it handle, who decides on security, and is a certification such as ISO 27001 or SOC 2 aimed at?",
+              "fr": "Dans quel pays travaille l'entreprise, combien de personnes et d'appareils compte-t-elle, quels outils principaux utilise-t-elle, quelles données personnelles traite-t-elle, qui décide de la sécurité, et une certification comme ISO 27001 ou SOC 2 est-elle visée ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "security-baseline",
+            "fresh": "95d",
+            "title": {
+              "en": "Security baseline and next actions",
+              "fr": "Socle de sécurité et prochaines actions"
+            }
+          },
+          {
+            "kind": "risk-register",
+            "fresh": "95d",
+            "title": {
+              "en": "Risk register",
+              "fr": "Registre des risques"
+            }
+          },
+          {
+            "kind": "access-review",
+            "fresh": "95d",
+            "title": {
+              "en": "Access review",
+              "fr": "Revue des accès"
+            }
+          },
+          {
+            "kind": "incident-plan",
+            "fresh": "190d",
+            "title": {
+              "en": "Incident response plan",
+              "fr": "Plan de réponse aux incidents"
+            }
+          },
+          {
+            "kind": "answer-library",
+            "fresh": "190d",
+            "title": {
+              "en": "Security answer library",
+              "fr": "Bibliothèque de réponses de sécurité"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "security": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -180,262 +164,138 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "🔒",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "cto"
+              },
+              {
+                "role": "privacy"
+              },
+              {
+                "role": "it"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "cto"
+              },
+              {
+                "role": "privacy"
+              },
+              {
+                "role": "it"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "baseline",
+                "title": {
+                  "en": "Score the security baseline",
+                  "fr": "Évaluer le socle de sécurité"
+                },
+                "summary": {
+                  "en": "The list of tools and accounts in use, the devices, how sign-in and backups are done today, and the last baseline if any.",
+                  "fr": "La liste des outils et des comptes utilisés, les appareils, la façon dont se font aujourd'hui la connexion et les sauvegardes, et le dernier bilan s'il existe."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "access-review",
+                "title": {
+                  "en": "Run the access review",
+                  "fr": "Mener la revue des accès"
+                },
+                "summary": {
+                  "en": "The user exports of each tool, the list of current staff and of people who left, and the quarter reviewed.",
+                  "fr": "Les exports des utilisateurs de chaque outil, la liste du personnel actuel et des départs, et le trimestre revu."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "questionnaire",
+                "title": {
+                  "en": "Answer a security questionnaire",
+                  "fr": "Répondre à un questionnaire de sécurité"
+                },
+                "summary": {
+                  "en": "The questionnaire, the customer, the deadline, and the documents that may be shared with it.",
+                  "fr": "Le questionnaire, le client, l'échéance, et les documents qui peuvent lui être transmis."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "supplier-review",
+                "title": {
+                  "en": "Review a supplier's security",
+                  "fr": "Revoir la sécurité d'un fournisseur"
+                },
+                "summary": {
+                  "en": "The supplier, what it will be used for, the data it will receive, and what it states about its own security.",
+                  "fr": "Le fournisseur, son usage prévu, les données qu'il recevra, et ce qu'il déclare de sa propre sécurité."
+                },
+                "result": "note",
+                "timeout": "1h"
+              },
+              {
+                "name": "incident",
+                "title": {
+                  "en": "Help handle an incident",
+                  "fr": "Aider à traiter un incident"
+                },
+                "summary": {
+                  "en": "What was seen, when, by whom, which accounts or data may be concerned, and what was already done.",
+                  "fr": "Ce qui a été constaté, quand, par qui, les comptes ou les données peut-être concernés, et ce qui a déjà été fait."
+                },
+                "result": "note",
+                "timeout": "1h"
+              },
+              {
+                "name": "security-doc",
+                "title": {
+                  "en": "Write a policy, a briefing or a framework plan",
+                  "fr": "Rédiger une politique, une sensibilisation ou un plan de mise en conformité"
+                },
+                "summary": {
+                  "en": "The document wanted, who will read it, the framework or the customer behind the request, and the date.",
+                  "fr": "Le document voulu, ses lecteurs, le référentiel ou le client à l'origine de la demande, et la date."
+                },
+                "result": "files",
+                "timeout": "2h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 10,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "security-baseline",
-        "access-review",
-        "risk-register",
-        "security-policies",
-        "security-questionnaire",
-        "supplier-review",
-        "incident-response",
-        "framework-readiness"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "cto"
-          },
-          {
-            "role": "privacy"
-          },
-          {
-            "role": "it"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "cto"
-          },
-          {
-            "role": "privacy"
-          },
-          {
-            "role": "it"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "baseline",
-            "title": {
-              "en": "Score the security baseline",
-              "fr": "Évaluer le socle de sécurité"
-            },
-            "summary": {
-              "en": "The list of tools and accounts in use, the devices, how sign-in and backups are done today, and the last baseline if any.",
-              "fr": "La liste des outils et des comptes utilisés, les appareils, la façon dont se font aujourd'hui la connexion et les sauvegardes, et le dernier bilan s'il existe."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "access-review",
-            "title": {
-              "en": "Run the access review",
-              "fr": "Mener la revue des accès"
-            },
-            "summary": {
-              "en": "The user exports of each tool, the list of current staff and of people who left, and the quarter reviewed.",
-              "fr": "Les exports des utilisateurs de chaque outil, la liste du personnel actuel et des départs, et le trimestre revu."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "questionnaire",
-            "title": {
-              "en": "Answer a security questionnaire",
-              "fr": "Répondre à un questionnaire de sécurité"
-            },
-            "summary": {
-              "en": "The questionnaire, the customer, the deadline, and the documents that may be shared with it.",
-              "fr": "Le questionnaire, le client, l'échéance, et les documents qui peuvent lui être transmis."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "supplier-review",
-            "title": {
-              "en": "Review a supplier's security",
-              "fr": "Revoir la sécurité d'un fournisseur"
-            },
-            "summary": {
-              "en": "The supplier, what it will be used for, the data it will receive, and what it states about its own security.",
-              "fr": "Le fournisseur, son usage prévu, les données qu'il recevra, et ce qu'il déclare de sa propre sécurité."
-            },
-            "result": "note",
-            "timeout": "1h"
-          },
-          {
-            "name": "incident",
-            "title": {
-              "en": "Help handle an incident",
-              "fr": "Aider à traiter un incident"
-            },
-            "summary": {
-              "en": "What was seen, when, by whom, which accounts or data may be concerned, and what was already done.",
-              "fr": "Ce qui a été constaté, quand, par qui, les comptes ou les données peut-être concernés, et ce qui a déjà été fait."
-            },
-            "result": "note",
-            "timeout": "1h"
-          },
-          {
-            "name": "security-doc",
-            "title": {
-              "en": "Write a policy, a briefing or a framework plan",
-              "fr": "Rédiger une politique, une sensibilisation ou un plan de mise en conformité"
-            },
-            "summary": {
-              "en": "The document wanted, who will read it, the framework or the customer behind the request, and the date.",
-              "fr": "Le document voulu, ses lecteurs, le référentiel ou le client à l'origine de la demande, et la date."
-            },
-            "result": "files",
-            "timeout": "2h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 10,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "security-baseline",
-      "path": "skills/security-baseline",
-      "title": {
-        "en": "The security baseline of a small company",
-        "fr": "Le socle de sécurité d'une petite entreprise"
-      }
-    },
-    {
-      "slug": "access-review",
-      "path": "skills/access-review",
-      "title": {
-        "en": "Asset and access register, quarterly review",
-        "fr": "Registre des biens et des accès, revue trimestrielle"
-      }
-    },
-    {
-      "slug": "risk-register",
-      "path": "skills/risk-register",
-      "title": {
-        "en": "The risk register",
-        "fr": "Le registre des risques"
-      }
-    },
-    {
-      "slug": "security-policies",
-      "path": "skills/security-policies",
-      "title": {
-        "en": "One-page policies and team awareness",
-        "fr": "Politiques d'une page et sensibilisation de l'équipe"
-      }
-    },
-    {
-      "slug": "security-questionnaire",
-      "path": "skills/security-questionnaire",
-      "title": {
-        "en": "A customer's security questionnaire",
-        "fr": "Le questionnaire de sécurité d'un client"
-      }
-    },
-    {
-      "slug": "supplier-review",
-      "path": "skills/supplier-review",
-      "title": {
-        "en": "Supplier security review",
-        "fr": "La revue de sécurité d'un fournisseur"
-      }
-    },
-    {
-      "slug": "incident-response",
-      "path": "skills/incident-response",
-      "title": {
-        "en": "Incident plan and incident log",
-        "fr": "Plan et journal des incidents"
-      }
-    },
-    {
-      "slug": "framework-readiness",
-      "path": "skills/framework-readiness",
-      "title": {
-        "en": "Getting ready for ISO 27001 or SOC 2",
-        "fr": "Se préparer à ISO 27001 ou SOC 2"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "security",
-      "do": "agent.create",
-      "args": {
-        "agent": "security"
+      "why": {
+        "en": "A small company is asked for proof of security long before it can hire anyone for it; one agent keeps the registers, the policies and the answers in order, from what it is given, while the owner decides and the professionals certify. It has no access to any system, certifies nothing and sends nothing.",
+        "fr": "Une petite entreprise doit prouver sa sécurité bien avant de pouvoir recruter quelqu'un pour s'en charger ; un agent tient les registres, les politiques et les réponses en ordre, à partir de ce qui lui est fourni, tandis que le propriétaire décide et que les professionnels certifient. Il n'a accès à aucun système, ne certifie rien et n'envoie rien."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "security"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "security"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "security"
-      }
-    ],
-    "alive": [
-      {
-        "id": "security-present",
-        "title": {
-          "en": "The agent security is there",
-          "fr": "L'agent security est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "security"
-        },
-        "every": "1h",
-        "part": "security"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "820e549f82cffd4a0d563005f98887cfedafc3b1",
-    "sha256": "66e8c45c0e78de8c69fba2d95fbdbf62a56087c06dd90c3efcb9a0547cf807a7"
   }
 }

@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "nonprofit-coordinator",
+  "version": "1.0.0",
+  "description": "The skills of Association and nonprofit coordinator.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "members-register": {
+          "title": {
+            "en": "The members register and the renewal campaign",
+            "fr": "Le registre des membres et la campagne de renouvellement"
+          }
+        },
+        "volunteer-programme": {
+          "title": {
+            "en": "Volunteer roles, onboarding and rota",
+            "fr": "Missions, accueil et planning des bénévoles"
+          }
+        },
+        "donor-stewardship": {
+          "title": {
+            "en": "Donor stewardship and letters of thanks",
+            "fr": "La fidélisation des donateurs et les remerciements"
+          }
+        },
+        "general-assembly": {
+          "title": {
+            "en": "The general assembly kit",
+            "fr": "Le dossier d'assemblée générale"
+          }
+        },
+        "board-meeting": {
+          "title": {
+            "en": "The board meeting pack and the decisions register",
+            "fr": "Le dossier du conseil d'administration et le registre des décisions"
+          }
+        },
+        "activity-report": {
+          "title": {
+            "en": "The yearly activity report and its impact indicators",
+            "fr": "Le rapport d'activité annuel et ses indicateurs d'impact"
+          }
+        },
+        "appeal-plan": {
+          "title": {
+            "en": "The plan of a fundraising appeal or event",
+            "fr": "Le plan d'un appel aux dons ou d'un événement de collecte"
+          }
+        },
+        "treasurer-dashboard": {
+          "title": {
+            "en": "The treasurer's simple dashboard",
+            "fr": "Le tableau de bord simple du trésorier"
+          }
+        }
+      }
+    }
+  }
+}

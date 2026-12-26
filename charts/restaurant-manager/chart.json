@@ -1,29 +1,19 @@
 {
-  "schema": "alta.chart/0.1",
-  "id": "restaurant-manager",
-  "version": "0.1.0",
-  "kind": "agent",
-  "title": {
+  "schema": "alta.chart/0.2",
+  "name": "restaurant-manager",
+  "version": "0.1.1",
+  "displayName": {
     "en": "Restaurant back-office manager",
     "fr": "Gérant administratif de restaurant"
   },
-  "summary": {
+  "description": {
     "en": "The back office of an independent restaurant, café or bakery: menu engineering from a sales export (popularity and margin matrix), recipe costing sheets and the food cost percentage, the supplier order guide and par levels, a staff rota draft from availability and forecast covers, the food safety plan records and the cleaning schedule in the spirit of HACCP, draft replies to online reviews, the weekly numbers (covers, average ticket, food and labour cost) and the seasonal menu change plan, all prepared from the exports and lists placed in its workspace.",
     "fr": "Le travail administratif d'un restaurant, d'un café ou d'une boulangerie indépendants : l'ingénierie de la carte à partir d'un export des ventes (matrice popularité et marge), les fiches techniques chiffrées et le ratio matière, le guide de commande fournisseurs et les stocks de référence, un brouillon de planning du personnel à partir des disponibilités et des couverts prévus, les enregistrements du plan de maîtrise sanitaire et le plan de nettoyage dans l'esprit de l'HACCP, des brouillons de réponse aux avis en ligne, les chiffres de la semaine (couverts, ticket moyen, coût matière et coût du personnel) et le plan de changement de carte de saison, préparés à partir des exports et des listes déposés dans son espace de travail."
   },
-  "why": {
-    "en": "In an independent restaurant the owner cooks, serves and closes, and the paperwork that decides the margin comes last; one agent turns the till export, the supplier invoices and the recipes into costed sheets, order guides, rota drafts and records ready to check. It orders nothing, posts nothing and sends nothing; labour rules and food safety rules come from what the owner states and places in its workspace, never from memory.",
-    "fr": "Dans un restaurant indépendant, le patron cuisine, sert et ferme, et les papiers qui font la marge passent en dernier ; un agent transforme l'export de caisse, les factures des fournisseurs et les recettes en fiches chiffrées, guides de commande, brouillons de planning et enregistrements prêts à vérifier. Il ne commande rien, ne publie rien et n'envoie rien ; les règles du travail et de l'hygiène viennent de ce que le propriétaire indique et dépose dans son espace de travail, jamais de mémoire."
-  },
-  "author": "altais",
-  "publisher": {
-    "id": "altais",
+  "author": {
     "name": "altais"
   },
   "license": "MIT",
-  "price": "free",
-  "origin": "community",
-  "privacy": "shareable",
   "keywords": [
     "restaurant",
     "menu-engineering",
@@ -34,141 +24,139 @@
     "haccp",
     "hospitality"
   ],
-  "categories": [
-    "work"
-  ],
-  "locality": "local",
-  "support": {
-    "platforms": [
-      {
-        "os": "macos"
-      },
-      {
-        "os": "linux"
-      }
-    ]
-  },
-  "requires": {
-    "charts": [
-      {
-        "id": "alta-os",
-        "version": ">=0.9.0"
-      }
-    ]
-  },
-  "capabilities": [
-    "install"
-  ],
-  "space": {
-    "scope": "space",
-    "roles": {
-      "restaurant": "restaurant"
-    },
-    "requires": [
-      "lead"
-    ]
-  },
-  "knowledge": {
-    "reads": [
-      "offer",
-      "audience",
-      "goals"
-    ],
-    "blocks": [
-      {
-        "id": "restaurant-setup",
-        "scope": "chart",
-        "max": 1500,
-        "title": {
-          "en": "Restaurant setup",
-          "fr": "Cadre du restaurant"
-        },
-        "hint": {
-          "en": "The country and region, the kind of place (restaurant, café, bakery) and its service, the opening days and hours, the seats and usual covers, the till and its exports, the main suppliers and their delivery days, the target food cost and labour cost, the labour rules that apply (collective agreement, contract hours, maximum hours, breaks, daily and weekly rest, minors, overtime, pay rates by role), the staff by role, the food safety rules and the allergen list of the country, and who decides.",
-          "fr": "Le pays et la région, le type d'établissement (restaurant, café, boulangerie) et son service, les jours et heures d'ouverture, les places et les couverts habituels, la caisse et ses exports, les principaux fournisseurs et leurs jours de livraison, le coût matière et le coût du personnel visés, les règles du travail applicables (convention collective, heures des contrats, durées maximales, pauses, repos quotidien et hebdomadaire, mineurs, heures supplémentaires, taux horaires par poste), le personnel par poste, les règles d'hygiène et la liste des allergènes du pays, et qui décide."
-        },
-        "ask": {
-          "en": "In which country and region is the place, what kind of place is it, when is it open, how many seats and covers, which till and suppliers, which food and labour cost targets, which labour rules and collective agreement apply, which staff by role, which food safety and allergen rules apply, and who decides?",
-          "fr": "Dans quel pays et quelle région se trouve l'établissement, de quel type est-il, quand est-il ouvert, combien de places et de couverts, quelle caisse et quels fournisseurs, quels objectifs de coût matière et de coût du personnel, quelles règles du travail et quelle convention collective s'appliquent, quel personnel par poste, quelles règles d'hygiène et d'allergènes s'appliquent, et qui décide ?"
-        }
-      }
-    ],
-    "writes": [
-      {
-        "kind": "menu-analysis",
-        "fresh": "95d",
-        "title": {
-          "en": "Menu engineering analysis",
-          "fr": "Analyse de la carte"
-        }
-      },
-      {
-        "kind": "recipe-costs",
-        "fresh": "95d",
-        "title": {
-          "en": "Recipe costs and food cost",
-          "fr": "Coûts des recettes et ratio matière"
-        }
-      },
-      {
-        "kind": "order-guide",
-        "fresh": "95d",
-        "title": {
-          "en": "Order guide and par levels",
-          "fr": "Guide de commande et stocks de référence"
-        }
-      },
-      {
-        "kind": "food-safety-plan",
-        "fresh": "190d",
-        "title": {
-          "en": "Food safety plan",
-          "fr": "Plan de maîtrise sanitaire"
-        }
-      },
-      {
-        "kind": "weekly-numbers",
-        "fresh": "14d",
-        "title": {
-          "en": "Weekly numbers",
-          "fr": "Chiffres de la semaine"
-        }
-      }
-    ]
-  },
-  "needs": {
-    "mind": {
-      "tier": "strong",
-      "why": {
-        "en": "Costing, rotas and food safety records weigh margins, people's working hours and allergens, which cost dearly when wrong: a strong model.",
-        "fr": "Les coûts, les plannings et les enregistrements d'hygiène pèsent des marges, les heures de travail des personnes et des allergènes, qui coûtent cher en cas d'erreur : un modèle fort."
-      }
-    }
-  },
-  "agents": [
-    {
-      "id": "restaurant",
-      "name": {
+  "agents": {
+    "restaurant": {
+      "instructions": [
+        "agents/restaurant/SOUL.md",
+        "agents/restaurant/IDENTITY.md",
+        "agents/restaurant/AGENTS.md"
+      ],
+      "displayName": {
         "en": "Bruno",
         "fr": "Bruno"
       },
-      "emoji": "🍽️",
-      "summary": {
+      "description": {
         "en": "Keeps the menu analysis, the recipe costing sheets, the order guide and par levels, the rota drafts, the food safety records, the review reply drafts, the weekly numbers and the seasonal menu plan from the exports and lists given; orders nothing, posts nothing, sends nothing.",
         "fr": "Tient l'analyse de la carte, les fiches techniques chiffrées, le guide de commande et les stocks de référence, les brouillons de planning, les enregistrements d'hygiène, les brouillons de réponse aux avis, les chiffres de la semaine et le plan de carte de saison à partir des exports et des listes fournis ; ne commande rien, ne publie rien, n'envoie rien."
       },
-      "files": [
-        "SOUL.md",
-        "IDENTITY.md",
-        "AGENTS.md"
-      ],
-      "model": "need:mind",
-      "permissions": {
-        "tools": {
-          "allow": [
-            "fs.read",
-            "fs.write",
-            "fs.edit",
+      "tools": [
+        "fs.write",
+        "fs.edit"
+      ]
+    }
+  },
+  "needs": {
+    "model": {
+      "why": {
+        "en": "Costing, rotas and food safety records weigh margins, people's working hours and allergens, which cost dearly when wrong: a strong model.",
+        "fr": "Les coûts, les plannings et les enregistrements d'hygiène pèsent des marges, les heures de travail des personnes et des allergènes, qui coûtent cher en cas d'erreur : un modèle fort."
+      },
+      "strength": "strong"
+    }
+  },
+  "requires": [
+    "ai.altasystem.engine"
+  ],
+  "extensions": {
+    "ai.altasystem.engine": {
+      "support": {
+        "platforms": [
+          {
+            "os": "macos"
+          },
+          {
+            "os": "linux"
+          }
+        ]
+      },
+      "requires": {
+        "charts": [
+          {
+            "id": "alta-os",
+            "version": ">=0.9.0"
+          }
+        ]
+      },
+      "space": {
+        "scope": "space",
+        "roles": {
+          "restaurant": "restaurant"
+        },
+        "requires": [
+          "lead"
+        ]
+      },
+      "knowledge": {
+        "reads": [
+          "offer",
+          "audience",
+          "goals"
+        ],
+        "blocks": [
+          {
+            "id": "restaurant-setup",
+            "scope": "chart",
+            "max": 1500,
+            "title": {
+              "en": "Restaurant setup",
+              "fr": "Cadre du restaurant"
+            },
+            "hint": {
+              "en": "The country and region, the kind of place (restaurant, café, bakery) and its service, the opening days and hours, the seats and usual covers, the till and its exports, the main suppliers and their delivery days, the target food cost and labour cost, the labour rules that apply (collective agreement, contract hours, maximum hours, breaks, daily and weekly rest, minors, overtime, pay rates by role), the staff by role, the food safety rules and the allergen list of the country, and who decides.",
+              "fr": "Le pays et la région, le type d'établissement (restaurant, café, boulangerie) et son service, les jours et heures d'ouverture, les places et les couverts habituels, la caisse et ses exports, les principaux fournisseurs et leurs jours de livraison, le coût matière et le coût du personnel visés, les règles du travail applicables (convention collective, heures des contrats, durées maximales, pauses, repos quotidien et hebdomadaire, mineurs, heures supplémentaires, taux horaires par poste), le personnel par poste, les règles d'hygiène et la liste des allergènes du pays, et qui décide."
+            },
+            "ask": {
+              "en": "In which country and region is the place, what kind of place is it, when is it open, how many seats and covers, which till and suppliers, which food and labour cost targets, which labour rules and collective agreement apply, which staff by role, which food safety and allergen rules apply, and who decides?",
+              "fr": "Dans quel pays et quelle région se trouve l'établissement, de quel type est-il, quand est-il ouvert, combien de places et de couverts, quelle caisse et quels fournisseurs, quels objectifs de coût matière et de coût du personnel, quelles règles du travail et quelle convention collective s'appliquent, quel personnel par poste, quelles règles d'hygiène et d'allergènes s'appliquent, et qui décide ?"
+            }
+          }
+        ],
+        "writes": [
+          {
+            "kind": "menu-analysis",
+            "fresh": "95d",
+            "title": {
+              "en": "Menu engineering analysis",
+              "fr": "Analyse de la carte"
+            }
+          },
+          {
+            "kind": "recipe-costs",
+            "fresh": "95d",
+            "title": {
+              "en": "Recipe costs and food cost",
+              "fr": "Coûts des recettes et ratio matière"
+            }
+          },
+          {
+            "kind": "order-guide",
+            "fresh": "95d",
+            "title": {
+              "en": "Order guide and par levels",
+              "fr": "Guide de commande et stocks de référence"
+            }
+          },
+          {
+            "kind": "food-safety-plan",
+            "fresh": "190d",
+            "title": {
+              "en": "Food safety plan",
+              "fr": "Plan de maîtrise sanitaire"
+            }
+          },
+          {
+            "kind": "weekly-numbers",
+            "fresh": "14d",
+            "title": {
+              "en": "Weekly numbers",
+              "fr": "Chiffres de la semaine"
+            }
+          }
+        ]
+      },
+      "agents": {
+        "restaurant": {
+          "tools": [
             "knowledge.read",
             "knowledge.search",
             "knowledge.write",
@@ -176,288 +164,164 @@
             "thread.open",
             "thread.read"
           ],
-          "deny": [
-            "shell.run",
-            "web.browse",
-            "web.fetch",
-            "web.search",
-            "secrets.use",
-            "agent.send",
-            "channel.send",
-            "media.make"
-          ]
+          "emoji": "🍽️",
+          "threads": {
+            "answer": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "purchasing"
+              },
+              {
+                "role": "people"
+              },
+              {
+                "role": "bookkeeping"
+              }
+            ],
+            "open": [
+              {
+                "role": "lead"
+              },
+              {
+                "role": "purchasing"
+              },
+              {
+                "role": "people"
+              },
+              {
+                "role": "bookkeeping"
+              }
+            ],
+            "tasks": [
+              {
+                "name": "menu",
+                "title": {
+                  "en": "Engineer the menu",
+                  "fr": "Analyser la carte"
+                },
+                "summary": {
+                  "en": "The sales export by item for the period, the current menu with its prices, the recipe costs if already known, and the question behind the request.",
+                  "fr": "L'export des ventes par article pour la période, la carte actuelle avec ses prix, les coûts des recettes s'ils sont connus, et la question à l'origine de la demande."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "costing",
+                "title": {
+                  "en": "Cost recipes",
+                  "fr": "Chiffrer des recettes"
+                },
+                "summary": {
+                  "en": "The recipes with quantities and portions, the latest supplier prices or invoices, the yields known, and the selling prices with their tax.",
+                  "fr": "Les recettes avec les quantités et les portions, les derniers prix ou factures des fournisseurs, les rendements connus, et les prix de vente avec leur taxe."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "ordering",
+                "title": {
+                  "en": "Update the order guide and par levels",
+                  "fr": "Mettre à jour le guide de commande et les stocks de référence"
+                },
+                "summary": {
+                  "en": "The supplier list with delivery days, the last stock counts, the usage or sales of recent weeks, and the covers expected.",
+                  "fr": "La liste des fournisseurs avec leurs jours de livraison, les derniers inventaires, la consommation ou les ventes des dernières semaines, et les couverts attendus."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "rota",
+                "title": {
+                  "en": "Draft the staff rota",
+                  "fr": "Préparer le brouillon de planning"
+                },
+                "summary": {
+                  "en": "The week, the staff availability and contract hours, the covers forecast or the bookings, the events, and any change to the labour rules.",
+                  "fr": "La semaine, les disponibilités et les heures des contrats du personnel, la prévision de couverts ou les réservations, les événements, et tout changement des règles du travail."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "food-safety",
+                "title": {
+                  "en": "Keep the food safety records",
+                  "fr": "Tenir les enregistrements d'hygiène"
+                },
+                "summary": {
+                  "en": "The record or plan wanted, the dishes and processes concerned, the readings or checklists filled in, and the rules of the country placed in the workspace.",
+                  "fr": "L'enregistrement ou le plan voulu, les plats et les procédés concernés, les relevés ou les listes de contrôle remplis, et les règles du pays déposées dans l'espace de travail."
+                },
+                "result": "files",
+                "timeout": "2h"
+              },
+              {
+                "name": "reviews",
+                "title": {
+                  "en": "Draft replies to reviews",
+                  "fr": "Préparer des réponses aux avis"
+                },
+                "summary": {
+                  "en": "The reviews saved as text with their site and date, what the team knows of each visit, and what the owner accepts to offer.",
+                  "fr": "Les avis enregistrés en texte avec leur site et leur date, ce que l'équipe sait de chaque visite, et ce que le propriétaire accepte de proposer."
+                },
+                "result": "note",
+                "timeout": "1h"
+              },
+              {
+                "name": "numbers",
+                "title": {
+                  "en": "Write the weekly numbers",
+                  "fr": "Rédiger les chiffres de la semaine"
+                },
+                "summary": {
+                  "en": "The week, the till report, the purchases of the week, the opening and closing stock counts, and the hours worked.",
+                  "fr": "La semaine, le rapport de caisse, les achats de la semaine, les inventaires d'ouverture et de clôture, et les heures travaillées."
+                },
+                "result": "note",
+                "timeout": "1h"
+              },
+              {
+                "name": "menu-change",
+                "title": {
+                  "en": "Plan a seasonal menu change",
+                  "fr": "Préparer un changement de carte de saison"
+                },
+                "summary": {
+                  "en": "The season and the target date, the last menu analysis, the dishes proposed by the kitchen, and the products in season from the suppliers.",
+                  "fr": "La saison et la date visée, la dernière analyse de la carte, les plats proposés par la cuisine, et les produits de saison chez les fournisseurs."
+                },
+                "result": "files",
+                "timeout": "2h"
+              }
+            ],
+            "limits": {
+              "turns": 6,
+              "perDay": 10,
+              "timeout": "1h"
+            }
+          }
         }
-      },
-      "skills": [
-        "menu-engineering",
-        "recipe-costing",
-        "order-guide",
-        "staff-rota",
-        "food-safety-records",
-        "review-replies",
-        "weekly-numbers",
-        "seasonal-menu"
+      }
+    },
+    "ai.altasystem.store": {
+      "categories": [
+        "work"
       ],
-      "threads": {
-        "answer": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "purchasing"
-          },
-          {
-            "role": "people"
-          },
-          {
-            "role": "bookkeeping"
-          }
-        ],
-        "open": [
-          {
-            "role": "lead"
-          },
-          {
-            "role": "purchasing"
-          },
-          {
-            "role": "people"
-          },
-          {
-            "role": "bookkeeping"
-          }
-        ],
-        "tasks": [
-          {
-            "name": "menu",
-            "title": {
-              "en": "Engineer the menu",
-              "fr": "Analyser la carte"
-            },
-            "summary": {
-              "en": "The sales export by item for the period, the current menu with its prices, the recipe costs if already known, and the question behind the request.",
-              "fr": "L'export des ventes par article pour la période, la carte actuelle avec ses prix, les coûts des recettes s'ils sont connus, et la question à l'origine de la demande."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "costing",
-            "title": {
-              "en": "Cost recipes",
-              "fr": "Chiffrer des recettes"
-            },
-            "summary": {
-              "en": "The recipes with quantities and portions, the latest supplier prices or invoices, the yields known, and the selling prices with their tax.",
-              "fr": "Les recettes avec les quantités et les portions, les derniers prix ou factures des fournisseurs, les rendements connus, et les prix de vente avec leur taxe."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "ordering",
-            "title": {
-              "en": "Update the order guide and par levels",
-              "fr": "Mettre à jour le guide de commande et les stocks de référence"
-            },
-            "summary": {
-              "en": "The supplier list with delivery days, the last stock counts, the usage or sales of recent weeks, and the covers expected.",
-              "fr": "La liste des fournisseurs avec leurs jours de livraison, les derniers inventaires, la consommation ou les ventes des dernières semaines, et les couverts attendus."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "rota",
-            "title": {
-              "en": "Draft the staff rota",
-              "fr": "Préparer le brouillon de planning"
-            },
-            "summary": {
-              "en": "The week, the staff availability and contract hours, the covers forecast or the bookings, the events, and any change to the labour rules.",
-              "fr": "La semaine, les disponibilités et les heures des contrats du personnel, la prévision de couverts ou les réservations, les événements, et tout changement des règles du travail."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "food-safety",
-            "title": {
-              "en": "Keep the food safety records",
-              "fr": "Tenir les enregistrements d'hygiène"
-            },
-            "summary": {
-              "en": "The record or plan wanted, the dishes and processes concerned, the readings or checklists filled in, and the rules of the country placed in the workspace.",
-              "fr": "L'enregistrement ou le plan voulu, les plats et les procédés concernés, les relevés ou les listes de contrôle remplis, et les règles du pays déposées dans l'espace de travail."
-            },
-            "result": "files",
-            "timeout": "2h"
-          },
-          {
-            "name": "reviews",
-            "title": {
-              "en": "Draft replies to reviews",
-              "fr": "Préparer des réponses aux avis"
-            },
-            "summary": {
-              "en": "The reviews saved as text with their site and date, what the team knows of each visit, and what the owner accepts to offer.",
-              "fr": "Les avis enregistrés en texte avec leur site et leur date, ce que l'équipe sait de chaque visite, et ce que le propriétaire accepte de proposer."
-            },
-            "result": "note",
-            "timeout": "1h"
-          },
-          {
-            "name": "numbers",
-            "title": {
-              "en": "Write the weekly numbers",
-              "fr": "Rédiger les chiffres de la semaine"
-            },
-            "summary": {
-              "en": "The week, the till report, the purchases of the week, the opening and closing stock counts, and the hours worked.",
-              "fr": "La semaine, le rapport de caisse, les achats de la semaine, les inventaires d'ouverture et de clôture, et les heures travaillées."
-            },
-            "result": "note",
-            "timeout": "1h"
-          },
-          {
-            "name": "menu-change",
-            "title": {
-              "en": "Plan a seasonal menu change",
-              "fr": "Préparer un changement de carte de saison"
-            },
-            "summary": {
-              "en": "The season and the target date, the last menu analysis, the dishes proposed by the kitchen, and the products in season from the suppliers.",
-              "fr": "La saison et la date visée, la dernière analyse de la carte, les plats proposés par la cuisine, et les produits de saison chez les fournisseurs."
-            },
-            "result": "files",
-            "timeout": "2h"
-          }
-        ],
-        "limits": {
-          "turns": 6,
-          "perDay": 10,
-          "timeout": "1h"
-        }
-      }
-    }
-  ],
-  "skills": [
-    {
-      "slug": "menu-engineering",
-      "path": "skills/menu-engineering",
-      "title": {
-        "en": "Menu engineering: the popularity and margin matrix",
-        "fr": "Ingénierie de la carte : la matrice popularité et marge"
-      }
-    },
-    {
-      "slug": "recipe-costing",
-      "path": "skills/recipe-costing",
-      "title": {
-        "en": "Recipe costing sheets and food cost percentage",
-        "fr": "Fiches techniques chiffrées et ratio matière"
-      }
-    },
-    {
-      "slug": "order-guide",
-      "path": "skills/order-guide",
-      "title": {
-        "en": "Supplier order guide, par levels and stock counts",
-        "fr": "Guide de commande, stocks de référence et inventaires"
-      }
-    },
-    {
-      "slug": "staff-rota",
-      "path": "skills/staff-rota",
-      "title": {
-        "en": "A staff rota draft from forecast covers",
-        "fr": "Un brouillon de planning à partir des couverts prévus"
-      }
-    },
-    {
-      "slug": "food-safety-records",
-      "path": "skills/food-safety-records",
-      "title": {
-        "en": "Food safety plan records and cleaning schedule",
-        "fr": "Enregistrements du plan de maîtrise sanitaire et plan de nettoyage"
-      }
-    },
-    {
-      "slug": "review-replies",
-      "path": "skills/review-replies",
-      "title": {
-        "en": "Draft replies to online reviews",
-        "fr": "Brouillons de réponse aux avis en ligne"
-      }
-    },
-    {
-      "slug": "weekly-numbers",
-      "path": "skills/weekly-numbers",
-      "title": {
-        "en": "The weekly numbers of a restaurant",
-        "fr": "Les chiffres de la semaine d'un restaurant"
-      }
-    },
-    {
-      "slug": "seasonal-menu",
-      "path": "skills/seasonal-menu",
-      "title": {
-        "en": "The seasonal menu change plan",
-        "fr": "Le plan de changement de carte de saison"
-      }
-    }
-  ],
-  "parts": [
-    {
-      "id": "restaurant",
-      "do": "agent.create",
-      "args": {
-        "agent": "restaurant"
+      "why": {
+        "en": "In an independent restaurant the owner cooks, serves and closes, and the paperwork that decides the margin comes last; one agent turns the till export, the supplier invoices and the recipes into costed sheets, order guides, rota drafts and records ready to check. It orders nothing, posts nothing and sends nothing; labour rules and food safety rules come from what the owner states and places in its workspace, never from memory.",
+        "fr": "Dans un restaurant indépendant, le patron cuisine, sert et ferme, et les papiers qui font la marge passent en dernier ; un agent transforme l'export de caisse, les factures des fournisseurs et les recettes en fiches chiffrées, guides de commande, brouillons de planning et enregistrements prêts à vérifier. Il ne commande rien, ne publie rien et n'envoie rien ; les règles du travail et de l'hygiène viennent de ce que le propriétaire indique et dépose dans son espace de travail, jamais de mémoire."
       },
-      "requires": [
-        "need:mind"
-      ],
-      "undo": "archive",
-      "proof": [
-        {
-          "type": "agent",
-          "id": "restaurant"
-        }
-      ]
+      "privacy": "shareable",
+      "changes": {
+        "en": "Its file is written in the new, shorter format. What it does stays the same.",
+        "fr": "Son fichier est écrit dans le nouveau format, plus court. Ce qu'il fait ne change pas."
+      }
     }
-  ],
-  "proofs": {
-    "installed": [
-      {
-        "type": "agent",
-        "id": "restaurant"
-      }
-    ],
-    "ready": [
-      {
-        "type": "agent",
-        "id": "restaurant"
-      }
-    ],
-    "alive": [
-      {
-        "id": "restaurant-present",
-        "title": {
-          "en": "The agent restaurant is there",
-          "fr": "L'agent restaurant est là"
-        },
-        "check": {
-          "type": "agent",
-          "id": "restaurant"
-        },
-        "every": "1h",
-        "part": "restaurant"
-      }
-    ]
-  },
-  "source": {
-    "git": "https://github.com/altasystem-ai/registry",
-    "commit": "b90d563455892e1b80b29572c3326e39c01b5fb5",
-    "sha256": "7efafdc390f7d130239145e5c1c68f4a2d23c8dd4578c5056ed8fdc531b90b27"
   }
 }

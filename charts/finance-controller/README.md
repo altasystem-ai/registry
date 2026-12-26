@@ -20,7 +20,7 @@ has it.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `controller` (Basile) | answers the space's lead through threads (tasks `cash-forecast`, `month-close`, `variance`, `receivables`, `spend-review`, `accountant-pack`), keeps its files in its workspace, writes finance documents for the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `operations`, `bookkeeping` and `payroll`; no channel, no shell, no browser, no web, no secrets |
+| `controller` (Basile) | answers the space's lead through threads (tasks `cash-forecast`, `month-close`, `variance`, `receivables`, `spend-review`, `accountant-pack`), keeps its files in its workspace, writes finance documents for the space | the need `model`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `operations`, `bookkeeping` and `payroll`; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -68,7 +68,7 @@ des déclarations sociales viennent du rôle `payroll` quand l'espace l'a.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `controller` (Basile) | répond au responsable de l'espace par des fils (tâches `cash-forecast`, `month-close`, `variance`, `receivables`, `spend-review`, `accountant-pack`), tient ses fichiers dans son espace de travail, écrit des documents financiers pour l'espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `operations`, `bookkeeping` et `payroll` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
+| `controller` (Basile) | répond au responsable de l'espace par des fils (tâches `cash-forecast`, `month-close`, `variance`, `receivables`, `spend-review`, `accountant-pack`), tient ses fichiers dans son espace de travail, écrit des documents financiers pour l'espace | le besoin `model`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `operations`, `bookkeeping` et `payroll` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
 
 ### Compétences
 

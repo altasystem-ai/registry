@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "restaurant-manager",
+  "version": "1.0.0",
+  "description": "The skills of Restaurant back-office manager.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "menu-engineering": {
+          "title": {
+            "en": "Menu engineering: the popularity and margin matrix",
+            "fr": "Ingénierie de la carte : la matrice popularité et marge"
+          }
+        },
+        "recipe-costing": {
+          "title": {
+            "en": "Recipe costing sheets and food cost percentage",
+            "fr": "Fiches techniques chiffrées et ratio matière"
+          }
+        },
+        "order-guide": {
+          "title": {
+            "en": "Supplier order guide, par levels and stock counts",
+            "fr": "Guide de commande, stocks de référence et inventaires"
+          }
+        },
+        "staff-rota": {
+          "title": {
+            "en": "A staff rota draft from forecast covers",
+            "fr": "Un brouillon de planning à partir des couverts prévus"
+          }
+        },
+        "food-safety-records": {
+          "title": {
+            "en": "Food safety plan records and cleaning schedule",
+            "fr": "Enregistrements du plan de maîtrise sanitaire et plan de nettoyage"
+          }
+        },
+        "review-replies": {
+          "title": {
+            "en": "Draft replies to online reviews",
+            "fr": "Brouillons de réponse aux avis en ligne"
+          }
+        },
+        "weekly-numbers": {
+          "title": {
+            "en": "The weekly numbers of a restaurant",
+            "fr": "Les chiffres de la semaine d'un restaurant"
+          }
+        },
+        "seasonal-menu": {
+          "title": {
+            "en": "The seasonal menu change plan",
+            "fr": "Le plan de changement de carte de saison"
+          }
+        }
+      }
+    }
+  }
+}

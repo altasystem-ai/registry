@@ -9,7 +9,7 @@ release notes, bug reports, test results exported into its workspace) and writes
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `qa` (Tess) | answers the space's lead, the CTO, the product role and the reliability role through threads (tasks `spec-review`, `test-cases`, `bug-triage`, `release-check`, `test-strategy`, `quality-note`), keeps `products.md` and its files of cases, bugs and releases | the need `mind`, a capable general model | read, write and edit in its workspace, read and write the space's knowledge, read the space's projects; no channel, no shell, no browser, no web, no secrets |
+| `qa` (Tess) | answers the space's lead, the CTO, the product role and the reliability role through threads (tasks `spec-review`, `test-cases`, `bug-triage`, `release-check`, `test-strategy`, `quality-note`), keeps `products.md` and its files of cases, bugs and releases | the need `model`, a capable general model | read, write and edit in its workspace, read and write the space's knowledge, read the space's projects; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -47,7 +47,7 @@ version, des rapports d'anomalie, des résultats de test exportés dans son espa
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `qa` (Tess) | répond au responsable de l'espace, au CTO, au rôle produit et au rôle fiabilité par des fils (tâches `spec-review`, `test-cases`, `bug-triage`, `release-check`, `test-strategy`, `quality-note`), tient `products.md` et ses fichiers de cas, d'anomalies et de versions | le besoin `mind`, un modèle général capable | lire, écrire et modifier dans son espace de travail, lire et écrire les connaissances de l'espace, lire les projets de l'espace ; pas de canal, pas de terminal, pas de navigateur, pas de web, pas de secrets |
+| `qa` (Tess) | répond au responsable de l'espace, au CTO, au rôle produit et au rôle fiabilité par des fils (tâches `spec-review`, `test-cases`, `bug-triage`, `release-check`, `test-strategy`, `quality-note`), tient `products.md` et ses fichiers de cas, d'anomalies et de versions | le besoin `model`, un modèle général capable | lire, écrire et modifier dans son espace de travail, lire et écrire les connaissances de l'espace, lire les projets de l'espace ; pas de canal, pas de terminal, pas de navigateur, pas de web, pas de secrets |
 
 ### Compétences
 

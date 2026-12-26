@@ -17,7 +17,7 @@ owner and done by whoever runs the site.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `content` (Mila) | answers the space's lead through threads (tasks `strategy`, `audit`, `calendar`, `editorial-line`, `repurpose`, `newsletter`, `interview`, `review`), keeps its plans in its workspace, writes content documents for the space | the need `mind`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `copy`, `seo` and `email`; no channel, no shell, no browser, no web, no secrets |
+| `content` (Mila) | answers the space's lead through threads (tasks `strategy`, `audit`, `calendar`, `editorial-line`, `repurpose`, `newsletter`, `interview`, `review`), keeps its plans in its workspace, writes content documents for the space | the need `model`, tier `strong` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `copy`, `seo` and `email`; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -65,7 +65,7 @@ qui gère le site.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `content` (Mila) | répond au responsable de l'espace par des fils (tâches `strategy`, `audit`, `calendar`, `editorial-line`, `repurpose`, `newsletter`, `interview`, `review`), garde ses plans dans son espace de travail, écrit des documents de contenu pour l'espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `copy`, `seo` et `email` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
+| `content` (Mila) | répond au responsable de l'espace par des fils (tâches `strategy`, `audit`, `calendar`, `editorial-line`, `repurpose`, `newsletter`, `interview`, `review`), garde ses plans dans son espace de travail, écrit des documents de contenu pour l'espace | le besoin `model`, niveau `strong` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `copy`, `seo` et `email` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
 
 ### Compétences
 

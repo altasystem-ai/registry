@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "property-manager",
+  "version": "1.0.0",
+  "description": "The skills of Rental property management assistant.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "lease-register": {
+          "title": {
+            "en": "Property and lease register, key dates calendar",
+            "fr": "Registre des biens et des baux, calendrier des dates clés"
+          }
+        },
+        "rent-ledger": {
+          "title": {
+            "en": "Rent ledger, arrears follow-up and reminder drafts",
+            "fr": "Suivi des loyers, des impayés et brouillons de relance"
+          }
+        },
+        "tenant-application": {
+          "title": {
+            "en": "Tenant application files and a lawful comparison grid",
+            "fr": "Dossiers de candidature et grille de comparaison sur des critères licites"
+          }
+        },
+        "inspection-deposit": {
+          "title": {
+            "en": "Move-in and move-out inspection reports, deposit statement",
+            "fr": "États des lieux d'entrée et de sortie, décompte du dépôt de garantie"
+          }
+        },
+        "maintenance-log": {
+          "title": {
+            "en": "Maintenance request log and contractor quotes comparison",
+            "fr": "Journal des demandes d'intervention et comparaison des devis"
+          }
+        },
+        "charges-statement": {
+          "title": {
+            "en": "Yearly charges statement worksheet",
+            "fr": "Feuille de régularisation annuelle des charges"
+          }
+        },
+        "vacancy-listing": {
+          "title": {
+            "en": "Listing text for a vacancy",
+            "fr": "Annonce pour un bien vacant"
+          }
+        },
+        "owner-report": {
+          "title": {
+            "en": "Owner report per property",
+            "fr": "Compte rendu au propriétaire par bien"
+          }
+        }
+      }
+    }
+  }
+}

@@ -10,7 +10,7 @@ back to the lead.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `support` (Lina) | answers the space's lead through threads (tasks `triage`, `reply`, `help-article`, `escalation`, `review`), keeps a queue of open cases, writes help articles, saved replies, bug reports and weekly reviews as documents of the space | the need `mind` | read, write and edit in its workspace, read and write the space's knowledge, propose the chart's block, threads with the lead and the roles `success` and `product`; no channel, no shell, no browser, no web, no secrets |
+| `support` (Lina) | answers the space's lead through threads (tasks `triage`, `reply`, `help-article`, `escalation`, `review`), keeps a queue of open cases, writes help articles, saved replies, bug reports and weekly reviews as documents of the space | the need `model` | read, write and edit in its workspace, read and write the space's knowledge, propose the chart's block, threads with the lead and the roles `success` and `product`; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -51,7 +51,7 @@ lui-même : les demandes lui arrivent par le responsable de l'espace, et chaque 
 
 | Agent | Fait | Modèle | Permissions |
 |---|---|---|---|
-| `support` (Lina) | répond au responsable de l'espace par des fils (tâches `triage`, `reply`, `help-article`, `escalation`, `review`), tient une file des cas ouverts, écrit les articles d'aide, les réponses types, les rapports de bogue et les revues de la semaine comme documents de l'espace | le besoin `mind` | lire, écrire et modifier dans son espace de travail, lire et écrire le savoir de l'espace, proposer le bloc du chart, fils avec le responsable et les rôles `success` et `product` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
+| `support` (Lina) | répond au responsable de l'espace par des fils (tâches `triage`, `reply`, `help-article`, `escalation`, `review`), tient une file des cas ouverts, écrit les articles d'aide, les réponses types, les rapports de bogue et les revues de la semaine comme documents de l'espace | le besoin `model` | lire, écrire et modifier dans son espace de travail, lire et écrire le savoir de l'espace, proposer le bloc du chart, fils avec le responsable et les rôles `success` et `product` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
 
 ### Compétences
 

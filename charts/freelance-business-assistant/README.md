@@ -19,7 +19,7 @@ invoice mentions and contract clauses are marked "to confirm" until the owner's 
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `freelance` (Karim) | answers the space's lead through threads (tasks `offer`, `proposal`, `pipeline`, `invoice`, `client`, `week`, `case-study`, `quarter`), keeps its files in its workspace, writes the practice's documents for the space | the need `mind` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `bookkeeping`, `sales` and `project`; no channel, no shell, no browser, no web, no secrets |
+| `freelance` (Karim) | answers the space's lead through threads (tasks `offer`, `proposal`, `pipeline`, `invoice`, `client`, `week`, `case-study`, `quarter`), keeps its files in its workspace, writes the practice's documents for the space | the need `model` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; threads with the lead and the roles `bookkeeping`, `sales` and `project`; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -71,7 +71,7 @@ les confirme.
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `freelance` (Karim) | répond au responsable de l'espace par des fils (tâches `offer`, `proposal`, `pipeline`, `invoice`, `client`, `week`, `case-study`, `quarter`), tient ses fichiers dans son espace de travail, écrit les documents de l'activité pour l'espace | le besoin `mind` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `bookkeeping`, `sales` et `project` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
+| `freelance` (Karim) | répond au responsable de l'espace par des fils (tâches `offer`, `proposal`, `pipeline`, `invoice`, `client`, `week`, `case-study`, `quarter`), tient ses fichiers dans son espace de travail, écrit les documents de l'activité pour l'espace | le besoin `model` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; fils avec le responsable et les rôles `bookkeeping`, `sales` et `project` ; ni canal, ni shell, ni navigateur, ni web, ni secrets |
 
 ### Compétences
 

@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "quality-manager",
+  "version": "1.0.0",
+  "description": "The skills of Quality manager.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "process-map": {
+          "title": {
+            "en": "Process map and process sheets",
+            "fr": "Cartographie et fiches processus"
+          }
+        },
+        "document-control": {
+          "title": {
+            "en": "Document and record control",
+            "fr": "Maîtrise des documents et des enregistrements"
+          }
+        },
+        "nonconformity-log": {
+          "title": {
+            "en": "Nonconformity and complaint log, action plan follow-up",
+            "fr": "Journal des non-conformités et réclamations, suivi du plan d'actions"
+          }
+        },
+        "root-cause-analysis": {
+          "title": {
+            "en": "Root cause analysis: 5 whys, Ishikawa, 8D",
+            "fr": "Analyse des causes : 5 pourquoi, Ishikawa, 8D"
+          }
+        },
+        "internal-audit": {
+          "title": {
+            "en": "Internal audit programme, checklist and report",
+            "fr": "Programme, grille et rapport d'audit interne"
+          }
+        },
+        "supplier-evaluation": {
+          "title": {
+            "en": "Supplier evaluation and approved list",
+            "fr": "Évaluation des fournisseurs et liste agréée"
+          }
+        },
+        "management-review": {
+          "title": {
+            "en": "The management review pack",
+            "fr": "Le dossier de revue de direction"
+          }
+        },
+        "iso9001-gap-analysis": {
+          "title": {
+            "en": "Gap analysis toward ISO 9001",
+            "fr": "Analyse d'écarts vers ISO 9001"
+          }
+        }
+      }
+    }
+  }
+}

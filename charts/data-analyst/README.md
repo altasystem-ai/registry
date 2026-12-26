@@ -12,7 +12,7 @@ aggregate. It gives no figure it did not compute from a file it read.
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `analyst` (Anouk) | answers the space's lead, and the `product`, `growth` and `finance` members when present, through threads (tasks `analysis`, `metric`, `data-check`, `sql`, `experiment`, `weekly`) | the need `mind` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; no channel, no shell, no browser, no web, no secrets |
+| `analyst` (Anouk) | answers the space's lead, and the `product`, `growth` and `finance` members when present, through threads (tasks `analysis`, `metric`, `data-check`, `sql`, `experiment`, `weekly`) | the need `model` | read, write and edit in its workspace, read the space's knowledge, write its own documents, propose its block; no channel, no shell, no browser, no web, no secrets |
 
 ## Skills
 
@@ -58,7 +58,7 @@ et demande un agrégat. Il ne donne aucun chiffre qu'il n'a pas calculé à part
 
 | Agent | Fait | Modèle | Permissions |
 |---|---|---|---|
-| `analyst` (Anouk) | répond au responsable de l'espace, et aux membres `product`, `growth` et `finance` s'ils sont là, par des fils (tâches `analysis`, `metric`, `data-check`, `sql`, `experiment`, `weekly`) | le besoin `mind` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; ni canal, ni terminal, ni navigateur, ni web, ni secrets |
+| `analyst` (Anouk) | répond au responsable de l'espace, et aux membres `product`, `growth` et `finance` s'ils sont là, par des fils (tâches `analysis`, `metric`, `data-check`, `sql`, `experiment`, `weekly`) | le besoin `model` | lire, écrire et modifier dans son espace de travail, lire le savoir de l'espace, écrire ses propres documents, proposer son bloc ; ni canal, ni terminal, ni navigateur, ni web, ni secrets |
 
 ### Compétences
 

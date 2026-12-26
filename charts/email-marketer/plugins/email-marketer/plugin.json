@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "email-marketer",
+  "version": "1.0.0",
+  "description": "The skills of E-mail marketer.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "lifecycle-map": {
+          "title": {
+            "en": "The lifecycle map",
+            "fr": "La carte du cycle de vie"
+          }
+        },
+        "welcome-sequence": {
+          "title": {
+            "en": "A welcome sequence",
+            "fr": "Une séquence de bienvenue"
+          }
+        },
+        "newsletter": {
+          "title": {
+            "en": "A newsletter issue",
+            "fr": "Un numéro de la lettre d'information"
+          }
+        },
+        "campaign-plan": {
+          "title": {
+            "en": "Campaign brief and calendar",
+            "fr": "Brief de campagne et calendrier"
+          }
+        },
+        "segmentation": {
+          "title": {
+            "en": "Segments by behaviour and recency",
+            "fr": "Segments par comportement et récence"
+          }
+        },
+        "deliverability": {
+          "title": {
+            "en": "Deliverability and consent hygiene",
+            "fr": "Délivrabilité et hygiène du consentement"
+          }
+        },
+        "email-testing": {
+          "title": {
+            "en": "A test that means something",
+            "fr": "Un test qui veut dire quelque chose"
+          }
+        },
+        "email-report": {
+          "title": {
+            "en": "Reading the results",
+            "fr": "Lire les résultats"
+          }
+        }
+      }
+    }
+  }
+}

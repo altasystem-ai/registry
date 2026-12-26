@@ -8,7 +8,7 @@ metrics before the build and reads the results honestly, and prepares each launc
 
 | Agent | Does | Mind | Permissions |
 |---|---|---|---|
-| `product` (Maya) | answers the workspace's lead through threads (tasks `discovery`, `spec`, `prioritise`, `metrics`, `launch`, `feedback`), keeps the feedback log, the problems, the opportunity tree, the roadmap and the metrics in its workspace | the need `mind`, tier `strong` | read, write and edit in its workspace, read and write the workspace's knowledge, threads with the lead, `cto`, `design` and `ux-research`; no channel, no shell, no web, no secrets |
+| `product` (Maya) | answers the workspace's lead through threads (tasks `discovery`, `spec`, `prioritise`, `metrics`, `launch`, `feedback`), keeps the feedback log, the problems, the opportunity tree, the roadmap and the metrics in its workspace | the need `model`, tier `strong` | read, write and edit in its workspace, read and write the workspace's knowledge, threads with the lead, `cto`, `design` and `ux-research`; no channel, no shell, no web, no secrets |
 
 ## Skills
 
@@ -52,7 +52,7 @@ résultats avec honnêteté, et prépare chaque lancement. Il recommande ; le pr
 
 | Agent | Fait | Esprit | Permissions |
 |---|---|---|---|
-| `product` (Maya) | répond au responsable de l'espace de travail par des fils (tâches `discovery`, `spec`, `prioritise`, `metrics`, `launch`, `feedback`), tient le registre des retours, les problèmes, l'arbre des opportunités, la feuille de route et les métriques dans son espace | le besoin `mind`, niveau `strong` | lire, écrire et modifier dans son espace, lire et écrire les connaissances de l'espace de travail, fils avec le responsable, `cto`, `design` et `ux-research` ; pas de canal, pas de shell, pas de web, pas de secrets |
+| `product` (Maya) | répond au responsable de l'espace de travail par des fils (tâches `discovery`, `spec`, `prioritise`, `metrics`, `launch`, `feedback`), tient le registre des retours, les problèmes, l'arbre des opportunités, la feuille de route et les métriques dans son espace | le besoin `model`, niveau `strong` | lire, écrire et modifier dans son espace, lire et écrire les connaissances de l'espace de travail, fils avec le responsable, `cto`, `design` et `ux-research` ; pas de canal, pas de shell, pas de web, pas de secrets |
 
 ### Compétences
 

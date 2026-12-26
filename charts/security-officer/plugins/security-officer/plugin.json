@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "security-officer",
+  "version": "1.0.0",
+  "description": "The skills of Security and compliance officer.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "security-baseline": {
+          "title": {
+            "en": "The security baseline of a small company",
+            "fr": "Le socle de sécurité d'une petite entreprise"
+          }
+        },
+        "access-review": {
+          "title": {
+            "en": "Asset and access register, quarterly review",
+            "fr": "Registre des biens et des accès, revue trimestrielle"
+          }
+        },
+        "risk-register": {
+          "title": {
+            "en": "The risk register",
+            "fr": "Le registre des risques"
+          }
+        },
+        "security-policies": {
+          "title": {
+            "en": "One-page policies and team awareness",
+            "fr": "Politiques d'une page et sensibilisation de l'équipe"
+          }
+        },
+        "security-questionnaire": {
+          "title": {
+            "en": "A customer's security questionnaire",
+            "fr": "Le questionnaire de sécurité d'un client"
+          }
+        },
+        "supplier-review": {
+          "title": {
+            "en": "Supplier security review",
+            "fr": "La revue de sécurité d'un fournisseur"
+          }
+        },
+        "incident-response": {
+          "title": {
+            "en": "Incident plan and incident log",
+            "fr": "Plan et journal des incidents"
+          }
+        },
+        "framework-readiness": {
+          "title": {
+            "en": "Getting ready for ISO 27001 or SOC 2",
+            "fr": "Se préparer à ISO 27001 ou SOC 2"
+          }
+        }
+      }
+    }
+  }
+}

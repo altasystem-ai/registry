@@ -1,0 +1,58 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sales-prospector",
+  "version": "1.0.0",
+  "description": "The skills of Sales prospector.",
+  "author": {
+    "name": "altais"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.altasystem": {
+      "skills": {
+        "icp-signals": {
+          "title": {
+            "en": "Ideal customer and buying signals",
+            "fr": "Client idéal et signaux d'achat"
+          }
+        },
+        "account-list": {
+          "title": {
+            "en": "A qualified list of accounts",
+            "fr": "Une liste de comptes qualifiée"
+          }
+        },
+        "account-research": {
+          "title": {
+            "en": "Research one account before writing",
+            "fr": "Étudier un compte avant d'écrire"
+          }
+        },
+        "cold-sequence": {
+          "title": {
+            "en": "A cold sequence and first messages",
+            "fr": "Une séquence de prospection et des premiers messages"
+          }
+        },
+        "reply-handling": {
+          "title": {
+            "en": "Replies and the hand-over to sales",
+            "fr": "Les réponses et le passage au commercial"
+          }
+        },
+        "outreach-hygiene": {
+          "title": {
+            "en": "Deliverability and the rules of outreach",
+            "fr": "Délivrabilité et règles de la prospection"
+          }
+        },
+        "outreach-numbers": {
+          "title": {
+            "en": "The numbers of the week",
+            "fr": "Les chiffres de la semaine"
+          }
+        }
+      }
+    }
+  }
+}
