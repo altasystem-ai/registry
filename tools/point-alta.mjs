@@ -45,6 +45,8 @@ try {
     catch { failed++; console.log(`${id} ${version}: refused by this alta program (its reasons are above); its pointer stays`); continue; }
     if (was?.sha256 === sha256) { console.log(`${id} ${version}: up to date`); continue; }
     if (was) {
+      // The clone holds the newest commit alone: the one the pointer names is fetched too.
+      run("git", "-C", clone, "fetch", "--quiet", "--depth", "1", "origin", was.commit);
       const before = JSON.parse(String(run("git", "-C", clone, "show", `${was.commit}:${path}/chart.json`))).version;
       if (compareVersions(version, before) <= 0) { failed++; console.log(`${id}: its files changed and its version is still ${before}: raise it in ${ALTA_GIT} first`); continue; }
       if (!saysChanges(chart)) { failed++; console.log(`${id} ${version}: it does not say what changed since ${before} ("changes", en and fr): write it in ${ALTA_GIT} first`); continue; }
