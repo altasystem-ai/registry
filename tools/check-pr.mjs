@@ -8,6 +8,8 @@
 //   pr.both               a chart both kept here (charts/<id>/) and pointed at (sources/<id>.json)
 //   pr.delete             a chart or a pointer removed (a chart is withdrawn through moderation.json, never deleted)
 //   pr.chart              no readable chart.json or plugin.json (for a pointer: no checkout of it at its commit)
+//   pr.base-unread        a pointer whose version of the base branch cannot be fetched any more, changed by its publisher:
+//                         nothing says its version moved up, so a moderator looks at it
 //   pr.id                 its name (in chart.json, or in plugin.json for a plugin alone) differs from its folder or file name
 //   pr.reserved-id        a new chart or publisher id with a reserved prefix or name
 //   pr.taken              a new chart id that moderation.json already knows (ids stay reserved after a withdrawal)
@@ -211,6 +213,7 @@ export function checkPr({ base, head, author, checkouts, baseCheckouts, moderato
     const baseChart = baseDir ? readChart(baseDir) : undefined;
     const basePub = baseChart ? publisherOf(baseChart) : undefined;
     if (basePub) { const g = basePublisher(basePub)?.github; if (typeof g === "string") ownerLogins.add(g.toLowerCase()); }
+    if (existed && !baseChart && !moderator) say(where, "pr.base-unread", `the version listed now cannot be read, so nothing says this one comes after it: a moderator makes the change`);
     if (existed && !moderator) {
       if (!ownerLogins.size) say(where, "pr.owner-unknown", `nothing ties ${id} to a publisher yet: a moderator adds its CODEOWNERS line first`);
       else if (!ownerLogins.has(who)) say(where, "pr.owner", `${id} belongs to another publisher; only its publisher or a moderator changes it`);
@@ -254,7 +257,7 @@ export function checkPr({ base, head, author, checkouts, baseCheckouts, moderato
       const mc = readChart(join(head, "charts", mid)) ?? (checkouts && existsSync(join(head, "sources", `${mid}.json`)) ? readChart(join(checkouts, mid)) : undefined);
       const listed = mc || existsSync(join(head, "sources", `${mid}.json`));
       if (!listed) say(where, "pr.bundle-member", `${mid} is not a chart of this repository: a bundle lists published charts only`);
-      else if (Object.entries(baseModeration).some(([k, v]) => k.split("@")[0] === mid && v?.status === "withdrawn")) say(where, "pr.bundle-member", `${mid} was withdrawn`);
+      else if (Object.entries(baseModeration).some(([k, v]) => v?.withdrawn && (mc ? k === `${mid}@${mc.version}` : k.split("@")[0] === mid))) say(where, "pr.bundle-member", `${mid} was withdrawn`);
       else if (extension(mc, ENGINE).kind === "bundle") say(where, "pr.bundle-member", `${mid} is a bundle: a bundle never lists another`);
       else if (mc && typeof m.version === "string" && !inRange(mc.version, m.version)) say(where, "pr.bundle-member", `${mid} is at ${mc.version} here, outside ${m.version}`);
     }

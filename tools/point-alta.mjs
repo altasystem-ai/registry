@@ -56,6 +56,8 @@ try {
     if (was?.sha256 === sha256) { console.log(`${id} ${version}: up to date`); continue; }
     const changes = plugin && was ? { en: opt.en, fr: opt.fr } : undefined;
     if (was) {
+      // The clone holds the newest commit alone: the one the pointer names is fetched too.
+      run("git", "-C", clone, "fetch", "--quiet", "--depth", "1", "origin", was.commit);
       const before = JSON.parse(String(run("git", "-C", clone, "show", `${was.commit}:${path}/${plugin ? "plugin" : "chart"}.json`))).version;
       if (compareVersions(version, before) <= 0) { failed++; console.log(`${id}: its files changed and its version is still ${before}: raise it in ${ALTA_GIT} first`); continue; }
       if (plugin && !(ids.length === 1 && ids[0] === id && bothTexts(changes))) { failed++; console.log(`${id} ${version}: a plugin: name it alone, with what changed since ${before} in --en and --fr`); continue; }
