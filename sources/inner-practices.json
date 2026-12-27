@@ -1,6 +1,10 @@
 {
   "git": "https://github.com/altasystem-ai/alta",
-  "commit": "c4d989b0984abbb74f26539fd529342f4304f6c7",
+  "commit": "497f794ebda34e5d7137e83d3c95230a07a28d22",
   "path": "modules/spirit-guide/plugins/inner-practices",
-  "sha256": "1b97828871b358266b49bbac5eafa64b17c2b110eb6bd54a39fae88279bab6bc"
+  "sha256": "6e8efe15bb6e3b79a6029f235c87d949b96bad5abbd7f7bf614eeceb013dfc30",
+  "changes": {
+    "en": "Its page in the Store says its title, its description and its category in English and in French.",
+    "fr": "Sa page dans le Store donne son titre, sa description et sa catégorie en anglais et en français."
+  }
 }
